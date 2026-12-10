@@ -1,0 +1,116 @@
+import type { EdgeTtsVoiceId } from '../../shared/edgeTtsCore';
+
+export type DifficultyLevel = 'basic' | 'intermediate' | 'advanced';
+
+export type PartOfSpeech = 'n' | 'v' | 'adj' | 'adv' | 'prep' | 'conj' | 'pron' | 'int';
+
+export interface DictionaryEntry {
+  readonly id: string;
+  readonly en: string;
+  readonly pt: string;
+  readonly pos: PartOfSpeech;
+  readonly level: DifficultyLevel;
+}
+
+/**
+ * Estágios do ciclo de memorização:
+ * 0: Nova (estudada hoje -> 1ª repetição em +1 dia)
+ * 1: Reforço 24h (revisada no dia 1 -> próxima em +2 dias, dia 3)
+ * 2: Reforço 72h (revisada no dia 3 -> próxima em +4 dias, dia 7 — fecha a semana)
+ * 3: Consolidação Semanal (revisada em 7 dias -> avança para revisão mensal em +30 dias)
+ * 4: Revisão Mensal (revisada após 30 dias -> próxima manutenção mensal em +30 dias)
+ * 5: Fixada (aprovada em revisão mensal -> manutenção de longo prazo a cada 30–60 dias)
+ */
+export type RetentionStage = 0 | 1 | 2 | 3 | 4 | 5;
+
+export type RecallQuality = 'forgot' | 'hard' | 'good' | 'easy';
+
+export type RetentionPhase = 'new' | 'weekly' | 'monthly' | 'mastered';
+
+export type ManualWordStatus = 'auto' | 'learned' | 'review_later';
+
+export interface WordMemoryRecord {
+  readonly wordId: string;
+  readonly stage: RetentionStage;
+  readonly intervalDays: number;
+  readonly repetitions: number;
+  readonly lapses: number;
+  readonly manualStatus: ManualWordStatus;
+  readonly firstStudiedDate: string; // YYYY-MM-DD
+  readonly lastReviewedDate: string; // YYYY-MM-DD
+  readonly nextReviewDate: string; // YYYY-MM-DD
+}
+
+export type TtsProvider = 'edge' | 'browser';
+
+export interface StudyPreferences {
+  readonly dailyNewGoal: number;
+  readonly activeLevelFilter: DifficultyLevel | 'all';
+  readonly studyDirection: 'en-pt' | 'pt-en';
+  readonly exerciseMode: 'flashcard' | 'typing';
+  readonly autoSpeak: boolean;
+  readonly showPronunciation: boolean;
+  readonly ttsProvider: TtsProvider;
+  readonly ttsVoice: EdgeTtsVoiceId;
+  readonly ttsRate: number;
+}
+
+export interface DailyActivityLog {
+  readonly date: string; // YYYY-MM-DD
+  readonly newWordsStudied: number;
+  readonly reviewsCompleted: number;
+  readonly correctCount: number;
+}
+
+export interface StudyStoreSnapshot {
+  readonly version: number;
+  readonly records: Record<string, WordMemoryRecord>;
+  readonly dailyLogs: Record<string, DailyActivityLog>;
+  readonly queuedWordIds: readonly string[];
+  readonly preferences: StudyPreferences;
+  readonly streakDays: number;
+  readonly lastStudyDate: string | null;
+}
+
+export interface StudySessionItem {
+  readonly entry: DictionaryEntry;
+  readonly record: WordMemoryRecord | null;
+  readonly queueType:
+    | 'weekly_review'
+    | 'monthly_review'
+    | 'random_recall'
+    | 'new_today'
+    | 'queued';
+}
+
+export const DIFFICULTY_LABELS: Record<DifficultyLevel, string> = {
+  basic: 'Básico',
+  intermediate: 'Intermediário',
+  advanced: 'Avançado',
+};
+
+export const DIFFICULTY_CEFR: Record<DifficultyLevel, string> = {
+  basic: 'A1–A2',
+  intermediate: 'B1–B2',
+  advanced: 'C1–C2',
+};
+
+export const POS_LABELS: Record<PartOfSpeech, string> = {
+  n: 'Substantivo',
+  v: 'Verbo',
+  adj: 'Adjetivo',
+  adv: 'Advérbio',
+  prep: 'Preposição',
+  conj: 'Conjunção',
+  pron: 'Pronome',
+  int: 'Interjeição',
+};
+
+export const STAGE_LABELS: Record<RetentionStage, string> = {
+  0: 'Recém-estudada (24h)',
+  1: 'Reforço 24h (Dia 1)',
+  2: 'Reforço 72h (Dia 3)',
+  3: 'Fechamento Semanal (Dia 7)',
+  4: 'Revisão Mensal (30 dias)',
+  5: 'Fixada (Manutenção)',
+};

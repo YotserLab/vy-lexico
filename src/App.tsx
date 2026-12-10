@@ -1,0 +1,125 @@
+import { useState } from 'react';
+import { DictionaryView } from './components/DictionaryView';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { RetentionView } from './components/RetentionView';
+import { SettingsView } from './components/SettingsView';
+import { StudyWorkspace } from './components/StudyWorkspace';
+import { AppView, TopBar } from './components/TopBar';
+import { useStudyEngine } from './hooks/useStudyEngine';
+
+export default function App() {
+  const [activeView, setActiveView] = useState<AppView>('study');
+  const engine = useStudyEngine();
+
+  return (
+    <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
+      <TopBar
+        activeView={activeView}
+        pendingCount={engine.sessionQueue.length}
+        onNavigate={setActiveView}
+      />
+
+      <main className="flex-1">
+        {!engine.isReady ? (
+          <div className="mx-auto max-w-6xl px-4 py-20 text-center sm:px-6 lg:px-8">
+            <p className="text-sm font-medium text-slate-700">
+              Inicializando banco SQLite local...
+            </p>
+          </div>
+        ) : (
+          <>
+            {engine.initError && (
+              <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
+                <div
+                  role="alert"
+                  className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900"
+                >
+                  Aviso ao abrir o banco local: {engine.initError}
+                </div>
+              </div>
+            )}
+
+            {activeView === 'study' && (
+              <StudyWorkspace
+                sessionQueue={engine.sessionQueue}
+                metrics={engine.metrics}
+                preferences={engine.snapshot.preferences}
+                strategy={engine.strategy}
+                todayIso={engine.todayIso}
+                onSubmitReview={engine.submitReview}
+                onMarkAsKnown={engine.markAsKnown}
+                onToggleReviewLater={engine.toggleReviewLater}
+                onStudyReviewLater={engine.studyReviewLaterWords}
+                onReshuffleSession={engine.reshuffleSession}
+                onUpdatePreferences={engine.updatePreferences}
+                onRequestExtraWords={engine.requestExtraWords}
+                onOpenDictionary={() => setActiveView('dictionary')}
+              />
+            )}
+
+            {activeView === 'dictionary' && (
+              <DictionaryView
+                catalog={engine.catalog}
+                records={engine.snapshot.records}
+                queuedWordIds={engine.snapshot.queuedWordIds}
+                reviewLaterCount={engine.metrics.reviewLaterCount}
+                strategy={engine.strategy}
+                todayIso={engine.todayIso}
+                onQueueWord={engine.queueWordForToday}
+                onRemoveQueuedWord={engine.removeQueuedWord}
+                onToggleLearned={engine.toggleLearned}
+                onToggleReviewLater={engine.toggleReviewLater}
+                onStudyReviewLater={engine.studyReviewLaterWords}
+                onGoToStudy={() => setActiveView('study')}
+              />
+            )}
+
+            {activeView === 'retention' && (
+              <RetentionView
+                catalog={engine.catalog}
+                records={engine.snapshot.records}
+                dailyLogs={engine.snapshot.dailyLogs}
+                metrics={engine.metrics}
+                strategy={engine.strategy}
+                todayIso={engine.todayIso}
+                onToggleLearned={engine.toggleLearned}
+                onToggleReviewLater={engine.toggleReviewLater}
+                onStudyReviewLater={engine.studyReviewLaterWords}
+                onGoToStudy={() => setActiveView('study')}
+              />
+            )}
+
+            {activeView === 'settings' && (
+              <SettingsView
+                preferences={engine.snapshot.preferences}
+                engineInfo={engine.engineInfo}
+                onUpdatePreferences={engine.updatePreferences}
+                onExportSqlite={engine.exportSqliteBinary}
+                onImportSqlite={engine.importSqliteBinary}
+                onExportBackup={engine.exportBackupJson}
+                onImportBackup={engine.importBackupJson}
+                onLoadDemoData={engine.loadDemoData}
+                onResetAllProgress={engine.resetAllProgress}
+              />
+            )}
+          </>
+        )}
+      </main>
+
+      <footer className="border-t border-slate-200 bg-white">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-5 text-xs text-slate-500 sm:px-6 lg:px-8">
+          <span>
+            Léxico · Dicionário EN–PT (
+            {engine.catalog.stats.total.toLocaleString('pt-BR')} palavras em 3
+            níveis)
+          </span>
+          <span>
+            SQLite Wasm local · {engine.snapshot.preferences.dailyNewGoal} novas/dia
+            · Semanal (1d, 3d, 7d) · Mensal (30d)
+          </span>
+        </div>
+      </footer>
+      <OfflineIndicator />
+    </div>
+  );
+}
