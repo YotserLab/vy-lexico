@@ -1,0 +1,590 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { dictionaryCatalog, IDictionaryCatalog } from '../data/dictionaryCatalog';
+import {
+  DifficultyLevel,
+  RecallQuality,
+  StudyPreferences,
+  StudySessionItem,
+  StudyStoreSnapshot,
+  WordMemoryRecord,
+} from '../domain/types';
+import { createDemoSnapshot } from '../repositories/mockSeedData';
+import {
+  createEmptySnapshot,
+  IAsyncStudyProgressRepository,
+  SqliteEngineInfo,
+  studyProgressRepository,
+} from '../repositories/studyProgressRepository';
+import { addDaysIso, diffDaysIso, getTodayIso } from '../services/dateUtils';
+import { buildRandomizedSessionQueue } from '../services/sessionBuilder';
+import {
+  defaultRetentionStrategy,
+  ISpacedRepetitionStrategy,
+} from '../services/spacedRepetitionStrategy';
+import { speechService } from '../services/speechService';
+
+export interface LevelProgressSummary {
+  readonly level: DifficultyLevel;
+  readonly total: number;
+  readonly studied: number;
+  readonly weekly: number;
+  readonly monthly: number;
+  readonly mastered: number;
+}
+
+export interface ForecastDay {
+  readonly date: string;
+  readonly dayOffset: number;
+  readonly weeklyCount: number;
+  readonly monthlyCount: number;
+  readonly total: number;
+}
+
+export interface StudyMetrics {
+  readonly totalCatalog: number;
+  readonly totalStudied: number;
+  readonly weeklyCount: number;
+  readonly monthlyCount: number;
+  readonly masteredCount: number;
+  readonly learnedManualCount: number;
+  readonly reviewLaterCount: number;
+  readonly dueWeeklyCount: number;
+  readonly dueMonthlyCount: number;
+  readonly newStudiedToday: number;
+  readonly reviewsToday: number;
+  readonly dailyNewGoal: number;
+  readonly streakDays: number;
+  readonly byLevel: Record<DifficultyLevel, LevelProgressSummary>;
+  readonly forecastNext30Days: readonly ForecastDay[];
+}
+
+export interface UseStudyEngineDeps {
+  readonly catalog?: IDictionaryCatalog;
+  readonly repository?: IAsyncStudyProgressRepository;
+  readonly strategy?: ISpacedRepetitionStrategy;
+}
+
+export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
+  const catalog = deps.catalog ?? dictionaryCatalog;
+  const repository = deps.repository ?? studyProgressRepository;
+  const strategy = deps.strategy ?? defaultRetentionStrategy;
+
+  const [todayIso] = useState<string>(() => getTodayIso());
+  const [snapshot, setSnapshot] = useState<StudyStoreSnapshot>(() =>
+    createEmptySnapshot(),
+  );
+  const [isReady, setIsReady] = useState<boolean>(false);
+  const [initError, setInitError] = useState<string | null>(null);
+  const [extraNewAllowance, setExtraNewAllowance] = useState<number>(0);
+  const [sessionSeed, setSessionSeed] = useState<number>(() =>
+    Math.floor(Math.random() * 100000),
+  );
+  const [completedRecallIdsToday, setCompletedRecallIdsToday] = useState<
+    Set<string>
+  >(() => new Set());
+
+  const [engineInfo, setEngineInfo] = useState<SqliteEngineInfo>({
+    engine: 'sqlite-wasm',
+    byteLength: 0,
+    wordMemoryRows: 0,
+    dailyLogRows: 0,
+  });
+
+  useEffect(() => {
+    let active = true;
+    repository
+      .init()
+      .then((loaded) => {
+        if (!active) return;
+        setSnapshot(loaded);
+        setEngineInfo(repository.getEngineInfo());
+        setIsReady(true);
+      })
+      .catch((err) => {
+        if (!active) return;
+        setInitError(
+          err instanceof Error
+            ? err.message
+            : 'Falha ao inicializar banco SQLite Wasm.',
+        );
+        setIsReady(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, [repository]);
+
+  useEffect(() => {
+    speechService.configure({
+      provider: snapshot.preferences.ttsProvider,
+      voice: snapshot.preferences.ttsVoice,
+      rate: snapshot.preferences.ttsRate,
+    });
+  }, [
+    snapshot.preferences.ttsProvider,
+    snapshot.preferences.ttsVoice,
+    snapshot.preferences.ttsRate,
+  ]);
+
+  const persist = useCallback(
+    (next: StudyStoreSnapshot) => {
+      setSnapshot(next);
+      void repository.save(next).then(() => {
+        setEngineInfo(repository.getEngineInfo());
+      });
+    },
+    [repository],
+  );
+
+  const sessionQueue = useMemo<readonly StudySessionItem[]>(() => {
+    return buildRandomizedSessionQueue({
+      catalog,
+      snapshot,
+      strategy,
+      todayIso,
+      extraNewAllowance,
+      sessionSeed,
+      completedRecallIdsToday,
+    });
+  }, [
+    catalog,
+    completedRecallIdsToday,
+    extraNewAllowance,
+    sessionSeed,
+    snapshot,
+    strategy,
+    todayIso,
+  ]);
+
+  const metrics = useMemo<StudyMetrics>(() => {
+    const byLevel: Record<DifficultyLevel, LevelProgressSummary> = {
+      basic: {
+        level: 'basic',
+        total: catalog.stats.byLevel.basic,
+        studied: 0,
+        weekly: 0,
+        monthly: 0,
+        mastered: 0,
+      },
+      intermediate: {
+        level: 'intermediate',
+        total: catalog.stats.byLevel.intermediate,
+        studied: 0,
+        weekly: 0,
+        monthly: 0,
+        mastered: 0,
+      },
+      advanced: {
+        level: 'advanced',
+        total: catalog.stats.byLevel.advanced,
+        studied: 0,
+        weekly: 0,
+        monthly: 0,
+        mastered: 0,
+      },
+    };
+
+    let totalStudied = 0;
+    let weeklyCount = 0;
+    let monthlyCount = 0;
+    let masteredCount = 0;
+    let learnedManualCount = 0;
+    let reviewLaterCount = 0;
+    let dueWeeklyCount = 0;
+    let dueMonthlyCount = 0;
+
+    const forecastMap = new Map<string, { weekly: number; monthly: number }>();
+    for (let offset = 0; offset < 30; offset++) {
+      forecastMap.set(addDaysIso(todayIso, offset), { weekly: 0, monthly: 0 });
+    }
+
+    for (const record of Object.values(snapshot.records)) {
+      const entry = catalog.getById(record.wordId);
+      if (!entry) continue;
+
+      totalStudied += 1;
+      if (record.manualStatus === 'learned') learnedManualCount += 1;
+      if (record.manualStatus === 'review_later') reviewLaterCount += 1;
+
+      const phase = strategy.classifyPhase(record);
+      const due = strategy.isDue(record, todayIso);
+      const levelBucket = byLevel[entry.level];
+
+      byLevel[entry.level] = {
+        ...levelBucket,
+        studied: levelBucket.studied + 1,
+        weekly: levelBucket.weekly + (phase === 'weekly' ? 1 : 0),
+        monthly: levelBucket.monthly + (phase === 'monthly' ? 1 : 0),
+        mastered: levelBucket.mastered + (phase === 'mastered' ? 1 : 0),
+      };
+
+      if (phase === 'weekly') {
+        weeklyCount += 1;
+        if (due) dueWeeklyCount += 1;
+      } else if (phase === 'monthly') {
+        monthlyCount += 1;
+        if (due) dueMonthlyCount += 1;
+      } else if (phase === 'mastered') {
+        masteredCount += 1;
+        if (due) dueMonthlyCount += 1;
+      }
+
+      if (record.manualStatus !== 'learned') {
+        const delta = diffDaysIso(todayIso, record.nextReviewDate);
+        const bucketDate = delta <= 0 ? todayIso : record.nextReviewDate;
+        const bucket = forecastMap.get(bucketDate);
+        if (bucket) {
+          if (phase === 'weekly') bucket.weekly += 1;
+          else bucket.monthly += 1;
+        }
+      }
+    }
+
+    const forecastNext30Days: ForecastDay[] = [];
+    for (let offset = 0; offset < 30; offset++) {
+      const date = addDaysIso(todayIso, offset);
+      const counts = forecastMap.get(date) ?? { weekly: 0, monthly: 0 };
+      forecastNext30Days.push({
+        date,
+        dayOffset: offset,
+        weeklyCount: counts.weekly,
+        monthlyCount: counts.monthly,
+        total: counts.weekly + counts.monthly,
+      });
+    }
+
+    const todayLog = snapshot.dailyLogs[todayIso];
+
+    return {
+      totalCatalog: catalog.stats.total,
+      totalStudied,
+      weeklyCount,
+      monthlyCount,
+      masteredCount,
+      learnedManualCount,
+      reviewLaterCount,
+      dueWeeklyCount,
+      dueMonthlyCount,
+      newStudiedToday: todayLog?.newWordsStudied ?? 0,
+      reviewsToday: todayLog?.reviewsCompleted ?? 0,
+      dailyNewGoal: snapshot.preferences.dailyNewGoal,
+      streakDays: snapshot.streakDays,
+      byLevel,
+      forecastNext30Days,
+    };
+  }, [catalog, snapshot, strategy, todayIso]);
+
+  const submitReview = useCallback(
+    (
+      wordId: string,
+      quality: RecallQuality,
+      queueType?: StudySessionItem['queueType'],
+    ) => {
+      const existing = snapshot.records[wordId] ?? null;
+      const isNewWord = existing === null || existing.repetitions === 0;
+      const isCorrect = quality !== 'forgot';
+
+      let updatedRecord: WordMemoryRecord = strategy.applyReview(
+        wordId,
+        existing,
+        quality,
+        todayIso,
+      );
+
+      // Se foi um reforço aleatório antecipado e o usuário lembrou,
+      // preserva a data mais distante para não encurtar uma revisão mensal já conquistada.
+      if (
+        queueType === 'random_recall' &&
+        existing &&
+        quality !== 'forgot' &&
+        existing.nextReviewDate > updatedRecord.nextReviewDate
+      ) {
+        updatedRecord = {
+          ...updatedRecord,
+          stage: existing.stage,
+          intervalDays: existing.intervalDays,
+          nextReviewDate: existing.nextReviewDate,
+        };
+      }
+
+      if (queueType === 'random_recall') {
+        setCompletedRecallIdsToday((prev) => {
+          const nextSet = new Set(prev);
+          nextSet.add(wordId);
+          return nextSet;
+        });
+      }
+
+      const prevLog = snapshot.dailyLogs[todayIso] ?? {
+        date: todayIso,
+        newWordsStudied: 0,
+        reviewsCompleted: 0,
+        correctCount: 0,
+      };
+
+      // Regra fundamental: palavras de revisão ("para lembrar") NUNCA contam
+      // na cota das 5 palavras novas do dia.
+      const countsAsNewWord =
+        isNewWord &&
+        queueType !== 'weekly_review' &&
+        queueType !== 'monthly_review' &&
+        queueType !== 'random_recall';
+
+      const nextLog = {
+        date: todayIso,
+        newWordsStudied: prevLog.newWordsStudied + (countsAsNewWord ? 1 : 0),
+        reviewsCompleted: prevLog.reviewsCompleted + (countsAsNewWord ? 0 : 1),
+        correctCount: prevLog.correctCount + (isCorrect ? 1 : 0),
+      };
+
+      let nextStreak = snapshot.streakDays;
+      if (snapshot.lastStudyDate === null) {
+        nextStreak = 1;
+      } else if (snapshot.lastStudyDate === todayIso) {
+        nextStreak = Math.max(1, snapshot.streakDays);
+      } else {
+        const gap = diffDaysIso(snapshot.lastStudyDate, todayIso);
+        nextStreak = gap === 1 ? snapshot.streakDays + 1 : 1;
+      }
+
+      persist({
+        ...snapshot,
+        records: {
+          ...snapshot.records,
+          [wordId]: updatedRecord,
+        },
+        dailyLogs: {
+          ...snapshot.dailyLogs,
+          [todayIso]: nextLog,
+        },
+        queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
+        streakDays: nextStreak,
+        lastStudyDate: todayIso,
+      });
+    },
+    [persist, snapshot, strategy, todayIso],
+  );
+
+  /**
+   * Marca uma palavra como aprendida (já conhecida).
+   * Não incrementa `newWordsStudied`, preservando integralmente a cota de 5 palavras novas do dia.
+   */
+  const toggleLearned = useCallback(
+    (wordId: string) => {
+      const existing = snapshot.records[wordId] ?? null;
+      const nextRecords = { ...snapshot.records };
+
+      if (existing?.manualStatus === 'learned') {
+        if (existing.repetitions <= 1 && existing.firstStudiedDate === todayIso) {
+          delete nextRecords[wordId];
+        } else {
+          nextRecords[wordId] = {
+            ...existing,
+            manualStatus: 'auto',
+          };
+        }
+      } else {
+        nextRecords[wordId] = strategy.markAsLearned(wordId, existing, todayIso);
+      }
+
+      persist({
+        ...snapshot,
+        records: nextRecords,
+        queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
+      });
+    },
+    [persist, snapshot, strategy, todayIso],
+  );
+
+  /**
+   * Marca uma palavra como já gravada na memória (dispensada de revisões).
+   * Idempotente na sessão de estudo e nunca consome a cota de 5 palavras novas do dia.
+   */
+  const markAsKnown = useCallback(
+    (wordId: string, queueType?: StudySessionItem['queueType']) => {
+      const existing = snapshot.records[wordId] ?? null;
+      const nextRecords = {
+        ...snapshot.records,
+        [wordId]: strategy.markAsLearned(wordId, existing, todayIso),
+      };
+
+      if (queueType === 'random_recall') {
+        setCompletedRecallIdsToday((prev) => {
+          if (prev.has(wordId)) return prev;
+          const nextSet = new Set(prev);
+          nextSet.add(wordId);
+          return nextSet;
+        });
+      }
+
+      persist({
+        ...snapshot,
+        records: nextRecords,
+        queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
+      });
+    },
+    [persist, snapshot, strategy, todayIso],
+  );
+
+  const toggleReviewLater = useCallback(
+    (wordId: string, deferDays = 1) => {
+      const existing = snapshot.records[wordId] ?? null;
+      const nextRecords = { ...snapshot.records };
+
+      if (existing?.manualStatus === 'review_later') {
+        if (existing.repetitions === 0) {
+          delete nextRecords[wordId];
+        } else {
+          nextRecords[wordId] = {
+            ...existing,
+            manualStatus: 'auto',
+          };
+        }
+      } else {
+        nextRecords[wordId] = strategy.markForReviewLater(
+          wordId,
+          existing,
+          todayIso,
+          deferDays,
+        );
+      }
+
+      persist({
+        ...snapshot,
+        records: nextRecords,
+        queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
+      });
+    },
+    [persist, snapshot, strategy, todayIso],
+  );
+
+  const studyReviewLaterWords = useCallback(() => {
+    const reviewLaterIds = Object.values(snapshot.records)
+      .filter((r) => r.manualStatus === 'review_later')
+      .map((r) => r.wordId);
+    if (reviewLaterIds.length === 0) return;
+
+    const merged = Array.from(
+      new Set([...reviewLaterIds, ...snapshot.queuedWordIds]),
+    );
+    persist({
+      ...snapshot,
+      queuedWordIds: merged,
+    });
+  }, [persist, snapshot]);
+
+  const queueWordForToday = useCallback(
+    (wordId: string) => {
+      if (snapshot.queuedWordIds.includes(wordId)) return;
+      persist({
+        ...snapshot,
+        queuedWordIds: [...snapshot.queuedWordIds, wordId],
+      });
+    },
+    [persist, snapshot],
+  );
+
+  const removeQueuedWord = useCallback(
+    (wordId: string) => {
+      persist({
+        ...snapshot,
+        queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
+      });
+    },
+    [persist, snapshot],
+  );
+
+  const updatePreferences = useCallback(
+    (patch: Partial<StudyPreferences>) => {
+      persist({
+        ...snapshot,
+        preferences: {
+          ...snapshot.preferences,
+          ...patch,
+        },
+      });
+    },
+    [persist, snapshot],
+  );
+
+  const requestExtraWords = useCallback((count = 5) => {
+    setExtraNewAllowance((prev) => prev + count);
+  }, []);
+
+  const reshuffleSession = useCallback(() => {
+    setSessionSeed((prev) => prev + 1);
+  }, []);
+
+  const loadDemoData = useCallback(() => {
+    const demo = createDemoSnapshot(catalog, todayIso);
+    setExtraNewAllowance(0);
+    setCompletedRecallIdsToday(new Set());
+    persist(demo);
+  }, [catalog, persist, todayIso]);
+
+  const resetAllProgress = useCallback(async () => {
+    const empty = await repository.clear();
+    setExtraNewAllowance(0);
+    setCompletedRecallIdsToday(new Set());
+    setSnapshot(empty);
+    setEngineInfo(repository.getEngineInfo());
+  }, [repository]);
+
+  const exportBackupJson = useCallback(() => {
+    return repository.exportJson(snapshot);
+  }, [repository, snapshot]);
+
+  const importBackupJson = useCallback(
+    async (rawJson: string) => {
+      const imported = await repository.importJson(rawJson);
+      setExtraNewAllowance(0);
+      setCompletedRecallIdsToday(new Set());
+      setSnapshot(imported);
+      setEngineInfo(repository.getEngineInfo());
+    },
+    [repository],
+  );
+
+  const exportSqliteBinary = useCallback(() => {
+    return repository.exportSqliteBinary();
+  }, [repository]);
+
+  const importSqliteBinary = useCallback(
+    async (bytes: Uint8Array) => {
+      const imported = await repository.importSqliteBinary(bytes);
+      setExtraNewAllowance(0);
+      setCompletedRecallIdsToday(new Set());
+      setSnapshot(imported);
+      setEngineInfo(repository.getEngineInfo());
+    },
+    [repository],
+  );
+
+  return {
+    catalog,
+    strategy,
+    todayIso,
+    snapshot,
+    isReady,
+    initError,
+    engineInfo,
+    sessionQueue,
+    metrics,
+    submitReview,
+    markAsKnown,
+    toggleLearned,
+    toggleReviewLater,
+    studyReviewLaterWords,
+    queueWordForToday,
+    removeQueuedWord,
+    updatePreferences,
+    requestExtraWords,
+    reshuffleSession,
+    loadDemoData,
+    resetAllProgress,
+    exportBackupJson,
+    importBackupJson,
+    exportSqliteBinary,
+    importSqliteBinary,
+  };
+}
