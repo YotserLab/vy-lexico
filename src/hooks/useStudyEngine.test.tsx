@@ -1,0 +1,161 @@
+import assert from 'node:assert/strict';
+import { act, renderHook, waitFor } from '@testing-library/react';
+import { test } from 'vitest';
+import { IDictionaryCatalog } from '../data/dictionaryCatalog';
+import {
+  DictionaryEntry,
+  StudyStoreSnapshot,
+  WordMemoryRecord,
+} from '../domain/types';
+import {
+  createEmptySnapshot,
+  IAsyncStudyProgressRepository,
+} from '../repositories/studyProgressRepository';
+import { addDaysIso, getTodayIso } from '../services/dateUtils';
+import { useStudyEngine } from './useStudyEngine';
+
+function mutable<T>(o: T): { -readonly [K in keyof T]: T[K] } {
+  return o as never;
+}
+
+function entry(en: string, level: 'basic' | 'intermediate' | 'advanced' = 'basic'): DictionaryEntry {
+  return { id: en, en, pt: `pt-${en}`, pos: 'n', level };
+}
+
+const entries = Array.from({ length: 12 }, (_, i) => entry(`w${i}`));
+const catalog: IDictionaryCatalog = {
+  all: entries,
+  stats: { total: entries.length, byLevel: { basic: entries.length, intermediate: 0, advanced: 0 } },
+  getById: (id) => entries.find((e) => e.id === id),
+  getByLevel: () => entries,
+};
+
+function mockRepo(initial?: StudyStoreSnapshot): IAsyncStudyProgressRepository & { saved: StudyStoreSnapshot[] } {
+  const saved: StudyStoreSnapshot[] = [];
+  return {
+    saved,
+    init: async () => initial ?? mutable(createEmptySnapshot()),
+    save: async (s) => {
+      saved.push(s);
+    },
+    clear: async () => mutable(createEmptySnapshot()),
+    exportJson: () => '{}',
+    importJson: async () => mutable(createEmptySnapshot()),
+    exportSqliteBinary: () => new Uint8Array(),
+    importSqliteBinary: async () => mutable(createEmptySnapshot()),
+    getEngineInfo: () => ({ engine: 'sqlite-wasm', byteLength: 0, wordMemoryRows: 0, dailyLogRows: 0 }),
+  };
+}
+
+async function setup(initial?: StudyStoreSnapshot) {
+  const repo = mockRepo(initial);
+  const utils = renderHook(() => useStudyEngine({ catalog, repository: repo }));
+  await waitFor(() => assert.equal(utils.result.current.isReady, true));
+  return { repo, ...utils };
+}
+
+function existingRecord(wordId: string, partial: Partial<WordMemoryRecord> = {}): WordMemoryRecord {
+  const today = getTodayIso();
+  return {
+    wordId,
+    stage: 1,
+    intervalDays: 2,
+    repetitions: 2,
+    lapses: 0,
+    manualStatus: 'auto',
+    firstStudiedDate: addDaysIso(today, -3),
+    lastReviewedDate: addDaysIso(today, -1),
+    nextReviewDate: today,
+    ...partial,
+  };
+}
+
+test('STD-R08: revisão nunca consome cota de palavras novas; palavra nova consome', async () => {
+  const { result } = await setup();
+
+  act(() => result.current.submitReview('w0', 'good', 'new_today'));
+  let log = result.current.snapshot.dailyLogs[getTodayIso()];
+  assert.equal(log.newWordsStudied, 1);
+  assert.equal(log.reviewsCompleted, 0);
+
+  act(() => result.current.submitReview('w1', 'good', 'weekly_review'));
+  log = result.current.snapshot.dailyLogs[getTodayIso()];
+  assert.equal(log.newWordsStudied, 1, 'weekly_review não conta como nova');
+  assert.equal(log.reviewsCompleted, 1);
+
+  act(() => result.current.submitReview('w2', 'good', 'random_recall'));
+  log = result.current.snapshot.dailyLogs[getTodayIso()];
+  assert.equal(log.newWordsStudied, 1, 'random_recall não conta como nova');
+  assert.equal(log.reviewsCompleted, 2);
+});
+
+test('STD-R09: reforço aleatório correto preserva data de revisão mais distante', async () => {
+  const today = getTodayIso();
+  const future = addDaysIso(today, 25);
+  const initial = mutable(createEmptySnapshot());
+  initial.records.w3 = existingRecord('w3', {
+    stage: 4,
+    intervalDays: 30,
+    nextReviewDate: future,
+  });
+  const { result } = await setup(initial);
+
+  // 'hard' recalcularia para +15 dias, encurtando a revisão mensal de +25: preserva a mais distante
+  act(() => result.current.submitReview('w3', 'hard', 'random_recall'));
+  const rec = result.current.snapshot.records.w3;
+  assert.equal(rec.nextReviewDate, future, 'data mensal distante preservada');
+  assert.equal(rec.stage, 4, 'stage preservado');
+  assert.equal(rec.intervalDays, 30, 'intervalo preservado');
+
+  act(() => result.current.submitReview('w3', 'forgot', 'random_recall'));
+  const after = result.current.snapshot.records.w3;
+  assert.equal(after.stage, 0, 'forgot agenda normalmente sem preservar');
+});
+
+test('STD-R11: streak incrementa em dias consecutivos e reinicia após intervalo', async () => {
+  const today = getTodayIso();
+
+  const consecutive = mutable(createEmptySnapshot());
+  consecutive.streakDays = 4;
+  consecutive.lastStudyDate = addDaysIso(today, -1);
+  const c = await setup(consecutive);
+  act(() => c.result.current.submitReview('w0', 'good', 'new_today'));
+  assert.equal(c.result.current.snapshot.streakDays, 5);
+
+  const gapped = mutable(createEmptySnapshot());
+  gapped.streakDays = 9;
+  gapped.lastStudyDate = addDaysIso(today, -4);
+  const g = await setup(gapped);
+  act(() => g.result.current.submitReview('w0', 'good', 'new_today'));
+  assert.equal(g.result.current.snapshot.streakDays, 1);
+
+  const sameDay = mutable(createEmptySnapshot());
+  sameDay.streakDays = 3;
+  sameDay.lastStudyDate = today;
+  const s = await setup(sameDay);
+  act(() => s.result.current.submitReview('w0', 'good', 'new_today'));
+  assert.equal(s.result.current.snapshot.streakDays, 3, 'mesmo dia mantém streak');
+});
+
+test('STD-R12: extras aumentam a cota de novas somente na sessão em memória', async () => {
+  const { result } = await setup();
+  const before = result.current.sessionQueue.filter((i) => i.queueType === 'new_today').length;
+  assert.equal(before, 5, 'meta padrão de 5');
+
+  act(() => result.current.requestExtraWords(5));
+  const after = result.current.sessionQueue.filter((i) => i.queueType === 'new_today').length;
+  assert.equal(after, 10, 'cota da sessão aumenta em 5');
+  assert.equal(result.current.snapshot.preferences.dailyNewGoal, 5, 'preferência persistida não muda');
+});
+
+test('STD-R14: direction/mode são preferências sem efeito no agendamento', async () => {
+  const { result } = await setup();
+  act(() => result.current.updatePreferences({ studyDirection: 'pt-en', exerciseMode: 'typing' }));
+  assert.equal(result.current.snapshot.preferences.studyDirection, 'pt-en');
+  assert.equal(result.current.snapshot.preferences.exerciseMode, 'typing');
+
+  act(() => result.current.submitReview('w0', 'good', 'new_today'));
+  const rec = result.current.snapshot.records.w0;
+  assert.equal(rec.stage, 1, 'agendamento segue a estratégia normal');
+  assert.equal(rec.intervalDays, 1);
+});
