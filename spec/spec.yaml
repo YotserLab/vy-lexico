@@ -1,0 +1,44 @@
+# Root spec. One sentence per item. Text containing ": " needs quotes.
+spec_version: 3
+size: M
+vision: PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.
+users:
+  student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
+scope:
+  - sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório
+  - dicionário pesquisável de 7.000 palavras EN-PT em 3 níveis
+  - acompanhamento de retenção, streak e previsão de revisões
+  - pronúncia neural Edge TTS com cache offline e fallback do navegador
+  - backup/restauração local em JSON e SQLite
+out_of_scope:
+  - contas, login, sincronização entre dispositivos ou backend de usuário
+  - significados além da tradução PT-BR curta já existente no léxico
+  - integração dos audio sprites pré-gerados ao fluxo de estudo (experimental)
+  - correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado)
+  - compartilhamento social, notificações push e gamificação além do streak
+domains: [study, lexicon, speech, persistence]
+non_functional:
+  NF01: O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
+  NF02: A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
+  NF03: Dependências JavaScript são fixadas em lockfile (pnpm-lock.yaml).
+  NF04: Todo o progresso do usuário permanece no dispositivo (SQLite WASM + IndexedDB); nenhum dado de estudo é enviado a servidor próprio.
+constraints:
+  team: "1 desenvolvedor, sem equipe de operações"
+  budget_monthly: "R$ 0 (hospedagem estática Cloudflare Pages)"
+  infra_allowed: [cloudflare-pages, cloudflare-pages-functions, cloudflare-r2-optional, node-express-dev]
+  infra_forbidden: [kubernetes, service-mesh, dedicated-database-server]
+assumptions:
+  A01: Um único usuário por dispositivo/navegador; não há identidade nem isolamento multiusuário.
+  A02: O idioma da interface é pt-BR e o conteúdo estudado é en-US/en-GB.
+  A03: O texto das palavras enviado ao Microsoft Edge TTS não é considerado dado pessoal sensível.
+  A04: As transcrições PT-BR figuradas atuais são heurísticas aproximadas e sabidamente imperfeitas; a melhoria é trabalho futuro já registrado.
+  A05: A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
+open_questions: []
+discarded_packs:
+  auth: "app local single-user sem contas nem login"
+  lgpd: "progresso de estudo fica apenas no dispositivo; texto enviado ao TTS são palavras isoladas do dicionário, sem dados pessoais identificáveis"
+  payments: "app gratuito sem cobrança"
+  audit: "sem ações administrativas ou financeiras sensíveis"
+  multi-tenant: "um usuário por dispositivo"
+  notifications: "sem push, email ou alertas externos"
+  observability: "app estático client-side sem backend próprio com SLA; logging estruturado não se aplica"

@@ -17,6 +17,7 @@ const VALID_POS = new Set<PartOfSpeech>([
   'int',
 ]);
 
+// LEX-R02: id/en minúsculos únicos, duplicadas descartadas; LEX-R03: linhas inválidas ignoradas, pos inválida vira 'n'
 function parseRawLexicon(
   raw: string,
   level: DifficultyLevel,
@@ -64,6 +65,7 @@ export interface IDictionaryCatalog {
   getByLevel(level: DifficultyLevel): readonly DictionaryEntry[];
 }
 
+// LEX-R01: catálogo de 7.000 entradas em 3 níveis; LEX-R04: ordenação alfabética por nível
 class InMemoryDictionaryCatalog implements IDictionaryCatalog {
   public readonly all: readonly DictionaryEntry[];
   public readonly stats: DictionaryCatalogStats;
@@ -116,6 +118,7 @@ class InMemoryDictionaryCatalog implements IDictionaryCatalog {
 
 export const dictionaryCatalog: IDictionaryCatalog = new InMemoryDictionaryCatalog();
 
+// LEX-R05: normalização minúsculas sem acentos para busca
 export function normalizeText(value: string): string {
   return value
     .toLowerCase()

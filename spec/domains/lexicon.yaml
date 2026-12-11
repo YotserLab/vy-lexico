@@ -1,0 +1,40 @@
+domain: lexicon
+prefix: LEX
+summary: Catálogo estático de 7.000 palavras EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+entities:
+  DictionaryEntry: [id, en, pt, pos, level]
+states: "na: conteudo estatico ou cache sem ciclo de vida de negocio"
+permissions:
+  student: [browse, search, filter, view_pronunciation, queue_word_from_dictionary]
+rules:
+  LEX-R01: O catálogo contém exatamente 7.000 entradas únicas distribuídas em basic=2334, intermediate=2333 e advanced=2333, cada uma com en, pt, pos e level.
+  LEX-R02: O id e o campo en são a palavra inglesa em minúsculas; entradas duplicadas entre as fontes raw são descartadas mantendo a primeira ocorrência.
+  LEX-R03: Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int) é convertida para 'n'.
+  LEX-R04: Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
+  LEX-R05: A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
+  LEX-R06: A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
+  LEX-R07: A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
+  LEX-R08: A exibição da transcrição figurada na interface depende da preferência showPronunciation.
+use_cases:
+  LEX-UC01:
+    priority: P1
+    story: Estudante pesquisa palavra no dicionário por termo em inglês ou português
+    rules: [LEX-R05, LEX-R06]
+    acceptance:
+      - "Given catálogo carregado, when busca 'cao' sem acento, then encontra traduções que contenham 'cão'"
+      - "Given 120 resultados, when a lista renderiza, then apenas 50 aparecem por página"
+  LEX-UC02:
+    priority: P1
+    story: Estudante filtra o dicionário por nível e classe gramatical
+    rules: [LEX-R01, LEX-R04, LEX-R05]
+    acceptance:
+      - "Given filtro nível basic, when a lista renderiza, then só aparecem entradas basic ordenadas alfabeticamente"
+  LEX-UC03:
+    priority: P2
+    story: Estudante vê pronúncia figurada ao estudar quando a preferência está ativa
+    rules: [LEX-R07, LEX-R08]
+    acceptance:
+      - "Given showPronunciation ativo, when a palavra é exibida, then a transcrição figurada aparece junto ao termo"
+edge_cases:
+  - "Busca vazia com filtros limpos mostra catálogo completo do nível -> LEX-R05"
+  - "Palavra sem exceção curada cai nas regras heurísticas com imperfeições conhecidas -> LEX-R07"

@@ -58,6 +58,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
   ): ScheduleOutcome {
     const currentStage: RetentionStage = current ? current.stage : 0;
 
+    // STD-R01: 'forgot' retorna ao stage 0 com +1d e incrementa lapses
     if (quality === 'forgot') {
       return {
         nextStage: 0,
@@ -66,6 +67,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
       };
     }
 
+    // STD-R03: 'hard' atrasa a progressão com intervalos curtos
     if (quality === 'hard') {
       if (currentStage === 0) {
         return { nextStage: 1, intervalDays: 1, nextReviewDate: addDaysIso(todayIso, 1) };
@@ -82,6 +84,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
       return { nextStage: 4, intervalDays: 15, nextReviewDate: addDaysIso(todayIso, 15) };
     }
 
+    // STD-R03: 'easy' acelera a progressão
     if (quality === 'easy') {
       if (!current || currentStage === 0) {
         return { nextStage: 2, intervalDays: 3, nextReviewDate: addDaysIso(todayIso, 3) };
@@ -95,6 +98,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
       return { nextStage: 5, intervalDays: 60, nextReviewDate: addDaysIso(todayIso, 60) };
     }
 
+    // STD-R02: 'good' progride 0→1(+1d) 1→2(+2d) 2→3(+4d) 3→4(+30d) 4→5(+30d) 5→5(+60d)
     if (!current) {
       return { nextStage: 1, intervalDays: 1, nextReviewDate: addDaysIso(todayIso, 1) };
     }
@@ -138,6 +142,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
     };
   }
 
+  // STD-R04: aprendida fixa stage 5, intervalo 60d, manualStatus learned
   public markAsLearned(
     wordId: string,
     current: WordMemoryRecord | null,
@@ -156,6 +161,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
     };
   }
 
+  // STD-R05: review_later adia nextReviewDate em deferDays preservando stage ≤3
   public markForReviewLater(
     wordId: string,
     current: WordMemoryRecord | null,
@@ -176,6 +182,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
     };
   }
 
+  // STD-R06: classificação de fase new/weekly/monthly/mastered
   public classifyPhase(record: WordMemoryRecord | null): RetentionPhase {
     if (!record) return 'new';
     if (record.manualStatus === 'learned') return 'mastered';
@@ -184,6 +191,7 @@ export class WeeklyMonthlyRetentionStrategy implements ISpacedRepetitionStrategy
     return 'mastered';
   }
 
+  // STD-R06: vencido quando não learned e nextReviewDate ≤ hoje
   public isDue(record: WordMemoryRecord, todayIso: string): boolean {
     if (record.manualStatus === 'learned') {
       return false;

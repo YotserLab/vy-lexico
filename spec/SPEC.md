@@ -1,0 +1,221 @@
+# Spec (generated; do not edit)
+
+**PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
+
+**Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
+
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 7.000 palavras EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
+
+**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak
+
+## study (STD) - Motor de estudo diário com fila de sessão, agendamento de repetição espaçada e métricas de retenção.
+- **WordMemoryRecord**: wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate
+- **DailyActivityLog**: date, newWordsStudied, reviewsCompleted, correctCount
+- **StudySessionItem**: entry, record, queueType
+- **StudyPreferences**: dailyNewGoal, activeLevelFilter, studyDirection, exerciseMode, autoSpeak, showPronunciation, ttsProvider, ttsVoice, ttsRate
+- States WordMemoryRecord: new -> weekly(stage 0-3) -> monthly(stage 4) -> mastered(stage 5) | review_later(manual)
+- `STD-R01` Resposta 'forgot' retorna o registro ao stage 0 com intervalo de 1 dia e incrementa lapses; as demais qualidades incrementam apenas repetitions.
+- `STD-R02` Resposta 'good' progride stage 0→1 (+1d), 1→2 (+2d), 2→3 (+4d), 3→4 (+30d), 4→5 (+30d) e 5→5 (+60d); palavra nova sem registro inicia em stage 1 com +1d.
+- `STD-R03` Resposta 'hard' atrasa a progressão (0→1 +1d, 1→1 +2d, 2→2 +3d, 3→3 +7d, demais→4 +15d); resposta 'easy' acelera (novo→2 +3d, 1→3 +7d, 2/3→4 +30d, demais→5 +60d).
+- `STD-R04` Marcar como aprendida fixa stage 5, intervalo 60d e manualStatus 'learned'; palavras 'learned' nunca entram como vencidas nem como reforço aleatório.
+- `STD-R05` Marcar para revisar depois define manualStatus 'review_later' e adia nextReviewDate em deferDays (padrão 1, mínimo 0), preservando stage quando ≤3 senão volta a stage 1.
+- `STD-R06` Um registro está vencido quando manualStatus não é 'learned' e nextReviewDate ≤ hoje; classificação de fase: sem registro=new, learned=mastered, stage≤3=weekly, stage 4=monthly, stage 5=mastered.
+- `STD-R07` A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, tudo embaralhado com ordem estável por seed de data+nível+sessão.
+- `STD-R08` Palavras de revisão ou reforço nunca consomem a cota de palavras novas do dia; somente itens sem registro anterior (ou com repetitions=0) e queueType novo/manual contam em newWordsStudied.
+- `STD-R09` Reforço aleatório (random_recall) respondido sem 'forgot' preserva stage, intervalo e nextReviewDate anteriores quando mais distantes, para não encurtar revisão mensal já conquistada.
+- `STD-R10` Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, e usa embaralhamento estável por hash FNV do seed.
+- `STD-R11` O streak inicia em 1 no primeiro estudo, incrementa em dias consecutivos e reinicia em 1 após qualquer intervalo maior que 1 dia; estudar de novo no mesmo dia mantém o valor.
+- `STD-R12` A cota diária de palavras novas é dailyNewGoal (presets 3/5/7/10/15, padrão 5) somada ao extraNewAllowance da sessão em memória, descontando o que já foi estudado hoje.
+- `STD-R13` Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro) e exclui qualquer palavra já registrada ou incluída na fila.
+- `STD-R14` studyDirection alterna en-pt/pt-en e exerciseMode alterna flashcard/typing, ambos preferência do usuário sem alterar o agendamento.
+
+**Stories:**
+- `STD-UC01` [P1] Estudante abre a sessão do dia e estuda novas palavras intercaladas com revisões vencidas (STD-R07, STD-R08, STD-R10, STD-R12, STD-R13)
+  - Given 5 palavras novas disponíveis e 2 revisões vencidas, when a sessão é montada, then a fila contém as 2 revisões intercaladas e até 5 novas
+  - Given meta de 5 novas já atingida hoje, when a sessão é montada, then nenhuma palavra nova entra na fila
+- `STD-UC02` [P1] Estudante responde a qualidade da recordação e a próxima revisão é agendada conforme o ciclo (STD-R01, STD-R02, STD-R03, STD-R06)
+  - Given palavra em stage 1, when responde 'good', then avança para stage 2 com revisão em 2 dias
+  - Given qualquer stage, when responde 'forgot', then volta ao stage 0 com revisão em 1 dia
+- `STD-UC03` [P1] Estudante mantém sequência diária de estudo visível no painel (STD-R11)
+  - Given streak de 4 dias ontem, when estuda hoje, then streak passa a 5
+  - Given último estudo há 3 dias, when estuda hoje, then streak reinicia em 1
+- `STD-UC04` [P2] Estudante marca palavra como já conhecida ou para revisar depois (STD-R04, STD-R05)
+  - Given palavra nova, when marca como conhecida, then vai para stage 5 sem consumir cota diária
+  - Given palavra marcada review_later, when marca de novo, then volta ao status auto ou sai do registro se nunca repetida
+- `STD-UC05` [P2] Estudante pede palavras extras ou reembaralha a sessão atual (STD-R12)
+  - Given sessão montada, when pede 5 extras, then a cota de novas do dia aumenta em 5 somente nesta sessão
+
+## lexicon (LEX) - Catálogo estático de 7.000 palavras EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+- **DictionaryEntry**: id, en, pt, pos, level
+- `LEX-R01` O catálogo contém exatamente 7.000 entradas únicas distribuídas em basic=2334, intermediate=2333 e advanced=2333, cada uma com en, pt, pos e level.
+- `LEX-R02` O id e o campo en são a palavra inglesa em minúsculas; entradas duplicadas entre as fontes raw são descartadas mantendo a primeira ocorrência.
+- `LEX-R03` Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int) é convertida para 'n'.
+- `LEX-R04` Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
+- `LEX-R05` A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
+- `LEX-R06` A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
+- `LEX-R07` A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
+- `LEX-R08` A exibição da transcrição figurada na interface depende da preferência showPronunciation.
+
+**Stories:**
+- `LEX-UC01` [P1] Estudante pesquisa palavra no dicionário por termo em inglês ou português (LEX-R05, LEX-R06)
+  - Given catálogo carregado, when busca 'cao' sem acento, then encontra traduções que contenham 'cão'
+  - Given 120 resultados, when a lista renderiza, then apenas 50 aparecem por página
+- `LEX-UC02` [P1] Estudante filtra o dicionário por nível e classe gramatical (LEX-R01, LEX-R04, LEX-R05)
+  - Given filtro nível basic, when a lista renderiza, then só aparecem entradas basic ordenadas alfabeticamente
+- `LEX-UC03` [P2] Estudante vê pronúncia figurada ao estudar quando a preferência está ativa (LEX-R07, LEX-R08)
+  - Given showPronunciation ativo, when a palavra é exibida, then a transcrição figurada aparece junto ao termo
+
+## speech (AUD) - Pronúncia neural Edge TTS em camadas com cache persistente, validação de parâmetros e fallback para a voz do navegador.
+- **AudioCacheEntry**: key, audio, byteLength, lastUsedAt
+- **SpeechConfig**: provider, voice, rate
+- `AUD-R01` A reprodução segue a cadeia cache IndexedDB → GET /api/tts → fallback Web Speech API do navegador; hit de cache não faz nenhuma chamada de rede.
+- `AUD-R02` A chave de cache é voz::rateLabel::texto-em-minúsculas; o IndexedDB mantém no máximo 3000 clipes com remoção LRU pelo último acesso.
+- `AUD-R03` As vozes válidas são as 6 do catálogo Edge (Ava, Andrew, Jenny, Guy en-US e Sonia, Ryan en-GB); qualquer outra é rejeitada na validação.
+- `AUD-R04` A velocidade é normalizada para percentual SSML estritamente entre -30% e +30%; vazio/inválido cai no padrão -5% (0,95x); multiplicadores 0,5–1,5 são convertidos.
+- `AUD-R05` Offline (navigator.onLine false) sem hit de cache ou falha upstream/rede/autoplay cai silenciosamente no TTS do navegador com voz en-US e rate limitado entre 0,6 e 1,4.
+- `AUD-R06` O endpoint /api/tts valida texto de no máximo 120 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
+- `AUD-R07` Um novo speak() cancela o áudio e a síntese em andamento; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
+- `AUD-R08` Áudio com byteLength 0 ou resposta não-audio do endpoint é tratado como erro e aciona o fallback do navegador.
+- `AUD-R09` Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
+- `AUD-R10` Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
+- `AUD-R11` A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
+- `AUD-R12` Existe área experimental em Ajustes que reproduz trechos de um sprite MP3 via Web Audio API, isolada do fluxo de estudo; os 72 sprites pré-gerados das 7.000 palavras ainda não integram a reprodução principal.
+
+**Stories:**
+- `AUD-UC01` [P1] Estudante ouve a pronúncia neural de uma palavra durante o estudo (AUD-R01, AUD-R07, AUD-R10)
+  - Given palavra nunca ouvida online, when toca, then o MP3 é buscado em /api/tts, cacheado e reproduzido
+  - Given a mesma palavra já cacheada, when toca de novo, then reproduz sem rede
+- `AUD-UC02` [P1] Estudante offline continua ouvindo palavras já cacheadas e recebe voz do navegador nas demais (AUD-R01, AUD-R05)
+  - Given palavra cacheada e navegador offline, when toca, then reproduz do IndexedDB
+  - Given palavra não cacheada e navegador offline, when toca, then fala via Web Speech API
+- `AUD-UC03` [P2] Estudante personaliza voz, velocidade e provedor de TTS nas configurações (AUD-R03, AUD-R04, AUD-R09)
+  - Given provider browser selecionado, when toca, then nenhuma chamada /api/tts acontece
+
+## persistence (PER) - Persistência offline-first do progresso em SQLite WASM serializado em IndexedDB, com migração, backup e restauração.
+- **StudyStoreSnapshot**: version, records, dailyLogs, queuedWordIds, preferences, streakDays, lastStudyDate
+- **WordMemoryTable**: word_id, stage, interval_days, repetitions, lapses, manual_status, first_studied_date, last_reviewed_date, next_review_date
+- **DailyLogTable**: date, new_words_studied, reviews_completed, correct_count
+- **QueuedWordsTable**: word_id, position
+- **AppMetaTable**: key, value
+- `PER-R01` O progresso vive em SQLite WASM (schema versão 2) cujo binário exportado é persistido em IndexedDB após cada gravação; nada é enviado a servidor.
+- `PER-R02` O schema contém as tabelas word_memory, daily_logs, queued_words e app_meta, com índices em next_review_date e manual_status.
+- `PER-R03` Cada save reescreve o snapshot completo dentro de transação BEGIN/COMMIT com ROLLBACK em erro; escritas são serializadas por fila de promises para evitar concorrência.
+- `PER-R04` Na primeira inicialização, dados legados da chave localStorage 'lexico_en_pt_progress_v1' são migrados uma única vez e a chave é removida.
+- `PER-R05` Binário persistido corrompido ou ilegível é descartado e o banco é recriado vazio sem interromper a inicialização.
+- `PER-R06` Bancos antigos sem a coluna manual_status recebem ALTER TABLE defensivo com default 'auto' na abertura.
+- `PER-R07` Exportação JSON serializa o snapshot completo; importação valida estrutura obrigatória (records, dailyLogs, queuedWordIds) e rejeita arquivo incompatível com erro explícito.
+- `PER-R08` Na importação/normalização, stage é limitado a 0–5, contagens a valores não negativos, intervalDays a no mínimo 1 e manualStatus desconhecido vira 'auto'.
+- `PER-R09` Exportação SQLite entrega o binário bruto do banco; importação de arquivo inválido é rejeitada com erro sem substituir o banco atual.
+- `PER-R10` Reset apaga todo o progresso e preferências com confirmação na interface e grava snapshot vazio; carregar dados demo substitui integralmente o snapshot atual.
+- `PER-R11` Preferências padrão: 5 palavras novas/dia, nível basic, direção en-pt, modo flashcard, autoSpeak e showPronunciation ativos, provider edge, voz Ava e rate 0,95.
+- `PER-R12` A fila de palavras manuais (queued_words) preserva a ordem de inserção pela coluna position.
+
+**Stories:**
+- `PER-UC01` [P1] Estudante fecha e reabre o app encontrando todo o progresso intacto (PER-R01, PER-R02, PER-R03)
+  - Given estudo realizado, when o app reabre, then registros, logs, fila, preferências e streak são restaurados do IndexedDB
+- `PER-UC02` [P1] Estudante exporta backup JSON e restaura em seguida (PER-R07, PER-R08)
+  - Given backup exportado, when importado, then o snapshot normalizado substitui o estado atual
+  - Given JSON com estrutura inválida, when importado, then erro é exibido e nada muda
+- `PER-UC03` [P2] Estudante migra progresso antigo do localStorage automaticamente (PER-R04)
+  - Given chave legada presente e banco vazio, when o app inicializa, then o progresso aparece no SQLite e a chave some
+- `PER-UC04` [P2] Estudante zera o progresso após confirmar a ação destrutiva (PER-R10)
+  - Given confirmação de reset, when executa, then registros, logs, fila e preferências voltam ao estado inicial
+
+## Non-functional
+- `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
+- `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
+- `NF03` Dependências JavaScript são fixadas em lockfile (pnpm-lock.yaml).
+- `NF04` Todo o progresso do usuário permanece no dispositivo (SQLite WASM + IndexedDB); nenhum dado de estudo é enviado a servidor próprio.
+
+## Assumptions (assumed, not confirmed)
+- `A01` Um único usuário por dispositivo/navegador; não há identidade nem isolamento multiusuário.
+- `A02` O idioma da interface é pt-BR e o conteúdo estudado é en-US/en-GB.
+- `A03` O texto das palavras enviado ao Microsoft Edge TTS não é considerado dado pessoal sensível.
+- `A04` As transcrições PT-BR figuradas atuais são heurísticas aproximadas e sabidamente imperfeitas; a melhoria é trabalho futuro já registrado.
+- `A05` A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
+
+## Constraints
+- **team**: 1 desenvolvedor, sem equipe de operações
+- **budget_monthly**: R$ 0 (hospedagem estática Cloudflare Pages)
+- **infra_allowed**: ['cloudflare-pages', 'cloudflare-pages-functions', 'cloudflare-r2-optional', 'node-express-dev']
+- **infra_forbidden**: ['kubernetes', 'service-mesh', 'dedicated-database-server']
+
+## Technical plan
+- **frontend**: React 19 + TypeScript + Vite 8 + Tailwind CSS 4 (PWA via vite-plugin-pwa/Workbox)
+- **backend**: Cloudflare Pages Function /api/tts (produção) + Express local em server.ts (dev/serve)
+- **data**: SQLite WASM (sql.js) em memória persistido como blob no IndexedDB; cache de áudio em IndexedDB
+- **tooling**: pnpm 12, vitest, eslint, Go 1.x em tools/edge-tts, tsx para scripts
+- `D01` SQLite WASM + IndexedDB em vez de backend próprio: app single-user offline-first sem custo de servidor (NF01, NF04)
+- `D02` Edge TTS read-aloud por engenharia reversa em vez de API paga de TTS: custo zero com voz neural de alta qualidade
+- `D03` Cache de áudio em 3 camadas (IndexedDB cliente, edge cache imutável, R2 opcional) para reprodução instantânea e offline
+- `D04` Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno (7.000 palavras) torna o custo irrelevante e elimina divergência de estado
+- `D05` Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
+- `D06`  Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+
+## Data model
+- **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
+- **DailyActivityLog**: date: date iso pk, newWordsStudied: int >=0, reviewsCompleted: int >=0, correctCount: int >=0
+- **StudySessionItem**: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum weekly_review|monthly_review|random_recall|new_today|queued
+- **StudyPreferences**: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
+- **DictionaryEntry**: id: string = en, en: string lowercase unique, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int, level: enum basic|intermediate|advanced
+- **WordMemoryTable**: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
+- **DailyLogTable**: projeção SQL de DailyActivityLog: date pk
+- **QueuedWordsTable**: word_id: text pk, position: int ordem de inserção
+- **AppMetaTable**: key: text pk, value: text (preferences json, streak_days, last_study_date, schema_version)
+- **SpeechConfig**: provider: enum edge|browser, voice: enum 6 vozes Edge, rate: number
+- **AudioCacheEntry**: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int, lastUsedAt: timestamp LRU
+- **StudyStoreSnapshot**: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
+
+## Contracts
+- Contract `get-tts-audio` [http] speech -> study (AUD-R03, AUD-R04, AUD-R06, AUD-R08)
+- Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13
+- Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06
+
+## Tasks (dependency order; MVP = P1)
+- [x] `T01` Baseline: persistência SQLite WASM + IndexedDB com migração e backup (PER-UC01, P1) **MVP**
+- [x] `T02` Baseline: exportação/importação JSON e SQLite, reset e dados demo (PER-UC02, P1) **MVP**
+- [x] `T03` Baseline: estratégia de repetição espaçada semanal/mensal (STD-UC02, P1) **MVP**
+- [x] `T04` Baseline: montagem da fila de sessão diária e métricas do motor (STD-UC01, P1) **MVP** after T01, T03
+- [x] `T05` Baseline: marcações manuais (conhecida/revisar depois), extras e reembaralhar (STD-UC04, P2) after T04
+- [x] `T06` Baseline: catálogo léxico de 7.000 palavras com parsing e ordenação (LEX-UC02, P1) **MVP**
+- [x] `T07` Baseline: busca, filtros, paginação e pronúncia figurada no dicionário (LEX-UC01, P1) **MVP** after T06
+- [x] `T08` Baseline: síntese Edge TTS em camadas com cache e fallback (AUD-UC01, P1) **MVP**
+- [x] `T09` Baseline: degradação offline para voz do navegador (AUD-UC02, P1) **MVP** after T08
+- [x] `T10` Baseline: área experimental de audio sprite isolada do fluxo de estudo (AUD-UC03, P2)
+- [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
+- [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
+- [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
+- [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
+- [x] `T15` Baseline: personalização de voz, velocidade e provedor TTS (AUD-UC03, P2) after T08
+- [x] `T16` Baseline: pedido de palavras extras e reembaralhamento da sessão (STD-UC05, P2) after T04
+- [x] `T17` Converge AUD-R01: no test (AUD-UC01, P1) **MVP**
+- [x] `T18` Converge AUD-R02: no test (setup, -)
+- [x] `T19` Converge AUD-R05: no test (AUD-UC02, P1) **MVP**
+- [x] `T20` Converge AUD-R07: no test (AUD-UC01, P1) **MVP**
+- [x] `T21` Converge AUD-R08: no test (setup, -)
+- [x] `T22` Converge AUD-R09: no test (AUD-UC03, P2)
+- [x] `T23` Converge AUD-R10: no test (AUD-UC01, P1) **MVP**
+- [x] `T24` Converge AUD-R11: no test (setup, -)
+- [x] `T25` Converge AUD-R12: no test (setup, -)
+- [x] `T26` Converge LEX-R06: no test (LEX-UC01, P1) **MVP**
+- [x] `T27` Converge LEX-R08: no test (LEX-UC03, P2)
+- [x] `T28` Converge PER-R01: no test (PER-UC01, P1) **MVP**
+- [x] `T29` Converge PER-R02: no test (PER-UC01, P1) **MVP**
+- [x] `T30` Converge PER-R03: no test (PER-UC01, P1) **MVP**
+- [x] `T31` Converge PER-R04: no test (PER-UC03, P2)
+- [x] `T32` Converge PER-R05: no test (setup, -)
+- [x] `T33` Converge PER-R06: no test (setup, -)
+- [x] `T34` Converge PER-R07: no test (PER-UC02, P1) **MVP**
+- [x] `T35` Converge PER-R08: no test (PER-UC02, P1) **MVP**
+- [x] `T36` Converge PER-R09: no test (setup, -)
+- [x] `T37` Converge PER-R10: no test (PER-UC04, P2)
+- [x] `T38` Converge PER-R11: no test (setup, -)
+- [x] `T39` Converge PER-R12: no test (setup, -)
+- [x] `T40` Converge STD-R08: no test (STD-UC01, P1) **MVP**
+- [x] `T41` Converge STD-R09: no test (setup, -)
+- [x] `T42` Converge STD-R11: no test (STD-UC03, P1) **MVP**
+- [x] `T43` Converge STD-R12: no test (STD-UC01, P1) **MVP**
+- [x] `T44` Converge STD-R14: no test (setup, -)
+
+---
+Gate status: OK

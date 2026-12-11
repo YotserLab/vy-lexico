@@ -41,6 +41,7 @@ interface DictionaryViewProps {
   readonly onGoToStudy: () => void;
 }
 
+// LEX-R06: paginação de 50 em 50 com contagem de resultados
 const PAGE_SIZE = 50;
 
 const PHASE_LABEL_PT: Record<RetentionPhase, string> = {
@@ -72,6 +73,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
 
   const queuedSet = useMemo(() => new Set(queuedWordIds), [queuedWordIds]);
 
+  // LEX-R05: busca normalizada em en/pt combinada com filtros de nível, pos e status
   const filteredEntries = useMemo(() => {
     const query = normalizeText(searchQuery);
     const source =

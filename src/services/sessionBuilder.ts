@@ -48,6 +48,7 @@ const RANDOM_RECALL_TARGET = 3;
  * - Tudo intercalado aleatoriamente com ordem estável por seed, garantindo que revisões e
  *   palavras já lembradas NUNCA consumam a cota das 5 palavras novas do dia.
  */
+// STD-R07: fila = revisões vencidas + até 3 reforços + fila manual + novas até a meta, ordem estável por seed
 export function buildRandomizedSessionQueue(
   params: BuildSessionQueueParams,
 ): StudySessionItem[] {
@@ -101,6 +102,7 @@ export function buildRandomizedSessionQueue(
 
   recallItems.push(...dueWeekly, ...dueMonthly);
 
+  // STD-R10: reforço aleatório limitado a completar 3/dia, exclui learned/revisadas hoje
   // 2) Se houver poucas revisões vencidas hoje, sorteia algumas palavras já estudadas
   // em dias anteriores para exercitar a memória aleatoriamente (limitado ao alvo diário)
   const alreadyCompletedRecalls = Math.max(
@@ -138,6 +140,7 @@ export function buildRandomizedSessionQueue(
     });
   }
 
+  // STD-R13: novas apenas do nível ativo, excluindo já registradas/incluídas
   // 4) 5 palavras novas aleatórias do nível escolhido (que ainda não foram estudadas/aprendidas)
   const studiedNewToday = todayLog?.newWordsStudied ?? 0;
   const totalNewTarget = snapshot.preferences.dailyNewGoal + extraNewAllowance;

@@ -1,0 +1,139 @@
+# Small vertical slices. Each task cites rules and/or decisions; story groups it (P1 = MVP).
+# Baseline adopt: tarefas T01-T08 documentam comportamento já existente no código (status done).
+T01:
+  title: "Baseline: persistência SQLite WASM + IndexedDB com migração e backup"
+  story: PER-UC01
+  rules: [PER-R01, PER-R02, PER-R03, PER-R04, PER-R05, PER-R06, PER-R11, PER-R12]
+  decisions: [D01, D04]
+  files: [src/repositories/studyProgressRepository.ts, src/repositories/indexedDbBlobStore.ts]
+  status: done
+T02:
+  title: "Baseline: exportação/importação JSON e SQLite, reset e dados demo"
+  story: PER-UC02
+  rules: [PER-R07, PER-R08, PER-R09, PER-R10]
+  files: [src/repositories/studyProgressRepository.ts, src/components/SettingsView.tsx, src/repositories/mockSeedData.ts]
+  status: done
+T03:
+  title: "Baseline: estratégia de repetição espaçada semanal/mensal"
+  story: STD-UC02
+  rules: [STD-R01, STD-R02, STD-R03, STD-R04, STD-R05, STD-R06]
+  files: [src/services/spacedRepetitionStrategy.ts, src/services/dateUtils.ts]
+  status: done
+T04:
+  title: "Baseline: montagem da fila de sessão diária e métricas do motor"
+  story: STD-UC01
+  rules: [STD-R07, STD-R08, STD-R09, STD-R10, STD-R11, STD-R12, STD-R13, STD-R14]
+  files: [src/services/sessionBuilder.ts, src/hooks/useStudyEngine.ts]
+  status: done
+  depends_on: [T01, T03]
+T05:
+  title: "Baseline: marcações manuais (conhecida/revisar depois), extras e reembaralhar"
+  story: STD-UC04
+  rules: [STD-R04, STD-R05, STD-R12]
+  files: [src/hooks/useStudyEngine.ts, src/components/StudyWorkspace.tsx]
+  status: done
+  depends_on: [T04]
+T06:
+  title: "Baseline: catálogo léxico de 7.000 palavras com parsing e ordenação"
+  story: LEX-UC02
+  rules: [LEX-R01, LEX-R02, LEX-R03, LEX-R04]
+  files: [src/data/dictionaryCatalog.ts, src/data/lexicon/basic.ts, src/data/lexicon/basicExpansion.ts, src/data/lexicon/intermediate.ts, src/data/lexicon/intermediateExpansion.ts, src/data/lexicon/advanced.ts, src/data/lexicon/advancedExpansion.ts]
+  status: done
+T07:
+  title: "Baseline: busca, filtros, paginação e pronúncia figurada no dicionário"
+  story: LEX-UC01
+  rules: [LEX-R05, LEX-R06, LEX-R07, LEX-R08]
+  files: [src/components/DictionaryView.tsx, src/services/pronunciationService.ts]
+  status: done
+  depends_on: [T06]
+T08:
+  title: "Baseline: síntese Edge TTS em camadas com cache e fallback"
+  story: AUD-UC01
+  rules: [AUD-R01, AUD-R02, AUD-R03, AUD-R04, AUD-R05, AUD-R06, AUD-R07, AUD-R08, AUD-R09, AUD-R10, AUD-R11]
+  decisions: [D02, D03]
+  files: [src/services/speechService.ts, src/repositories/ttsAudioCacheStore.ts, shared/edgeTtsCore.ts, functions/api/tts.ts, server.ts]
+  status: done
+T09:
+  title: "Baseline: degradação offline para voz do navegador"
+  story: AUD-UC02
+  rules: [AUD-R01, AUD-R05]
+  files: [src/services/speechService.ts]
+  status: done
+  depends_on: [T08]
+T10:
+  title: "Baseline: área experimental de audio sprite isolada do fluxo de estudo"
+  story: AUD-UC03
+  rules: [AUD-R12]
+  decisions: [D05]
+  files: [src/components/SpriteAudioTest.tsx, src/services/audioSprite.ts]
+  status: done
+T11:
+  title: "Baseline: streak diário visível no painel de progresso"
+  story: STD-UC03
+  rules: [STD-R11]
+  files: [src/hooks/useStudyEngine.ts, src/components/ProgressDashboardSection.tsx]
+  status: done
+  depends_on: [T04]
+T12:
+  title: "Baseline: migração única do localStorage legado"
+  story: PER-UC03
+  rules: [PER-R04]
+  files: [src/repositories/studyProgressRepository.ts]
+  status: done
+  depends_on: [T01]
+T13:
+  title: "Baseline: reset de progresso com confirmação"
+  story: PER-UC04
+  rules: [PER-R10]
+  files: [src/repositories/studyProgressRepository.ts, src/components/SettingsView.tsx]
+  status: done
+  depends_on: [T01]
+T14:
+  title: "Baseline: exibição condicional da pronúncia figurada"
+  story: LEX-UC03
+  rules: [LEX-R07, LEX-R08]
+  files: [src/services/pronunciationService.ts, src/components/StudyWorkspace.tsx]
+  status: done
+  depends_on: [T06]
+T15:
+  title: "Baseline: personalização de voz, velocidade e provedor TTS"
+  story: AUD-UC03
+  rules: [AUD-R03, AUD-R04, AUD-R09]
+  files: [src/components/SettingsView.tsx, src/services/speechService.ts]
+  status: done
+  depends_on: [T08]
+T16:
+  title: "Baseline: pedido de palavras extras e reembaralhamento da sessão"
+  story: STD-UC05
+  rules: [STD-R12]
+  files: [src/hooks/useStudyEngine.ts, src/components/StudyWorkspace.tsx]
+  status: done
+  depends_on: [T04]
+T17: {title: "Converge AUD-R01: no test", rules: ["AUD-R01"], status: done, story: "AUD-UC01"}
+T18: {title: "Converge AUD-R02: no test", rules: ["AUD-R02"], status: done}
+T19: {title: "Converge AUD-R05: no test", rules: ["AUD-R05"], status: done, story: "AUD-UC02"}
+T20: {title: "Converge AUD-R07: no test", rules: ["AUD-R07"], status: done, story: "AUD-UC01"}
+T21: {title: "Converge AUD-R08: no test", rules: ["AUD-R08"], status: done}
+T22: {title: "Converge AUD-R09: no test", rules: ["AUD-R09"], status: done, story: "AUD-UC03"}
+T23: {title: "Converge AUD-R10: no test", rules: ["AUD-R10"], status: done, story: "AUD-UC01"}
+T24: {title: "Converge AUD-R11: no test", rules: ["AUD-R11"], status: done}
+T25: {title: "Converge AUD-R12: no test", rules: ["AUD-R12"], status: done}
+T26: {title: "Converge LEX-R06: no test", rules: ["LEX-R06"], status: done, story: "LEX-UC01"}
+T27: {title: "Converge LEX-R08: no test", rules: ["LEX-R08"], status: done, story: "LEX-UC03"}
+T28: {title: "Converge PER-R01: no test", rules: ["PER-R01"], status: done, story: "PER-UC01"}
+T29: {title: "Converge PER-R02: no test", rules: ["PER-R02"], status: done, story: "PER-UC01"}
+T30: {title: "Converge PER-R03: no test", rules: ["PER-R03"], status: done, story: "PER-UC01"}
+T31: {title: "Converge PER-R04: no test", rules: ["PER-R04"], status: done, story: "PER-UC03"}
+T32: {title: "Converge PER-R05: no test", rules: ["PER-R05"], status: done}
+T33: {title: "Converge PER-R06: no test", rules: ["PER-R06"], status: done}
+T34: {title: "Converge PER-R07: no test", rules: ["PER-R07"], status: done, story: "PER-UC02"}
+T35: {title: "Converge PER-R08: no test", rules: ["PER-R08"], status: done, story: "PER-UC02"}
+T36: {title: "Converge PER-R09: no test", rules: ["PER-R09"], status: done}
+T37: {title: "Converge PER-R10: no test", rules: ["PER-R10"], status: done, story: "PER-UC04"}
+T38: {title: "Converge PER-R11: no test", rules: ["PER-R11"], status: done}
+T39: {title: "Converge PER-R12: no test", rules: ["PER-R12"], status: done}
+T40: {title: "Converge STD-R08: no test", rules: ["STD-R08"], status: done, story: "STD-UC01"}
+T41: {title: "Converge STD-R09: no test", rules: ["STD-R09"], status: done}
+T42: {title: "Converge STD-R11: no test", rules: ["STD-R11"], status: done, story: "STD-UC03"}
+T43: {title: "Converge STD-R12: no test", rules: ["STD-R12"], status: done, story: "STD-UC01"}
+T44: {title: "Converge STD-R14: no test", rules: ["STD-R14"], status: done}

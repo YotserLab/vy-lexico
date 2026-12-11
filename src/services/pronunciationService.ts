@@ -1890,6 +1890,7 @@ const pronunciationCache = new Map<string, string>();
  * Retorna a pronúncia figurada aproximada em português (ex.: "biu-ti-fôu")
  * para qualquer termo em inglês do dicionário.
  */
+// LEX-R07: transcrição figurada PT-BR — exceções curadas primeiro, depois heurísticas
 export function getPortuguesePronunciation(englishTerm: string): string {
   const key = englishTerm.trim().toLowerCase();
   if (!key) return '';

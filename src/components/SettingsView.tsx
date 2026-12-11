@@ -51,6 +51,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 }) => {
   const jsonInputRef = useRef<HTMLInputElement>(null);
   const sqliteInputRef = useRef<HTMLInputElement>(null);
+  // PER-R10: reset exige confirmação na interface antes da ação destrutiva
   const [confirmingReset, setConfirmingReset] = useState(false);
   const [audioCacheStats, setAudioCacheStats] = useState<AudioCacheStats>({
     count: 0,
@@ -527,6 +528,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </div>
         </div>
       </div>
+
 
       {/* Banco SQLite Wasm + Backup */}
       <div className="mt-8 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
