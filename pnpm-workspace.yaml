@@ -1,0 +1,10 @@
+allowBuilds:
+  '@google/genai': false
+  esbuild: true
+  protobufjs: false
+permissions:
+  dotenv:
+    skills: false
+overrides:
+  glob@11.1.0: 14.0.6
+  minimatch@10.2.6: 11.0.10
