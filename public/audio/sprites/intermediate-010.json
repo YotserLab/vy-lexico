@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-010.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "combo",
+      "start": 0.0875,
+      "end": 0.6375
+    },
+    {
+      "word": "combustible",
+      "start": 1,
+      "end": 1.725
+    },
+    {
+      "word": "comeback",
+      "start": 2.1,
+      "end": 2.6625
+    },
+    {
+      "word": "comedown",
+      "start": 3.0375,
+      "end": 3.6
+    },
+    {
+      "word": "comedy",
+      "start": 4,
+      "end": 4.5625
+    },
+    {
+      "word": "comfortable",
+      "start": 4.95,
+      "end": 5.625
+    },
+    {
+      "word": "comforter",
+      "start": 6.025,
+      "end": 6.5875
+    },
+    {
+      "word": "comic",
+      "start": 6.9625,
+      "end": 7.475
+    },
+    {
+      "word": "comical",
+      "start": 7.85,
+      "end": 8.4625
+    },
+    {
+      "word": "command",
+      "start": 8.825,
+      "end": 9.425
+    },
+    {
+      "word": "commander",
+      "start": 9.7875,
+      "end": 10.4375
+    },
+    {
+      "word": "commandment",
+      "start": 10.8125,
+      "end": 11.55
+    },
+    {
+      "word": "commence",
+      "start": 11.95,
+      "end": 12.525
+    },
+    {
+      "word": "commend",
+      "start": 12.9,
+      "end": 13.45
+    },
+    {
+      "word": "comment",
+      "start": 13.8,
+      "end": 14.3
+    },
+    {
+      "word": "commerce",
+      "start": 14.6625,
+      "end": 15.2125
+    },
+    {
+      "word": "commercial",
+      "start": 15.6,
+      "end": 16.3125
+    },
+    {
+      "word": "commissary",
+      "start": 16.6875,
+      "end": 17.4
+    },
+    {
+      "word": "commission",
+      "start": 17.775,
+      "end": 18.4
+    },
+    {
+      "word": "commitment",
+      "start": 18.775,
+      "end": 19.45
+    },
+    {
+      "word": "committee",
+      "start": 19.825,
+      "end": 20.35
+    },
+    {
+      "word": "commodious",
+      "start": 20.725,
+      "end": 21.5375
+    },
+    {
+      "word": "commodore",
+      "start": 21.925,
+      "end": 22.525
+    },
+    {
+      "word": "commoner",
+      "start": 22.9,
+      "end": 23.4125
+    },
+    {
+      "word": "commonwealth",
+      "start": 23.775,
+      "end": 24.4375
+    },
+    {
+      "word": "commune",
+      "start": 24.825,
+      "end": 25.225
+    },
+    {
+      "word": "communicate",
+      "start": 25.5875,
+      "end": 26.325
+    },
+    {
+      "word": "communique",
+      "start": 26.7,
+      "end": 27.3875
+    },
+    {
+      "word": "communism",
+      "start": 27.7375,
+      "end": 28.4625
+    },
+    {
+      "word": "commute",
+      "start": 28.85,
+      "end": 29.375
+    },
+    {
+      "word": "compact",
+      "start": 29.7625,
+      "end": 30.475
+    },
+    {
+      "word": "companion",
+      "start": 30.875,
+      "end": 31.5625
+    },
+    {
+      "word": "comparative",
+      "start": 31.95,
+      "end": 32.75
+    },
+    {
+      "word": "comparison",
+      "start": 33.1375,
+      "end": 33.975
+    },
+    {
+      "word": "compassion",
+      "start": 34.35,
+      "end": 35.0375
+    },
+    {
+      "word": "compatible",
+      "start": 35.4125,
+      "end": 36.1875
+    },
+    {
+      "word": "compatriot",
+      "start": 36.575,
+      "end": 37.425
+    },
+    {
+      "word": "compelling",
+      "start": 37.8,
+      "end": 38.4875
+    },
+    {
+      "word": "compensation",
+      "start": 38.875,
+      "end": 39.7875
+    },
+    {
+      "word": "compete",
+      "start": 40.1625,
+      "end": 40.7
+    },
+    {
+      "word": "competition",
+      "start": 41.1,
+      "end": 41.8875
+    },
+    {
+      "word": "competitor",
+      "start": 42.2625,
+      "end": 42.9
+    },
+    {
+      "word": "compile",
+      "start": 43.2625,
+      "end": 43.875
+    },
+    {
+      "word": "complain",
+      "start": 44.25,
+      "end": 44.925
+    },
+    {
+      "word": "complaint",
+      "start": 45.3,
+      "end": 45.95
+    },
+    {
+      "word": "completely",
+      "start": 46.3125,
+      "end": 46.975
+    },
+    {
+      "word": "complex",
+      "start": 47.35,
+      "end": 48
+    },
+    {
+      "word": "compliance",
+      "start": 48.375,
+      "end": 49.125
+    },
+    {
+      "word": "complicate",
+      "start": 49.525,
+      "end": 50.2
+    },
+    {
+      "word": "compliment",
+      "start": 50.575,
+      "end": 51.225
+    },
+    {
+      "word": "component",
+      "start": 51.6125,
+      "end": 52.325
+    },
+    {
+      "word": "comport",
+      "start": 52.7125,
+      "end": 53.25
+    },
+    {
+      "word": "composer",
+      "start": 53.6375,
+      "end": 54.325
+    },
+    {
+      "word": "composition",
+      "start": 54.7125,
+      "end": 55.5125
+    },
+    {
+      "word": "compost",
+      "start": 55.9,
+      "end": 56.6375
+    },
+    {
+      "word": "compote",
+      "start": 57,
+      "end": 57.5875
+    },
+    {
+      "word": "comprehend",
+      "start": 57.9875,
+      "end": 58.7625
+    },
+    {
+      "word": "comprehensive",
+      "start": 59.15,
+      "end": 60.05
+    },
+    {
+      "word": "comprise",
+      "start": 60.4375,
+      "end": 61.2125
+    },
+    {
+      "word": "compulsion",
+      "start": 61.6125,
+      "end": 62.275
+    },
+    {
+      "word": "compulsory",
+      "start": 62.6375,
+      "end": 63.35
+    },
+    {
+      "word": "compute",
+      "start": 63.7125,
+      "end": 64.25
+    },
+    {
+      "word": "comrade",
+      "start": 64.625,
+      "end": 65.2
+    },
+    {
+      "word": "concave",
+      "start": 65.6,
+      "end": 66.3375
+    },
+    {
+      "word": "concede",
+      "start": 66.6875,
+      "end": 67.3625
+    },
+    {
+      "word": "conceit",
+      "start": 67.7375,
+      "end": 68.375
+    },
+    {
+      "word": "concentrate",
+      "start": 68.775,
+      "end": 69.5875
+    },
+    {
+      "word": "concept",
+      "start": 69.9875,
+      "end": 70.7
+    },
+    {
+      "word": "conception",
+      "start": 71.0625,
+      "end": 71.8375
+    },
+    {
+      "word": "concerning",
+      "start": 72.2125,
+      "end": 72.925
+    },
+    {
+      "word": "concerted",
+      "start": 73.3,
+      "end": 73.95
+    },
+    {
+      "word": "concession",
+      "start": 74.325,
+      "end": 75.075
+    },
+    {
+      "word": "concierge",
+      "start": 75.425,
+      "end": 76.2375
+    },
+    {
+      "word": "concise",
+      "start": 76.6125,
+      "end": 77.3125
+    },
+    {
+      "word": "conclusion",
+      "start": 77.7125,
+      "end": 78.425
+    },
+    {
+      "word": "concord",
+      "start": 78.8,
+      "end": 79.4375
+    },
+    {
+      "word": "concrete",
+      "start": 79.8125,
+      "end": 80.5125
+    },
+    {
+      "word": "concurrent",
+      "start": 80.875,
+      "end": 81.4625
+    },
+    {
+      "word": "condemn",
+      "start": 81.825,
+      "end": 82.325
+    },
+    {
+      "word": "condescend",
+      "start": 82.6875,
+      "end": 83.45
+    },
+    {
+      "word": "condo",
+      "start": 83.8625,
+      "end": 84.425
+    },
+    {
+      "word": "condom",
+      "start": 84.8125,
+      "end": 85.35
+    },
+    {
+      "word": "conduce",
+      "start": 85.725,
+      "end": 86.45
+    },
+    {
+      "word": "conduct",
+      "start": 86.85,
+      "end": 87.5
+    },
+    {
+      "word": "conductor",
+      "start": 87.875,
+      "end": 88.6
+    },
+    {
+      "word": "confection",
+      "start": 88.975,
+      "end": 89.6875
+    },
+    {
+      "word": "conference",
+      "start": 90.0875,
+      "end": 90.8125
+    },
+    {
+      "word": "confess",
+      "start": 91.2,
+      "end": 91.8875
+    },
+    {
+      "word": "confidant",
+      "start": 92.2625,
+      "end": 92.95
+    },
+    {
+      "word": "confide",
+      "start": 93.325,
+      "end": 94
+    },
+    {
+      "word": "confidence",
+      "start": 94.3875,
+      "end": 95.125
+    },
+    {
+      "word": "confine",
+      "start": 95.5125,
+      "end": 96.1625
+    },
+    {
+      "word": "confirm",
+      "start": 96.525,
+      "end": 97.125
+    },
+    {
+      "word": "conflict",
+      "start": 97.5375,
+      "end": 98.2
+    },
+    {
+      "word": "conform",
+      "start": 98.575,
+      "end": 99.225
+    },
+    {
+      "word": "confront",
+      "start": 99.5875,
+      "end": 100.2625
+    },
+    {
+      "word": "confuse",
+      "start": 100.65,
+      "end": 101.475
+    },
+    {
+      "word": "confusion",
+      "start": 101.8625,
+      "end": 102.6625
+    },
+    {
+      "word": "congenial",
+      "start": 103.0375,
+      "end": 103.8
+    },
+    {
+      "word": "congratulate",
+      "start": 104.175,
+      "end": 105.05
+    }
+  ]
+}

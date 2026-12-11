@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-015.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "grovel",
+      "start": 0.0625,
+      "end": 0.5625
+    },
+    {
+      "word": "grudge",
+      "start": 0.95,
+      "end": 1.4625
+    },
+    {
+      "word": "gruff",
+      "start": 1.8375,
+      "end": 2.3
+    },
+    {
+      "word": "guarantee",
+      "start": 2.6625,
+      "end": 3.35
+    },
+    {
+      "word": "guideline",
+      "start": 3.7375,
+      "end": 4.2875
+    },
+    {
+      "word": "guilty",
+      "start": 4.65,
+      "end": 5.0625
+    },
+    {
+      "word": "gullible",
+      "start": 5.425,
+      "end": 5.9375
+    },
+    {
+      "word": "gust",
+      "start": 6.3125,
+      "end": 6.8375
+    },
+    {
+      "word": "habitat",
+      "start": 7.2125,
+      "end": 7.8125
+    },
+    {
+      "word": "haggard",
+      "start": 8.15,
+      "end": 8.6625
+    },
+    {
+      "word": "hairdresser",
+      "start": 9.0625,
+      "end": 9.675
+    },
+    {
+      "word": "halo",
+      "start": 10.1,
+      "end": 10.6375
+    },
+    {
+      "word": "hammock",
+      "start": 10.9875,
+      "end": 11.5375
+    },
+    {
+      "word": "handcuff",
+      "start": 11.9,
+      "end": 12.5875
+    },
+    {
+      "word": "handkerchief",
+      "start": 12.9375,
+      "end": 13.675
+    },
+    {
+      "word": "hangar",
+      "start": 14.05,
+      "end": 14.5125
+    },
+    {
+      "word": "haphazard",
+      "start": 14.875,
+      "end": 15.6625
+    },
+    {
+      "word": "harassment",
+      "start": 16.025,
+      "end": 16.7125
+    },
+    {
+      "word": "hare",
+      "start": 17.125,
+      "end": 17.5
+    },
+    {
+      "word": "harmony",
+      "start": 17.8625,
+      "end": 18.4
+    },
+    {
+      "word": "harrowing",
+      "start": 18.8,
+      "end": 19.4
+    },
+    {
+      "word": "hasten",
+      "start": 19.8125,
+      "end": 20.2625
+    },
+    {
+      "word": "hatchet",
+      "start": 20.6125,
+      "end": 21.1875
+    },
+    {
+      "word": "haunt",
+      "start": 21.575,
+      "end": 22.0375
+    },
+    {
+      "word": "hawk",
+      "start": 22.4375,
+      "end": 22.875
+    },
+    {
+      "word": "haze",
+      "start": 23.275,
+      "end": 23.8625
+    },
+    {
+      "word": "headlong",
+      "start": 24.2625,
+      "end": 24.8
+    },
+    {
+      "word": "headway",
+      "start": 25.2,
+      "end": 25.7375
+    },
+    {
+      "word": "hearing",
+      "start": 26.0875,
+      "end": 26.5625
+    },
+    {
+      "word": "hearty",
+      "start": 26.975,
+      "end": 27.3375
+    },
+    {
+      "word": "hectic",
+      "start": 27.7,
+      "end": 28.2625
+    },
+    {
+      "word": "hefty",
+      "start": 28.625,
+      "end": 29.1875
+    },
+    {
+      "word": "helium",
+      "start": 29.55,
+      "end": 30
+    },
+    {
+      "word": "helpless",
+      "start": 30.4125,
+      "end": 31.0875
+    },
+    {
+      "word": "hence",
+      "start": 31.5,
+      "end": 32.0375
+    },
+    {
+      "word": "herbal",
+      "start": 32.425,
+      "end": 32.9125
+    },
+    {
+      "word": "heritage",
+      "start": 33.3125,
+      "end": 34.025
+    },
+    {
+      "word": "heroine",
+      "start": 34.45,
+      "end": 34.95
+    },
+    {
+      "word": "hesitate",
+      "start": 35.35,
+      "end": 35.9625
+    },
+    {
+      "word": "hiatus",
+      "start": 36.3125,
+      "end": 37.075
+    },
+    {
+      "word": "hierarchy",
+      "start": 37.45,
+      "end": 38.0875
+    },
+    {
+      "word": "hijack",
+      "start": 38.4875,
+      "end": 39.0875
+    },
+    {
+      "word": "hilt",
+      "start": 39.5,
+      "end": 39.9625
+    },
+    {
+      "word": "hinge",
+      "start": 40.375,
+      "end": 40.8375
+    },
+    {
+      "word": "hippopotamus",
+      "start": 41.275,
+      "end": 42.1875
+    },
+    {
+      "word": "historical",
+      "start": 42.5625,
+      "end": 43.275
+    },
+    {
+      "word": "hive",
+      "start": 43.675,
+      "end": 44.125
+    },
+    {
+      "word": "hobble",
+      "start": 44.5125,
+      "end": 44.925
+    },
+    {
+      "word": "holistic",
+      "start": 45.2875,
+      "end": 45.9625
+    },
+    {
+      "word": "homage",
+      "start": 46.375,
+      "end": 46.9625
+    },
+    {
+      "word": "homesick",
+      "start": 47.375,
+      "end": 47.9625
+    },
+    {
+      "word": "honesty",
+      "start": 48.3125,
+      "end": 48.9
+    },
+    {
+      "word": "honk",
+      "start": 49.3,
+      "end": 49.775
+    },
+    {
+      "word": "hoop",
+      "start": 50.1625,
+      "end": 50.6375
+    },
+    {
+      "word": "hopeless",
+      "start": 51.075,
+      "end": 51.7375
+    },
+    {
+      "word": "hormone",
+      "start": 52.1625,
+      "end": 52.5875
+    },
+    {
+      "word": "horrify",
+      "start": 52.975,
+      "end": 53.55
+    },
+    {
+      "word": "horsepower",
+      "start": 54,
+      "end": 54.7
+    },
+    {
+      "word": "hospitable",
+      "start": 55.0625,
+      "end": 55.8
+    },
+    {
+      "word": "hostess",
+      "start": 56.175,
+      "end": 56.8875
+    },
+    {
+      "word": "hound",
+      "start": 57.275,
+      "end": 57.8125
+    },
+    {
+      "word": "hubbub",
+      "start": 58.2,
+      "end": 58.5875
+    },
+    {
+      "word": "hull",
+      "start": 58.925,
+      "end": 59.3375
+    },
+    {
+      "word": "humanitarian",
+      "start": 59.7,
+      "end": 60.525
+    },
+    {
+      "word": "humidity",
+      "start": 60.875,
+      "end": 61.525
+    },
+    {
+      "word": "humorous",
+      "start": 61.875,
+      "end": 62.55
+    },
+    {
+      "word": "hunger",
+      "start": 62.9125,
+      "end": 63.425
+    },
+    {
+      "word": "hurricane",
+      "start": 63.825,
+      "end": 64.5125
+    },
+    {
+      "word": "hush",
+      "start": 64.8875,
+      "end": 65.375
+    },
+    {
+      "word": "hybrid",
+      "start": 65.7625,
+      "end": 66.2875
+    },
+    {
+      "word": "hydrogen",
+      "start": 66.65,
+      "end": 67.2625
+    },
+    {
+      "word": "hymn",
+      "start": 67.6375,
+      "end": 68.0375
+    },
+    {
+      "word": "hypnosis",
+      "start": 68.4,
+      "end": 69.25
+    },
+    {
+      "word": "hysteria",
+      "start": 69.6375,
+      "end": 70.325
+    },
+    {
+      "word": "icing",
+      "start": 70.7,
+      "end": 71.25
+    },
+    {
+      "word": "identical",
+      "start": 71.6625,
+      "end": 72.325
+    },
+    {
+      "word": "idiom",
+      "start": 72.725,
+      "end": 73.1
+    },
+    {
+      "word": "idol",
+      "start": 73.4625,
+      "end": 73.9625
+    },
+    {
+      "word": "ignorant",
+      "start": 74.3375,
+      "end": 74.85
+    },
+    {
+      "word": "illiterate",
+      "start": 75.2,
+      "end": 75.8
+    },
+    {
+      "word": "illusion",
+      "start": 76.15,
+      "end": 76.8125
+    },
+    {
+      "word": "imagery",
+      "start": 77.1875,
+      "end": 77.75
+    },
+    {
+      "word": "imaginative",
+      "start": 78.15,
+      "end": 78.975
+    },
+    {
+      "word": "immaculate",
+      "start": 79.35,
+      "end": 80.1375
+    },
+    {
+      "word": "immigrant",
+      "start": 80.5125,
+      "end": 81.0375
+    },
+    {
+      "word": "immobile",
+      "start": 81.4125,
+      "end": 82.0875
+    },
+    {
+      "word": "immunity",
+      "start": 82.4625,
+      "end": 83
+    },
+    {
+      "word": "impartial",
+      "start": 83.375,
+      "end": 84.0875
+    },
+    {
+      "word": "impeach",
+      "start": 84.475,
+      "end": 85.175
+    },
+    {
+      "word": "imperfect",
+      "start": 85.5625,
+      "end": 86.2625
+    },
+    {
+      "word": "implement",
+      "start": 86.6375,
+      "end": 87.2875
+    },
+    {
+      "word": "implication",
+      "start": 87.675,
+      "end": 88.4875
+    },
+    {
+      "word": "impolite",
+      "start": 88.8625,
+      "end": 89.4625
+    },
+    {
+      "word": "impose",
+      "start": 89.8375,
+      "end": 90.55
+    },
+    {
+      "word": "impound",
+      "start": 90.9125,
+      "end": 91.6
+    },
+    {
+      "word": "impression",
+      "start": 91.9875,
+      "end": 92.6125
+    },
+    {
+      "word": "imprison",
+      "start": 92.975,
+      "end": 93.6375
+    },
+    {
+      "word": "improvement",
+      "start": 94,
+      "end": 94.8125
+    },
+    {
+      "word": "impure",
+      "start": 95.1625,
+      "end": 95.7375
+    },
+    {
+      "word": "inaccurate",
+      "start": 96.125,
+      "end": 96.8375
+    }
+  ]
+}

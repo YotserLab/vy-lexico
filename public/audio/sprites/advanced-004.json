@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-004.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "antagonize",
+      "start": 0.0875,
+      "end": 1.05
+    },
+    {
+      "word": "anteater",
+      "start": 1.45,
+      "end": 2.0625
+    },
+    {
+      "word": "antebellum",
+      "start": 2.4375,
+      "end": 3.05
+    },
+    {
+      "word": "antecedent",
+      "start": 3.4375,
+      "end": 4.225
+    },
+    {
+      "word": "antedate",
+      "start": 4.6,
+      "end": 5.2375
+    },
+    {
+      "word": "antediluvian",
+      "start": 5.625,
+      "end": 6.575
+    },
+    {
+      "word": "antelope",
+      "start": 6.9625,
+      "end": 7.5875
+    },
+    {
+      "word": "anterior",
+      "start": 7.9625,
+      "end": 8.6125
+    },
+    {
+      "word": "anther",
+      "start": 9.0125,
+      "end": 9.5125
+    },
+    {
+      "word": "anthill",
+      "start": 9.9,
+      "end": 10.5
+    },
+    {
+      "word": "anthology",
+      "start": 10.8875,
+      "end": 11.7
+    },
+    {
+      "word": "anthracite",
+      "start": 12.075,
+      "end": 12.8125
+    },
+    {
+      "word": "anthropoid",
+      "start": 13.2125,
+      "end": 13.9625
+    },
+    {
+      "word": "anthropology",
+      "start": 14.325,
+      "end": 15.2
+    },
+    {
+      "word": "antibody",
+      "start": 15.5875,
+      "end": 16.3125
+    },
+    {
+      "word": "antic",
+      "start": 16.675,
+      "end": 17.2125
+    },
+    {
+      "word": "anticipation",
+      "start": 17.6,
+      "end": 18.5375
+    },
+    {
+      "word": "anticyclone",
+      "start": 18.9125,
+      "end": 19.775
+    },
+    {
+      "word": "antifreeze",
+      "start": 20.1625,
+      "end": 21.075
+    },
+    {
+      "word": "antigen",
+      "start": 21.4625,
+      "end": 22.0875
+    },
+    {
+      "word": "antihistamine",
+      "start": 22.4625,
+      "end": 23.35
+    },
+    {
+      "word": "antimatter",
+      "start": 23.7375,
+      "end": 24.525
+    },
+    {
+      "word": "antimony",
+      "start": 24.8875,
+      "end": 25.6125
+    },
+    {
+      "word": "antipathy",
+      "start": 26,
+      "end": 26.725
+    },
+    {
+      "word": "antiquarian",
+      "start": 27.1125,
+      "end": 27.9875
+    },
+    {
+      "word": "antiquated",
+      "start": 28.375,
+      "end": 29.125
+    },
+    {
+      "word": "antique",
+      "start": 29.5125,
+      "end": 30.0875
+    },
+    {
+      "word": "antiquity",
+      "start": 30.45,
+      "end": 31.1625
+    },
+    {
+      "word": "antiseptic",
+      "start": 31.55,
+      "end": 32.4
+    },
+    {
+      "word": "antithesis",
+      "start": 32.7875,
+      "end": 33.6625
+    },
+    {
+      "word": "antitoxin",
+      "start": 34.0375,
+      "end": 34.925
+    },
+    {
+      "word": "antitrust",
+      "start": 35.3,
+      "end": 36.0625
+    },
+    {
+      "word": "aorta",
+      "start": 36.4625,
+      "end": 36.9625
+    },
+    {
+      "word": "apace",
+      "start": 37.35,
+      "end": 37.9875
+    },
+    {
+      "word": "apartheid",
+      "start": 38.325,
+      "end": 38.9875
+    },
+    {
+      "word": "aperitif",
+      "start": 39.375,
+      "end": 40.275
+    },
+    {
+      "word": "aperture",
+      "start": 40.6625,
+      "end": 41.2375
+    },
+    {
+      "word": "aphasia",
+      "start": 41.5875,
+      "end": 42.3125
+    },
+    {
+      "word": "aphelion",
+      "start": 42.6875,
+      "end": 43.4375
+    },
+    {
+      "word": "aphorism",
+      "start": 43.825,
+      "end": 44.5
+    },
+    {
+      "word": "aphrodisiac",
+      "start": 44.8875,
+      "end": 45.8
+    },
+    {
+      "word": "apiary",
+      "start": 46.175,
+      "end": 46.8375
+    },
+    {
+      "word": "apiculture",
+      "start": 47.225,
+      "end": 47.9625
+    },
+    {
+      "word": "apish",
+      "start": 48.3375,
+      "end": 48.975
+    },
+    {
+      "word": "aplomb",
+      "start": 49.3375,
+      "end": 50.0375
+    },
+    {
+      "word": "apocalypse",
+      "start": 50.4,
+      "end": 51.3
+    },
+    {
+      "word": "apocrypha",
+      "start": 51.6875,
+      "end": 52.45
+    },
+    {
+      "word": "apocryphal",
+      "start": 52.8375,
+      "end": 53.65
+    },
+    {
+      "word": "apolitical",
+      "start": 54.0375,
+      "end": 54.8
+    },
+    {
+      "word": "apologetic",
+      "start": 55.1875,
+      "end": 56.125
+    },
+    {
+      "word": "apoplexy",
+      "start": 56.5125,
+      "end": 57.3
+    },
+    {
+      "word": "apostate",
+      "start": 57.6375,
+      "end": 58.4
+    },
+    {
+      "word": "apostle",
+      "start": 58.75,
+      "end": 59.45
+    },
+    {
+      "word": "apostrophe",
+      "start": 59.85,
+      "end": 60.6625
+    },
+    {
+      "word": "apothecary",
+      "start": 61.025,
+      "end": 61.9
+    },
+    {
+      "word": "appalling",
+      "start": 62.2625,
+      "end": 63.0375
+    },
+    {
+      "word": "apparel",
+      "start": 63.3875,
+      "end": 64.0125
+    },
+    {
+      "word": "apparition",
+      "start": 64.375,
+      "end": 65.1125
+    },
+    {
+      "word": "appease",
+      "start": 65.475,
+      "end": 66.225
+    },
+    {
+      "word": "appeasement",
+      "start": 66.5875,
+      "end": 67.35
+    },
+    {
+      "word": "appellation",
+      "start": 67.7125,
+      "end": 68.425
+    },
+    {
+      "word": "append",
+      "start": 68.775,
+      "end": 69.425
+    },
+    {
+      "word": "appendage",
+      "start": 69.8,
+      "end": 70.5875
+    },
+    {
+      "word": "appendicitis",
+      "start": 70.9875,
+      "end": 71.9875
+    },
+    {
+      "word": "applicable",
+      "start": 72.3625,
+      "end": 73.0375
+    },
+    {
+      "word": "application",
+      "start": 73.425,
+      "end": 74.2
+    },
+    {
+      "word": "applique",
+      "start": 74.575,
+      "end": 75.2
+    },
+    {
+      "word": "apposite",
+      "start": 75.5875,
+      "end": 76.2
+    },
+    {
+      "word": "apposition",
+      "start": 76.5625,
+      "end": 77.2625
+    },
+    {
+      "word": "appraise",
+      "start": 77.6375,
+      "end": 78.375
+    },
+    {
+      "word": "appreciable",
+      "start": 78.7625,
+      "end": 79.7
+    },
+    {
+      "word": "appreciation",
+      "start": 80.0875,
+      "end": 81.0125
+    },
+    {
+      "word": "apprehend",
+      "start": 81.3875,
+      "end": 82.1875
+    },
+    {
+      "word": "apprehensive",
+      "start": 82.575,
+      "end": 83.3875
+    },
+    {
+      "word": "apprentice",
+      "start": 83.75,
+      "end": 84.575
+    },
+    {
+      "word": "apprise",
+      "start": 84.9375,
+      "end": 85.6625
+    },
+    {
+      "word": "approbation",
+      "start": 86.05,
+      "end": 86.8375
+    },
+    {
+      "word": "approx",
+      "start": 87.2,
+      "end": 87.95
+    },
+    {
+      "word": "apriorism",
+      "start": 88.0375,
+      "end": 88.7875
+    },
+    {
+      "word": "apropos",
+      "start": 89.1875,
+      "end": 89.85
+    },
+    {
+      "word": "apse",
+      "start": 90.2125,
+      "end": 90.7875
+    },
+    {
+      "word": "apt",
+      "start": 91.15,
+      "end": 91.65
+    },
+    {
+      "word": "aquaplane",
+      "start": 91.7,
+      "end": 92.4
+    },
+    {
+      "word": "aquarelle",
+      "start": 92.7875,
+      "end": 93.45
+    },
+    {
+      "word": "aquatic",
+      "start": 93.8375,
+      "end": 94.525
+    },
+    {
+      "word": "aquiline",
+      "start": 94.9125,
+      "end": 95.5875
+    },
+    {
+      "word": "arable",
+      "start": 95.95,
+      "end": 96.5125
+    },
+    {
+      "word": "arbalest",
+      "start": 96.9,
+      "end": 97.6
+    },
+    {
+      "word": "arbitrage",
+      "start": 97.95,
+      "end": 98.65
+    },
+    {
+      "word": "arbitrament",
+      "start": 99.025,
+      "end": 99.75
+    },
+    {
+      "word": "arbitrary",
+      "start": 100.1125,
+      "end": 100.825
+    },
+    {
+      "word": "arbitration",
+      "start": 101.2,
+      "end": 102.0375
+    },
+    {
+      "word": "arboreal",
+      "start": 102.4125,
+      "end": 103.0875
+    },
+    {
+      "word": "arboretum",
+      "start": 103.475,
+      "end": 104.2125
+    },
+    {
+      "word": "arbutus",
+      "start": 104.6,
+      "end": 105.375
+    },
+    {
+      "word": "arc",
+      "start": 105.7625,
+      "end": 106.05
+    },
+    {
+      "word": "archaeology",
+      "start": 106.1125,
+      "end": 106.9
+    },
+    {
+      "word": "archaic",
+      "start": 107.2875,
+      "end": 107.95
+    },
+    {
+      "word": "archangel",
+      "start": 108.325,
+      "end": 109
+    },
+    {
+      "word": "archbishop",
+      "start": 109.35,
+      "end": 110.125
+    }
+  ]
+}

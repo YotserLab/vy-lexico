@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-011.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bookseller",
+      "start": 0.0875,
+      "end": 0.675
+    },
+    {
+      "word": "boomer",
+      "start": 1.0625,
+      "end": 1.4125
+    },
+    {
+      "word": "boon",
+      "start": 1.7875,
+      "end": 2.15
+    },
+    {
+      "word": "boondock",
+      "start": 2.4875,
+      "end": 3.1375
+    },
+    {
+      "word": "boondoggle",
+      "start": 3.5125,
+      "end": 4.2
+    },
+    {
+      "word": "boorish",
+      "start": 4.5875,
+      "end": 5.1625
+    },
+    {
+      "word": "bootee",
+      "start": 5.525,
+      "end": 6.025
+    },
+    {
+      "word": "bootlegger",
+      "start": 6.4,
+      "end": 6.9875
+    },
+    {
+      "word": "bootstrap",
+      "start": 7.375,
+      "end": 7.975
+    },
+    {
+      "word": "booty",
+      "start": 8.3625,
+      "end": 8.725
+    },
+    {
+      "word": "boozer",
+      "start": 9.0875,
+      "end": 9.575
+    },
+    {
+      "word": "boozy",
+      "start": 9.925,
+      "end": 10.5
+    },
+    {
+      "word": "borage",
+      "start": 10.9,
+      "end": 11.4
+    },
+    {
+      "word": "borderland",
+      "start": 11.8,
+      "end": 12.475
+    },
+    {
+      "word": "boreal",
+      "start": 12.8375,
+      "end": 13.3625
+    },
+    {
+      "word": "boric",
+      "start": 13.7375,
+      "end": 14.175
+    },
+    {
+      "word": "borscht",
+      "start": 14.55,
+      "end": 15.0625
+    },
+    {
+      "word": "borzoi",
+      "start": 15.425,
+      "end": 15.975
+    },
+    {
+      "word": "bosh",
+      "start": 16.3625,
+      "end": 16.875
+    },
+    {
+      "word": "bosun",
+      "start": 17.25,
+      "end": 17.7
+    },
+    {
+      "word": "botanist",
+      "start": 18.075,
+      "end": 18.7375
+    },
+    {
+      "word": "botfly",
+      "start": 19.125,
+      "end": 19.7625
+    },
+    {
+      "word": "bottleneck",
+      "start": 20.15,
+      "end": 20.75
+    },
+    {
+      "word": "bottomless",
+      "start": 21.15,
+      "end": 21.8125
+    },
+    {
+      "word": "bouclé",
+      "start": 22.2,
+      "end": 22.725
+    },
+    {
+      "word": "bouillabaisse",
+      "start": 23.125,
+      "end": 23.8625
+    },
+    {
+      "word": "bouillon",
+      "start": 24.2625,
+      "end": 24.8625
+    },
+    {
+      "word": "bounder",
+      "start": 25.25,
+      "end": 25.75
+    },
+    {
+      "word": "bountiful",
+      "start": 26.1375,
+      "end": 26.75
+    },
+    {
+      "word": "bourgeoisie",
+      "start": 27.125,
+      "end": 27.85
+    },
+    {
+      "word": "bourn",
+      "start": 28.225,
+      "end": 28.6
+    },
+    {
+      "word": "bourse",
+      "start": 28.9875,
+      "end": 29.475
+    },
+    {
+      "word": "bout",
+      "start": 29.85,
+      "end": 30.15
+    },
+    {
+      "word": "bowdlerize",
+      "start": 30.55,
+      "end": 31.375
+    },
+    {
+      "word": "bowie",
+      "start": 31.775,
+      "end": 32.2125
+    },
+    {
+      "word": "bowknot",
+      "start": 32.6125,
+      "end": 33.1
+    },
+    {
+      "word": "bowlegged",
+      "start": 33.4875,
+      "end": 34.0125
+    },
+    {
+      "word": "bowline",
+      "start": 34.375,
+      "end": 34.8625
+    },
+    {
+      "word": "bowman",
+      "start": 35.25,
+      "end": 35.7
+    },
+    {
+      "word": "bowsprit",
+      "start": 36.0875,
+      "end": 36.7375
+    },
+    {
+      "word": "bowtie",
+      "start": 37.125,
+      "end": 37.5625
+    },
+    {
+      "word": "boxwood",
+      "start": 37.9375,
+      "end": 38.5125
+    },
+    {
+      "word": "boyish",
+      "start": 38.9125,
+      "end": 39.475
+    },
+    {
+      "word": "brackish",
+      "start": 39.8625,
+      "end": 40.4875
+    },
+    {
+      "word": "brandish",
+      "start": 40.8625,
+      "end": 41.5375
+    },
+    {
+      "word": "brawl",
+      "start": 41.925,
+      "end": 42.3875
+    },
+    {
+      "word": "brazen",
+      "start": 42.775,
+      "end": 43.3875
+    },
+    {
+      "word": "brevity",
+      "start": 43.75,
+      "end": 44.275
+    },
+    {
+      "word": "brink",
+      "start": 44.6625,
+      "end": 45.0625
+    },
+    {
+      "word": "brocade",
+      "start": 45.45,
+      "end": 46.05
+    },
+    {
+      "word": "brooch",
+      "start": 46.45,
+      "end": 46.9625
+    },
+    {
+      "word": "brunt",
+      "start": 47.3625,
+      "end": 47.8125
+    },
+    {
+      "word": "buffoon",
+      "start": 48.2,
+      "end": 48.7875
+    },
+    {
+      "word": "bulwark",
+      "start": 49.175,
+      "end": 49.725
+    },
+    {
+      "word": "bungle",
+      "start": 50.1,
+      "end": 50.5625
+    },
+    {
+      "word": "bureaucracy",
+      "start": 50.9375,
+      "end": 51.725
+    },
+    {
+      "word": "burnish",
+      "start": 52.1125,
+      "end": 52.675
+    },
+    {
+      "word": "bursar",
+      "start": 53.0625,
+      "end": 53.5375
+    },
+    {
+      "word": "buttress",
+      "start": 53.925,
+      "end": 54.4875
+    },
+    {
+      "word": "bylaw",
+      "start": 54.8625,
+      "end": 55.2125
+    },
+    {
+      "word": "bystander",
+      "start": 55.5875,
+      "end": 56.2625
+    },
+    {
+      "word": "cabal",
+      "start": 56.6375,
+      "end": 57.1375
+    },
+    {
+      "word": "cachet",
+      "start": 57.525,
+      "end": 58.0875
+    },
+    {
+      "word": "cadaver",
+      "start": 58.45,
+      "end": 59.0125
+    },
+    {
+      "word": "cadge",
+      "start": 59.3875,
+      "end": 59.9125
+    },
+    {
+      "word": "calamity",
+      "start": 60.3,
+      "end": 60.9625
+    },
+    {
+      "word": "calibrate",
+      "start": 61.35,
+      "end": 62.0625
+    },
+    {
+      "word": "callous",
+      "start": 62.4375,
+      "end": 63.05
+    },
+    {
+      "word": "calumny",
+      "start": 63.4125,
+      "end": 63.9875
+    },
+    {
+      "word": "cameo",
+      "start": 64.375,
+      "end": 64.975
+    },
+    {
+      "word": "canard",
+      "start": 65.35,
+      "end": 65.875
+    },
+    {
+      "word": "canker",
+      "start": 66.25,
+      "end": 66.75
+    },
+    {
+      "word": "canonical",
+      "start": 67.125,
+      "end": 67.85
+    },
+    {
+      "word": "cantankerous",
+      "start": 68.2375,
+      "end": 69.1
+    },
+    {
+      "word": "canto",
+      "start": 69.475,
+      "end": 69.9375
+    },
+    {
+      "word": "capacious",
+      "start": 70.3125,
+      "end": 71.2125
+    },
+    {
+      "word": "capitulate",
+      "start": 71.6,
+      "end": 72.375
+    },
+    {
+      "word": "capricious",
+      "start": 72.7625,
+      "end": 73.55
+    },
+    {
+      "word": "carafe",
+      "start": 73.9,
+      "end": 74.475
+    },
+    {
+      "word": "carat",
+      "start": 74.85,
+      "end": 75.2625
+    },
+    {
+      "word": "cardiology",
+      "start": 75.6625,
+      "end": 76.4375
+    },
+    {
+      "word": "caricature",
+      "start": 76.825,
+      "end": 77.5
+    },
+    {
+      "word": "carnivore",
+      "start": 77.875,
+      "end": 78.55
+    },
+    {
+      "word": "carp",
+      "start": 78.95,
+      "end": 79.3625
+    },
+    {
+      "word": "cartel",
+      "start": 79.7375,
+      "end": 80.3
+    },
+    {
+      "word": "casserole",
+      "start": 80.6625,
+      "end": 81.2625
+    },
+    {
+      "word": "castigate",
+      "start": 81.6625,
+      "end": 82.45
+    },
+    {
+      "word": "catacomb",
+      "start": 82.8375,
+      "end": 83.4875
+    },
+    {
+      "word": "cataract",
+      "start": 83.8625,
+      "end": 84.525
+    },
+    {
+      "word": "catholic",
+      "start": 84.8875,
+      "end": 85.5375
+    },
+    {
+      "word": "cauldron",
+      "start": 85.9125,
+      "end": 86.5
+    },
+    {
+      "word": "causal",
+      "start": 86.875,
+      "end": 87.4625
+    },
+    {
+      "word": "cauterize",
+      "start": 87.825,
+      "end": 88.5625
+    },
+    {
+      "word": "caveat",
+      "start": 88.925,
+      "end": 89.5
+    },
+    {
+      "word": "cavil",
+      "start": 89.875,
+      "end": 90.3875
+    },
+    {
+      "word": "cede",
+      "start": 90.7625,
+      "end": 91.3125
+    },
+    {
+      "word": "cellular",
+      "start": 91.6625,
+      "end": 92.3
+    },
+    {
+      "word": "centennial",
+      "start": 92.6625,
+      "end": 93.5125
+    },
+    {
+      "word": "centrifugal",
+      "start": 93.8875,
+      "end": 94.8375
+    },
+    {
+      "word": "cerebral",
+      "start": 95.225,
+      "end": 95.9125
+    }
+  ]
+}

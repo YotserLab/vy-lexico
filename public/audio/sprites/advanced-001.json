@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-001.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "abacus",
+      "start": 0.075,
+      "end": 0.7625
+    },
+    {
+      "word": "abalone",
+      "start": 1.15,
+      "end": 1.7625
+    },
+    {
+      "word": "abasement",
+      "start": 2.125,
+      "end": 2.9125
+    },
+    {
+      "word": "abate",
+      "start": 3.2625,
+      "end": 3.75
+    },
+    {
+      "word": "abattoir",
+      "start": 4.0875,
+      "end": 4.7625
+    },
+    {
+      "word": "abbot",
+      "start": 5.1375,
+      "end": 5.6
+    },
+    {
+      "word": "abbreviate",
+      "start": 5.9625,
+      "end": 6.7
+    },
+    {
+      "word": "abdicate",
+      "start": 7.1,
+      "end": 7.725
+    },
+    {
+      "word": "abduct",
+      "start": 8.0875,
+      "end": 8.6625
+    },
+    {
+      "word": "aberrant",
+      "start": 9.0125,
+      "end": 9.5625
+    },
+    {
+      "word": "aberration",
+      "start": 9.9375,
+      "end": 10.6625
+    },
+    {
+      "word": "abeyance",
+      "start": 11.0375,
+      "end": 11.75
+    },
+    {
+      "word": "abhor",
+      "start": 12.125,
+      "end": 12.6875
+    },
+    {
+      "word": "abhorrent",
+      "start": 13.05,
+      "end": 13.7375
+    },
+    {
+      "word": "abide",
+      "start": 14.1,
+      "end": 14.625
+    },
+    {
+      "word": "abject",
+      "start": 14.9875,
+      "end": 15.6
+    },
+    {
+      "word": "ablation",
+      "start": 15.9375,
+      "end": 16.5
+    },
+    {
+      "word": "ablaze",
+      "start": 16.8625,
+      "end": 17.6125
+    },
+    {
+      "word": "ablution",
+      "start": 17.9625,
+      "end": 18.6125
+    },
+    {
+      "word": "abnegate",
+      "start": 18.9875,
+      "end": 19.6625
+    },
+    {
+      "word": "abode",
+      "start": 20.0125,
+      "end": 20.525
+    },
+    {
+      "word": "abominable",
+      "start": 20.9125,
+      "end": 21.6625
+    },
+    {
+      "word": "abominate",
+      "start": 22.0125,
+      "end": 22.75
+    },
+    {
+      "word": "abortive",
+      "start": 23.1125,
+      "end": 23.7625
+    },
+    {
+      "word": "abound",
+      "start": 24.15,
+      "end": 24.7375
+    },
+    {
+      "word": "abrade",
+      "start": 25.125,
+      "end": 25.7125
+    },
+    {
+      "word": "abrasive",
+      "start": 26.075,
+      "end": 26.8125
+    },
+    {
+      "word": "abreast",
+      "start": 27.2125,
+      "end": 27.8875
+    },
+    {
+      "word": "abridge",
+      "start": 28.2375,
+      "end": 28.9
+    },
+    {
+      "word": "abrogate",
+      "start": 29.2875,
+      "end": 29.9
+    },
+    {
+      "word": "abrupt",
+      "start": 30.2625,
+      "end": 30.825
+    },
+    {
+      "word": "abscess",
+      "start": 31.2125,
+      "end": 31.9125
+    },
+    {
+      "word": "absentee",
+      "start": 32.2875,
+      "end": 32.875
+    },
+    {
+      "word": "absinthe",
+      "start": 33.2625,
+      "end": 33.85
+    },
+    {
+      "word": "absolution",
+      "start": 34.2375,
+      "end": 35.05
+    },
+    {
+      "word": "absolve",
+      "start": 35.4125,
+      "end": 36.075
+    },
+    {
+      "word": "abstemious",
+      "start": 36.425,
+      "end": 37.325
+    },
+    {
+      "word": "abstinence",
+      "start": 37.7125,
+      "end": 38.425
+    },
+    {
+      "word": "abstruse",
+      "start": 38.775,
+      "end": 39.5125
+    },
+    {
+      "word": "abut",
+      "start": 39.875,
+      "end": 40.3625
+    },
+    {
+      "word": "abysmal",
+      "start": 40.75,
+      "end": 41.4125
+    },
+    {
+      "word": "acacia",
+      "start": 41.8,
+      "end": 42.45
+    },
+    {
+      "word": "accede",
+      "start": 42.825,
+      "end": 43.45
+    },
+    {
+      "word": "accentuate",
+      "start": 43.8375,
+      "end": 44.7625
+    },
+    {
+      "word": "accessible",
+      "start": 45.15,
+      "end": 45.9
+    },
+    {
+      "word": "accessory",
+      "start": 46.25,
+      "end": 47.0125
+    },
+    {
+      "word": "acclaim",
+      "start": 47.3875,
+      "end": 48
+    },
+    {
+      "word": "acclimate",
+      "start": 48.3875,
+      "end": 49.0375
+    },
+    {
+      "word": "acclivity",
+      "start": 49.4375,
+      "end": 50.05
+    },
+    {
+      "word": "accommodate",
+      "start": 50.4125,
+      "end": 51.175
+    },
+    {
+      "word": "accompany",
+      "start": 51.5625,
+      "end": 52.2375
+    },
+    {
+      "word": "accomplice",
+      "start": 52.625,
+      "end": 53.4875
+    },
+    {
+      "word": "accord",
+      "start": 53.85,
+      "end": 54.375
+    },
+    {
+      "word": "accost",
+      "start": 54.725,
+      "end": 55.4125
+    },
+    {
+      "word": "accountable",
+      "start": 55.8,
+      "end": 56.5
+    },
+    {
+      "word": "accountant",
+      "start": 56.875,
+      "end": 57.5625
+    },
+    {
+      "word": "accredit",
+      "start": 57.95,
+      "end": 58.55
+    },
+    {
+      "word": "accretion",
+      "start": 58.9125,
+      "end": 59.5875
+    },
+    {
+      "word": "accrue",
+      "start": 59.975,
+      "end": 60.5375
+    },
+    {
+      "word": "accuracy",
+      "start": 60.925,
+      "end": 61.6125
+    },
+    {
+      "word": "accursed",
+      "start": 62,
+      "end": 62.625
+    },
+    {
+      "word": "acetate",
+      "start": 63.025,
+      "end": 63.7
+    },
+    {
+      "word": "acetone",
+      "start": 64.075,
+      "end": 64.7375
+    },
+    {
+      "word": "achromatic",
+      "start": 65.0875,
+      "end": 65.9
+    },
+    {
+      "word": "acidulous",
+      "start": 66.2625,
+      "end": 67.0625
+    },
+    {
+      "word": "acme",
+      "start": 67.4375,
+      "end": 67.9625
+    },
+    {
+      "word": "acne",
+      "start": 68.35,
+      "end": 68.8625
+    },
+    {
+      "word": "acoustic",
+      "start": 69.2125,
+      "end": 69.9375
+    },
+    {
+      "word": "acoustics",
+      "start": 70.3,
+      "end": 71.1
+    },
+    {
+      "word": "acquiesce",
+      "start": 71.475,
+      "end": 72.25
+    },
+    {
+      "word": "acquit",
+      "start": 72.6375,
+      "end": 73.25
+    },
+    {
+      "word": "acquittal",
+      "start": 73.625,
+      "end": 74.175
+    },
+    {
+      "word": "acrimonious",
+      "start": 74.55,
+      "end": 75.525
+    },
+    {
+      "word": "acrimony",
+      "start": 75.9,
+      "end": 76.575
+    },
+    {
+      "word": "acronym",
+      "start": 76.95,
+      "end": 77.5125
+    },
+    {
+      "word": "acrylic",
+      "start": 77.8625,
+      "end": 78.5375
+    },
+    {
+      "word": "actuary",
+      "start": 78.9,
+      "end": 79.6125
+    },
+    {
+      "word": "acuity",
+      "start": 79.9625,
+      "end": 80.525
+    },
+    {
+      "word": "acumen",
+      "start": 80.9,
+      "end": 81.5125
+    },
+    {
+      "word": "acupuncture",
+      "start": 81.875,
+      "end": 82.6625
+    },
+    {
+      "word": "adage",
+      "start": 83.05,
+      "end": 83.6125
+    },
+    {
+      "word": "adagio",
+      "start": 83.9625,
+      "end": 84.675
+    },
+    {
+      "word": "adaptable",
+      "start": 85.0375,
+      "end": 85.8
+    },
+    {
+      "word": "addendum",
+      "start": 86.1625,
+      "end": 86.7875
+    },
+    {
+      "word": "addiction",
+      "start": 87.15,
+      "end": 87.75
+    },
+    {
+      "word": "additive",
+      "start": 88.1125,
+      "end": 88.6375
+    },
+    {
+      "word": "adduce",
+      "start": 89,
+      "end": 89.6375
+    },
+    {
+      "word": "adept",
+      "start": 90.0125,
+      "end": 90.55
+    },
+    {
+      "word": "adhere",
+      "start": 90.9125,
+      "end": 91.4125
+    },
+    {
+      "word": "adherent",
+      "start": 91.75,
+      "end": 92.3125
+    },
+    {
+      "word": "adhesive",
+      "start": 92.6875,
+      "end": 93.45
+    },
+    {
+      "word": "adieu",
+      "start": 93.7875,
+      "end": 94.275
+    },
+    {
+      "word": "adipose",
+      "start": 94.65,
+      "end": 95.3375
+    },
+    {
+      "word": "adjacent",
+      "start": 95.7,
+      "end": 96.4125
+    },
+    {
+      "word": "adjourn",
+      "start": 96.7875,
+      "end": 97.3375
+    },
+    {
+      "word": "adjudge",
+      "start": 97.7,
+      "end": 98.35
+    },
+    {
+      "word": "adjudicate",
+      "start": 98.6875,
+      "end": 99.5
+    },
+    {
+      "word": "adjunct",
+      "start": 99.8875,
+      "end": 100.45
+    },
+    {
+      "word": "adjutant",
+      "start": 100.8,
+      "end": 101.4875
+    },
+    {
+      "word": "adman",
+      "start": 101.875,
+      "end": 102.4
+    }
+  ]
+}

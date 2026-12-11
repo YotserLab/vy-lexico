@@ -1,0 +1,507 @@
+{
+  "audio": "basic-010.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "gnaw",
+      "start": 0.0875,
+      "end": 0.5625
+    },
+    {
+      "word": "gnome",
+      "start": 0.925,
+      "end": 1.425
+    },
+    {
+      "word": "go",
+      "start": 1.8125,
+      "end": 2.1375
+    },
+    {
+      "word": "goalkeeper",
+      "start": 2.5125,
+      "end": 3.1875
+    },
+    {
+      "word": "goat",
+      "start": 3.5625,
+      "end": 3.95
+    },
+    {
+      "word": "goatee",
+      "start": 4.3125,
+      "end": 4.8
+    },
+    {
+      "word": "goblet",
+      "start": 5.1625,
+      "end": 5.675
+    },
+    {
+      "word": "goggles",
+      "start": 6.0375,
+      "end": 6.6625
+    },
+    {
+      "word": "golden",
+      "start": 7.0375,
+      "end": 7.5
+    },
+    {
+      "word": "golf",
+      "start": 7.875,
+      "end": 8.3375
+    },
+    {
+      "word": "gong",
+      "start": 8.725,
+      "end": 9.2
+    },
+    {
+      "word": "goodbye",
+      "start": 9.5875,
+      "end": 10.125
+    },
+    {
+      "word": "goodness",
+      "start": 10.5125,
+      "end": 11.125
+    },
+    {
+      "word": "goof",
+      "start": 11.4875,
+      "end": 11.9375
+    },
+    {
+      "word": "goofy",
+      "start": 12.3125,
+      "end": 12.8125
+    },
+    {
+      "word": "goose",
+      "start": 13.1625,
+      "end": 13.65
+    },
+    {
+      "word": "gorge",
+      "start": 14.025,
+      "end": 14.475
+    },
+    {
+      "word": "gorilla",
+      "start": 14.8375,
+      "end": 15.3375
+    },
+    {
+      "word": "gossip",
+      "start": 15.7125,
+      "end": 16.2125
+    },
+    {
+      "word": "gourd",
+      "start": 16.575,
+      "end": 16.975
+    },
+    {
+      "word": "gout",
+      "start": 17.35,
+      "end": 17.775
+    },
+    {
+      "word": "government",
+      "start": 18.15,
+      "end": 18.6875
+    },
+    {
+      "word": "grab",
+      "start": 19.05,
+      "end": 19.4625
+    },
+    {
+      "word": "graceful",
+      "start": 19.8375,
+      "end": 20.5125
+    },
+    {
+      "word": "grade",
+      "start": 20.9,
+      "end": 21.375
+    },
+    {
+      "word": "graft",
+      "start": 21.75,
+      "end": 22.3125
+    },
+    {
+      "word": "grain",
+      "start": 22.6875,
+      "end": 23.1625
+    },
+    {
+      "word": "gram",
+      "start": 23.5375,
+      "end": 24.025
+    },
+    {
+      "word": "grammar",
+      "start": 24.3875,
+      "end": 25
+    },
+    {
+      "word": "grandchild",
+      "start": 25.375,
+      "end": 26.125
+    },
+    {
+      "word": "granddad",
+      "start": 26.5,
+      "end": 27.1125
+    },
+    {
+      "word": "grandfather",
+      "start": 27.4875,
+      "end": 28.275
+    },
+    {
+      "word": "grandma",
+      "start": 28.6625,
+      "end": 29.2625
+    },
+    {
+      "word": "grandparent",
+      "start": 29.625,
+      "end": 30.375
+    },
+    {
+      "word": "granny",
+      "start": 30.7375,
+      "end": 31.25
+    },
+    {
+      "word": "granola",
+      "start": 31.6125,
+      "end": 32.125
+    },
+    {
+      "word": "grape",
+      "start": 32.5,
+      "end": 32.9
+    },
+    {
+      "word": "grapefruit",
+      "start": 33.275,
+      "end": 33.925
+    },
+    {
+      "word": "graph",
+      "start": 34.3,
+      "end": 34.8375
+    },
+    {
+      "word": "grass",
+      "start": 35.2125,
+      "end": 35.8125
+    },
+    {
+      "word": "grasshopper",
+      "start": 36.225,
+      "end": 36.95
+    },
+    {
+      "word": "grate",
+      "start": 37.35,
+      "end": 37.7875
+    },
+    {
+      "word": "grateful",
+      "start": 38.1625,
+      "end": 38.775
+    },
+    {
+      "word": "grave",
+      "start": 39.1375,
+      "end": 39.6
+    },
+    {
+      "word": "gravel",
+      "start": 40,
+      "end": 40.525
+    },
+    {
+      "word": "gravity",
+      "start": 40.925,
+      "end": 41.5375
+    },
+    {
+      "word": "gravy",
+      "start": 41.9375,
+      "end": 42.525
+    },
+    {
+      "word": "gray",
+      "start": 42.9125,
+      "end": 43.3125
+    },
+    {
+      "word": "greasy",
+      "start": 43.675,
+      "end": 44.25
+    },
+    {
+      "word": "great",
+      "start": 44.6375,
+      "end": 45.0875
+    },
+    {
+      "word": "greenhouse",
+      "start": 45.475,
+      "end": 46.225
+    },
+    {
+      "word": "greet",
+      "start": 46.6125,
+      "end": 47.025
+    },
+    {
+      "word": "greeting",
+      "start": 47.4125,
+      "end": 47.975
+    },
+    {
+      "word": "grid",
+      "start": 48.35,
+      "end": 48.7375
+    },
+    {
+      "word": "griddle",
+      "start": 49.125,
+      "end": 49.6375
+    },
+    {
+      "word": "grieve",
+      "start": 50.0125,
+      "end": 50.5
+    },
+    {
+      "word": "grill",
+      "start": 50.875,
+      "end": 51.3
+    },
+    {
+      "word": "grimace",
+      "start": 51.6875,
+      "end": 52.3
+    },
+    {
+      "word": "grin",
+      "start": 52.6875,
+      "end": 53.1
+    },
+    {
+      "word": "grinder",
+      "start": 53.475,
+      "end": 54.05
+    },
+    {
+      "word": "grip",
+      "start": 54.4125,
+      "end": 54.775
+    },
+    {
+      "word": "grizzly",
+      "start": 55.1375,
+      "end": 55.6375
+    },
+    {
+      "word": "groan",
+      "start": 56.025,
+      "end": 56.4625
+    },
+    {
+      "word": "grocery",
+      "start": 56.85,
+      "end": 57.475
+    },
+    {
+      "word": "groom",
+      "start": 57.8625,
+      "end": 58.2875
+    },
+    {
+      "word": "groove",
+      "start": 58.6625,
+      "end": 59.1375
+    },
+    {
+      "word": "grouch",
+      "start": 59.5,
+      "end": 60.025
+    },
+    {
+      "word": "ground",
+      "start": 60.425,
+      "end": 60.975
+    },
+    {
+      "word": "group",
+      "start": 61.35,
+      "end": 61.7625
+    },
+    {
+      "word": "grove",
+      "start": 62.15,
+      "end": 62.6625
+    },
+    {
+      "word": "growl",
+      "start": 63.025,
+      "end": 63.5
+    },
+    {
+      "word": "grownup",
+      "start": 63.8625,
+      "end": 64.425
+    },
+    {
+      "word": "grub",
+      "start": 64.8125,
+      "end": 65.2125
+    },
+    {
+      "word": "gruel",
+      "start": 65.575,
+      "end": 66.0125
+    },
+    {
+      "word": "gruesome",
+      "start": 66.3625,
+      "end": 66.8125
+    },
+    {
+      "word": "grumble",
+      "start": 67.2,
+      "end": 67.7
+    },
+    {
+      "word": "grunt",
+      "start": 68.0625,
+      "end": 68.5625
+    },
+    {
+      "word": "guacamole",
+      "start": 68.9375,
+      "end": 69.725
+    },
+    {
+      "word": "guard",
+      "start": 70.1,
+      "end": 70.5125
+    },
+    {
+      "word": "guava",
+      "start": 70.875,
+      "end": 71.3375
+    },
+    {
+      "word": "guess",
+      "start": 71.7125,
+      "end": 72.2
+    },
+    {
+      "word": "guest",
+      "start": 72.6,
+      "end": 73.1125
+    },
+    {
+      "word": "guide",
+      "start": 73.4875,
+      "end": 73.925
+    },
+    {
+      "word": "guidebook",
+      "start": 74.3,
+      "end": 74.9125
+    },
+    {
+      "word": "guild",
+      "start": 75.275,
+      "end": 75.675
+    },
+    {
+      "word": "guitar",
+      "start": 76.05,
+      "end": 76.5375
+    },
+    {
+      "word": "guitarist",
+      "start": 76.9125,
+      "end": 77.625
+    },
+    {
+      "word": "gulf",
+      "start": 78,
+      "end": 78.45
+    },
+    {
+      "word": "gull",
+      "start": 78.8125,
+      "end": 79.2
+    },
+    {
+      "word": "gully",
+      "start": 79.575,
+      "end": 79.9375
+    },
+    {
+      "word": "gum",
+      "start": 80.3,
+      "end": 80.6375
+    },
+    {
+      "word": "gumdrop",
+      "start": 81,
+      "end": 81.575
+    },
+    {
+      "word": "gummy",
+      "start": 81.95,
+      "end": 82.35
+    },
+    {
+      "word": "gunner",
+      "start": 82.7125,
+      "end": 83.0875
+    },
+    {
+      "word": "gunpowder",
+      "start": 83.4625,
+      "end": 84.125
+    },
+    {
+      "word": "guppy",
+      "start": 84.5,
+      "end": 84.925
+    },
+    {
+      "word": "gurgle",
+      "start": 85.275,
+      "end": 85.7
+    },
+    {
+      "word": "gush",
+      "start": 86.0625,
+      "end": 86.525
+    },
+    {
+      "word": "gusto",
+      "start": 86.8875,
+      "end": 87.3875
+    },
+    {
+      "word": "gutter",
+      "start": 87.775,
+      "end": 88.175
+    }
+  ]
+}

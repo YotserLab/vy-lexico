@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-019.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "pathos",
+      "start": 0.0875,
+      "end": 0.8125
+    },
+    {
+      "word": "patrimony",
+      "start": 1.2,
+      "end": 1.9375
+    },
+    {
+      "word": "paucity",
+      "start": 2.3,
+      "end": 2.8375
+    },
+    {
+      "word": "pedantic",
+      "start": 3.25,
+      "end": 3.9
+    },
+    {
+      "word": "peevish",
+      "start": 4.3125,
+      "end": 4.95
+    },
+    {
+      "word": "penance",
+      "start": 5.35,
+      "end": 5.9375
+    },
+    {
+      "word": "pending",
+      "start": 6.3375,
+      "end": 6.9375
+    },
+    {
+      "word": "penitent",
+      "start": 7.3125,
+      "end": 7.9125
+    },
+    {
+      "word": "peon",
+      "start": 8.3,
+      "end": 8.7875
+    },
+    {
+      "word": "perceptible",
+      "start": 9.15,
+      "end": 9.925
+    },
+    {
+      "word": "percussion",
+      "start": 10.3125,
+      "end": 11.0125
+    },
+    {
+      "word": "peremptory",
+      "start": 11.4125,
+      "end": 12.15
+    },
+    {
+      "word": "perfidy",
+      "start": 12.5625,
+      "end": 13.075
+    },
+    {
+      "word": "perigee",
+      "start": 13.4625,
+      "end": 14.025
+    },
+    {
+      "word": "peripheral",
+      "start": 14.3875,
+      "end": 15.025
+    },
+    {
+      "word": "perjury",
+      "start": 15.425,
+      "end": 15.975
+    },
+    {
+      "word": "pernicious",
+      "start": 16.35,
+      "end": 17.0875
+    },
+    {
+      "word": "perpetrate",
+      "start": 17.475,
+      "end": 18.1
+    },
+    {
+      "word": "perplex",
+      "start": 18.4625,
+      "end": 19.1125
+    },
+    {
+      "word": "persevere",
+      "start": 19.5,
+      "end": 20.2
+    },
+    {
+      "word": "personify",
+      "start": 20.575,
+      "end": 21.4125
+    },
+    {
+      "word": "perspire",
+      "start": 21.8125,
+      "end": 22.4875
+    },
+    {
+      "word": "pert",
+      "start": 22.8875,
+      "end": 23.275
+    },
+    {
+      "word": "pertinent",
+      "start": 23.65,
+      "end": 24.1625
+    },
+    {
+      "word": "pervade",
+      "start": 24.55,
+      "end": 25.1375
+    },
+    {
+      "word": "pervert",
+      "start": 25.5375,
+      "end": 26.025
+    },
+    {
+      "word": "phalanx",
+      "start": 26.475,
+      "end": 27.1125
+    },
+    {
+      "word": "phenomenal",
+      "start": 27.525,
+      "end": 28.2
+    },
+    {
+      "word": "philatelist",
+      "start": 28.6,
+      "end": 29.4125
+    },
+    {
+      "word": "philosophy",
+      "start": 29.7875,
+      "end": 30.5625
+    },
+    {
+      "word": "phoenix",
+      "start": 31.025,
+      "end": 31.6125
+    },
+    {
+      "word": "photosynthesis",
+      "start": 32.0625,
+      "end": 33.075
+    },
+    {
+      "word": "pilfer",
+      "start": 33.4625,
+      "end": 33.975
+    },
+    {
+      "word": "pillory",
+      "start": 34.35,
+      "end": 34.825
+    },
+    {
+      "word": "pious",
+      "start": 35.2,
+      "end": 35.85
+    },
+    {
+      "word": "piscine",
+      "start": 36.225,
+      "end": 36.75
+    },
+    {
+      "word": "pittance",
+      "start": 37.125,
+      "end": 37.6875
+    },
+    {
+      "word": "plagiarism",
+      "start": 38.075,
+      "end": 38.85
+    },
+    {
+      "word": "plait",
+      "start": 39.225,
+      "end": 39.6625
+    },
+    {
+      "word": "plateau",
+      "start": 40.05,
+      "end": 40.575
+    },
+    {
+      "word": "plaudit",
+      "start": 40.975,
+      "end": 41.5
+    },
+    {
+      "word": "plebiscite",
+      "start": 41.8875,
+      "end": 42.5375
+    },
+    {
+      "word": "plenitude",
+      "start": 42.925,
+      "end": 43.5875
+    },
+    {
+      "word": "ploy",
+      "start": 43.975,
+      "end": 44.4125
+    },
+    {
+      "word": "plumb",
+      "start": 44.7875,
+      "end": 45.25
+    },
+    {
+      "word": "plunge",
+      "start": 45.6125,
+      "end": 46.2125
+    },
+    {
+      "word": "pneumatic",
+      "start": 46.5875,
+      "end": 47.3375
+    },
+    {
+      "word": "poignant",
+      "start": 47.7375,
+      "end": 48.3125
+    },
+    {
+      "word": "polemic",
+      "start": 48.675,
+      "end": 49.375
+    },
+    {
+      "word": "polymer",
+      "start": 49.75,
+      "end": 50.2125
+    },
+    {
+      "word": "pompous",
+      "start": 50.575,
+      "end": 51.225
+    },
+    {
+      "word": "pontificate",
+      "start": 51.6,
+      "end": 52.5
+    },
+    {
+      "word": "porcelain",
+      "start": 52.9,
+      "end": 53.625
+    },
+    {
+      "word": "portent",
+      "start": 54.0125,
+      "end": 54.6375
+    },
+    {
+      "word": "portico",
+      "start": 55.025,
+      "end": 55.65
+    },
+    {
+      "word": "posture",
+      "start": 56.025,
+      "end": 56.6125
+    },
+    {
+      "word": "potentate",
+      "start": 57.025,
+      "end": 57.75
+    },
+    {
+      "word": "pragmatic",
+      "start": 58.15,
+      "end": 58.875
+    },
+    {
+      "word": "prank",
+      "start": 59.275,
+      "end": 59.7125
+    },
+    {
+      "word": "preamble",
+      "start": 60.1,
+      "end": 60.8
+    },
+    {
+      "word": "precinct",
+      "start": 61.175,
+      "end": 61.8
+    },
+    {
+      "word": "precipitous",
+      "start": 62.1875,
+      "end": 63
+    },
+    {
+      "word": "precision",
+      "start": 63.3875,
+      "end": 64
+    },
+    {
+      "word": "precursor",
+      "start": 64.4,
+      "end": 65.025
+    },
+    {
+      "word": "predestination",
+      "start": 65.4125,
+      "end": 66.325
+    },
+    {
+      "word": "predilection",
+      "start": 66.7125,
+      "end": 67.4875
+    },
+    {
+      "word": "preface",
+      "start": 67.875,
+      "end": 68.5
+    },
+    {
+      "word": "prehensile",
+      "start": 68.875,
+      "end": 69.5125
+    },
+    {
+      "word": "preliminary",
+      "start": 69.9125,
+      "end": 70.6875
+    },
+    {
+      "word": "premeditate",
+      "start": 71.0625,
+      "end": 71.9625
+    },
+    {
+      "word": "premise",
+      "start": 72.3625,
+      "end": 72.925
+    },
+    {
+      "word": "preposterous",
+      "start": 73.2875,
+      "end": 74.2
+    },
+    {
+      "word": "preside",
+      "start": 74.5875,
+      "end": 75.225
+    },
+    {
+      "word": "presume",
+      "start": 75.6125,
+      "end": 76.1625
+    },
+    {
+      "word": "presuppose",
+      "start": 76.5375,
+      "end": 77.4125
+    },
+    {
+      "word": "preternatural",
+      "start": 77.775,
+      "end": 78.6875
+    },
+    {
+      "word": "prevalent",
+      "start": 79.1,
+      "end": 79.6875
+    },
+    {
+      "word": "primal",
+      "start": 80.0875,
+      "end": 80.5875
+    },
+    {
+      "word": "pristine",
+      "start": 80.9625,
+      "end": 81.575
+    },
+    {
+      "word": "privy",
+      "start": 81.95,
+      "end": 82.4
+    },
+    {
+      "word": "probation",
+      "start": 82.7875,
+      "end": 83.4625
+    },
+    {
+      "word": "proclivity",
+      "start": 83.8625,
+      "end": 84.5125
+    },
+    {
+      "word": "procure",
+      "start": 84.9,
+      "end": 85.5
+    },
+    {
+      "word": "profess",
+      "start": 85.875,
+      "end": 86.5125
+    },
+    {
+      "word": "profligate",
+      "start": 86.9,
+      "end": 87.6125
+    },
+    {
+      "word": "profuse",
+      "start": 87.9875,
+      "end": 88.7625
+    },
+    {
+      "word": "prognosis",
+      "start": 89.15,
+      "end": 90.1
+    },
+    {
+      "word": "prohibitive",
+      "start": 90.4875,
+      "end": 91.1625
+    },
+    {
+      "word": "proliferate",
+      "start": 91.55,
+      "end": 92.2375
+    },
+    {
+      "word": "prominent",
+      "start": 92.6125,
+      "end": 93.2
+    },
+    {
+      "word": "prompt",
+      "start": 93.575,
+      "end": 94.075
+    },
+    {
+      "word": "propagate",
+      "start": 94.4625,
+      "end": 95.125
+    },
+    {
+      "word": "prophetic",
+      "start": 95.5,
+      "end": 96.15
+    },
+    {
+      "word": "propitious",
+      "start": 96.5125,
+      "end": 97.3375
+    },
+    {
+      "word": "proposal",
+      "start": 97.7125,
+      "end": 98.475
+    },
+    {
+      "word": "propulsion",
+      "start": 98.8625,
+      "end": 99.5
+    },
+    {
+      "word": "prose",
+      "start": 99.9,
+      "end": 100.5375
+    },
+    {
+      "word": "prosody",
+      "start": 100.925,
+      "end": 101.4875
+    },
+    {
+      "word": "prosper",
+      "start": 101.875,
+      "end": 102.475
+    },
+    {
+      "word": "protagonist",
+      "start": 102.8625,
+      "end": 103.725
+    }
+  ]
+}

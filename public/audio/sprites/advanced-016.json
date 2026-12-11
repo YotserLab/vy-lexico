@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-016.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "inconsequential",
+      "start": 0.1,
+      "end": 1.1375
+    },
+    {
+      "word": "incorrigible",
+      "start": 1.525,
+      "end": 2.3875
+    },
+    {
+      "word": "incriminate",
+      "start": 2.775,
+      "end": 3.5375
+    },
+    {
+      "word": "inculcate",
+      "start": 3.9125,
+      "end": 4.6625
+    },
+    {
+      "word": "indefatigable",
+      "start": 5.075,
+      "end": 6.0125
+    },
+    {
+      "word": "indemnify",
+      "start": 6.4,
+      "end": 7.2375
+    },
+    {
+      "word": "indeterminate",
+      "start": 7.6375,
+      "end": 8.4625
+    },
+    {
+      "word": "indigent",
+      "start": 8.85,
+      "end": 9.4
+    },
+    {
+      "word": "indiscriminate",
+      "start": 9.8,
+      "end": 10.6875
+    },
+    {
+      "word": "indite",
+      "start": 11.0875,
+      "end": 11.6375
+    },
+    {
+      "word": "indomitable",
+      "start": 12.0125,
+      "end": 12.7875
+    },
+    {
+      "word": "induct",
+      "start": 13.175,
+      "end": 13.725
+    },
+    {
+      "word": "inebriated",
+      "start": 14.1125,
+      "end": 14.975
+    },
+    {
+      "word": "ineluctable",
+      "start": 15.375,
+      "end": 16.125
+    },
+    {
+      "word": "inerrant",
+      "start": 16.4875,
+      "end": 17.1
+    },
+    {
+      "word": "inexpedient",
+      "start": 17.5,
+      "end": 18.275
+    },
+    {
+      "word": "inextricable",
+      "start": 18.6625,
+      "end": 19.5625
+    },
+    {
+      "word": "infamy",
+      "start": 19.9375,
+      "end": 20.3875
+    },
+    {
+      "word": "infernal",
+      "start": 20.7625,
+      "end": 21.4375
+    },
+    {
+      "word": "infirmity",
+      "start": 21.8125,
+      "end": 22.6
+    },
+    {
+      "word": "inflection",
+      "start": 22.9875,
+      "end": 23.8
+    },
+    {
+      "word": "infringement",
+      "start": 24.1625,
+      "end": 25.0375
+    },
+    {
+      "word": "ingrained",
+      "start": 25.425,
+      "end": 26.1375
+    },
+    {
+      "word": "ingratiate",
+      "start": 26.5125,
+      "end": 27.4125
+    },
+    {
+      "word": "inimical",
+      "start": 27.7875,
+      "end": 28.5
+    },
+    {
+      "word": "iniquity",
+      "start": 28.8875,
+      "end": 29.45
+    },
+    {
+      "word": "innocuous",
+      "start": 29.8125,
+      "end": 30.6875
+    },
+    {
+      "word": "innumerable",
+      "start": 31.0875,
+      "end": 31.875
+    },
+    {
+      "word": "inordinate",
+      "start": 32.2625,
+      "end": 32.925
+    },
+    {
+      "word": "inquisition",
+      "start": 33.3125,
+      "end": 34.125
+    },
+    {
+      "word": "insensible",
+      "start": 34.525,
+      "end": 35.4
+    },
+    {
+      "word": "insignia",
+      "start": 35.7875,
+      "end": 36.5
+    },
+    {
+      "word": "insolence",
+      "start": 36.8875,
+      "end": 37.6375
+    },
+    {
+      "word": "instigation",
+      "start": 38,
+      "end": 38.8375
+    },
+    {
+      "word": "insubstantial",
+      "start": 39.225,
+      "end": 40.1875
+    },
+    {
+      "word": "insuperable",
+      "start": 40.575,
+      "end": 41.4875
+    },
+    {
+      "word": "insurrection",
+      "start": 41.9,
+      "end": 42.725
+    },
+    {
+      "word": "interdict",
+      "start": 43.1125,
+      "end": 43.75
+    },
+    {
+      "word": "interloper",
+      "start": 44.1375,
+      "end": 44.875
+    },
+    {
+      "word": "internecine",
+      "start": 45.2625,
+      "end": 46.0125
+    },
+    {
+      "word": "interpose",
+      "start": 46.375,
+      "end": 47.1875
+    },
+    {
+      "word": "intractable",
+      "start": 47.5875,
+      "end": 48.4625
+    },
+    {
+      "word": "intrepid",
+      "start": 48.85,
+      "end": 49.475
+    },
+    {
+      "word": "inure",
+      "start": 49.825,
+      "end": 50.3125
+    },
+    {
+      "word": "inveigh",
+      "start": 50.7,
+      "end": 51.225
+    },
+    {
+      "word": "invidious",
+      "start": 51.6125,
+      "end": 52.3625
+    },
+    {
+      "word": "inviolate",
+      "start": 52.7375,
+      "end": 53.525
+    },
+    {
+      "word": "ire",
+      "start": 53.925,
+      "end": 54.35
+    },
+    {
+      "word": "irrefutable",
+      "start": 54.7125,
+      "end": 55.5875
+    },
+    {
+      "word": "irresolute",
+      "start": 55.9625,
+      "end": 56.675
+    },
+    {
+      "word": "irrevocable",
+      "start": 57.05,
+      "end": 57.7875
+    },
+    {
+      "word": "jaded",
+      "start": 58.2,
+      "end": 58.6625
+    },
+    {
+      "word": "jingoism",
+      "start": 59.05,
+      "end": 59.825
+    },
+    {
+      "word": "jocund",
+      "start": 60.2125,
+      "end": 60.7125
+    },
+    {
+      "word": "juggernaut",
+      "start": 61.075,
+      "end": 61.7
+    },
+    {
+      "word": "jurisprudence",
+      "start": 62.0875,
+      "end": 62.925
+    },
+    {
+      "word": "ken",
+      "start": 63.3,
+      "end": 63.6375
+    },
+    {
+      "word": "kismet",
+      "start": 64.0125,
+      "end": 64.5625
+    },
+    {
+      "word": "knell",
+      "start": 64.9375,
+      "end": 65.4125
+    },
+    {
+      "word": "laborious",
+      "start": 65.775,
+      "end": 66.5875
+    },
+    {
+      "word": "lachrymose",
+      "start": 66.9625,
+      "end": 67.7875
+    },
+    {
+      "word": "lackey",
+      "start": 68.15,
+      "end": 68.75
+    },
+    {
+      "word": "laconic",
+      "start": 69.1125,
+      "end": 69.8375
+    },
+    {
+      "word": "lambaste",
+      "start": 70.2,
+      "end": 70.9875
+    },
+    {
+      "word": "languid",
+      "start": 71.3625,
+      "end": 71.9
+    },
+    {
+      "word": "languor",
+      "start": 72.2875,
+      "end": 72.875
+    },
+    {
+      "word": "larceny",
+      "start": 73.2625,
+      "end": 74.025
+    },
+    {
+      "word": "lascivious",
+      "start": 74.4,
+      "end": 75.25
+    },
+    {
+      "word": "latent",
+      "start": 75.6375,
+      "end": 76.2375
+    },
+    {
+      "word": "laudable",
+      "start": 76.6,
+      "end": 77.2125
+    },
+    {
+      "word": "laxity",
+      "start": 77.5875,
+      "end": 78.2625
+    },
+    {
+      "word": "leniency",
+      "start": 78.6125,
+      "end": 79.375
+    },
+    {
+      "word": "lethargic",
+      "start": 79.7375,
+      "end": 80.525
+    },
+    {
+      "word": "leviathan",
+      "start": 80.8625,
+      "end": 81.6
+    },
+    {
+      "word": "lexicon",
+      "start": 81.95,
+      "end": 82.5375
+    },
+    {
+      "word": "libertine",
+      "start": 82.8875,
+      "end": 83.575
+    },
+    {
+      "word": "licentious",
+      "start": 83.95,
+      "end": 84.925
+    },
+    {
+      "word": "limn",
+      "start": 85.3125,
+      "end": 85.8
+    },
+    {
+      "word": "lineament",
+      "start": 86.15,
+      "end": 86.725
+    },
+    {
+      "word": "listless",
+      "start": 87.0875,
+      "end": 87.775
+    },
+    {
+      "word": "lithe",
+      "start": 88.1125,
+      "end": 88.6125
+    },
+    {
+      "word": "littoral",
+      "start": 89.0125,
+      "end": 89.6
+    },
+    {
+      "word": "loathe",
+      "start": 89.975,
+      "end": 90.5125
+    },
+    {
+      "word": "lode",
+      "start": 90.9,
+      "end": 91.4
+    },
+    {
+      "word": "loquacious",
+      "start": 91.7625,
+      "end": 92.65
+    },
+    {
+      "word": "lucidity",
+      "start": 93.025,
+      "end": 93.6375
+    },
+    {
+      "word": "lumbering",
+      "start": 94.0125,
+      "end": 94.7125
+    },
+    {
+      "word": "lummox",
+      "start": 95.075,
+      "end": 95.7125
+    },
+    {
+      "word": "macerate",
+      "start": 96.0625,
+      "end": 96.8375
+    },
+    {
+      "word": "macrocosm",
+      "start": 97.1875,
+      "end": 98.0875
+    },
+    {
+      "word": "maelstrom",
+      "start": 98.45,
+      "end": 99.1375
+    },
+    {
+      "word": "magniloquent",
+      "start": 99.525,
+      "end": 100.5375
+    },
+    {
+      "word": "maladroit",
+      "start": 100.9375,
+      "end": 101.7
+    },
+    {
+      "word": "malcontent",
+      "start": 102.075,
+      "end": 102.9
+    },
+    {
+      "word": "malefactor",
+      "start": 103.25,
+      "end": 104.0625
+    },
+    {
+      "word": "malfeasance",
+      "start": 104.4375,
+      "end": 105.3375
+    },
+    {
+      "word": "malodorous",
+      "start": 105.675,
+      "end": 106.575
+    },
+    {
+      "word": "manifestation",
+      "start": 106.975,
+      "end": 107.9125
+    },
+    {
+      "word": "maraud",
+      "start": 108.3,
+      "end": 108.8375
+    },
+    {
+      "word": "martinet",
+      "start": 109.1875,
+      "end": 109.7375
+    }
+  ]
+}

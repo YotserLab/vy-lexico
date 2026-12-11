@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-017.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "leash",
+      "start": 0.0625,
+      "end": 0.7
+    },
+    {
+      "word": "leech",
+      "start": 1.0625,
+      "end": 1.6
+    },
+    {
+      "word": "legend",
+      "start": 1.9875,
+      "end": 2.6125
+    },
+    {
+      "word": "legislation",
+      "start": 2.9625,
+      "end": 3.7625
+    },
+    {
+      "word": "leisure",
+      "start": 4.1375,
+      "end": 4.6625
+    },
+    {
+      "word": "lessen",
+      "start": 5.0375,
+      "end": 5.5875
+    },
+    {
+      "word": "lever",
+      "start": 5.95,
+      "end": 6.4125
+    },
+    {
+      "word": "liability",
+      "start": 6.775,
+      "end": 7.5375
+    },
+    {
+      "word": "liberal",
+      "start": 7.9125,
+      "end": 8.4625
+    },
+    {
+      "word": "librarian",
+      "start": 8.8125,
+      "end": 9.5
+    },
+    {
+      "word": "lifestyle",
+      "start": 9.875,
+      "end": 10.575
+    },
+    {
+      "word": "lightweight",
+      "start": 10.9375,
+      "end": 11.5125
+    },
+    {
+      "word": "likewise",
+      "start": 11.875,
+      "end": 12.675
+    },
+    {
+      "word": "limelight",
+      "start": 13.0625,
+      "end": 13.7
+    },
+    {
+      "word": "lineage",
+      "start": 14.1,
+      "end": 14.75
+    },
+    {
+      "word": "linger",
+      "start": 15.125,
+      "end": 15.625
+    },
+    {
+      "word": "linkage",
+      "start": 16.0125,
+      "end": 16.65
+    },
+    {
+      "word": "liquor",
+      "start": 17,
+      "end": 17.4625
+    },
+    {
+      "word": "literal",
+      "start": 17.8625,
+      "end": 18.4125
+    },
+    {
+      "word": "litigation",
+      "start": 18.775,
+      "end": 19.5375
+    },
+    {
+      "word": "livestock",
+      "start": 19.8875,
+      "end": 20.625
+    },
+    {
+      "word": "lobby",
+      "start": 21,
+      "end": 21.5875
+    },
+    {
+      "word": "locomotive",
+      "start": 21.9625,
+      "end": 22.7125
+    },
+    {
+      "word": "loft",
+      "start": 23.1,
+      "end": 23.7125
+    },
+    {
+      "word": "logistics",
+      "start": 24.0625,
+      "end": 24.8875
+    },
+    {
+      "word": "longevity",
+      "start": 25.275,
+      "end": 26.0375
+    },
+    {
+      "word": "loom",
+      "start": 26.4,
+      "end": 26.9
+    },
+    {
+      "word": "loot",
+      "start": 27.275,
+      "end": 27.775
+    },
+    {
+      "word": "lotus",
+      "start": 28.15,
+      "end": 28.8625
+    },
+    {
+      "word": "lousy",
+      "start": 29.2375,
+      "end": 29.9125
+    },
+    {
+      "word": "lubricate",
+      "start": 30.2875,
+      "end": 31.025
+    },
+    {
+      "word": "ludicrous",
+      "start": 31.375,
+      "end": 32.1125
+    },
+    {
+      "word": "lullaby",
+      "start": 32.5125,
+      "end": 33.1125
+    },
+    {
+      "word": "lunatic",
+      "start": 33.475,
+      "end": 34.0875
+    },
+    {
+      "word": "lurid",
+      "start": 34.4625,
+      "end": 34.9125
+    },
+    {
+      "word": "luxurious",
+      "start": 35.2875,
+      "end": 36.2625
+    },
+    {
+      "word": "machinery",
+      "start": 36.625,
+      "end": 37.3875
+    },
+    {
+      "word": "madam",
+      "start": 37.75,
+      "end": 38.3
+    },
+    {
+      "word": "magnate",
+      "start": 38.675,
+      "end": 39.35
+    },
+    {
+      "word": "magnify",
+      "start": 39.7375,
+      "end": 40.4
+    },
+    {
+      "word": "maiden",
+      "start": 40.7875,
+      "end": 41.225
+    },
+    {
+      "word": "maintenance",
+      "start": 41.5625,
+      "end": 42.3875
+    },
+    {
+      "word": "majesty",
+      "start": 42.75,
+      "end": 43.4
+    },
+    {
+      "word": "malady",
+      "start": 43.775,
+      "end": 44.3375
+    },
+    {
+      "word": "malicious",
+      "start": 44.7,
+      "end": 45.45
+    },
+    {
+      "word": "mammal",
+      "start": 45.825,
+      "end": 46.3375
+    },
+    {
+      "word": "mandate",
+      "start": 46.6875,
+      "end": 47.2625
+    },
+    {
+      "word": "manger",
+      "start": 47.65,
+      "end": 48.2875
+    },
+    {
+      "word": "manhood",
+      "start": 48.675,
+      "end": 49.2875
+    },
+    {
+      "word": "manifesto",
+      "start": 49.65,
+      "end": 50.5375
+    },
+    {
+      "word": "manly",
+      "start": 50.9125,
+      "end": 51.475
+    },
+    {
+      "word": "manpower",
+      "start": 51.8625,
+      "end": 52.6
+    },
+    {
+      "word": "manufacture",
+      "start": 52.9375,
+      "end": 53.85
+    },
+    {
+      "word": "manuscript",
+      "start": 54.225,
+      "end": 55
+    },
+    {
+      "word": "marginal",
+      "start": 55.3375,
+      "end": 55.975
+    },
+    {
+      "word": "marine",
+      "start": 56.325,
+      "end": 56.8875
+    },
+    {
+      "word": "marketing",
+      "start": 57.25,
+      "end": 57.9
+    },
+    {
+      "word": "marquee",
+      "start": 58.25,
+      "end": 58.775
+    },
+    {
+      "word": "martial",
+      "start": 59.1375,
+      "end": 59.7125
+    },
+    {
+      "word": "marvelous",
+      "start": 60.1125,
+      "end": 60.8625
+    },
+    {
+      "word": "mason",
+      "start": 61.2625,
+      "end": 61.825
+    },
+    {
+      "word": "mast",
+      "start": 62.175,
+      "end": 62.825
+    },
+    {
+      "word": "maternal",
+      "start": 63.1625,
+      "end": 63.7625
+    },
+    {
+      "word": "matrix",
+      "start": 64.1125,
+      "end": 64.7375
+    },
+    {
+      "word": "mature",
+      "start": 65.1,
+      "end": 65.6875
+    },
+    {
+      "word": "maximum",
+      "start": 66.0375,
+      "end": 66.6625
+    },
+    {
+      "word": "meager",
+      "start": 67.05,
+      "end": 67.5375
+    },
+    {
+      "word": "meantime",
+      "start": 67.8875,
+      "end": 68.5375
+    },
+    {
+      "word": "mechanism",
+      "start": 68.9,
+      "end": 69.6375
+    },
+    {
+      "word": "medication",
+      "start": 69.9875,
+      "end": 70.7625
+    },
+    {
+      "word": "meditate",
+      "start": 71.1125,
+      "end": 71.7625
+    },
+    {
+      "word": "melancholy",
+      "start": 72.125,
+      "end": 72.8625
+    },
+    {
+      "word": "membrane",
+      "start": 73.225,
+      "end": 73.8
+    },
+    {
+      "word": "memoir",
+      "start": 74.175,
+      "end": 74.7375
+    },
+    {
+      "word": "menace",
+      "start": 75.1375,
+      "end": 75.75
+    },
+    {
+      "word": "menopause",
+      "start": 76.1,
+      "end": 76.875
+    },
+    {
+      "word": "mercenary",
+      "start": 77.2375,
+      "end": 78.0125
+    },
+    {
+      "word": "merciless",
+      "start": 78.3625,
+      "end": 79.1125
+    },
+    {
+      "word": "merge",
+      "start": 79.475,
+      "end": 80.0375
+    },
+    {
+      "word": "merit",
+      "start": 80.425,
+      "end": 80.95
+    },
+    {
+      "word": "messy",
+      "start": 81.325,
+      "end": 81.825
+    },
+    {
+      "word": "metaphor",
+      "start": 82.175,
+      "end": 82.8125
+    },
+    {
+      "word": "methodical",
+      "start": 83.175,
+      "end": 83.9625
+    },
+    {
+      "word": "metropolis",
+      "start": 84.3375,
+      "end": 85.1625
+    },
+    {
+      "word": "microchip",
+      "start": 85.5625,
+      "end": 86.2
+    },
+    {
+      "word": "midway",
+      "start": 86.575,
+      "end": 87.1
+    },
+    {
+      "word": "migrant",
+      "start": 87.4875,
+      "end": 88.1125
+    },
+    {
+      "word": "mildew",
+      "start": 88.475,
+      "end": 89.0875
+    },
+    {
+      "word": "militia",
+      "start": 89.45,
+      "end": 90.075
+    },
+    {
+      "word": "millionaire",
+      "start": 90.4625,
+      "end": 91.15
+    },
+    {
+      "word": "mindful",
+      "start": 91.525,
+      "end": 92.15
+    },
+    {
+      "word": "miniature",
+      "start": 92.5,
+      "end": 93.0125
+    },
+    {
+      "word": "minimum",
+      "start": 93.3625,
+      "end": 93.85
+    },
+    {
+      "word": "mink",
+      "start": 94.25,
+      "end": 94.7625
+    },
+    {
+      "word": "mire",
+      "start": 95.1375,
+      "end": 95.5625
+    },
+    {
+      "word": "miscellaneous",
+      "start": 95.95,
+      "end": 96.8875
+    },
+    {
+      "word": "miserable",
+      "start": 97.2625,
+      "end": 97.9375
+    },
+    {
+      "word": "misgiving",
+      "start": 98.2875,
+      "end": 99
+    },
+    {
+      "word": "mismatch",
+      "start": 99.35,
+      "end": 100.1
+    },
+    {
+      "word": "misty",
+      "start": 100.475,
+      "end": 101.075
+    }
+  ]
+}

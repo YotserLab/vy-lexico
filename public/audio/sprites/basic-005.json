@@ -1,0 +1,507 @@
+{
+  "audio": "basic-005.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "crack",
+      "start": 0.0875,
+      "end": 0.6
+    },
+    {
+      "word": "cracker",
+      "start": 0.975,
+      "end": 1.4125
+    },
+    {
+      "word": "cramp",
+      "start": 1.7875,
+      "end": 2.35
+    },
+    {
+      "word": "cranberry",
+      "start": 2.7375,
+      "end": 3.4625
+    },
+    {
+      "word": "crash",
+      "start": 3.85,
+      "end": 4.5125
+    },
+    {
+      "word": "crate",
+      "start": 4.875,
+      "end": 5.3375
+    },
+    {
+      "word": "crawl",
+      "start": 5.7375,
+      "end": 6.2875
+    },
+    {
+      "word": "crazy",
+      "start": 6.6625,
+      "end": 7.3
+    },
+    {
+      "word": "creak",
+      "start": 7.6875,
+      "end": 8.15
+    },
+    {
+      "word": "cream",
+      "start": 8.5125,
+      "end": 9.075
+    },
+    {
+      "word": "creature",
+      "start": 9.45,
+      "end": 9.9625
+    },
+    {
+      "word": "credit",
+      "start": 10.3375,
+      "end": 10.8375
+    },
+    {
+      "word": "creek",
+      "start": 11.2375,
+      "end": 11.6625
+    },
+    {
+      "word": "crew",
+      "start": 12.0625,
+      "end": 12.525
+    },
+    {
+      "word": "cricket",
+      "start": 12.9125,
+      "end": 13.375
+    },
+    {
+      "word": "crime",
+      "start": 13.7375,
+      "end": 14.25
+    },
+    {
+      "word": "croak",
+      "start": 14.65,
+      "end": 15.1
+    },
+    {
+      "word": "crocodile",
+      "start": 15.5,
+      "end": 16.2125
+    },
+    {
+      "word": "crook",
+      "start": 16.5875,
+      "end": 16.975
+    },
+    {
+      "word": "cross",
+      "start": 17.35,
+      "end": 17.975
+    },
+    {
+      "word": "crosswalk",
+      "start": 18.35,
+      "end": 19.075
+    },
+    {
+      "word": "crow",
+      "start": 19.4625,
+      "end": 19.875
+    },
+    {
+      "word": "crowded",
+      "start": 20.25,
+      "end": 20.7875
+    },
+    {
+      "word": "crown",
+      "start": 21.1625,
+      "end": 21.6875
+    },
+    {
+      "word": "cruise",
+      "start": 22.075,
+      "end": 22.7125
+    },
+    {
+      "word": "crunch",
+      "start": 23.1125,
+      "end": 23.6875
+    },
+    {
+      "word": "crush",
+      "start": 24.075,
+      "end": 24.6375
+    },
+    {
+      "word": "cry",
+      "start": 25.0125,
+      "end": 25.4875
+    },
+    {
+      "word": "crystal",
+      "start": 25.8625,
+      "end": 26.4125
+    },
+    {
+      "word": "cub",
+      "start": 26.7875,
+      "end": 27.1625
+    },
+    {
+      "word": "cuddle",
+      "start": 27.55,
+      "end": 27.9875
+    },
+    {
+      "word": "cue",
+      "start": 28.375,
+      "end": 28.775
+    },
+    {
+      "word": "cupboard",
+      "start": 29.1625,
+      "end": 29.6125
+    },
+    {
+      "word": "cupcake",
+      "start": 29.9875,
+      "end": 30.6
+    },
+    {
+      "word": "curb",
+      "start": 31,
+      "end": 31.4125
+    },
+    {
+      "word": "curly",
+      "start": 31.7875,
+      "end": 32.2625
+    },
+    {
+      "word": "current",
+      "start": 32.6375,
+      "end": 33.0625
+    },
+    {
+      "word": "curry",
+      "start": 33.4625,
+      "end": 33.875
+    },
+    {
+      "word": "curtain",
+      "start": 34.2625,
+      "end": 34.6125
+    },
+    {
+      "word": "cushion",
+      "start": 34.975,
+      "end": 35.375
+    },
+    {
+      "word": "custard",
+      "start": 35.75,
+      "end": 36.275
+    },
+    {
+      "word": "custom",
+      "start": 36.6375,
+      "end": 37.1625
+    },
+    {
+      "word": "cut",
+      "start": 37.5375,
+      "end": 37.9125
+    },
+    {
+      "word": "cute",
+      "start": 38.3125,
+      "end": 38.6375
+    },
+    {
+      "word": "cycle",
+      "start": 39.025,
+      "end": 39.6375
+    },
+    {
+      "word": "cyclist",
+      "start": 40.0375,
+      "end": 40.7875
+    },
+    {
+      "word": "dad",
+      "start": 41.15,
+      "end": 41.575
+    },
+    {
+      "word": "daffodil",
+      "start": 41.95,
+      "end": 42.5375
+    },
+    {
+      "word": "dagger",
+      "start": 42.925,
+      "end": 43.3625
+    },
+    {
+      "word": "dairy",
+      "start": 43.725,
+      "end": 44.1625
+    },
+    {
+      "word": "daisy",
+      "start": 44.5375,
+      "end": 45.0875
+    },
+    {
+      "word": "damp",
+      "start": 45.4625,
+      "end": 45.9
+    },
+    {
+      "word": "dance",
+      "start": 46.2875,
+      "end": 46.775
+    },
+    {
+      "word": "dancer",
+      "start": 47.125,
+      "end": 47.65
+    },
+    {
+      "word": "danger",
+      "start": 48.0125,
+      "end": 48.575
+    },
+    {
+      "word": "dangerous",
+      "start": 48.95,
+      "end": 49.6375
+    },
+    {
+      "word": "dare",
+      "start": 50,
+      "end": 50.4125
+    },
+    {
+      "word": "dark",
+      "start": 50.775,
+      "end": 51.1625
+    },
+    {
+      "word": "darn",
+      "start": 51.5375,
+      "end": 51.8875
+    },
+    {
+      "word": "dart",
+      "start": 52.2625,
+      "end": 52.6375
+    },
+    {
+      "word": "date",
+      "start": 53,
+      "end": 53.375
+    },
+    {
+      "word": "daughter",
+      "start": 53.7375,
+      "end": 54.175
+    },
+    {
+      "word": "day",
+      "start": 54.5625,
+      "end": 54.8875
+    },
+    {
+      "word": "daytime",
+      "start": 55.2625,
+      "end": 55.8
+    },
+    {
+      "word": "daze",
+      "start": 56.2125,
+      "end": 56.7875
+    },
+    {
+      "word": "deaf",
+      "start": 57.1625,
+      "end": 57.6125
+    },
+    {
+      "word": "deal",
+      "start": 58,
+      "end": 58.4375
+    },
+    {
+      "word": "dear",
+      "start": 58.825,
+      "end": 59.2125
+    },
+    {
+      "word": "death",
+      "start": 59.575,
+      "end": 60.0125
+    },
+    {
+      "word": "decade",
+      "start": 60.3875,
+      "end": 60.9
+    },
+    {
+      "word": "decide",
+      "start": 61.25,
+      "end": 61.825
+    },
+    {
+      "word": "deck",
+      "start": 62.175,
+      "end": 62.55
+    },
+    {
+      "word": "deed",
+      "start": 62.95,
+      "end": 63.4
+    },
+    {
+      "word": "deep",
+      "start": 63.7625,
+      "end": 64.175
+    },
+    {
+      "word": "deer",
+      "start": 64.55,
+      "end": 64.95
+    },
+    {
+      "word": "degree",
+      "start": 65.325,
+      "end": 65.8375
+    },
+    {
+      "word": "delay",
+      "start": 66.225,
+      "end": 66.6375
+    },
+    {
+      "word": "delete",
+      "start": 67.0125,
+      "end": 67.5
+    },
+    {
+      "word": "delicious",
+      "start": 67.8875,
+      "end": 68.7
+    },
+    {
+      "word": "deliver",
+      "start": 69.075,
+      "end": 69.6125
+    },
+    {
+      "word": "den",
+      "start": 70,
+      "end": 70.3375
+    },
+    {
+      "word": "dentist",
+      "start": 70.6875,
+      "end": 71.3625
+    },
+    {
+      "word": "deny",
+      "start": 71.725,
+      "end": 72.2375
+    },
+    {
+      "word": "department",
+      "start": 72.6125,
+      "end": 73.275
+    },
+    {
+      "word": "depend",
+      "start": 73.6375,
+      "end": 74.25
+    },
+    {
+      "word": "describe",
+      "start": 74.6,
+      "end": 75.25
+    },
+    {
+      "word": "desert",
+      "start": 75.625,
+      "end": 76.1
+    },
+    {
+      "word": "deserve",
+      "start": 76.4875,
+      "end": 77.0625
+    },
+    {
+      "word": "design",
+      "start": 77.45,
+      "end": 78.0125
+    },
+    {
+      "word": "desk",
+      "start": 78.375,
+      "end": 78.825
+    },
+    {
+      "word": "dessert",
+      "start": 79.1875,
+      "end": 79.75
+    },
+    {
+      "word": "destroy",
+      "start": 80.1125,
+      "end": 80.6875
+    },
+    {
+      "word": "detail",
+      "start": 81.05,
+      "end": 81.675
+    },
+    {
+      "word": "develop",
+      "start": 82.05,
+      "end": 82.625
+    },
+    {
+      "word": "dew",
+      "start": 83.025,
+      "end": 83.375
+    },
+    {
+      "word": "dial",
+      "start": 83.75,
+      "end": 84.2
+    },
+    {
+      "word": "diary",
+      "start": 84.575,
+      "end": 85.05
+    },
+    {
+      "word": "dice",
+      "start": 85.3875,
+      "end": 85.9125
+    },
+    {
+      "word": "die",
+      "start": 86.3125,
+      "end": 86.6
+    },
+    {
+      "word": "diet",
+      "start": 86.9875,
+      "end": 87.4375
+    }
+  ]
+}

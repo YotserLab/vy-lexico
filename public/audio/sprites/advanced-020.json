@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-020.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "relinquish",
+      "start": 0.05,
+      "end": 0.85
+    },
+    {
+      "word": "remedial",
+      "start": 1.2125,
+      "end": 1.925
+    },
+    {
+      "word": "remiss",
+      "start": 2.275,
+      "end": 2.925
+    },
+    {
+      "word": "remnant",
+      "start": 3.2625,
+      "end": 3.7875
+    },
+    {
+      "word": "remunerate",
+      "start": 4.15,
+      "end": 4.9
+    },
+    {
+      "word": "render",
+      "start": 5.2625,
+      "end": 5.8
+    },
+    {
+      "word": "renegade",
+      "start": 6.15,
+      "end": 6.7875
+    },
+    {
+      "word": "renovate",
+      "start": 7.15,
+      "end": 7.7375
+    },
+    {
+      "word": "reparation",
+      "start": 8.0875,
+      "end": 8.825
+    },
+    {
+      "word": "repeal",
+      "start": 9.175,
+      "end": 9.7375
+    },
+    {
+      "word": "repercussion",
+      "start": 10.1,
+      "end": 10.925
+    },
+    {
+      "word": "replete",
+      "start": 11.275,
+      "end": 11.7875
+    },
+    {
+      "word": "repose",
+      "start": 12.1375,
+      "end": 12.8125
+    },
+    {
+      "word": "repress",
+      "start": 13.1625,
+      "end": 13.8
+    },
+    {
+      "word": "reprisal",
+      "start": 14.1625,
+      "end": 14.875
+    },
+    {
+      "word": "reprove",
+      "start": 15.225,
+      "end": 15.8625
+    },
+    {
+      "word": "repulse",
+      "start": 16.225,
+      "end": 16.875
+    },
+    {
+      "word": "repute",
+      "start": 17.2125,
+      "end": 17.75
+    },
+    {
+      "word": "requite",
+      "start": 18.1,
+      "end": 18.6375
+    },
+    {
+      "word": "resentment",
+      "start": 18.9875,
+      "end": 19.7625
+    },
+    {
+      "word": "residue",
+      "start": 20.1125,
+      "end": 20.6625
+    },
+    {
+      "word": "resolute",
+      "start": 21.025,
+      "end": 21.6125
+    },
+    {
+      "word": "resonate",
+      "start": 21.9625,
+      "end": 22.5875
+    },
+    {
+      "word": "resplendent",
+      "start": 22.9375,
+      "end": 23.8
+    },
+    {
+      "word": "restore",
+      "start": 24.15,
+      "end": 24.7375
+    },
+    {
+      "word": "restrict",
+      "start": 25.0875,
+      "end": 25.7
+    },
+    {
+      "word": "resuscitate",
+      "start": 26.0625,
+      "end": 26.9125
+    },
+    {
+      "word": "retard",
+      "start": 27.275,
+      "end": 27.8875
+    },
+    {
+      "word": "retinue",
+      "start": 28.225,
+      "end": 28.8875
+    },
+    {
+      "word": "retreat",
+      "start": 29.2375,
+      "end": 29.8375
+    },
+    {
+      "word": "retrieve",
+      "start": 30.1875,
+      "end": 30.85
+    },
+    {
+      "word": "retrospect",
+      "start": 31.1875,
+      "end": 31.975
+    },
+    {
+      "word": "revelry",
+      "start": 32.325,
+      "end": 32.9375
+    },
+    {
+      "word": "reverberate",
+      "start": 33.2875,
+      "end": 34.0125
+    },
+    {
+      "word": "reverie",
+      "start": 34.3625,
+      "end": 34.9
+    },
+    {
+      "word": "revile",
+      "start": 35.25,
+      "end": 35.85
+    },
+    {
+      "word": "revive",
+      "start": 36.1875,
+      "end": 36.8375
+    },
+    {
+      "word": "revulsion",
+      "start": 37.175,
+      "end": 37.875
+    },
+    {
+      "word": "rib",
+      "start": 38.2375,
+      "end": 38.6875
+    },
+    {
+      "word": "rife",
+      "start": 39.0625,
+      "end": 39.6125
+    },
+    {
+      "word": "rile",
+      "start": 39.9875,
+      "end": 40.5125
+    },
+    {
+      "word": "rival",
+      "start": 40.8625,
+      "end": 41.4375
+    },
+    {
+      "word": "robust",
+      "start": 41.7875,
+      "end": 42.4625
+    },
+    {
+      "word": "romp",
+      "start": 42.8125,
+      "end": 43.2625
+    },
+    {
+      "word": "rote",
+      "start": 43.6625,
+      "end": 44.15
+    },
+    {
+      "word": "rout",
+      "start": 44.525,
+      "end": 45.0125
+    },
+    {
+      "word": "rudimentary",
+      "start": 45.3625,
+      "end": 46.0875
+    },
+    {
+      "word": "ruffian",
+      "start": 46.4375,
+      "end": 47.1125
+    },
+    {
+      "word": "ruse",
+      "start": 47.475,
+      "end": 48.15
+    },
+    {
+      "word": "sabotage",
+      "start": 48.5125,
+      "end": 49.2
+    },
+    {
+      "word": "sacrilege",
+      "start": 49.5875,
+      "end": 50.35
+    },
+    {
+      "word": "safari",
+      "start": 50.6875,
+      "end": 51.425
+    },
+    {
+      "word": "sagacity",
+      "start": 51.7875,
+      "end": 52.5125
+    },
+    {
+      "word": "salient",
+      "start": 52.875,
+      "end": 53.55
+    },
+    {
+      "word": "sally",
+      "start": 53.9125,
+      "end": 54.5125
+    },
+    {
+      "word": "salutation",
+      "start": 54.8875,
+      "end": 55.7625
+    },
+    {
+      "word": "salve",
+      "start": 56.1125,
+      "end": 56.6875
+    },
+    {
+      "word": "sanction",
+      "start": 57.0375,
+      "end": 57.7
+    },
+    {
+      "word": "sanguine",
+      "start": 58.05,
+      "end": 58.65
+    },
+    {
+      "word": "sap",
+      "start": 59.0375,
+      "end": 59.5
+    },
+    {
+      "word": "sarcastic",
+      "start": 59.875,
+      "end": 60.7
+    },
+    {
+      "word": "sate",
+      "start": 61.0625,
+      "end": 61.5875
+    },
+    {
+      "word": "satire",
+      "start": 61.9625,
+      "end": 62.6375
+    },
+    {
+      "word": "saturnine",
+      "start": 62.9875,
+      "end": 63.7125
+    },
+    {
+      "word": "savant",
+      "start": 64.0625,
+      "end": 64.725
+    },
+    {
+      "word": "savvy",
+      "start": 65.075,
+      "end": 65.625
+    },
+    {
+      "word": "scald",
+      "start": 65.9625,
+      "end": 66.5875
+    },
+    {
+      "word": "scandal",
+      "start": 66.95,
+      "end": 67.5375
+    },
+    {
+      "word": "scar",
+      "start": 67.9,
+      "end": 68.45
+    },
+    {
+      "word": "scathing",
+      "start": 68.8125,
+      "end": 69.5625
+    },
+    {
+      "word": "scepter",
+      "start": 69.9125,
+      "end": 70.525
+    },
+    {
+      "word": "schism",
+      "start": 70.8625,
+      "end": 71.4375
+    },
+    {
+      "word": "scintilla",
+      "start": 71.7875,
+      "end": 72.45
+    },
+    {
+      "word": "scoff",
+      "start": 72.8125,
+      "end": 73.425
+    },
+    {
+      "word": "scope",
+      "start": 73.775,
+      "end": 74.3875
+    },
+    {
+      "word": "scour",
+      "start": 74.7375,
+      "end": 75.3375
+    },
+    {
+      "word": "scramble",
+      "start": 75.6875,
+      "end": 76.3875
+    },
+    {
+      "word": "scrawny",
+      "start": 76.7375,
+      "end": 77.4875
+    },
+    {
+      "word": "scrimmage",
+      "start": 77.8375,
+      "end": 78.55
+    },
+    {
+      "word": "scroll",
+      "start": 78.9,
+      "end": 79.525
+    },
+    {
+      "word": "scruffy",
+      "start": 79.8875,
+      "end": 80.5
+    },
+    {
+      "word": "scrutinize",
+      "start": 80.8625,
+      "end": 81.7875
+    },
+    {
+      "word": "sculpt",
+      "start": 82.1375,
+      "end": 82.725
+    },
+    {
+      "word": "scythe",
+      "start": 83.0625,
+      "end": 83.55
+    },
+    {
+      "word": "seamy",
+      "start": 83.9,
+      "end": 84.4875
+    },
+    {
+      "word": "secede",
+      "start": 84.825,
+      "end": 85.4125
+    },
+    {
+      "word": "secrete",
+      "start": 85.7625,
+      "end": 86.3625
+    },
+    {
+      "word": "secular",
+      "start": 86.7375,
+      "end": 87.3875
+    },
+    {
+      "word": "sedentary",
+      "start": 87.75,
+      "end": 88.5625
+    },
+    {
+      "word": "seduce",
+      "start": 88.9125,
+      "end": 89.6375
+    },
+    {
+      "word": "seemly",
+      "start": 90,
+      "end": 90.6375
+    },
+    {
+      "word": "segment",
+      "start": 91,
+      "end": 91.625
+    },
+    {
+      "word": "seize",
+      "start": 91.975,
+      "end": 92.6375
+    },
+    {
+      "word": "selective",
+      "start": 93.0125,
+      "end": 93.75
+    },
+    {
+      "word": "seminal",
+      "start": 94.15,
+      "end": 94.7625
+    },
+    {
+      "word": "sensation",
+      "start": 95.125,
+      "end": 95.975
+    },
+    {
+      "word": "sensuous",
+      "start": 96.35,
+      "end": 97.15
+    },
+    {
+      "word": "sentiment",
+      "start": 97.525,
+      "end": 98.225
+    },
+    {
+      "word": "sepulcher",
+      "start": 98.5875,
+      "end": 99.275
+    },
+    {
+      "word": "sequester",
+      "start": 99.6375,
+      "end": 100.3375
+    }
+  ]
+}

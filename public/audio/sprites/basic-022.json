@@ -1,0 +1,507 @@
+{
+  "audio": "basic-022.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "timetable",
+      "start": 0.0875,
+      "end": 0.8625
+    },
+    {
+      "word": "tiny",
+      "start": 1.2375,
+      "end": 1.7625
+    },
+    {
+      "word": "tip",
+      "start": 2.1375,
+      "end": 2.5
+    },
+    {
+      "word": "tired",
+      "start": 2.875,
+      "end": 3.45
+    },
+    {
+      "word": "title",
+      "start": 3.825,
+      "end": 4.2875
+    },
+    {
+      "word": "toast",
+      "start": 4.6875,
+      "end": 5.2125
+    },
+    {
+      "word": "tobacco",
+      "start": 5.5875,
+      "end": 6.1875
+    },
+    {
+      "word": "toe",
+      "start": 6.5625,
+      "end": 6.8375
+    },
+    {
+      "word": "toilet",
+      "start": 7.2375,
+      "end": 7.7625
+    },
+    {
+      "word": "tomorrow",
+      "start": 8.1375,
+      "end": 8.725
+    },
+    {
+      "word": "ton",
+      "start": 9.125,
+      "end": 9.4
+    },
+    {
+      "word": "tongue",
+      "start": 9.775,
+      "end": 10.2
+    },
+    {
+      "word": "too",
+      "start": 10.575,
+      "end": 10.9625
+    },
+    {
+      "word": "tooth",
+      "start": 11.3375,
+      "end": 11.8
+    },
+    {
+      "word": "toothache",
+      "start": 12.1875,
+      "end": 12.775
+    },
+    {
+      "word": "toothpaste",
+      "start": 13.175,
+      "end": 13.9375
+    },
+    {
+      "word": "topic",
+      "start": 14.3375,
+      "end": 14.8
+    },
+    {
+      "word": "tornado",
+      "start": 15.1625,
+      "end": 15.8125
+    },
+    {
+      "word": "tortoise",
+      "start": 16.2,
+      "end": 16.7875
+    },
+    {
+      "word": "total",
+      "start": 17.175,
+      "end": 17.675
+    },
+    {
+      "word": "tough",
+      "start": 18.025,
+      "end": 18.4875
+    },
+    {
+      "word": "tourist",
+      "start": 18.85,
+      "end": 19.425
+    },
+    {
+      "word": "towel",
+      "start": 19.8,
+      "end": 20.275
+    },
+    {
+      "word": "tower",
+      "start": 20.65,
+      "end": 21.2
+    },
+    {
+      "word": "toy",
+      "start": 21.5625,
+      "end": 21.9625
+    },
+    {
+      "word": "track",
+      "start": 22.35,
+      "end": 22.8625
+    },
+    {
+      "word": "trade",
+      "start": 23.2375,
+      "end": 23.75
+    },
+    {
+      "word": "tradition",
+      "start": 24.1125,
+      "end": 24.9
+    },
+    {
+      "word": "traffic",
+      "start": 25.2625,
+      "end": 25.8625
+    },
+    {
+      "word": "trail",
+      "start": 26.2375,
+      "end": 26.775
+    },
+    {
+      "word": "trainer",
+      "start": 27.125,
+      "end": 27.65
+    },
+    {
+      "word": "training",
+      "start": 28.05,
+      "end": 28.65
+    },
+    {
+      "word": "transfer",
+      "start": 29.025,
+      "end": 29.725
+    },
+    {
+      "word": "translate",
+      "start": 30.1,
+      "end": 30.825
+    },
+    {
+      "word": "transport",
+      "start": 31.2125,
+      "end": 31.9375
+    },
+    {
+      "word": "trap",
+      "start": 32.325,
+      "end": 32.7875
+    },
+    {
+      "word": "travel",
+      "start": 33.1625,
+      "end": 33.6875
+    },
+    {
+      "word": "tray",
+      "start": 34.075,
+      "end": 34.525
+    },
+    {
+      "word": "treat",
+      "start": 34.9125,
+      "end": 35.3875
+    },
+    {
+      "word": "treatment",
+      "start": 35.775,
+      "end": 36.3625
+    },
+    {
+      "word": "tree",
+      "start": 36.7375,
+      "end": 37.2125
+    },
+    {
+      "word": "trend",
+      "start": 37.5875,
+      "end": 38.1
+    },
+    {
+      "word": "triangle",
+      "start": 38.4875,
+      "end": 39.1375
+    },
+    {
+      "word": "tribe",
+      "start": 39.5125,
+      "end": 39.9875
+    },
+    {
+      "word": "trip",
+      "start": 40.375,
+      "end": 40.8875
+    },
+    {
+      "word": "trolley",
+      "start": 41.275,
+      "end": 41.7625
+    },
+    {
+      "word": "trophy",
+      "start": 42.1625,
+      "end": 42.7375
+    },
+    {
+      "word": "trouble",
+      "start": 43.1125,
+      "end": 43.6
+    },
+    {
+      "word": "trousers",
+      "start": 43.975,
+      "end": 44.725
+    },
+    {
+      "word": "true",
+      "start": 45.1125,
+      "end": 45.55
+    },
+    {
+      "word": "trumpet",
+      "start": 45.925,
+      "end": 46.45
+    },
+    {
+      "word": "trust",
+      "start": 46.8375,
+      "end": 47.4
+    },
+    {
+      "word": "truth",
+      "start": 47.775,
+      "end": 48.3
+    },
+    {
+      "word": "tub",
+      "start": 48.675,
+      "end": 49.0625
+    },
+    {
+      "word": "tuck",
+      "start": 49.45,
+      "end": 49.8625
+    },
+    {
+      "word": "tulip",
+      "start": 50.2625,
+      "end": 50.7125
+    },
+    {
+      "word": "tumble",
+      "start": 51.125,
+      "end": 51.6
+    },
+    {
+      "word": "tune",
+      "start": 51.9875,
+      "end": 52.425
+    },
+    {
+      "word": "turkey",
+      "start": 52.8,
+      "end": 53.3125
+    },
+    {
+      "word": "turtle",
+      "start": 53.7125,
+      "end": 54.175
+    },
+    {
+      "word": "tutor",
+      "start": 54.5625,
+      "end": 54.975
+    },
+    {
+      "word": "twenty",
+      "start": 55.3625,
+      "end": 55.85
+    },
+    {
+      "word": "twig",
+      "start": 56.2375,
+      "end": 56.6875
+    },
+    {
+      "word": "twist",
+      "start": 57.0625,
+      "end": 57.6
+    },
+    {
+      "word": "two",
+      "start": 57.9875,
+      "end": 58.35
+    },
+    {
+      "word": "typical",
+      "start": 58.725,
+      "end": 59.2375
+    },
+    {
+      "word": "umbrella",
+      "start": 59.6,
+      "end": 60.175
+    },
+    {
+      "word": "uncle",
+      "start": 60.5625,
+      "end": 61.0375
+    },
+    {
+      "word": "under",
+      "start": 61.425,
+      "end": 61.8625
+    },
+    {
+      "word": "underline",
+      "start": 62.25,
+      "end": 62.9125
+    },
+    {
+      "word": "underwear",
+      "start": 63.2875,
+      "end": 63.8875
+    },
+    {
+      "word": "unemployed",
+      "start": 64.275,
+      "end": 65.0125
+    },
+    {
+      "word": "unfair",
+      "start": 65.4,
+      "end": 66.0125
+    },
+    {
+      "word": "uniform",
+      "start": 66.3625,
+      "end": 66.975
+    },
+    {
+      "word": "unique",
+      "start": 67.325,
+      "end": 67.95
+    },
+    {
+      "word": "unite",
+      "start": 68.3125,
+      "end": 68.8375
+    },
+    {
+      "word": "university",
+      "start": 69.1875,
+      "end": 69.925
+    },
+    {
+      "word": "unknown",
+      "start": 70.3,
+      "end": 70.95
+    },
+    {
+      "word": "unlike",
+      "start": 71.35,
+      "end": 71.9
+    },
+    {
+      "word": "unload",
+      "start": 72.275,
+      "end": 72.9125
+    },
+    {
+      "word": "unlucky",
+      "start": 73.2875,
+      "end": 73.9125
+    },
+    {
+      "word": "unpack",
+      "start": 74.2875,
+      "end": 74.9
+    },
+    {
+      "word": "until",
+      "start": 75.2875,
+      "end": 75.9
+    },
+    {
+      "word": "up",
+      "start": 76.3125,
+      "end": 76.625
+    },
+    {
+      "word": "upgrade",
+      "start": 77.025,
+      "end": 77.625
+    },
+    {
+      "word": "upon",
+      "start": 77.975,
+      "end": 78.4875
+    },
+    {
+      "word": "upset",
+      "start": 78.8625,
+      "end": 79.45
+    },
+    {
+      "word": "urban",
+      "start": 79.825,
+      "end": 80.225
+    },
+    {
+      "word": "urgent",
+      "start": 80.5625,
+      "end": 81.0625
+    },
+    {
+      "word": "us",
+      "start": 81.45,
+      "end": 81.8875
+    },
+    {
+      "word": "used",
+      "start": 82.2625,
+      "end": 82.9625
+    },
+    {
+      "word": "useless",
+      "start": 83.3375,
+      "end": 84.05
+    },
+    {
+      "word": "usual",
+      "start": 84.3875,
+      "end": 85.0125
+    },
+    {
+      "word": "usually",
+      "start": 85.375,
+      "end": 85.975
+    },
+    {
+      "word": "vaccine",
+      "start": 86.35,
+      "end": 86.925
+    },
+    {
+      "word": "vague",
+      "start": 87.2875,
+      "end": 87.8
+    },
+    {
+      "word": "valid",
+      "start": 88.1375,
+      "end": 88.7
+    },
+    {
+      "word": "valley",
+      "start": 89.05,
+      "end": 89.55
+    },
+    {
+      "word": "value",
+      "start": 89.925,
+      "end": 90.55
+    },
+    {
+      "word": "vanilla",
+      "start": 90.9,
+      "end": 91.375
+    }
+  ]
+}

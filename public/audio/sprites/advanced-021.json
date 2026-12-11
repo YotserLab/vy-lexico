@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-021.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "serendipity",
+      "start": 0.0875,
+      "end": 0.8875
+    },
+    {
+      "word": "serf",
+      "start": 1.2625,
+      "end": 1.825
+    },
+    {
+      "word": "serrated",
+      "start": 2.175,
+      "end": 2.8125
+    },
+    {
+      "word": "servile",
+      "start": 3.1875,
+      "end": 3.7375
+    },
+    {
+      "word": "severance",
+      "start": 4.1125,
+      "end": 4.8625
+    },
+    {
+      "word": "shard",
+      "start": 5.2375,
+      "end": 5.8125
+    },
+    {
+      "word": "sheath",
+      "start": 6.1875,
+      "end": 6.725
+    },
+    {
+      "word": "shibboleth",
+      "start": 7.125,
+      "end": 7.8125
+    },
+    {
+      "word": "shirk",
+      "start": 8.2125,
+      "end": 8.7125
+    },
+    {
+      "word": "shoddy",
+      "start": 9.1,
+      "end": 9.625
+    },
+    {
+      "word": "shrill",
+      "start": 10.0125,
+      "end": 10.5875
+    },
+    {
+      "word": "shrub",
+      "start": 10.9875,
+      "end": 11.5125
+    },
+    {
+      "word": "shuffle",
+      "start": 11.9,
+      "end": 12.4625
+    },
+    {
+      "word": "sibilant",
+      "start": 12.8125,
+      "end": 13.4125
+    },
+    {
+      "word": "sidereal",
+      "start": 13.8125,
+      "end": 14.575
+    },
+    {
+      "word": "sift",
+      "start": 14.925,
+      "end": 15.4875
+    },
+    {
+      "word": "silt",
+      "start": 15.8625,
+      "end": 16.4375
+    },
+    {
+      "word": "simper",
+      "start": 16.825,
+      "end": 17.375
+    },
+    {
+      "word": "sinecure",
+      "start": 17.7125,
+      "end": 18.475
+    },
+    {
+      "word": "sinister",
+      "start": 18.8625,
+      "end": 19.575
+    },
+    {
+      "word": "skeptic",
+      "start": 19.95,
+      "end": 20.6375
+    },
+    {
+      "word": "skittish",
+      "start": 21.0125,
+      "end": 21.6625
+    },
+    {
+      "word": "slacken",
+      "start": 22.0125,
+      "end": 22.6875
+    },
+    {
+      "word": "slander",
+      "start": 23.0375,
+      "end": 23.7375
+    },
+    {
+      "word": "slapdash",
+      "start": 24.1,
+      "end": 24.975
+    },
+    {
+      "word": "sleazy",
+      "start": 25.3375,
+      "end": 26.0875
+    },
+    {
+      "word": "slender",
+      "start": 26.425,
+      "end": 27.0875
+    },
+    {
+      "word": "slither",
+      "start": 27.4375,
+      "end": 28.0125
+    },
+    {
+      "word": "slogan",
+      "start": 28.35,
+      "end": 29.0125
+    },
+    {
+      "word": "slough",
+      "start": 29.3625,
+      "end": 29.9
+    },
+    {
+      "word": "sluggish",
+      "start": 30.2375,
+      "end": 31
+    },
+    {
+      "word": "slump",
+      "start": 31.3625,
+      "end": 31.975
+    },
+    {
+      "word": "smattering",
+      "start": 32.35,
+      "end": 33.0625
+    },
+    {
+      "word": "smite",
+      "start": 33.4375,
+      "end": 33.9875
+    },
+    {
+      "word": "smudge",
+      "start": 34.3375,
+      "end": 35
+    },
+    {
+      "word": "snare",
+      "start": 35.375,
+      "end": 35.9875
+    },
+    {
+      "word": "sneer",
+      "start": 36.3375,
+      "end": 36.9625
+    },
+    {
+      "word": "snob",
+      "start": 37.3375,
+      "end": 37.9
+    },
+    {
+      "word": "sober",
+      "start": 38.2875,
+      "end": 38.8375
+    },
+    {
+      "word": "sociable",
+      "start": 39.2375,
+      "end": 39.875
+    },
+    {
+      "word": "sojourn",
+      "start": 40.25,
+      "end": 40.85
+    },
+    {
+      "word": "solecism",
+      "start": 41.225,
+      "end": 41.9625
+    },
+    {
+      "word": "solicitous",
+      "start": 42.325,
+      "end": 43.175
+    },
+    {
+      "word": "solitary",
+      "start": 43.55,
+      "end": 44.4
+    },
+    {
+      "word": "soluble",
+      "start": 44.75,
+      "end": 45.4625
+    },
+    {
+      "word": "somber",
+      "start": 45.8125,
+      "end": 46.35
+    },
+    {
+      "word": "sonnet",
+      "start": 46.7125,
+      "end": 47.3375
+    },
+    {
+      "word": "sophism",
+      "start": 47.725,
+      "end": 48.475
+    },
+    {
+      "word": "sophomoric",
+      "start": 48.85,
+      "end": 49.6625
+    },
+    {
+      "word": "sorcery",
+      "start": 50.0125,
+      "end": 50.675
+    },
+    {
+      "word": "sovereignty",
+      "start": 51.0375,
+      "end": 51.8125
+    },
+    {
+      "word": "span",
+      "start": 52.175,
+      "end": 52.825
+    },
+    {
+      "word": "sparse",
+      "start": 53.1875,
+      "end": 53.9
+    },
+    {
+      "word": "spasmodic",
+      "start": 54.2625,
+      "end": 55.3125
+    },
+    {
+      "word": "spatial",
+      "start": 55.6875,
+      "end": 56.375
+    },
+    {
+      "word": "speck",
+      "start": 56.7375,
+      "end": 57.3125
+    },
+    {
+      "word": "spectator",
+      "start": 57.7,
+      "end": 58.4125
+    },
+    {
+      "word": "spectrum",
+      "start": 58.8,
+      "end": 59.5
+    },
+    {
+      "word": "sphere",
+      "start": 59.8625,
+      "end": 60.5
+    },
+    {
+      "word": "spike",
+      "start": 60.85,
+      "end": 61.45
+    },
+    {
+      "word": "spine",
+      "start": 61.7875,
+      "end": 62.4
+    },
+    {
+      "word": "spire",
+      "start": 62.75,
+      "end": 63.3625
+    },
+    {
+      "word": "spiteful",
+      "start": 63.725,
+      "end": 64.45
+    },
+    {
+      "word": "splendor",
+      "start": 64.7875,
+      "end": 65.55
+    },
+    {
+      "word": "splinter",
+      "start": 65.9,
+      "end": 66.5875
+    },
+    {
+      "word": "spooky",
+      "start": 66.95,
+      "end": 67.5875
+    },
+    {
+      "word": "sportive",
+      "start": 67.975,
+      "end": 68.675
+    },
+    {
+      "word": "sprint",
+      "start": 69.025,
+      "end": 69.725
+    },
+    {
+      "word": "spruce",
+      "start": 70.1,
+      "end": 70.8
+    },
+    {
+      "word": "spur",
+      "start": 71.15,
+      "end": 71.725
+    },
+    {
+      "word": "squabble",
+      "start": 72.075,
+      "end": 72.875
+    },
+    {
+      "word": "squalor",
+      "start": 73.225,
+      "end": 73.875
+    },
+    {
+      "word": "squeamish",
+      "start": 74.225,
+      "end": 74.9875
+    },
+    {
+      "word": "squire",
+      "start": 75.3375,
+      "end": 76.05
+    },
+    {
+      "word": "stagnant",
+      "start": 76.4,
+      "end": 77.125
+    },
+    {
+      "word": "stalemate",
+      "start": 77.5,
+      "end": 78.2
+    },
+    {
+      "word": "stalwart",
+      "start": 78.5875,
+      "end": 79.2125
+    },
+    {
+      "word": "stampede",
+      "start": 79.5875,
+      "end": 80.3125
+    },
+    {
+      "word": "stanza",
+      "start": 80.65,
+      "end": 81.325
+    },
+    {
+      "word": "startle",
+      "start": 81.7,
+      "end": 82.275
+    },
+    {
+      "word": "stationary",
+      "start": 82.6625,
+      "end": 83.5
+    },
+    {
+      "word": "stature",
+      "start": 83.8625,
+      "end": 84.4625
+    },
+    {
+      "word": "statutory",
+      "start": 84.8125,
+      "end": 85.6875
+    },
+    {
+      "word": "stealth",
+      "start": 86.0625,
+      "end": 86.6625
+    },
+    {
+      "word": "stencil",
+      "start": 87.05,
+      "end": 87.6875
+    },
+    {
+      "word": "sterile",
+      "start": 88.05,
+      "end": 88.6625
+    },
+    {
+      "word": "stew",
+      "start": 89.0125,
+      "end": 89.5375
+    },
+    {
+      "word": "stigma",
+      "start": 89.9125,
+      "end": 90.5
+    },
+    {
+      "word": "stilt",
+      "start": 90.875,
+      "end": 91.4
+    },
+    {
+      "word": "stimulus",
+      "start": 91.75,
+      "end": 92.55
+    },
+    {
+      "word": "stipend",
+      "start": 92.925,
+      "end": 93.6
+    },
+    {
+      "word": "stockade",
+      "start": 93.9625,
+      "end": 94.6
+    },
+    {
+      "word": "stoic",
+      "start": 95,
+      "end": 95.575
+    },
+    {
+      "word": "stout",
+      "start": 95.9375,
+      "end": 96.475
+    },
+    {
+      "word": "straggle",
+      "start": 96.8375,
+      "end": 97.4625
+    },
+    {
+      "word": "stratagem",
+      "start": 97.8125,
+      "end": 98.55
+    },
+    {
+      "word": "stratum",
+      "start": 98.925,
+      "end": 99.5375
+    },
+    {
+      "word": "streamline",
+      "start": 99.8875,
+      "end": 100.6125
+    },
+    {
+      "word": "striated",
+      "start": 100.975,
+      "end": 101.7125
+    },
+    {
+      "word": "strident",
+      "start": 102.1,
+      "end": 102.75
+    }
+  ]
+}

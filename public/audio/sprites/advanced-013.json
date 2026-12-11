@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-013.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "covetous",
+      "start": 0.0875,
+      "end": 0.775
+    },
+    {
+      "word": "coy",
+      "start": 1.1625,
+      "end": 1.5625
+    },
+    {
+      "word": "crag",
+      "start": 1.9375,
+      "end": 2.4
+    },
+    {
+      "word": "crass",
+      "start": 2.775,
+      "end": 3.3875
+    },
+    {
+      "word": "credo",
+      "start": 3.7625,
+      "end": 4.2375
+    },
+    {
+      "word": "creed",
+      "start": 4.625,
+      "end": 5.0875
+    },
+    {
+      "word": "crepuscular",
+      "start": 5.4625,
+      "end": 6.275
+    },
+    {
+      "word": "crestfallen",
+      "start": 6.6625,
+      "end": 7.4375
+    },
+    {
+      "word": "criteria",
+      "start": 7.825,
+      "end": 8.625
+    },
+    {
+      "word": "crony",
+      "start": 8.9875,
+      "end": 9.6125
+    },
+    {
+      "word": "crucible",
+      "start": 9.9875,
+      "end": 10.6
+    },
+    {
+      "word": "crux",
+      "start": 11,
+      "end": 11.5
+    },
+    {
+      "word": "cryptic",
+      "start": 11.9,
+      "end": 12.4625
+    },
+    {
+      "word": "cubicle",
+      "start": 12.8375,
+      "end": 13.425
+    },
+    {
+      "word": "culinary",
+      "start": 13.8125,
+      "end": 14.475
+    },
+    {
+      "word": "culpable",
+      "start": 14.85,
+      "end": 15.45
+    },
+    {
+      "word": "cumbersome",
+      "start": 15.8375,
+      "end": 16.25
+    },
+    {
+      "word": "cupidity",
+      "start": 16.6375,
+      "end": 17.375
+    },
+    {
+      "word": "curfew",
+      "start": 17.725,
+      "end": 18.3
+    },
+    {
+      "word": "curtail",
+      "start": 18.675,
+      "end": 19.2375
+    },
+    {
+      "word": "cybernetic",
+      "start": 19.6125,
+      "end": 20.4375
+    },
+    {
+      "word": "cyclone",
+      "start": 20.8125,
+      "end": 21.5
+    },
+    {
+      "word": "cynosure",
+      "start": 21.9,
+      "end": 22.675
+    },
+    {
+      "word": "dais",
+      "start": 23.075,
+      "end": 23.65
+    },
+    {
+      "word": "dank",
+      "start": 24.0375,
+      "end": 24.375
+    },
+    {
+      "word": "dappled",
+      "start": 24.7625,
+      "end": 25.25
+    },
+    {
+      "word": "dawdle",
+      "start": 25.6375,
+      "end": 26.0625
+    },
+    {
+      "word": "debacle",
+      "start": 26.425,
+      "end": 27.05
+    },
+    {
+      "word": "debauchery",
+      "start": 27.4125,
+      "end": 28.125
+    },
+    {
+      "word": "debonair",
+      "start": 28.5,
+      "end": 29.0875
+    },
+    {
+      "word": "decadence",
+      "start": 29.475,
+      "end": 30.175
+    },
+    {
+      "word": "decapitate",
+      "start": 30.5625,
+      "end": 31.4
+    },
+    {
+      "word": "deciduous",
+      "start": 31.7875,
+      "end": 32.5625
+    },
+    {
+      "word": "declamation",
+      "start": 32.95,
+      "end": 33.7875
+    },
+    {
+      "word": "decompose",
+      "start": 34.1625,
+      "end": 35.0375
+    },
+    {
+      "word": "decorum",
+      "start": 35.4125,
+      "end": 35.8375
+    },
+    {
+      "word": "decrepit",
+      "start": 36.1875,
+      "end": 36.7875
+    },
+    {
+      "word": "defection",
+      "start": 37.175,
+      "end": 37.775
+    },
+    {
+      "word": "deference",
+      "start": 38.1375,
+      "end": 38.775
+    },
+    {
+      "word": "deficiency",
+      "start": 39.1625,
+      "end": 39.975
+    },
+    {
+      "word": "definitive",
+      "start": 40.3625,
+      "end": 41.05
+    },
+    {
+      "word": "deft",
+      "start": 41.4375,
+      "end": 41.9
+    },
+    {
+      "word": "degenerate",
+      "start": 42.275,
+      "end": 43.0375
+    },
+    {
+      "word": "deity",
+      "start": 43.375,
+      "end": 43.8875
+    },
+    {
+      "word": "delectable",
+      "start": 44.275,
+      "end": 44.9625
+    },
+    {
+      "word": "delinquent",
+      "start": 45.3125,
+      "end": 45.925
+    },
+    {
+      "word": "delude",
+      "start": 46.3,
+      "end": 46.7875
+    },
+    {
+      "word": "delusion",
+      "start": 47.15,
+      "end": 47.7875
+    },
+    {
+      "word": "demean",
+      "start": 48.1375,
+      "end": 48.625
+    },
+    {
+      "word": "demented",
+      "start": 49,
+      "end": 49.675
+    },
+    {
+      "word": "demographic",
+      "start": 50.05,
+      "end": 50.775
+    },
+    {
+      "word": "demure",
+      "start": 51.1375,
+      "end": 51.625
+    },
+    {
+      "word": "denomination",
+      "start": 52.0125,
+      "end": 52.875
+    },
+    {
+      "word": "denouement",
+      "start": 53.2625,
+      "end": 53.775
+    },
+    {
+      "word": "depose",
+      "start": 54.1625,
+      "end": 54.85
+    },
+    {
+      "word": "deprecate",
+      "start": 55.2375,
+      "end": 55.9125
+    },
+    {
+      "word": "deranged",
+      "start": 56.2875,
+      "end": 57.025
+    },
+    {
+      "word": "deride",
+      "start": 57.375,
+      "end": 57.9125
+    },
+    {
+      "word": "derivative",
+      "start": 58.3,
+      "end": 58.9125
+    },
+    {
+      "word": "descry",
+      "start": 59.275,
+      "end": 59.8375
+    },
+    {
+      "word": "desiccate",
+      "start": 60.2,
+      "end": 60.9375
+    },
+    {
+      "word": "desolate",
+      "start": 61.325,
+      "end": 61.8875
+    },
+    {
+      "word": "despise",
+      "start": 62.2375,
+      "end": 63.0625
+    },
+    {
+      "word": "despot",
+      "start": 63.425,
+      "end": 63.975
+    },
+    {
+      "word": "desultory",
+      "start": 64.35,
+      "end": 65.0375
+    },
+    {
+      "word": "deter",
+      "start": 65.3875,
+      "end": 65.8375
+    },
+    {
+      "word": "detonate",
+      "start": 66.2,
+      "end": 66.775
+    },
+    {
+      "word": "detrimental",
+      "start": 67.175,
+      "end": 67.9625
+    },
+    {
+      "word": "devalue",
+      "start": 68.3375,
+      "end": 68.975
+    },
+    {
+      "word": "devious",
+      "start": 69.325,
+      "end": 70.0375
+    },
+    {
+      "word": "devolve",
+      "start": 70.4125,
+      "end": 71.05
+    },
+    {
+      "word": "dexterous",
+      "start": 71.4125,
+      "end": 72.15
+    },
+    {
+      "word": "diadem",
+      "start": 72.525,
+      "end": 73.0875
+    },
+    {
+      "word": "dialectic",
+      "start": 73.4375,
+      "end": 74.175
+    },
+    {
+      "word": "dichotomy",
+      "start": 74.5625,
+      "end": 75.3625
+    },
+    {
+      "word": "didactic",
+      "start": 75.7375,
+      "end": 76.4
+    },
+    {
+      "word": "diffuse",
+      "start": 76.7875,
+      "end": 77.5
+    },
+    {
+      "word": "dilapidated",
+      "start": 77.875,
+      "end": 78.7375
+    },
+    {
+      "word": "dilettante",
+      "start": 79.125,
+      "end": 79.8625
+    },
+    {
+      "word": "diminutive",
+      "start": 80.25,
+      "end": 80.975
+    },
+    {
+      "word": "dingy",
+      "start": 81.3375,
+      "end": 81.85
+    },
+    {
+      "word": "dirge",
+      "start": 82.2125,
+      "end": 82.6375
+    },
+    {
+      "word": "disarray",
+      "start": 83.0375,
+      "end": 83.7125
+    },
+    {
+      "word": "disband",
+      "start": 84.1,
+      "end": 84.75
+    },
+    {
+      "word": "discern",
+      "start": 85.125,
+      "end": 85.725
+    },
+    {
+      "word": "discomfit",
+      "start": 86.0875,
+      "end": 86.8
+    },
+    {
+      "word": "disconsolate",
+      "start": 87.2,
+      "end": 88.025
+    },
+    {
+      "word": "discordant",
+      "start": 88.375,
+      "end": 89.0125
+    },
+    {
+      "word": "discrete",
+      "start": 89.375,
+      "end": 89.9625
+    },
+    {
+      "word": "disembark",
+      "start": 90.35,
+      "end": 91.0375
+    },
+    {
+      "word": "disengage",
+      "start": 91.425,
+      "end": 92.275
+    },
+    {
+      "word": "disgruntled",
+      "start": 92.6625,
+      "end": 93.4375
+    },
+    {
+      "word": "disillusion",
+      "start": 93.8375,
+      "end": 94.55
+    },
+    {
+      "word": "disintegrate",
+      "start": 94.9125,
+      "end": 95.775
+    },
+    {
+      "word": "disjointed",
+      "start": 96.1625,
+      "end": 96.9
+    },
+    {
+      "word": "dismember",
+      "start": 97.2875,
+      "end": 98.0625
+    },
+    {
+      "word": "disparity",
+      "start": 98.4375,
+      "end": 99.1125
+    },
+    {
+      "word": "dispirited",
+      "start": 99.5,
+      "end": 100.2
+    },
+    {
+      "word": "dispossess",
+      "start": 100.5875,
+      "end": 101.325
+    },
+    {
+      "word": "disquiet",
+      "start": 101.7,
+      "end": 102.4375
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-012.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "currently",
+      "start": 0.0875,
+      "end": 0.5875
+    },
+    {
+      "word": "curse",
+      "start": 0.95,
+      "end": 1.4875
+    },
+    {
+      "word": "customary",
+      "start": 1.875,
+      "end": 2.5375
+    },
+    {
+      "word": "cylinder",
+      "start": 2.9375,
+      "end": 3.5625
+    },
+    {
+      "word": "dam",
+      "start": 3.95,
+      "end": 4.4
+    },
+    {
+      "word": "darkness",
+      "start": 4.7625,
+      "end": 5.5
+    },
+    {
+      "word": "data",
+      "start": 5.9,
+      "end": 6.275
+    },
+    {
+      "word": "daylight",
+      "start": 6.6375,
+      "end": 7.125
+    },
+    {
+      "word": "dealer",
+      "start": 7.4875,
+      "end": 7.925
+    },
+    {
+      "word": "debt",
+      "start": 8.2875,
+      "end": 8.6125
+    },
+    {
+      "word": "deceit",
+      "start": 9.0125,
+      "end": 9.5625
+    },
+    {
+      "word": "decision",
+      "start": 9.9375,
+      "end": 10.55
+    },
+    {
+      "word": "declaration",
+      "start": 10.9375,
+      "end": 11.6625
+    },
+    {
+      "word": "decoration",
+      "start": 12.025,
+      "end": 12.7
+    },
+    {
+      "word": "deduce",
+      "start": 13.075,
+      "end": 13.7125
+    },
+    {
+      "word": "deem",
+      "start": 14.0875,
+      "end": 14.4875
+    },
+    {
+      "word": "defend",
+      "start": 14.875,
+      "end": 15.5
+    },
+    {
+      "word": "deficit",
+      "start": 15.8875,
+      "end": 16.4625
+    },
+    {
+      "word": "definitely",
+      "start": 16.8125,
+      "end": 17.4875
+    },
+    {
+      "word": "delegate",
+      "start": 17.8375,
+      "end": 18.3625
+    },
+    {
+      "word": "delicate",
+      "start": 18.725,
+      "end": 19.2375
+    },
+    {
+      "word": "delivery",
+      "start": 19.6,
+      "end": 20.1625
+    },
+    {
+      "word": "democratic",
+      "start": 20.5375,
+      "end": 21.2375
+    },
+    {
+      "word": "demonstration",
+      "start": 21.6,
+      "end": 22.4125
+    },
+    {
+      "word": "density",
+      "start": 22.775,
+      "end": 23.325
+    },
+    {
+      "word": "depart",
+      "start": 23.6875,
+      "end": 24.1875
+    },
+    {
+      "word": "depict",
+      "start": 24.5625,
+      "end": 25.0625
+    },
+    {
+      "word": "depress",
+      "start": 25.4375,
+      "end": 26.075
+    },
+    {
+      "word": "deputy",
+      "start": 26.425,
+      "end": 26.95
+    },
+    {
+      "word": "descendant",
+      "start": 27.3125,
+      "end": 27.95
+    },
+    {
+      "word": "designate",
+      "start": 28.3,
+      "end": 28.95
+    },
+    {
+      "word": "despair",
+      "start": 29.325,
+      "end": 29.925
+    },
+    {
+      "word": "destination",
+      "start": 30.3,
+      "end": 31.1
+    },
+    {
+      "word": "destructive",
+      "start": 31.475,
+      "end": 32.2625
+    },
+    {
+      "word": "detain",
+      "start": 32.625,
+      "end": 33.1875
+    },
+    {
+      "word": "detergent",
+      "start": 33.5375,
+      "end": 34.2375
+    },
+    {
+      "word": "detest",
+      "start": 34.6125,
+      "end": 35.25
+    },
+    {
+      "word": "developer",
+      "start": 35.6375,
+      "end": 36.2625
+    },
+    {
+      "word": "devil",
+      "start": 36.65,
+      "end": 37.075
+    },
+    {
+      "word": "devour",
+      "start": 37.45,
+      "end": 38.05
+    },
+    {
+      "word": "diagnosis",
+      "start": 38.425,
+      "end": 39.3625
+    },
+    {
+      "word": "dialect",
+      "start": 39.75,
+      "end": 40.325
+    },
+    {
+      "word": "diaper",
+      "start": 40.7,
+      "end": 41.2125
+    },
+    {
+      "word": "diesel",
+      "start": 41.5875,
+      "end": 42.1125
+    },
+    {
+      "word": "digit",
+      "start": 42.4625,
+      "end": 42.9875
+    },
+    {
+      "word": "diligent",
+      "start": 43.3375,
+      "end": 43.95
+    },
+    {
+      "word": "diminish",
+      "start": 44.325,
+      "end": 45.025
+    },
+    {
+      "word": "dinosaur",
+      "start": 45.4125,
+      "end": 46.075
+    },
+    {
+      "word": "diplomat",
+      "start": 46.4625,
+      "end": 47.025
+    },
+    {
+      "word": "disable",
+      "start": 47.4,
+      "end": 48.0625
+    },
+    {
+      "word": "disappoint",
+      "start": 48.425,
+      "end": 49.1125
+    },
+    {
+      "word": "disaster",
+      "start": 49.4875,
+      "end": 50.125
+    },
+    {
+      "word": "discharge",
+      "start": 50.525,
+      "end": 51.2375
+    },
+    {
+      "word": "disclosure",
+      "start": 51.5875,
+      "end": 52.3125
+    },
+    {
+      "word": "disconnect",
+      "start": 52.6875,
+      "end": 53.3625
+    },
+    {
+      "word": "discovery",
+      "start": 53.75,
+      "end": 54.425
+    },
+    {
+      "word": "discriminate",
+      "start": 54.8,
+      "end": 55.625
+    },
+    {
+      "word": "disgust",
+      "start": 55.975,
+      "end": 56.7625
+    },
+    {
+      "word": "dismay",
+      "start": 57.125,
+      "end": 57.7625
+    },
+    {
+      "word": "dispatch",
+      "start": 58.1375,
+      "end": 58.875
+    },
+    {
+      "word": "displace",
+      "start": 59.25,
+      "end": 59.975
+    },
+    {
+      "word": "dispute",
+      "start": 60.35,
+      "end": 60.9625
+    },
+    {
+      "word": "disrupt",
+      "start": 61.325,
+      "end": 61.925
+    },
+    {
+      "word": "distant",
+      "start": 62.2875,
+      "end": 62.7875
+    },
+    {
+      "word": "distinguish",
+      "start": 63.1625,
+      "end": 64.0125
+    },
+    {
+      "word": "distraction",
+      "start": 64.3875,
+      "end": 65.1875
+    },
+    {
+      "word": "district",
+      "start": 65.575,
+      "end": 66.1
+    },
+    {
+      "word": "ditch",
+      "start": 66.475,
+      "end": 66.9125
+    },
+    {
+      "word": "divert",
+      "start": 67.2875,
+      "end": 67.8125
+    },
+    {
+      "word": "divorce",
+      "start": 68.175,
+      "end": 68.8875
+    },
+    {
+      "word": "doctrine",
+      "start": 69.2625,
+      "end": 69.8125
+    },
+    {
+      "word": "dogma",
+      "start": 70.1875,
+      "end": 70.7125
+    },
+    {
+      "word": "domestic",
+      "start": 71.0875,
+      "end": 71.8
+    },
+    {
+      "word": "donate",
+      "start": 72.1625,
+      "end": 72.675
+    },
+    {
+      "word": "doorstep",
+      "start": 73.0625,
+      "end": 73.7625
+    },
+    {
+      "word": "dose",
+      "start": 74.1375,
+      "end": 74.65
+    },
+    {
+      "word": "downfall",
+      "start": 75.0125,
+      "end": 75.625
+    },
+    {
+      "word": "downturn",
+      "start": 76,
+      "end": 76.5
+    },
+    {
+      "word": "dragon",
+      "start": 76.875,
+      "end": 77.4
+    },
+    {
+      "word": "dramatic",
+      "start": 77.775,
+      "end": 78.4625
+    },
+    {
+      "word": "dread",
+      "start": 78.85,
+      "end": 79.2625
+    },
+    {
+      "word": "dreary",
+      "start": 79.65,
+      "end": 80.2125
+    },
+    {
+      "word": "drip",
+      "start": 80.6,
+      "end": 80.9875
+    },
+    {
+      "word": "droop",
+      "start": 81.3625,
+      "end": 81.7375
+    },
+    {
+      "word": "drowsy",
+      "start": 82.1375,
+      "end": 82.7875
+    },
+    {
+      "word": "duchess",
+      "start": 83.175,
+      "end": 83.775
+    },
+    {
+      "word": "duke",
+      "start": 84.15,
+      "end": 84.5125
+    },
+    {
+      "word": "dump",
+      "start": 84.875,
+      "end": 85.2375
+    },
+    {
+      "word": "durable",
+      "start": 85.625,
+      "end": 86.15
+    },
+    {
+      "word": "dwarf",
+      "start": 86.5125,
+      "end": 87.0375
+    },
+    {
+      "word": "dwindle",
+      "start": 87.4125,
+      "end": 87.9625
+    },
+    {
+      "word": "earl",
+      "start": 88.325,
+      "end": 88.75
+    },
+    {
+      "word": "earphone",
+      "start": 89.1375,
+      "end": 89.7
+    },
+    {
+      "word": "easily",
+      "start": 90.0625,
+      "end": 90.675
+    },
+    {
+      "word": "echo",
+      "start": 91.0875,
+      "end": 91.5125
+    },
+    {
+      "word": "economic",
+      "start": 91.875,
+      "end": 92.575
+    },
+    {
+      "word": "economy",
+      "start": 92.9375,
+      "end": 93.5625
+    },
+    {
+      "word": "edit",
+      "start": 93.95,
+      "end": 94.35
+    },
+    {
+      "word": "editorial",
+      "start": 94.7,
+      "end": 95.4625
+    },
+    {
+      "word": "effective",
+      "start": 95.8125,
+      "end": 96.525
+    }
+  ]
+}

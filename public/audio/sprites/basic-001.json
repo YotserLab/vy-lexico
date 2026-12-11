@@ -1,0 +1,507 @@
+{
+  "audio": "basic-001.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "about",
+      "start": 0.05,
+      "end": 0.575
+    },
+    {
+      "word": "above",
+      "start": 0.9125,
+      "end": 1.5
+    },
+    {
+      "word": "acorn",
+      "start": 1.8625,
+      "end": 2.425
+    },
+    {
+      "word": "act",
+      "start": 2.8,
+      "end": 3.325
+    },
+    {
+      "word": "active",
+      "start": 3.725,
+      "end": 4.3
+    },
+    {
+      "word": "actor",
+      "start": 4.6875,
+      "end": 5.1875
+    },
+    {
+      "word": "actress",
+      "start": 5.5375,
+      "end": 6.2
+    },
+    {
+      "word": "add",
+      "start": 6.575,
+      "end": 6.9875
+    },
+    {
+      "word": "address",
+      "start": 7.3625,
+      "end": 8.0125
+    },
+    {
+      "word": "advice",
+      "start": 8.3625,
+      "end": 9.05
+    },
+    {
+      "word": "after",
+      "start": 9.4375,
+      "end": 9.975
+    },
+    {
+      "word": "afternoon",
+      "start": 10.35,
+      "end": 11.075
+    },
+    {
+      "word": "against",
+      "start": 11.4375,
+      "end": 12.0875
+    },
+    {
+      "word": "age",
+      "start": 12.45,
+      "end": 12.9625
+    },
+    {
+      "word": "ago",
+      "start": 13.3,
+      "end": 13.725
+    },
+    {
+      "word": "agree",
+      "start": 14.1125,
+      "end": 14.6375
+    },
+    {
+      "word": "aim",
+      "start": 15.025,
+      "end": 15.4875
+    },
+    {
+      "word": "air",
+      "start": 15.875,
+      "end": 16.2875
+    },
+    {
+      "word": "airport",
+      "start": 16.6375,
+      "end": 17.2375
+    },
+    {
+      "word": "aisle",
+      "start": 17.625,
+      "end": 18.1125
+    },
+    {
+      "word": "alike",
+      "start": 18.4875,
+      "end": 19.05
+    },
+    {
+      "word": "alive",
+      "start": 19.4125,
+      "end": 20.0125
+    },
+    {
+      "word": "allow",
+      "start": 20.4,
+      "end": 20.9125
+    },
+    {
+      "word": "almond",
+      "start": 21.275,
+      "end": 21.775
+    },
+    {
+      "word": "almost",
+      "start": 22.1625,
+      "end": 22.8125
+    },
+    {
+      "word": "alone",
+      "start": 23.1625,
+      "end": 23.75
+    },
+    {
+      "word": "alphabet",
+      "start": 24.1125,
+      "end": 24.7375
+    },
+    {
+      "word": "already",
+      "start": 25.125,
+      "end": 25.6625
+    },
+    {
+      "word": "also",
+      "start": 26.05,
+      "end": 26.625
+    },
+    {
+      "word": "always",
+      "start": 27.0125,
+      "end": 27.75
+    },
+    {
+      "word": "amazing",
+      "start": 28.125,
+      "end": 28.925
+    },
+    {
+      "word": "amount",
+      "start": 29.275,
+      "end": 29.8875
+    },
+    {
+      "word": "angel",
+      "start": 30.275,
+      "end": 30.8375
+    },
+    {
+      "word": "anger",
+      "start": 31.225,
+      "end": 31.6625
+    },
+    {
+      "word": "angry",
+      "start": 32.0125,
+      "end": 32.525
+    },
+    {
+      "word": "animal",
+      "start": 32.875,
+      "end": 33.4
+    },
+    {
+      "word": "annoy",
+      "start": 33.7625,
+      "end": 34.3125
+    },
+    {
+      "word": "another",
+      "start": 34.675,
+      "end": 35.25
+    },
+    {
+      "word": "ant",
+      "start": 35.6125,
+      "end": 35.9375
+    },
+    {
+      "word": "any",
+      "start": 36.325,
+      "end": 36.65
+    },
+    {
+      "word": "anybody",
+      "start": 37.0125,
+      "end": 37.6375
+    },
+    {
+      "word": "anyone",
+      "start": 37.9875,
+      "end": 38.4625
+    },
+    {
+      "word": "anything",
+      "start": 38.85,
+      "end": 39.4125
+    },
+    {
+      "word": "anywhere",
+      "start": 39.775,
+      "end": 40.375
+    },
+    {
+      "word": "apartment",
+      "start": 40.75,
+      "end": 41.425
+    },
+    {
+      "word": "ape",
+      "start": 41.8125,
+      "end": 42.2125
+    },
+    {
+      "word": "appear",
+      "start": 42.5875,
+      "end": 43.1875
+    },
+    {
+      "word": "apricot",
+      "start": 43.55,
+      "end": 44.2125
+    },
+    {
+      "word": "apron",
+      "start": 44.6,
+      "end": 45.1125
+    },
+    {
+      "word": "area",
+      "start": 45.475,
+      "end": 45.9375
+    },
+    {
+      "word": "arm",
+      "start": 46.3125,
+      "end": 46.7875
+    },
+    {
+      "word": "armchair",
+      "start": 47.1625,
+      "end": 47.825
+    },
+    {
+      "word": "around",
+      "start": 48.2125,
+      "end": 48.8875
+    },
+    {
+      "word": "arrive",
+      "start": 49.25,
+      "end": 49.725
+    },
+    {
+      "word": "arrow",
+      "start": 50.1,
+      "end": 50.55
+    },
+    {
+      "word": "art",
+      "start": 50.9125,
+      "end": 51.375
+    },
+    {
+      "word": "artist",
+      "start": 51.75,
+      "end": 52.3375
+    },
+    {
+      "word": "ask",
+      "start": 52.7125,
+      "end": 53.25
+    },
+    {
+      "word": "asleep",
+      "start": 53.625,
+      "end": 54.2875
+    },
+    {
+      "word": "at",
+      "start": 54.675,
+      "end": 55.05
+    },
+    {
+      "word": "attic",
+      "start": 55.4375,
+      "end": 55.9375
+    },
+    {
+      "word": "auto",
+      "start": 56.3375,
+      "end": 56.7625
+    },
+    {
+      "word": "autumn",
+      "start": 57.15,
+      "end": 57.6125
+    },
+    {
+      "word": "avocado",
+      "start": 57.9875,
+      "end": 58.7125
+    },
+    {
+      "word": "aware",
+      "start": 59.0875,
+      "end": 59.6625
+    },
+    {
+      "word": "away",
+      "start": 60.0375,
+      "end": 60.5375
+    },
+    {
+      "word": "awesome",
+      "start": 60.9125,
+      "end": 61.425
+    },
+    {
+      "word": "awful",
+      "start": 61.8125,
+      "end": 62.35
+    },
+    {
+      "word": "back",
+      "start": 62.7375,
+      "end": 63.1625
+    },
+    {
+      "word": "backpack",
+      "start": 63.5375,
+      "end": 64.1125
+    },
+    {
+      "word": "bacon",
+      "start": 64.5,
+      "end": 64.9875
+    },
+    {
+      "word": "badge",
+      "start": 65.3625,
+      "end": 65.875
+    },
+    {
+      "word": "bag",
+      "start": 66.275,
+      "end": 66.7
+    },
+    {
+      "word": "bake",
+      "start": 67.075,
+      "end": 67.5
+    },
+    {
+      "word": "baker",
+      "start": 67.8625,
+      "end": 68.2875
+    },
+    {
+      "word": "balcony",
+      "start": 68.6875,
+      "end": 69.2125
+    },
+    {
+      "word": "ball",
+      "start": 69.6,
+      "end": 69.9875
+    },
+    {
+      "word": "balloon",
+      "start": 70.35,
+      "end": 70.9
+    },
+    {
+      "word": "banana",
+      "start": 71.275,
+      "end": 71.85
+    },
+    {
+      "word": "bandage",
+      "start": 72.225,
+      "end": 72.85
+    },
+    {
+      "word": "banjo",
+      "start": 73.225,
+      "end": 73.775
+    },
+    {
+      "word": "bank",
+      "start": 74.1375,
+      "end": 74.5375
+    },
+    {
+      "word": "barbecue",
+      "start": 74.9125,
+      "end": 75.5
+    },
+    {
+      "word": "bare",
+      "start": 75.875,
+      "end": 76.2375
+    },
+    {
+      "word": "bargain",
+      "start": 76.6125,
+      "end": 77.1
+    },
+    {
+      "word": "barn",
+      "start": 77.5,
+      "end": 77.925
+    },
+    {
+      "word": "base",
+      "start": 78.3,
+      "end": 78.8
+    },
+    {
+      "word": "baseball",
+      "start": 79.1875,
+      "end": 79.85
+    },
+    {
+      "word": "basement",
+      "start": 80.2375,
+      "end": 80.85
+    },
+    {
+      "word": "basin",
+      "start": 81.2375,
+      "end": 81.675
+    },
+    {
+      "word": "basket",
+      "start": 82.025,
+      "end": 82.7125
+    },
+    {
+      "word": "basketball",
+      "start": 83.1,
+      "end": 83.7875
+    },
+    {
+      "word": "bat",
+      "start": 84.2,
+      "end": 84.575
+    },
+    {
+      "word": "bathe",
+      "start": 84.9625,
+      "end": 85.375
+    },
+    {
+      "word": "bathroom",
+      "start": 85.775,
+      "end": 86.3375
+    },
+    {
+      "word": "bathtub",
+      "start": 86.7,
+      "end": 87.225
+    },
+    {
+      "word": "bay",
+      "start": 87.6125,
+      "end": 87.9875
+    },
+    {
+      "word": "bead",
+      "start": 88.3875,
+      "end": 88.775
+    },
+    {
+      "word": "beak",
+      "start": 89.1375,
+      "end": 89.525
+    },
+    {
+      "word": "bean",
+      "start": 89.9125,
+      "end": 90.35
+    }
+  ]
+}

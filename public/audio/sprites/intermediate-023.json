@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-023.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "tether",
+      "start": 0.075,
+      "end": 0.4875
+    },
+    {
+      "word": "theorem",
+      "start": 0.85,
+      "end": 1.25
+    },
+    {
+      "word": "therapy",
+      "start": 1.6375,
+      "end": 2.1875
+    },
+    {
+      "word": "thesis",
+      "start": 2.6125,
+      "end": 3.2375
+    },
+    {
+      "word": "thrash",
+      "start": 3.6375,
+      "end": 4.2375
+    },
+    {
+      "word": "thrift",
+      "start": 4.6,
+      "end": 5.175
+    },
+    {
+      "word": "thrive",
+      "start": 5.55,
+      "end": 6.15
+    },
+    {
+      "word": "tiara",
+      "start": 6.525,
+      "end": 7
+    },
+    {
+      "word": "timbre",
+      "start": 7.4,
+      "end": 7.975
+    },
+    {
+      "word": "tincture",
+      "start": 8.3625,
+      "end": 8.8875
+    },
+    {
+      "word": "tingle",
+      "start": 9.275,
+      "end": 9.7625
+    },
+    {
+      "word": "tirade",
+      "start": 10.15,
+      "end": 10.75
+    },
+    {
+      "word": "toga",
+      "start": 11.1125,
+      "end": 11.475
+    },
+    {
+      "word": "tolerable",
+      "start": 11.875,
+      "end": 12.4875
+    },
+    {
+      "word": "toll",
+      "start": 12.85,
+      "end": 13.25
+    },
+    {
+      "word": "topography",
+      "start": 13.625,
+      "end": 14.375
+    },
+    {
+      "word": "torpor",
+      "start": 14.775,
+      "end": 15.2625
+    },
+    {
+      "word": "torrid",
+      "start": 15.65,
+      "end": 16.0625
+    },
+    {
+      "word": "touchstone",
+      "start": 16.45,
+      "end": 17.075
+    },
+    {
+      "word": "toxic",
+      "start": 17.4375,
+      "end": 18.1
+    },
+    {
+      "word": "tractable",
+      "start": 18.4875,
+      "end": 19.15
+    },
+    {
+      "word": "trammel",
+      "start": 19.5375,
+      "end": 20.1
+    },
+    {
+      "word": "tranquil",
+      "start": 20.475,
+      "end": 21.1375
+    },
+    {
+      "word": "transcribe",
+      "start": 21.525,
+      "end": 22.2875
+    },
+    {
+      "word": "transition",
+      "start": 22.675,
+      "end": 23.4125
+    },
+    {
+      "word": "transmit",
+      "start": 23.8,
+      "end": 24.5125
+    },
+    {
+      "word": "transpire",
+      "start": 24.9,
+      "end": 25.725
+    },
+    {
+      "word": "travail",
+      "start": 26.1125,
+      "end": 26.6625
+    },
+    {
+      "word": "treacherous",
+      "start": 27.05,
+      "end": 27.7875
+    },
+    {
+      "word": "treatise",
+      "start": 28.1625,
+      "end": 28.825
+    },
+    {
+      "word": "trench",
+      "start": 29.2125,
+      "end": 29.75
+    },
+    {
+      "word": "trespass",
+      "start": 30.125,
+      "end": 30.9125
+    },
+    {
+      "word": "tribulation",
+      "start": 31.3,
+      "end": 32.1125
+    },
+    {
+      "word": "tribute",
+      "start": 32.5,
+      "end": 33.0875
+    },
+    {
+      "word": "trifle",
+      "start": 33.4625,
+      "end": 34.05
+    },
+    {
+      "word": "trio",
+      "start": 34.4125,
+      "end": 34.9625
+    },
+    {
+      "word": "troglodyte",
+      "start": 35.325,
+      "end": 36.0375
+    },
+    {
+      "word": "trough",
+      "start": 36.4375,
+      "end": 36.975
+    },
+    {
+      "word": "truant",
+      "start": 37.35,
+      "end": 37.8625
+    },
+    {
+      "word": "trudge",
+      "start": 38.2625,
+      "end": 38.8375
+    },
+    {
+      "word": "truncheon",
+      "start": 39.225,
+      "end": 39.8
+    },
+    {
+      "word": "tug",
+      "start": 40.175,
+      "end": 40.55
+    },
+    {
+      "word": "tumultuous",
+      "start": 40.925,
+      "end": 41.8625
+    },
+    {
+      "word": "turbid",
+      "start": 42.25,
+      "end": 42.725
+    },
+    {
+      "word": "tureen",
+      "start": 43.1125,
+      "end": 43.7
+    },
+    {
+      "word": "turncoat",
+      "start": 44.0875,
+      "end": 44.725
+    },
+    {
+      "word": "turret",
+      "start": 45.1125,
+      "end": 45.5125
+    },
+    {
+      "word": "twilight",
+      "start": 45.875,
+      "end": 46.6625
+    },
+    {
+      "word": "tycoon",
+      "start": 47.0375,
+      "end": 47.525
+    },
+    {
+      "word": "tyrant",
+      "start": 47.9,
+      "end": 48.475
+    },
+    {
+      "word": "ulcer",
+      "start": 48.85,
+      "end": 49.3375
+    },
+    {
+      "word": "ultimatum",
+      "start": 49.7,
+      "end": 50.425
+    },
+    {
+      "word": "unanimous",
+      "start": 50.7875,
+      "end": 51.6375
+    },
+    {
+      "word": "unction",
+      "start": 52.025,
+      "end": 52.55
+    },
+    {
+      "word": "undergo",
+      "start": 52.925,
+      "end": 53.55
+    },
+    {
+      "word": "underpin",
+      "start": 53.9,
+      "end": 54.5375
+    },
+    {
+      "word": "undertake",
+      "start": 54.9375,
+      "end": 55.5625
+    },
+    {
+      "word": "undulate",
+      "start": 55.95,
+      "end": 56.625
+    },
+    {
+      "word": "unfettered",
+      "start": 57.0125,
+      "end": 57.6625
+    },
+    {
+      "word": "ungainly",
+      "start": 58.05,
+      "end": 58.825
+    },
+    {
+      "word": "uninhibited",
+      "start": 59.225,
+      "end": 59.975
+    },
+    {
+      "word": "unkempt",
+      "start": 60.35,
+      "end": 61.025
+    },
+    {
+      "word": "unobtrusive",
+      "start": 61.4125,
+      "end": 62.225
+    },
+    {
+      "word": "unremitting",
+      "start": 62.625,
+      "end": 63.3875
+    },
+    {
+      "word": "untenable",
+      "start": 63.8,
+      "end": 64.5625
+    },
+    {
+      "word": "unwitting",
+      "start": 64.9625,
+      "end": 65.5875
+    },
+    {
+      "word": "uphold",
+      "start": 65.9625,
+      "end": 66.6125
+    },
+    {
+      "word": "upright",
+      "start": 67,
+      "end": 67.5125
+    },
+    {
+      "word": "upshot",
+      "start": 67.9,
+      "end": 68.475
+    },
+    {
+      "word": "urbane",
+      "start": 68.8625,
+      "end": 69.4125
+    },
+    {
+      "word": "utility",
+      "start": 69.7875,
+      "end": 70.4375
+    },
+    {
+      "word": "utter",
+      "start": 70.825,
+      "end": 71.175
+    },
+    {
+      "word": "vacuous",
+      "start": 71.5375,
+      "end": 72.4125
+    },
+    {
+      "word": "vagrant",
+      "start": 72.7625,
+      "end": 73.3375
+    },
+    {
+      "word": "valiant",
+      "start": 73.7,
+      "end": 74.3625
+    },
+    {
+      "word": "vanguard",
+      "start": 74.725,
+      "end": 75.35
+    },
+    {
+      "word": "variegated",
+      "start": 75.7125,
+      "end": 76.5
+    },
+    {
+      "word": "vaunt",
+      "start": 76.8625,
+      "end": 77.3
+    },
+    {
+      "word": "vellum",
+      "start": 77.65,
+      "end": 78.15
+    },
+    {
+      "word": "vendetta",
+      "start": 78.5125,
+      "end": 79.1
+    },
+    {
+      "word": "venerate",
+      "start": 79.4625,
+      "end": 80.15
+    },
+    {
+      "word": "venison",
+      "start": 80.5125,
+      "end": 81.1
+    },
+    {
+      "word": "veracious",
+      "start": 81.4375,
+      "end": 82.25
+    },
+    {
+      "word": "verbatim",
+      "start": 82.6375,
+      "end": 83.225
+    },
+    {
+      "word": "verdant",
+      "start": 83.5875,
+      "end": 84.0125
+    },
+    {
+      "word": "verdure",
+      "start": 84.3625,
+      "end": 84.825
+    },
+    {
+      "word": "verisimilitude",
+      "start": 85.2,
+      "end": 86.2625
+    },
+    {
+      "word": "vernal",
+      "start": 86.6,
+      "end": 87.0625
+    },
+    {
+      "word": "vertex",
+      "start": 87.4125,
+      "end": 88.1
+    },
+    {
+      "word": "vestige",
+      "start": 88.4625,
+      "end": 89.1375
+    },
+    {
+      "word": "vex",
+      "start": 89.475,
+      "end": 90.0375
+    },
+    {
+      "word": "viand",
+      "start": 90.3875,
+      "end": 90.9
+    },
+    {
+      "word": "vicarious",
+      "start": 91.275,
+      "end": 92.125
+    },
+    {
+      "word": "vie",
+      "start": 92.5125,
+      "end": 92.8125
+    },
+    {
+      "word": "vignette",
+      "start": 93.175,
+      "end": 93.6875
+    },
+    {
+      "word": "vilify",
+      "start": 94.0375,
+      "end": 94.65
+    },
+    {
+      "word": "vintage",
+      "start": 95,
+      "end": 95.7375
+    },
+    {
+      "word": "virago",
+      "start": 96.125,
+      "end": 96.7
+    },
+    {
+      "word": "virulent",
+      "start": 97.0375,
+      "end": 97.5625
+    },
+    {
+      "word": "vista",
+      "start": 97.9125,
+      "end": 98.55
+    }
+  ]
+}

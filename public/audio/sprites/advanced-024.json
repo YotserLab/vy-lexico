@@ -1,0 +1,172 @@
+{
+  "audio": "advanced-024.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "votary",
+      "start": 0.05,
+      "end": 0.5625
+    },
+    {
+      "word": "vulgar",
+      "start": 0.9,
+      "end": 1.325
+    },
+    {
+      "word": "waffle",
+      "start": 1.6875,
+      "end": 2.25
+    },
+    {
+      "word": "wager",
+      "start": 2.6375,
+      "end": 3.15
+    },
+    {
+      "word": "waive",
+      "start": 3.5375,
+      "end": 4.1
+    },
+    {
+      "word": "wan",
+      "start": 4.4375,
+      "end": 4.8125
+    },
+    {
+      "word": "warble",
+      "start": 5.1625,
+      "end": 5.6625
+    },
+    {
+      "word": "wary",
+      "start": 6.0375,
+      "end": 6.4875
+    },
+    {
+      "word": "waver",
+      "start": 6.875,
+      "end": 7.375
+    },
+    {
+      "word": "wayward",
+      "start": 7.7625,
+      "end": 8.275
+    },
+    {
+      "word": "weasel",
+      "start": 8.6375,
+      "end": 9.1625
+    },
+    {
+      "word": "wend",
+      "start": 9.525,
+      "end": 10.0375
+    },
+    {
+      "word": "whet",
+      "start": 10.3875,
+      "end": 10.875
+    },
+    {
+      "word": "whimper",
+      "start": 11.2625,
+      "end": 11.775
+    },
+    {
+      "word": "whinny",
+      "start": 12.125,
+      "end": 12.5625
+    },
+    {
+      "word": "whit",
+      "start": 12.925,
+      "end": 13.3375
+    },
+    {
+      "word": "wield",
+      "start": 13.7,
+      "end": 14.2375
+    },
+    {
+      "word": "willowy",
+      "start": 14.5875,
+      "end": 15.125
+    },
+    {
+      "word": "wince",
+      "start": 15.5,
+      "end": 16.1
+    },
+    {
+      "word": "winsome",
+      "start": 16.45,
+      "end": 17.0625
+    },
+    {
+      "word": "wither",
+      "start": 17.4125,
+      "end": 17.85
+    },
+    {
+      "word": "witless",
+      "start": 18.225,
+      "end": 18.8375
+    },
+    {
+      "word": "wizardry",
+      "start": 19.2,
+      "end": 19.825
+    },
+    {
+      "word": "woeful",
+      "start": 20.2125,
+      "end": 20.825
+    },
+    {
+      "word": "worldly",
+      "start": 21.175,
+      "end": 21.75
+    },
+    {
+      "word": "wreak",
+      "start": 22.1,
+      "end": 22.5625
+    },
+    {
+      "word": "wrest",
+      "start": 22.9125,
+      "end": 23.575
+    },
+    {
+      "word": "wretched",
+      "start": 23.95,
+      "end": 24.4375
+    },
+    {
+      "word": "wrinkle",
+      "start": 24.8,
+      "end": 25.3875
+    },
+    {
+      "word": "wry",
+      "start": 25.775,
+      "end": 26.175
+    },
+    {
+      "word": "yeoman",
+      "start": 26.575,
+      "end": 27.125
+    },
+    {
+      "word": "yore",
+      "start": 27.5,
+      "end": 27.975
+    },
+    {
+      "word": "zealous",
+      "start": 28.3375,
+      "end": 29.0375
+    }
+  ]
+}

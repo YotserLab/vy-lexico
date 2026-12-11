@@ -1,0 +1,507 @@
+{
+  "audio": "basic-007.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "eat",
+      "start": 0.075,
+      "end": 0.4375
+    },
+    {
+      "word": "eaves",
+      "start": 0.8125,
+      "end": 1.375
+    },
+    {
+      "word": "eclipse",
+      "start": 1.75,
+      "end": 2.3875
+    },
+    {
+      "word": "edge",
+      "start": 2.775,
+      "end": 3.2125
+    },
+    {
+      "word": "eel",
+      "start": 3.6,
+      "end": 3.975
+    },
+    {
+      "word": "effect",
+      "start": 4.3875,
+      "end": 5.0125
+    },
+    {
+      "word": "egg",
+      "start": 5.3875,
+      "end": 5.7625
+    },
+    {
+      "word": "eggplant",
+      "start": 6.125,
+      "end": 6.6875
+    },
+    {
+      "word": "eggshell",
+      "start": 7.075,
+      "end": 7.6625
+    },
+    {
+      "word": "eighteen",
+      "start": 8.025,
+      "end": 8.6
+    },
+    {
+      "word": "eighth",
+      "start": 8.975,
+      "end": 9.4875
+    },
+    {
+      "word": "eighty",
+      "start": 9.8875,
+      "end": 10.2875
+    },
+    {
+      "word": "either",
+      "start": 10.6375,
+      "end": 11.0875
+    },
+    {
+      "word": "elbow",
+      "start": 11.45,
+      "end": 11.925
+    },
+    {
+      "word": "elect",
+      "start": 12.325,
+      "end": 12.8625
+    },
+    {
+      "word": "electric",
+      "start": 13.225,
+      "end": 13.9
+    },
+    {
+      "word": "elephant",
+      "start": 14.2625,
+      "end": 14.875
+    },
+    {
+      "word": "elevator",
+      "start": 15.25,
+      "end": 15.8625
+    },
+    {
+      "word": "elf",
+      "start": 16.2625,
+      "end": 16.675
+    },
+    {
+      "word": "elm",
+      "start": 17.05,
+      "end": 17.5
+    },
+    {
+      "word": "else",
+      "start": 17.8875,
+      "end": 18.425
+    },
+    {
+      "word": "email",
+      "start": 18.8,
+      "end": 19.35
+    },
+    {
+      "word": "empty",
+      "start": 19.725,
+      "end": 20.25
+    },
+    {
+      "word": "end",
+      "start": 20.6375,
+      "end": 21.0625
+    },
+    {
+      "word": "ending",
+      "start": 21.4375,
+      "end": 21.8625
+    },
+    {
+      "word": "enemy",
+      "start": 22.225,
+      "end": 22.675
+    },
+    {
+      "word": "energy",
+      "start": 23.05,
+      "end": 23.575
+    },
+    {
+      "word": "engine",
+      "start": 23.9375,
+      "end": 24.4375
+    },
+    {
+      "word": "engineer",
+      "start": 24.7875,
+      "end": 25.475
+    },
+    {
+      "word": "enjoy",
+      "start": 25.85,
+      "end": 26.4375
+    },
+    {
+      "word": "enough",
+      "start": 26.8,
+      "end": 27.425
+    },
+    {
+      "word": "enter",
+      "start": 27.8,
+      "end": 28.275
+    },
+    {
+      "word": "entire",
+      "start": 28.675,
+      "end": 29.3875
+    },
+    {
+      "word": "entry",
+      "start": 29.7625,
+      "end": 30.325
+    },
+    {
+      "word": "envelope",
+      "start": 30.7125,
+      "end": 31.3375
+    },
+    {
+      "word": "equal",
+      "start": 31.7125,
+      "end": 32.2375
+    },
+    {
+      "word": "equipment",
+      "start": 32.6125,
+      "end": 33.3
+    },
+    {
+      "word": "eraser",
+      "start": 33.675,
+      "end": 34.275
+    },
+    {
+      "word": "error",
+      "start": 34.6375,
+      "end": 35.05
+    },
+    {
+      "word": "escape",
+      "start": 35.3875,
+      "end": 36.0125
+    },
+    {
+      "word": "especially",
+      "start": 36.3875,
+      "end": 37.15
+    },
+    {
+      "word": "essay",
+      "start": 37.5375,
+      "end": 37.9875
+    },
+    {
+      "word": "even",
+      "start": 38.3625,
+      "end": 38.7625
+    },
+    {
+      "word": "evening",
+      "start": 39.1,
+      "end": 39.625
+    },
+    {
+      "word": "event",
+      "start": 39.975,
+      "end": 40.5375
+    },
+    {
+      "word": "ever",
+      "start": 40.925,
+      "end": 41.35
+    },
+    {
+      "word": "everybody",
+      "start": 41.7375,
+      "end": 42.3875
+    },
+    {
+      "word": "everyday",
+      "start": 42.775,
+      "end": 43.4125
+    },
+    {
+      "word": "everyone",
+      "start": 43.8,
+      "end": 44.3875
+    },
+    {
+      "word": "everything",
+      "start": 44.75,
+      "end": 45.35
+    },
+    {
+      "word": "everywhere",
+      "start": 45.7375,
+      "end": 46.3875
+    },
+    {
+      "word": "exact",
+      "start": 46.75,
+      "end": 47.325
+    },
+    {
+      "word": "exam",
+      "start": 47.6875,
+      "end": 48.3
+    },
+    {
+      "word": "example",
+      "start": 48.6625,
+      "end": 49.375
+    },
+    {
+      "word": "excellent",
+      "start": 49.75,
+      "end": 50.375
+    },
+    {
+      "word": "except",
+      "start": 50.7625,
+      "end": 51.4
+    },
+    {
+      "word": "exchange",
+      "start": 51.75,
+      "end": 52.5875
+    },
+    {
+      "word": "excited",
+      "start": 52.975,
+      "end": 53.65
+    },
+    {
+      "word": "exciting",
+      "start": 54,
+      "end": 54.7125
+    },
+    {
+      "word": "excuse",
+      "start": 55.075,
+      "end": 55.8
+    },
+    {
+      "word": "exercise",
+      "start": 56.175,
+      "end": 57.0625
+    },
+    {
+      "word": "exit",
+      "start": 57.4625,
+      "end": 58
+    },
+    {
+      "word": "expect",
+      "start": 58.3625,
+      "end": 58.975
+    },
+    {
+      "word": "expensive",
+      "start": 59.3375,
+      "end": 60.175
+    },
+    {
+      "word": "experience",
+      "start": 60.525,
+      "end": 61.4
+    },
+    {
+      "word": "expert",
+      "start": 61.775,
+      "end": 62.375
+    },
+    {
+      "word": "explore",
+      "start": 62.7375,
+      "end": 63.45
+    },
+    {
+      "word": "express",
+      "start": 63.8,
+      "end": 64.5125
+    },
+    {
+      "word": "extra",
+      "start": 64.875,
+      "end": 65.4125
+    },
+    {
+      "word": "eye",
+      "start": 65.8125,
+      "end": 66.225
+    },
+    {
+      "word": "eyebrow",
+      "start": 66.6125,
+      "end": 67.1125
+    },
+    {
+      "word": "eyelid",
+      "start": 67.5,
+      "end": 68.0125
+    },
+    {
+      "word": "fable",
+      "start": 68.4,
+      "end": 68.9375
+    },
+    {
+      "word": "face",
+      "start": 69.325,
+      "end": 69.875
+    },
+    {
+      "word": "fact",
+      "start": 70.2625,
+      "end": 70.825
+    },
+    {
+      "word": "factory",
+      "start": 71.25,
+      "end": 71.8125
+    },
+    {
+      "word": "fade",
+      "start": 72.1875,
+      "end": 72.675
+    },
+    {
+      "word": "faint",
+      "start": 73.0875,
+      "end": 73.6
+    },
+    {
+      "word": "fair",
+      "start": 73.9625,
+      "end": 74.475
+    },
+    {
+      "word": "fake",
+      "start": 74.8375,
+      "end": 75.3125
+    },
+    {
+      "word": "falcon",
+      "start": 75.775,
+      "end": 76.3
+    },
+    {
+      "word": "false",
+      "start": 76.6375,
+      "end": 77.275
+    },
+    {
+      "word": "familiar",
+      "start": 77.65,
+      "end": 78.325
+    },
+    {
+      "word": "family",
+      "start": 78.7125,
+      "end": 79.2625
+    },
+    {
+      "word": "famous",
+      "start": 79.6375,
+      "end": 80.2875
+    },
+    {
+      "word": "fan",
+      "start": 80.625,
+      "end": 81.15
+    },
+    {
+      "word": "fantastic",
+      "start": 81.5125,
+      "end": 82.4125
+    },
+    {
+      "word": "far",
+      "start": 82.7875,
+      "end": 83.3
+    },
+    {
+      "word": "fare",
+      "start": 83.6625,
+      "end": 84.1125
+    },
+    {
+      "word": "farm",
+      "start": 84.475,
+      "end": 85.0375
+    },
+    {
+      "word": "farmer",
+      "start": 85.4125,
+      "end": 85.9875
+    },
+    {
+      "word": "fashion",
+      "start": 86.4125,
+      "end": 86.9625
+    },
+    {
+      "word": "fast",
+      "start": 87.375,
+      "end": 87.8625
+    },
+    {
+      "word": "fat",
+      "start": 88.2,
+      "end": 88.7125
+    },
+    {
+      "word": "fatal",
+      "start": 89.2,
+      "end": 89.6375
+    },
+    {
+      "word": "father",
+      "start": 90,
+      "end": 90.55
+    },
+    {
+      "word": "faucet",
+      "start": 91,
+      "end": 91.525
+    },
+    {
+      "word": "fault",
+      "start": 91.9,
+      "end": 92.4
+    },
+    {
+      "word": "favor",
+      "start": 92.7875,
+      "end": 93.25
+    },
+    {
+      "word": "fawn",
+      "start": 93.6375,
+      "end": 94.15
+    }
+  ]
+}

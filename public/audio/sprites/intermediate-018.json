@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-018.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "mitigate",
+      "start": 0.0625,
+      "end": 0.675
+    },
+    {
+      "word": "moat",
+      "start": 1.025,
+      "end": 1.6
+    },
+    {
+      "word": "mock",
+      "start": 1.9875,
+      "end": 2.5375
+    },
+    {
+      "word": "moderation",
+      "start": 2.8875,
+      "end": 3.6625
+    },
+    {
+      "word": "module",
+      "start": 4.0375,
+      "end": 4.6875
+    },
+    {
+      "word": "molasses",
+      "start": 5.0375,
+      "end": 5.8625
+    },
+    {
+      "word": "molecule",
+      "start": 6.25,
+      "end": 6.9375
+    },
+    {
+      "word": "momentum",
+      "start": 7.3125,
+      "end": 8.0125
+    },
+    {
+      "word": "monetary",
+      "start": 8.35,
+      "end": 9.025
+    },
+    {
+      "word": "monopoly",
+      "start": 9.4,
+      "end": 9.975
+    },
+    {
+      "word": "montage",
+      "start": 10.325,
+      "end": 11.05
+    },
+    {
+      "word": "moody",
+      "start": 11.45,
+      "end": 11.875
+    },
+    {
+      "word": "morality",
+      "start": 12.2125,
+      "end": 12.8625
+    },
+    {
+      "word": "morsel",
+      "start": 13.275,
+      "end": 13.9125
+    },
+    {
+      "word": "mortar",
+      "start": 14.2875,
+      "end": 14.775
+    },
+    {
+      "word": "moss",
+      "start": 15.15,
+      "end": 15.7125
+    },
+    {
+      "word": "motif",
+      "start": 16.0875,
+      "end": 16.7375
+    },
+    {
+      "word": "motivation",
+      "start": 17.0875,
+      "end": 17.875
+    },
+    {
+      "word": "motorway",
+      "start": 18.25,
+      "end": 18.9
+    },
+    {
+      "word": "mourn",
+      "start": 19.275,
+      "end": 19.75
+    },
+    {
+      "word": "mouthful",
+      "start": 20.1,
+      "end": 20.8125
+    },
+    {
+      "word": "mucus",
+      "start": 21.15,
+      "end": 21.8375
+    },
+    {
+      "word": "muffle",
+      "start": 22.225,
+      "end": 22.8
+    },
+    {
+      "word": "mulch",
+      "start": 23.1375,
+      "end": 23.65
+    },
+    {
+      "word": "multitude",
+      "start": 24,
+      "end": 24.675
+    },
+    {
+      "word": "munch",
+      "start": 25.0625,
+      "end": 25.65
+    },
+    {
+      "word": "mural",
+      "start": 26,
+      "end": 26.525
+    },
+    {
+      "word": "muse",
+      "start": 26.8875,
+      "end": 27.55
+    },
+    {
+      "word": "muster",
+      "start": 27.925,
+      "end": 28.45
+    },
+    {
+      "word": "mutation",
+      "start": 28.8,
+      "end": 29.6
+    },
+    {
+      "word": "mutter",
+      "start": 30,
+      "end": 30.4875
+    },
+    {
+      "word": "muzzle",
+      "start": 30.8875,
+      "end": 31.425
+    },
+    {
+      "word": "mystic",
+      "start": 31.7875,
+      "end": 32.3375
+    },
+    {
+      "word": "nadir",
+      "start": 32.7,
+      "end": 33.2375
+    },
+    {
+      "word": "narcotic",
+      "start": 33.6125,
+      "end": 34.4875
+    },
+    {
+      "word": "natty",
+      "start": 34.85,
+      "end": 35.275
+    },
+    {
+      "word": "nebulous",
+      "start": 35.65,
+      "end": 36.3875
+    },
+    {
+      "word": "negate",
+      "start": 36.75,
+      "end": 37.2875
+    },
+    {
+      "word": "negligible",
+      "start": 37.6625,
+      "end": 38.4625
+    },
+    {
+      "word": "neural",
+      "start": 38.825,
+      "end": 39.3375
+    },
+    {
+      "word": "nexus",
+      "start": 39.7,
+      "end": 40.4125
+    },
+    {
+      "word": "niche",
+      "start": 40.7875,
+      "end": 41.275
+    },
+    {
+      "word": "nimble",
+      "start": 41.6625,
+      "end": 42.15
+    },
+    {
+      "word": "nocturnal",
+      "start": 42.525,
+      "end": 43.2
+    },
+    {
+      "word": "nomenclature",
+      "start": 43.6,
+      "end": 44.5375
+    },
+    {
+      "word": "nonplus",
+      "start": 44.8875,
+      "end": 45.7
+    },
+    {
+      "word": "nostrum",
+      "start": 46.0625,
+      "end": 46.675
+    },
+    {
+      "word": "notorious",
+      "start": 47.05,
+      "end": 47.975
+    },
+    {
+      "word": "novelty",
+      "start": 48.3625,
+      "end": 48.9625
+    },
+    {
+      "word": "nuance",
+      "start": 49.35,
+      "end": 50.025
+    },
+    {
+      "word": "nucleus",
+      "start": 50.4125,
+      "end": 51.1875
+    },
+    {
+      "word": "nuptial",
+      "start": 51.5375,
+      "end": 52.1375
+    },
+    {
+      "word": "oasis",
+      "start": 52.525,
+      "end": 53.275
+    },
+    {
+      "word": "obeisance",
+      "start": 53.6375,
+      "end": 54.425
+    },
+    {
+      "word": "obfuscate",
+      "start": 54.8,
+      "end": 55.575
+    },
+    {
+      "word": "objurgate",
+      "start": 55.9375,
+      "end": 56.6125
+    },
+    {
+      "word": "oblige",
+      "start": 56.975,
+      "end": 57.7125
+    },
+    {
+      "word": "obnoxious",
+      "start": 58.0625,
+      "end": 58.9625
+    },
+    {
+      "word": "observant",
+      "start": 59.3125,
+      "end": 60.025
+    },
+    {
+      "word": "obsolete",
+      "start": 60.4125,
+      "end": 61.075
+    },
+    {
+      "word": "obstruct",
+      "start": 61.45,
+      "end": 62.1125
+    },
+    {
+      "word": "obviate",
+      "start": 62.4875,
+      "end": 63.05
+    },
+    {
+      "word": "odoriferous",
+      "start": 63.4125,
+      "end": 64.2
+    },
+    {
+      "word": "offhand",
+      "start": 64.5875,
+      "end": 65.25
+    },
+    {
+      "word": "ogle",
+      "start": 65.65,
+      "end": 66.075
+    },
+    {
+      "word": "omen",
+      "start": 66.4625,
+      "end": 66.85
+    },
+    {
+      "word": "omnipresent",
+      "start": 67.2125,
+      "end": 67.9625
+    },
+    {
+      "word": "onerous",
+      "start": 68.3375,
+      "end": 68.9375
+    },
+    {
+      "word": "opine",
+      "start": 69.3125,
+      "end": 69.8
+    },
+    {
+      "word": "opportunist",
+      "start": 70.2,
+      "end": 71.0875
+    },
+    {
+      "word": "opt",
+      "start": 71.45,
+      "end": 71.7375
+    },
+    {
+      "word": "opulent",
+      "start": 71.8,
+      "end": 72.4125
+    },
+    {
+      "word": "oracular",
+      "start": 72.7875,
+      "end": 73.4875
+    },
+    {
+      "word": "oratory",
+      "start": 73.8625,
+      "end": 74.525
+    },
+    {
+      "word": "orifice",
+      "start": 74.9,
+      "end": 75.6
+    },
+    {
+      "word": "orthodox",
+      "start": 75.9875,
+      "end": 76.7375
+    },
+    {
+      "word": "ossify",
+      "start": 77.125,
+      "end": 77.725
+    },
+    {
+      "word": "ostracize",
+      "start": 78.1125,
+      "end": 79.025
+    },
+    {
+      "word": "outmoded",
+      "start": 79.4,
+      "end": 80.1375
+    },
+    {
+      "word": "outstrip",
+      "start": 80.5125,
+      "end": 81.2
+    },
+    {
+      "word": "overt",
+      "start": 81.575,
+      "end": 82.0625
+    },
+    {
+      "word": "overwhelm",
+      "start": 82.45,
+      "end": 83.15
+    },
+    {
+      "word": "oxymoron",
+      "start": 83.55,
+      "end": 84.25
+    },
+    {
+      "word": "pagan",
+      "start": 84.6375,
+      "end": 85.1875
+    },
+    {
+      "word": "palatable",
+      "start": 85.5625,
+      "end": 86.1875
+    },
+    {
+      "word": "pall",
+      "start": 86.5625,
+      "end": 86.9375
+    },
+    {
+      "word": "palpable",
+      "start": 87.3125,
+      "end": 87.9375
+    },
+    {
+      "word": "panacea",
+      "start": 88.325,
+      "end": 89.025
+    },
+    {
+      "word": "pandemonium",
+      "start": 89.4125,
+      "end": 90.3
+    },
+    {
+      "word": "panorama",
+      "start": 90.6875,
+      "end": 91.3625
+    },
+    {
+      "word": "papyrus",
+      "start": 91.7375,
+      "end": 92.55
+    },
+    {
+      "word": "paramount",
+      "start": 92.925,
+      "end": 93.6125
+    },
+    {
+      "word": "paraphernalia",
+      "start": 93.9875,
+      "end": 94.8625
+    },
+    {
+      "word": "parch",
+      "start": 95.25,
+      "end": 95.7375
+    },
+    {
+      "word": "parity",
+      "start": 96.1125,
+      "end": 96.6625
+    },
+    {
+      "word": "parochial",
+      "start": 97.0375,
+      "end": 97.7375
+    },
+    {
+      "word": "parquet",
+      "start": 98.1125,
+      "end": 98.575
+    },
+    {
+      "word": "parvenu",
+      "start": 98.95,
+      "end": 99.5625
+    },
+    {
+      "word": "pastiche",
+      "start": 99.95,
+      "end": 100.7125
+    },
+    {
+      "word": "paternal",
+      "start": 101.125,
+      "end": 101.7
+    }
+  ]
+}

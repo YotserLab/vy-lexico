@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-014.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "dissemble",
+      "start": 0.075,
+      "end": 0.7375
+    },
+    {
+      "word": "dissension",
+      "start": 1.125,
+      "end": 1.825
+    },
+    {
+      "word": "dissertation",
+      "start": 2.2125,
+      "end": 3.0125
+    },
+    {
+      "word": "dissipate",
+      "start": 3.3875,
+      "end": 4
+    },
+    {
+      "word": "dissuade",
+      "start": 4.4,
+      "end": 5.075
+    },
+    {
+      "word": "distill",
+      "start": 5.4375,
+      "end": 6.025
+    },
+    {
+      "word": "diurnal",
+      "start": 6.4,
+      "end": 7.0375
+    },
+    {
+      "word": "diverge",
+      "start": 7.4,
+      "end": 8.0625
+    },
+    {
+      "word": "divination",
+      "start": 8.425,
+      "end": 9.1625
+    },
+    {
+      "word": "docile",
+      "start": 9.5375,
+      "end": 10.0375
+    },
+    {
+      "word": "doctrinaire",
+      "start": 10.4,
+      "end": 11.1375
+    },
+    {
+      "word": "dogged",
+      "start": 11.5125,
+      "end": 11.95
+    },
+    {
+      "word": "doldrums",
+      "start": 12.3125,
+      "end": 13.025
+    },
+    {
+      "word": "dolorous",
+      "start": 13.4,
+      "end": 14
+    },
+    {
+      "word": "domicile",
+      "start": 14.35,
+      "end": 15.075
+    },
+    {
+      "word": "don",
+      "start": 15.475,
+      "end": 15.825
+    },
+    {
+      "word": "dossier",
+      "start": 16.175,
+      "end": 16.75
+    },
+    {
+      "word": "dote",
+      "start": 17.1125,
+      "end": 17.525
+    },
+    {
+      "word": "douse",
+      "start": 17.9,
+      "end": 18.4125
+    },
+    {
+      "word": "drab",
+      "start": 18.7875,
+      "end": 19.2
+    },
+    {
+      "word": "dregs",
+      "start": 19.5875,
+      "end": 20.2125
+    },
+    {
+      "word": "dross",
+      "start": 20.5875,
+      "end": 21.1125
+    },
+    {
+      "word": "ductile",
+      "start": 21.4625,
+      "end": 21.9375
+    },
+    {
+      "word": "duplicity",
+      "start": 22.3,
+      "end": 22.95
+    },
+    {
+      "word": "dutiful",
+      "start": 23.3125,
+      "end": 23.8625
+    },
+    {
+      "word": "dystopia",
+      "start": 24.225,
+      "end": 24.9375
+    },
+    {
+      "word": "edifice",
+      "start": 25.3,
+      "end": 25.975
+    },
+    {
+      "word": "eerie",
+      "start": 26.3375,
+      "end": 26.7375
+    },
+    {
+      "word": "effervescent",
+      "start": 27.125,
+      "end": 27.875
+    },
+    {
+      "word": "efficacious",
+      "start": 28.2625,
+      "end": 29.1625
+    },
+    {
+      "word": "effluence",
+      "start": 29.5625,
+      "end": 30.25
+    },
+    {
+      "word": "effulgent",
+      "start": 30.625,
+      "end": 31.375
+    },
+    {
+      "word": "egalitarian",
+      "start": 31.75,
+      "end": 32.6625
+    },
+    {
+      "word": "egress",
+      "start": 33.025,
+      "end": 33.7125
+    },
+    {
+      "word": "elaboration",
+      "start": 34.1,
+      "end": 34.9625
+    },
+    {
+      "word": "elegy",
+      "start": 35.35,
+      "end": 35.8875
+    },
+    {
+      "word": "elocution",
+      "start": 36.25,
+      "end": 36.9875
+    },
+    {
+      "word": "elucidate",
+      "start": 37.375,
+      "end": 38.0875
+    },
+    {
+      "word": "elysian",
+      "start": 38.45,
+      "end": 39.125
+    },
+    {
+      "word": "emanate",
+      "start": 39.5125,
+      "end": 40.0125
+    },
+    {
+      "word": "embellish",
+      "start": 40.4,
+      "end": 41.1625
+    },
+    {
+      "word": "emblazon",
+      "start": 41.5375,
+      "end": 42.2875
+    },
+    {
+      "word": "embroil",
+      "start": 42.65,
+      "end": 43.3375
+    },
+    {
+      "word": "emend",
+      "start": 43.7,
+      "end": 44.2125
+    },
+    {
+      "word": "emissary",
+      "start": 44.5875,
+      "end": 45.225
+    },
+    {
+      "word": "enamor",
+      "start": 45.5875,
+      "end": 46.0375
+    },
+    {
+      "word": "encomium",
+      "start": 46.425,
+      "end": 47.1625
+    },
+    {
+      "word": "encumber",
+      "start": 47.55,
+      "end": 48.25
+    },
+    {
+      "word": "enervate",
+      "start": 48.6125,
+      "end": 49.1875
+    },
+    {
+      "word": "engender",
+      "start": 49.575,
+      "end": 50.275
+    },
+    {
+      "word": "enjoin",
+      "start": 50.6625,
+      "end": 51.325
+    },
+    {
+      "word": "ennui",
+      "start": 51.7125,
+      "end": 52.2125
+    },
+    {
+      "word": "ensconce",
+      "start": 52.575,
+      "end": 53.35
+    },
+    {
+      "word": "ensign",
+      "start": 53.7375,
+      "end": 54.3
+    },
+    {
+      "word": "enthrall",
+      "start": 54.675,
+      "end": 55.35
+    },
+    {
+      "word": "entreat",
+      "start": 55.725,
+      "end": 56.3125
+    },
+    {
+      "word": "enumerate",
+      "start": 56.6875,
+      "end": 57.4
+    },
+    {
+      "word": "ephemeral",
+      "start": 57.7625,
+      "end": 58.4875
+    },
+    {
+      "word": "epigram",
+      "start": 58.8625,
+      "end": 59.5
+    },
+    {
+      "word": "epistle",
+      "start": 59.8625,
+      "end": 60.5125
+    },
+    {
+      "word": "epithet",
+      "start": 60.8875,
+      "end": 61.4625
+    },
+    {
+      "word": "equable",
+      "start": 61.8625,
+      "end": 62.4
+    },
+    {
+      "word": "equestrian",
+      "start": 62.7875,
+      "end": 63.6375
+    },
+    {
+      "word": "equivocal",
+      "start": 64.0125,
+      "end": 64.7625
+    },
+    {
+      "word": "erudite",
+      "start": 65.1375,
+      "end": 65.6625
+    },
+    {
+      "word": "esoteric",
+      "start": 66.0375,
+      "end": 66.7625
+    },
+    {
+      "word": "espouse",
+      "start": 67.1375,
+      "end": 67.925
+    },
+    {
+      "word": "estuary",
+      "start": 68.3,
+      "end": 68.9875
+    },
+    {
+      "word": "ethos",
+      "start": 69.3625,
+      "end": 70
+    },
+    {
+      "word": "eugenics",
+      "start": 70.3625,
+      "end": 71.075
+    },
+    {
+      "word": "euphemism",
+      "start": 71.4375,
+      "end": 72.1875
+    },
+    {
+      "word": "euthanasia",
+      "start": 72.5375,
+      "end": 73.325
+    },
+    {
+      "word": "evasive",
+      "start": 73.6875,
+      "end": 74.425
+    },
+    {
+      "word": "evince",
+      "start": 74.8125,
+      "end": 75.4875
+    },
+    {
+      "word": "exacting",
+      "start": 75.8375,
+      "end": 76.575
+    },
+    {
+      "word": "execrable",
+      "start": 76.95,
+      "end": 77.6375
+    },
+    {
+      "word": "exemplar",
+      "start": 78.0125,
+      "end": 78.7125
+    },
+    {
+      "word": "exemplify",
+      "start": 79.1,
+      "end": 79.9125
+    },
+    {
+      "word": "exigency",
+      "start": 80.275,
+      "end": 81.075
+    },
+    {
+      "word": "existential",
+      "start": 81.475,
+      "end": 82.325
+    },
+    {
+      "word": "exonerate",
+      "start": 82.6875,
+      "end": 83.4125
+    },
+    {
+      "word": "exorcise",
+      "start": 83.8,
+      "end": 84.7
+    },
+    {
+      "word": "expedient",
+      "start": 85.05,
+      "end": 85.8125
+    },
+    {
+      "word": "expeditious",
+      "start": 86.2,
+      "end": 87.1375
+    },
+    {
+      "word": "expiate",
+      "start": 87.525,
+      "end": 88.225
+    },
+    {
+      "word": "expound",
+      "start": 88.6,
+      "end": 89.325
+    },
+    {
+      "word": "expunge",
+      "start": 89.7,
+      "end": 90.4875
+    },
+    {
+      "word": "extant",
+      "start": 90.85,
+      "end": 91.3875
+    },
+    {
+      "word": "extenuate",
+      "start": 91.7625,
+      "end": 92.625
+    },
+    {
+      "word": "extort",
+      "start": 93,
+      "end": 93.6
+    },
+    {
+      "word": "extraneous",
+      "start": 93.95,
+      "end": 94.9875
+    },
+    {
+      "word": "extricate",
+      "start": 95.35,
+      "end": 96.0875
+    },
+    {
+      "word": "extrovert",
+      "start": 96.4375,
+      "end": 97.1125
+    },
+    {
+      "word": "exult",
+      "start": 97.4625,
+      "end": 98.025
+    },
+    {
+      "word": "facile",
+      "start": 98.3875,
+      "end": 98.8875
+    },
+    {
+      "word": "factious",
+      "start": 99.325,
+      "end": 100.0125
+    },
+    {
+      "word": "fallacy",
+      "start": 100.45,
+      "end": 101.0375
+    },
+    {
+      "word": "fallow",
+      "start": 101.45,
+      "end": 101.975
+    },
+    {
+      "word": "fastidious",
+      "start": 102.425,
+      "end": 103.275
+    },
+    {
+      "word": "fathom",
+      "start": 103.7625,
+      "end": 104.2625
+    }
+  ]
+}

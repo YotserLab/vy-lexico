@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-019.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "prim",
+      "start": 0.075,
+      "end": 0.475
+    },
+    {
+      "word": "primeval",
+      "start": 0.8625,
+      "end": 1.5375
+    },
+    {
+      "word": "primp",
+      "start": 1.925,
+      "end": 2.3625
+    },
+    {
+      "word": "privilege",
+      "start": 2.75,
+      "end": 3.375
+    },
+    {
+      "word": "probability",
+      "start": 3.75,
+      "end": 4.5125
+    },
+    {
+      "word": "probity",
+      "start": 4.9,
+      "end": 5.4625
+    },
+    {
+      "word": "procreate",
+      "start": 5.85,
+      "end": 6.5375
+    },
+    {
+      "word": "prodigal",
+      "start": 6.925,
+      "end": 7.5
+    },
+    {
+      "word": "proffer",
+      "start": 7.8875,
+      "end": 8.3875
+    },
+    {
+      "word": "profound",
+      "start": 8.7625,
+      "end": 9.4625
+    },
+    {
+      "word": "progenitor",
+      "start": 9.8625,
+      "end": 10.6
+    },
+    {
+      "word": "prognosticate",
+      "start": 10.9875,
+      "end": 12
+    },
+    {
+      "word": "projectile",
+      "start": 12.3875,
+      "end": 13.05
+    },
+    {
+      "word": "prolific",
+      "start": 13.4375,
+      "end": 14.0125
+    },
+    {
+      "word": "prolong",
+      "start": 14.3875,
+      "end": 15
+    },
+    {
+      "word": "promiscuous",
+      "start": 15.3875,
+      "end": 16.3125
+    },
+    {
+      "word": "promulgate",
+      "start": 16.7125,
+      "end": 17.45
+    },
+    {
+      "word": "propensity",
+      "start": 17.8375,
+      "end": 18.5625
+    },
+    {
+      "word": "propinquity",
+      "start": 18.9625,
+      "end": 19.6625
+    },
+    {
+      "word": "proponent",
+      "start": 20.05,
+      "end": 20.65
+    },
+    {
+      "word": "propose",
+      "start": 21.05,
+      "end": 21.6875
+    },
+    {
+      "word": "proprietary",
+      "start": 22.05,
+      "end": 22.975
+    },
+    {
+      "word": "prosaic",
+      "start": 23.375,
+      "end": 24
+    },
+    {
+      "word": "prosecute",
+      "start": 24.4,
+      "end": 25.1
+    },
+    {
+      "word": "prospect",
+      "start": 25.5125,
+      "end": 26.175
+    },
+    {
+      "word": "prosperity",
+      "start": 26.5625,
+      "end": 27.35
+    },
+    {
+      "word": "protean",
+      "start": 27.7375,
+      "end": 28.325
+    },
+    {
+      "word": "prototype",
+      "start": 28.7125,
+      "end": 29.375
+    },
+    {
+      "word": "protuberance",
+      "start": 29.775,
+      "end": 30.625
+    },
+    {
+      "word": "proverb",
+      "start": 30.9875,
+      "end": 31.4375
+    },
+    {
+      "word": "provincial",
+      "start": 31.825,
+      "end": 32.6125
+    },
+    {
+      "word": "proviso",
+      "start": 33.0125,
+      "end": 33.7125
+    },
+    {
+      "word": "provoke",
+      "start": 34.0875,
+      "end": 34.6375
+    },
+    {
+      "word": "proximity",
+      "start": 35.0125,
+      "end": 35.775
+    },
+    {
+      "word": "prudent",
+      "start": 36.15,
+      "end": 36.6
+    },
+    {
+      "word": "prurient",
+      "start": 36.975,
+      "end": 37.5875
+    },
+    {
+      "word": "psyche",
+      "start": 37.975,
+      "end": 38.5875
+    },
+    {
+      "word": "puckish",
+      "start": 38.9625,
+      "end": 39.5625
+    },
+    {
+      "word": "pugnacious",
+      "start": 39.9625,
+      "end": 40.9
+    },
+    {
+      "word": "pulmonary",
+      "start": 41.275,
+      "end": 41.9625
+    },
+    {
+      "word": "pulsate",
+      "start": 42.35,
+      "end": 42.9125
+    },
+    {
+      "word": "punctilious",
+      "start": 43.3,
+      "end": 44.2875
+    },
+    {
+      "word": "puncture",
+      "start": 44.6625,
+      "end": 45.1875
+    },
+    {
+      "word": "punitive",
+      "start": 45.5625,
+      "end": 46.175
+    },
+    {
+      "word": "purgatory",
+      "start": 46.5625,
+      "end": 47.275
+    },
+    {
+      "word": "puritanical",
+      "start": 47.675,
+      "end": 48.5125
+    },
+    {
+      "word": "purveyor",
+      "start": 48.8875,
+      "end": 49.475
+    },
+    {
+      "word": "putrefy",
+      "start": 49.8625,
+      "end": 50.525
+    },
+    {
+      "word": "quack",
+      "start": 50.9375,
+      "end": 51.425
+    },
+    {
+      "word": "quagmire",
+      "start": 51.8125,
+      "end": 52.4875
+    },
+    {
+      "word": "qualify",
+      "start": 52.875,
+      "end": 53.4875
+    },
+    {
+      "word": "quandary",
+      "start": 53.875,
+      "end": 54.5
+    },
+    {
+      "word": "quantity",
+      "start": 54.8875,
+      "end": 55.4625
+    },
+    {
+      "word": "quarrel",
+      "start": 55.85,
+      "end": 56.325
+    },
+    {
+      "word": "quasi",
+      "start": 56.7125,
+      "end": 57.225
+    },
+    {
+      "word": "queasy",
+      "start": 57.6125,
+      "end": 58.1875
+    },
+    {
+      "word": "querulous",
+      "start": 58.575,
+      "end": 59.3375
+    },
+    {
+      "word": "queue",
+      "start": 59.7375,
+      "end": 60.1
+    },
+    {
+      "word": "quietude",
+      "start": 60.4875,
+      "end": 61.1875
+    },
+    {
+      "word": "quip",
+      "start": 61.575,
+      "end": 62.0375
+    },
+    {
+      "word": "quixotic",
+      "start": 62.4125,
+      "end": 63.1875
+    },
+    {
+      "word": "quota",
+      "start": 63.575,
+      "end": 64.0625
+    },
+    {
+      "word": "raconteur",
+      "start": 64.425,
+      "end": 65.1125
+    },
+    {
+      "word": "radical",
+      "start": 65.45,
+      "end": 66.0625
+    },
+    {
+      "word": "raiment",
+      "start": 66.425,
+      "end": 66.975
+    },
+    {
+      "word": "ramification",
+      "start": 67.3375,
+      "end": 68.3
+    },
+    {
+      "word": "rampart",
+      "start": 68.65,
+      "end": 69.3375
+    },
+    {
+      "word": "rancor",
+      "start": 69.7,
+      "end": 70.2125
+    },
+    {
+      "word": "ransack",
+      "start": 70.5625,
+      "end": 71.1875
+    },
+    {
+      "word": "rapacious",
+      "start": 71.5375,
+      "end": 72.45
+    },
+    {
+      "word": "rapture",
+      "start": 72.7875,
+      "end": 73.35
+    },
+    {
+      "word": "rasp",
+      "start": 73.725,
+      "end": 74.2625
+    },
+    {
+      "word": "rational",
+      "start": 74.6125,
+      "end": 75.25
+    },
+    {
+      "word": "raucous",
+      "start": 75.6125,
+      "end": 76.275
+    },
+    {
+      "word": "ravel",
+      "start": 76.6375,
+      "end": 77.2125
+    },
+    {
+      "word": "ravish",
+      "start": 77.575,
+      "end": 78.25
+    },
+    {
+      "word": "realm",
+      "start": 78.6,
+      "end": 79.025
+    },
+    {
+      "word": "rebuke",
+      "start": 79.375,
+      "end": 79.9375
+    },
+    {
+      "word": "recant",
+      "start": 80.3,
+      "end": 80.9875
+    },
+    {
+      "word": "receptive",
+      "start": 81.325,
+      "end": 82.0875
+    },
+    {
+      "word": "recidivism",
+      "start": 82.4375,
+      "end": 83.25
+    },
+    {
+      "word": "reciprocate",
+      "start": 83.5875,
+      "end": 84.3875
+    },
+    {
+      "word": "reckless",
+      "start": 84.7375,
+      "end": 85.4125
+    },
+    {
+      "word": "recline",
+      "start": 85.7625,
+      "end": 86.3
+    },
+    {
+      "word": "recondite",
+      "start": 86.65,
+      "end": 87.2375
+    },
+    {
+      "word": "recoup",
+      "start": 87.6,
+      "end": 88.1375
+    },
+    {
+      "word": "recrimination",
+      "start": 88.475,
+      "end": 89.3875
+    },
+    {
+      "word": "recumbent",
+      "start": 89.75,
+      "end": 90.45
+    },
+    {
+      "word": "redolent",
+      "start": 90.8,
+      "end": 91.3125
+    },
+    {
+      "word": "redundant",
+      "start": 91.6625,
+      "end": 92.2875
+    },
+    {
+      "word": "refract",
+      "start": 92.6625,
+      "end": 93.2625
+    },
+    {
+      "word": "refuge",
+      "start": 93.6,
+      "end": 94.3
+    },
+    {
+      "word": "refurbish",
+      "start": 94.6375,
+      "end": 95.4625
+    },
+    {
+      "word": "regalia",
+      "start": 95.8,
+      "end": 96.4375
+    },
+    {
+      "word": "regime",
+      "start": 96.8375,
+      "end": 97.3375
+    },
+    {
+      "word": "regress",
+      "start": 97.7,
+      "end": 98.35
+    },
+    {
+      "word": "reimburse",
+      "start": 98.7,
+      "end": 99.5
+    },
+    {
+      "word": "reinstate",
+      "start": 99.85,
+      "end": 100.6375
+    },
+    {
+      "word": "relapse",
+      "start": 101.0125,
+      "end": 101.6875
+    },
+    {
+      "word": "relentless",
+      "start": 102.0375,
+      "end": 102.9
+    }
+  ]
+}

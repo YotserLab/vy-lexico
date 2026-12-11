@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-017.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "matriarch",
+      "start": 0.0625,
+      "end": 0.7875
+    },
+    {
+      "word": "maudlin",
+      "start": 1.15,
+      "end": 1.75
+    },
+    {
+      "word": "mawkish",
+      "start": 2.1125,
+      "end": 2.8125
+    },
+    {
+      "word": "meander",
+      "start": 3.1875,
+      "end": 3.7875
+    },
+    {
+      "word": "mediocrity",
+      "start": 4.175,
+      "end": 5.025
+    },
+    {
+      "word": "melange",
+      "start": 5.3875,
+      "end": 6.1375
+    },
+    {
+      "word": "mellifluous",
+      "start": 6.5,
+      "end": 7.475
+    },
+    {
+      "word": "mendacity",
+      "start": 7.85,
+      "end": 8.6
+    },
+    {
+      "word": "meritorious",
+      "start": 8.9875,
+      "end": 9.9125
+    },
+    {
+      "word": "metamorphosis",
+      "start": 10.275,
+      "end": 11.2875
+    },
+    {
+      "word": "mete",
+      "start": 11.65,
+      "end": 12.1
+    },
+    {
+      "word": "microcosm",
+      "start": 12.4625,
+      "end": 13.2875
+    },
+    {
+      "word": "milieu",
+      "start": 13.6625,
+      "end": 14.1375
+    },
+    {
+      "word": "milliner",
+      "start": 14.5375,
+      "end": 15.0875
+    },
+    {
+      "word": "minion",
+      "start": 15.45,
+      "end": 15.9
+    },
+    {
+      "word": "misapprehension",
+      "start": 16.275,
+      "end": 17.25
+    },
+    {
+      "word": "misconstrue",
+      "start": 17.625,
+      "end": 18.4125
+    },
+    {
+      "word": "misdemeanor",
+      "start": 18.7875,
+      "end": 19.625
+    },
+    {
+      "word": "misnomer",
+      "start": 20.0125,
+      "end": 20.7
+    },
+    {
+      "word": "mnemonic",
+      "start": 21.05,
+      "end": 21.7875
+    },
+    {
+      "word": "modish",
+      "start": 22.1875,
+      "end": 22.8125
+    },
+    {
+      "word": "mogul",
+      "start": 23.2125,
+      "end": 23.7375
+    },
+    {
+      "word": "mollycoddle",
+      "start": 24.0875,
+      "end": 24.9875
+    },
+    {
+      "word": "monastic",
+      "start": 25.35,
+      "end": 26.15
+    },
+    {
+      "word": "monolith",
+      "start": 26.525,
+      "end": 27.1625
+    },
+    {
+      "word": "moot",
+      "start": 27.525,
+      "end": 27.95
+    },
+    {
+      "word": "mores",
+      "start": 28.325,
+      "end": 29.025
+    },
+    {
+      "word": "morose",
+      "start": 29.3875,
+      "end": 30.0125
+    },
+    {
+      "word": "mortify",
+      "start": 30.375,
+      "end": 30.9625
+    },
+    {
+      "word": "mountebank",
+      "start": 31.3125,
+      "end": 32
+    },
+    {
+      "word": "mulct",
+      "start": 32.375,
+      "end": 32.8125
+    },
+    {
+      "word": "multilateral",
+      "start": 33.2,
+      "end": 34.1375
+    },
+    {
+      "word": "murk",
+      "start": 34.5,
+      "end": 34.975
+    },
+    {
+      "word": "naive",
+      "start": 35.35,
+      "end": 36.0125
+    },
+    {
+      "word": "narrative",
+      "start": 36.4,
+      "end": 37.0375
+    },
+    {
+      "word": "nausea",
+      "start": 37.4,
+      "end": 37.95
+    },
+    {
+      "word": "necromancy",
+      "start": 38.2875,
+      "end": 39.075
+    },
+    {
+      "word": "negligence",
+      "start": 39.4625,
+      "end": 40.2625
+    },
+    {
+      "word": "nemesis",
+      "start": 40.6625,
+      "end": 41.4875
+    },
+    {
+      "word": "nepotism",
+      "start": 41.8625,
+      "end": 42.5375
+    },
+    {
+      "word": "neurosis",
+      "start": 42.8875,
+      "end": 43.7375
+    },
+    {
+      "word": "nib",
+      "start": 44.125,
+      "end": 44.5625
+    },
+    {
+      "word": "niggardly",
+      "start": 44.9,
+      "end": 45.5375
+    },
+    {
+      "word": "nirvana",
+      "start": 45.8875,
+      "end": 46.6125
+    },
+    {
+      "word": "noisome",
+      "start": 47,
+      "end": 47.475
+    },
+    {
+      "word": "nominal",
+      "start": 47.85,
+      "end": 48.475
+    },
+    {
+      "word": "nondescript",
+      "start": 48.8625,
+      "end": 49.75
+    },
+    {
+      "word": "nonsequitur",
+      "start": 50.1375,
+      "end": 51.0125
+    },
+    {
+      "word": "notable",
+      "start": 51.4,
+      "end": 52.0625
+    },
+    {
+      "word": "nouveau",
+      "start": 52.45,
+      "end": 52.8875
+    },
+    {
+      "word": "novice",
+      "start": 53.2625,
+      "end": 53.9125
+    },
+    {
+      "word": "nubile",
+      "start": 54.3,
+      "end": 54.8
+    },
+    {
+      "word": "nugatory",
+      "start": 55.15,
+      "end": 55.825
+    },
+    {
+      "word": "numinous",
+      "start": 56.2,
+      "end": 56.95
+    },
+    {
+      "word": "nurture",
+      "start": 57.3125,
+      "end": 57.8375
+    },
+    {
+      "word": "oath",
+      "start": 58.225,
+      "end": 58.65
+    },
+    {
+      "word": "obelisk",
+      "start": 59.025,
+      "end": 59.675
+    },
+    {
+      "word": "obituary",
+      "start": 60.05,
+      "end": 60.8
+    },
+    {
+      "word": "oblation",
+      "start": 61.1625,
+      "end": 61.875
+    },
+    {
+      "word": "oblique",
+      "start": 62.25,
+      "end": 62.85
+    },
+    {
+      "word": "oblivious",
+      "start": 63.2125,
+      "end": 64.0125
+    },
+    {
+      "word": "obscure",
+      "start": 64.375,
+      "end": 65.0125
+    },
+    {
+      "word": "obsession",
+      "start": 65.3625,
+      "end": 66.0875
+    },
+    {
+      "word": "obstinate",
+      "start": 66.4375,
+      "end": 67.0625
+    },
+    {
+      "word": "obtrude",
+      "start": 67.4125,
+      "end": 68
+    },
+    {
+      "word": "occidental",
+      "start": 68.3625,
+      "end": 69.15
+    },
+    {
+      "word": "odious",
+      "start": 69.525,
+      "end": 70.175
+    },
+    {
+      "word": "odyssey",
+      "start": 70.55,
+      "end": 71.0875
+    },
+    {
+      "word": "officious",
+      "start": 71.475,
+      "end": 72.375
+    },
+    {
+      "word": "olfactory",
+      "start": 72.7125,
+      "end": 73.475
+    },
+    {
+      "word": "ominous",
+      "start": 73.8625,
+      "end": 74.55
+    },
+    {
+      "word": "omniscient",
+      "start": 74.9125,
+      "end": 75.5125
+    },
+    {
+      "word": "onomatopoeia",
+      "start": 75.9125,
+      "end": 76.7875
+    },
+    {
+      "word": "opaque",
+      "start": 77.1625,
+      "end": 77.7125
+    },
+    {
+      "word": "opinionated",
+      "start": 78.0875,
+      "end": 78.9125
+    },
+    {
+      "word": "oppress",
+      "start": 79.3,
+      "end": 79.9625
+    },
+    {
+      "word": "optimal",
+      "start": 80.35,
+      "end": 80.9125
+    },
+    {
+      "word": "opus",
+      "start": 81.3,
+      "end": 81.9
+    },
+    {
+      "word": "oration",
+      "start": 82.25,
+      "end": 82.875
+    },
+    {
+      "word": "ordain",
+      "start": 83.225,
+      "end": 83.7625
+    },
+    {
+      "word": "ordnance",
+      "start": 84.1375,
+      "end": 84.675
+    },
+    {
+      "word": "ornate",
+      "start": 85.0375,
+      "end": 85.5875
+    },
+    {
+      "word": "orthography",
+      "start": 85.9625,
+      "end": 86.725
+    },
+    {
+      "word": "ostensible",
+      "start": 87.1375,
+      "end": 87.975
+    },
+    {
+      "word": "oust",
+      "start": 88.3625,
+      "end": 88.9
+    },
+    {
+      "word": "outset",
+      "start": 89.3,
+      "end": 89.8625
+    },
+    {
+      "word": "outwit",
+      "start": 90.25,
+      "end": 90.875
+    },
+    {
+      "word": "overhaul",
+      "start": 91.2375,
+      "end": 91.825
+    },
+    {
+      "word": "overture",
+      "start": 92.2125,
+      "end": 92.775
+    },
+    {
+      "word": "overwrought",
+      "start": 93.1625,
+      "end": 93.8
+    },
+    {
+      "word": "pacify",
+      "start": 94.1625,
+      "end": 94.8
+    },
+    {
+      "word": "pageant",
+      "start": 95.1875,
+      "end": 95.75
+    },
+    {
+      "word": "palatial",
+      "start": 96.125,
+      "end": 96.775
+    },
+    {
+      "word": "palette",
+      "start": 97.1625,
+      "end": 97.6375
+    },
+    {
+      "word": "palliate",
+      "start": 98.025,
+      "end": 98.6
+    },
+    {
+      "word": "palpitate",
+      "start": 99,
+      "end": 99.6875
+    },
+    {
+      "word": "panache",
+      "start": 100.075,
+      "end": 100.7
+    },
+    {
+      "word": "pander",
+      "start": 101.075,
+      "end": 101.6
+    },
+    {
+      "word": "pantheon",
+      "start": 101.9875,
+      "end": 102.6125
+    },
+    {
+      "word": "parable",
+      "start": 103.0125,
+      "end": 103.5875
+    }
+  ]
+}

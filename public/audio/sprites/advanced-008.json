@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-008.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "battlement",
+      "start": 0.075,
+      "end": 0.65
+    },
+    {
+      "word": "baulk",
+      "start": 1.025,
+      "end": 1.3875
+    },
+    {
+      "word": "bauxite",
+      "start": 1.7625,
+      "end": 2.35
+    },
+    {
+      "word": "bawd",
+      "start": 2.75,
+      "end": 3.1
+    },
+    {
+      "word": "bawdy",
+      "start": 3.4875,
+      "end": 3.925
+    },
+    {
+      "word": "bazooka",
+      "start": 4.2875,
+      "end": 4.9125
+    },
+    {
+      "word": "beachcomber",
+      "start": 5.3,
+      "end": 5.925
+    },
+    {
+      "word": "beachfront",
+      "start": 6.2875,
+      "end": 6.925
+    },
+    {
+      "word": "beacon",
+      "start": 7.3125,
+      "end": 7.725
+    },
+    {
+      "word": "beadle",
+      "start": 8.1,
+      "end": 8.5375
+    },
+    {
+      "word": "beady",
+      "start": 8.9,
+      "end": 9.3
+    },
+    {
+      "word": "beagle",
+      "start": 9.6625,
+      "end": 10.125
+    },
+    {
+      "word": "beanbag",
+      "start": 10.5125,
+      "end": 11.1125
+    },
+    {
+      "word": "beanpole",
+      "start": 11.4875,
+      "end": 12.0875
+    },
+    {
+      "word": "beanstalk",
+      "start": 12.45,
+      "end": 13.1875
+    },
+    {
+      "word": "bearded",
+      "start": 13.5625,
+      "end": 13.9875
+    },
+    {
+      "word": "bearish",
+      "start": 14.375,
+      "end": 14.9125
+    },
+    {
+      "word": "bearskin",
+      "start": 15.3125,
+      "end": 15.9125
+    },
+    {
+      "word": "beatify",
+      "start": 16.2875,
+      "end": 17.0375
+    },
+    {
+      "word": "beatitude",
+      "start": 17.4375,
+      "end": 18.1375
+    },
+    {
+      "word": "beatnik",
+      "start": 18.525,
+      "end": 19.1
+    },
+    {
+      "word": "beau",
+      "start": 19.4875,
+      "end": 19.825
+    },
+    {
+      "word": "becalm",
+      "start": 20.2125,
+      "end": 20.7625
+    },
+    {
+      "word": "bechance",
+      "start": 21.1375,
+      "end": 21.8875
+    },
+    {
+      "word": "becloud",
+      "start": 22.275,
+      "end": 22.8875
+    },
+    {
+      "word": "bedbug",
+      "start": 23.275,
+      "end": 23.7375
+    },
+    {
+      "word": "bedchamber",
+      "start": 24.1375,
+      "end": 24.8
+    },
+    {
+      "word": "bedeck",
+      "start": 25.15,
+      "end": 25.5875
+    },
+    {
+      "word": "bedfellow",
+      "start": 25.9625,
+      "end": 26.625
+    },
+    {
+      "word": "bedpan",
+      "start": 27.025,
+      "end": 27.5375
+    },
+    {
+      "word": "bedpost",
+      "start": 27.9125,
+      "end": 28.575
+    },
+    {
+      "word": "bedraggled",
+      "start": 28.95,
+      "end": 29.625
+    },
+    {
+      "word": "bedside",
+      "start": 30,
+      "end": 30.6
+    },
+    {
+      "word": "bedsore",
+      "start": 31,
+      "end": 31.6125
+    },
+    {
+      "word": "bedstead",
+      "start": 31.9875,
+      "end": 32.5375
+    },
+    {
+      "word": "beefcake",
+      "start": 32.925,
+      "end": 33.575
+    },
+    {
+      "word": "beefsteak",
+      "start": 33.95,
+      "end": 34.575
+    },
+    {
+      "word": "beekeeper",
+      "start": 34.9625,
+      "end": 35.55
+    },
+    {
+      "word": "beeper",
+      "start": 35.9375,
+      "end": 36.3875
+    },
+    {
+      "word": "beery",
+      "start": 36.75,
+      "end": 37.125
+    },
+    {
+      "word": "beetroot",
+      "start": 37.5125,
+      "end": 38.1
+    },
+    {
+      "word": "befit",
+      "start": 38.5,
+      "end": 39.0125
+    },
+    {
+      "word": "beforehand",
+      "start": 39.4125,
+      "end": 40.2125
+    },
+    {
+      "word": "befoul",
+      "start": 40.5875,
+      "end": 41.1625
+    },
+    {
+      "word": "befuddle",
+      "start": 41.5375,
+      "end": 42.15
+    },
+    {
+      "word": "beget",
+      "start": 42.55,
+      "end": 43.0625
+    },
+    {
+      "word": "begonia",
+      "start": 43.425,
+      "end": 44.125
+    },
+    {
+      "word": "beheld",
+      "start": 44.5,
+      "end": 45.0125
+    },
+    {
+      "word": "behemoth",
+      "start": 45.375,
+      "end": 46.0875
+    },
+    {
+      "word": "behold",
+      "start": 46.4625,
+      "end": 47.05
+    },
+    {
+      "word": "beholden",
+      "start": 47.425,
+      "end": 48.1
+    },
+    {
+      "word": "behoove",
+      "start": 48.4875,
+      "end": 49.125
+    },
+    {
+      "word": "belated",
+      "start": 49.5,
+      "end": 50.05
+    },
+    {
+      "word": "beldam",
+      "start": 50.4375,
+      "end": 50.8875
+    },
+    {
+      "word": "beleaguered",
+      "start": 51.2625,
+      "end": 51.8375
+    },
+    {
+      "word": "belittle",
+      "start": 52.2,
+      "end": 52.7
+    },
+    {
+      "word": "belladonna",
+      "start": 53.075,
+      "end": 53.7375
+    },
+    {
+      "word": "bellhop",
+      "start": 54.125,
+      "end": 54.6375
+    },
+    {
+      "word": "bellicosity",
+      "start": 55,
+      "end": 55.8125
+    },
+    {
+      "word": "belligerence",
+      "start": 56.2125,
+      "end": 56.975
+    },
+    {
+      "word": "belligerent",
+      "start": 57.3625,
+      "end": 57.975
+    },
+    {
+      "word": "bellyache",
+      "start": 58.375,
+      "end": 58.925
+    },
+    {
+      "word": "bellybutton",
+      "start": 59.3125,
+      "end": 59.925
+    },
+    {
+      "word": "bellyful",
+      "start": 60.3125,
+      "end": 60.9
+    },
+    {
+      "word": "beltline",
+      "start": 61.3,
+      "end": 61.8875
+    },
+    {
+      "word": "beluga",
+      "start": 62.2625,
+      "end": 62.8
+    },
+    {
+      "word": "belvedere",
+      "start": 63.175,
+      "end": 63.825
+    },
+    {
+      "word": "bemuse",
+      "start": 64.1875,
+      "end": 64.8625
+    },
+    {
+      "word": "benchmark",
+      "start": 65.25,
+      "end": 65.925
+    },
+    {
+      "word": "bender",
+      "start": 66.3125,
+      "end": 66.7375
+    },
+    {
+      "word": "benediction",
+      "start": 67.1125,
+      "end": 67.825
+    },
+    {
+      "word": "benefaction",
+      "start": 68.2125,
+      "end": 69
+    },
+    {
+      "word": "benefactor",
+      "start": 69.3875,
+      "end": 70.075
+    },
+    {
+      "word": "beneficence",
+      "start": 70.4625,
+      "end": 71.2625
+    },
+    {
+      "word": "beneficent",
+      "start": 71.6375,
+      "end": 72.2875
+    },
+    {
+      "word": "beneficiary",
+      "start": 72.675,
+      "end": 73.55
+    },
+    {
+      "word": "benevolent",
+      "start": 73.95,
+      "end": 74.6125
+    },
+    {
+      "word": "benighted",
+      "start": 75,
+      "end": 75.5625
+    },
+    {
+      "word": "benignity",
+      "start": 75.95,
+      "end": 76.55
+    },
+    {
+      "word": "benison",
+      "start": 76.925,
+      "end": 77.4625
+    },
+    {
+      "word": "benzene",
+      "start": 77.85,
+      "end": 78.4375
+    },
+    {
+      "word": "benzine",
+      "start": 78.775,
+      "end": 79.4375
+    },
+    {
+      "word": "bequeath",
+      "start": 79.8375,
+      "end": 80.4125
+    },
+    {
+      "word": "bequeathal",
+      "start": 80.8,
+      "end": 81.4125
+    },
+    {
+      "word": "berate",
+      "start": 81.8,
+      "end": 82.325
+    },
+    {
+      "word": "bereft",
+      "start": 82.7,
+      "end": 83.3
+    },
+    {
+      "word": "berg",
+      "start": 83.7,
+      "end": 84.0625
+    },
+    {
+      "word": "bergamot",
+      "start": 84.45,
+      "end": 85.05
+    },
+    {
+      "word": "beriberi",
+      "start": 85.4375,
+      "end": 86.1
+    },
+    {
+      "word": "beryl",
+      "start": 86.475,
+      "end": 86.8875
+    },
+    {
+      "word": "beryllium",
+      "start": 87.2625,
+      "end": 87.9875
+    },
+    {
+      "word": "beseech",
+      "start": 88.35,
+      "end": 89
+    },
+    {
+      "word": "besiege",
+      "start": 89.375,
+      "end": 90.0625
+    },
+    {
+      "word": "besot",
+      "start": 90.4375,
+      "end": 90.95
+    },
+    {
+      "word": "bespatter",
+      "start": 91.325,
+      "end": 91.8875
+    },
+    {
+      "word": "bespeak",
+      "start": 92.275,
+      "end": 92.9125
+    },
+    {
+      "word": "bespoke",
+      "start": 93.3,
+      "end": 93.85
+    },
+    {
+      "word": "bestiary",
+      "start": 94.2375,
+      "end": 94.9125
+    },
+    {
+      "word": "bestowal",
+      "start": 95.2875,
+      "end": 95.9125
+    },
+    {
+      "word": "bestride",
+      "start": 96.2625,
+      "end": 96.9625
+    }
+  ]
+}

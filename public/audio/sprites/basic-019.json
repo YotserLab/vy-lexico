@@ -1,0 +1,507 @@
+{
+  "audio": "basic-019.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "root",
+      "start": 0.05,
+      "end": 0.5375
+    },
+    {
+      "word": "rose",
+      "start": 0.8875,
+      "end": 1.5125
+    },
+    {
+      "word": "round",
+      "start": 1.875,
+      "end": 2.4125
+    },
+    {
+      "word": "route",
+      "start": 2.7875,
+      "end": 3.2375
+    },
+    {
+      "word": "row",
+      "start": 3.6,
+      "end": 4.0125
+    },
+    {
+      "word": "rub",
+      "start": 4.375,
+      "end": 4.7625
+    },
+    {
+      "word": "rubbish",
+      "start": 5.1,
+      "end": 5.75
+    },
+    {
+      "word": "rude",
+      "start": 6.0875,
+      "end": 6.5625
+    },
+    {
+      "word": "ruin",
+      "start": 6.9,
+      "end": 7.325
+    },
+    {
+      "word": "ruler",
+      "start": 7.6875,
+      "end": 8.2
+    },
+    {
+      "word": "runner",
+      "start": 8.5375,
+      "end": 8.9875
+    },
+    {
+      "word": "rural",
+      "start": 9.35,
+      "end": 9.7875
+    },
+    {
+      "word": "rust",
+      "start": 10.15,
+      "end": 10.65
+    },
+    {
+      "word": "safe",
+      "start": 11.0125,
+      "end": 11.575
+    },
+    {
+      "word": "sail",
+      "start": 11.925,
+      "end": 12.4375
+    },
+    {
+      "word": "sailor",
+      "start": 12.825,
+      "end": 13.3875
+    },
+    {
+      "word": "salary",
+      "start": 13.75,
+      "end": 14.3625
+    },
+    {
+      "word": "salmon",
+      "start": 14.7,
+      "end": 15.2625
+    },
+    {
+      "word": "salty",
+      "start": 15.6375,
+      "end": 16.3
+    },
+    {
+      "word": "same",
+      "start": 16.65,
+      "end": 17.2125
+    },
+    {
+      "word": "sand",
+      "start": 17.5625,
+      "end": 18.1375
+    },
+    {
+      "word": "sandwich",
+      "start": 18.5125,
+      "end": 19.2875
+    },
+    {
+      "word": "sauce",
+      "start": 19.6375,
+      "end": 20.2375
+    },
+    {
+      "word": "saucer",
+      "start": 20.6,
+      "end": 21.175
+    },
+    {
+      "word": "save",
+      "start": 21.525,
+      "end": 22.0875
+    },
+    {
+      "word": "say",
+      "start": 22.45,
+      "end": 22.9
+    },
+    {
+      "word": "scan",
+      "start": 23.2625,
+      "end": 23.9
+    },
+    {
+      "word": "scared",
+      "start": 24.25,
+      "end": 24.8875
+    },
+    {
+      "word": "scarf",
+      "start": 25.225,
+      "end": 25.8625
+    },
+    {
+      "word": "scene",
+      "start": 26.225,
+      "end": 26.825
+    },
+    {
+      "word": "schedule",
+      "start": 27.1625,
+      "end": 27.7875
+    },
+    {
+      "word": "science",
+      "start": 28.1375,
+      "end": 28.85
+    },
+    {
+      "word": "scientist",
+      "start": 29.2,
+      "end": 30.0125
+    },
+    {
+      "word": "score",
+      "start": 30.375,
+      "end": 30.975
+    },
+    {
+      "word": "scream",
+      "start": 31.3125,
+      "end": 31.9875
+    },
+    {
+      "word": "screw",
+      "start": 32.325,
+      "end": 32.925
+    },
+    {
+      "word": "script",
+      "start": 33.2875,
+      "end": 33.85
+    },
+    {
+      "word": "seafood",
+      "start": 34.225,
+      "end": 34.8875
+    },
+    {
+      "word": "search",
+      "start": 35.2625,
+      "end": 35.85
+    },
+    {
+      "word": "seat",
+      "start": 36.1875,
+      "end": 36.725
+    },
+    {
+      "word": "second",
+      "start": 37.1,
+      "end": 37.675
+    },
+    {
+      "word": "secretary",
+      "start": 38.0375,
+      "end": 38.8375
+    },
+    {
+      "word": "secure",
+      "start": 39.2,
+      "end": 39.8
+    },
+    {
+      "word": "see",
+      "start": 40.1625,
+      "end": 40.65
+    },
+    {
+      "word": "seed",
+      "start": 41.0125,
+      "end": 41.55
+    },
+    {
+      "word": "seem",
+      "start": 41.9125,
+      "end": 42.45
+    },
+    {
+      "word": "self",
+      "start": 42.8125,
+      "end": 43.375
+    },
+    {
+      "word": "sell",
+      "start": 43.725,
+      "end": 44.3
+    },
+    {
+      "word": "semester",
+      "start": 44.65,
+      "end": 45.3875
+    },
+    {
+      "word": "senior",
+      "start": 45.75,
+      "end": 46.3375
+    },
+    {
+      "word": "sensible",
+      "start": 46.725,
+      "end": 47.45
+    },
+    {
+      "word": "sentence",
+      "start": 47.85,
+      "end": 48.625
+    },
+    {
+      "word": "series",
+      "start": 48.9875,
+      "end": 49.7375
+    },
+    {
+      "word": "serious",
+      "start": 50.1125,
+      "end": 50.8875
+    },
+    {
+      "word": "servant",
+      "start": 51.25,
+      "end": 51.8875
+    },
+    {
+      "word": "service",
+      "start": 52.2375,
+      "end": 53
+    },
+    {
+      "word": "set",
+      "start": 53.3625,
+      "end": 53.8375
+    },
+    {
+      "word": "settle",
+      "start": 54.2,
+      "end": 54.7
+    },
+    {
+      "word": "seventeen",
+      "start": 55.075,
+      "end": 55.925
+    },
+    {
+      "word": "several",
+      "start": 56.2875,
+      "end": 56.8875
+    },
+    {
+      "word": "sew",
+      "start": 57.2875,
+      "end": 57.7375
+    },
+    {
+      "word": "shade",
+      "start": 58.1,
+      "end": 58.675
+    },
+    {
+      "word": "shake",
+      "start": 59.0375,
+      "end": 59.6
+    },
+    {
+      "word": "shallow",
+      "start": 59.9875,
+      "end": 60.5875
+    },
+    {
+      "word": "shampoo",
+      "start": 60.9625,
+      "end": 61.6125
+    },
+    {
+      "word": "shape",
+      "start": 61.9875,
+      "end": 62.5375
+    },
+    {
+      "word": "shark",
+      "start": 62.9375,
+      "end": 63.475
+    },
+    {
+      "word": "shave",
+      "start": 63.825,
+      "end": 64.3875
+    },
+    {
+      "word": "shed",
+      "start": 64.775,
+      "end": 65.275
+    },
+    {
+      "word": "sheep",
+      "start": 65.6625,
+      "end": 66.2125
+    },
+    {
+      "word": "shelf",
+      "start": 66.5875,
+      "end": 67.15
+    },
+    {
+      "word": "shelter",
+      "start": 67.5375,
+      "end": 68.125
+    },
+    {
+      "word": "shine",
+      "start": 68.4875,
+      "end": 69.0375
+    },
+    {
+      "word": "shiny",
+      "start": 69.4,
+      "end": 70.025
+    },
+    {
+      "word": "shirt",
+      "start": 70.4125,
+      "end": 70.8875
+    },
+    {
+      "word": "shoe",
+      "start": 71.2875,
+      "end": 71.7375
+    },
+    {
+      "word": "shop",
+      "start": 72.0875,
+      "end": 72.575
+    },
+    {
+      "word": "shopping",
+      "start": 72.9625,
+      "end": 73.55
+    },
+    {
+      "word": "short",
+      "start": 73.9375,
+      "end": 74.475
+    },
+    {
+      "word": "shorts",
+      "start": 74.8625,
+      "end": 75.5125
+    },
+    {
+      "word": "should",
+      "start": 75.9,
+      "end": 76.3375
+    },
+    {
+      "word": "shout",
+      "start": 76.725,
+      "end": 77.225
+    },
+    {
+      "word": "show",
+      "start": 77.6125,
+      "end": 78.075
+    },
+    {
+      "word": "shrimp",
+      "start": 78.475,
+      "end": 79.05
+    },
+    {
+      "word": "shut",
+      "start": 79.45,
+      "end": 79.925
+    },
+    {
+      "word": "sick",
+      "start": 80.3,
+      "end": 80.75
+    },
+    {
+      "word": "side",
+      "start": 81.1,
+      "end": 81.625
+    },
+    {
+      "word": "sigh",
+      "start": 82.0125,
+      "end": 82.4375
+    },
+    {
+      "word": "sign",
+      "start": 82.775,
+      "end": 83.3125
+    },
+    {
+      "word": "signature",
+      "start": 83.6875,
+      "end": 84.4125
+    },
+    {
+      "word": "silence",
+      "start": 84.8,
+      "end": 85.5625
+    },
+    {
+      "word": "silk",
+      "start": 85.925,
+      "end": 86.4375
+    },
+    {
+      "word": "silver",
+      "start": 86.8125,
+      "end": 87.375
+    },
+    {
+      "word": "simple",
+      "start": 87.725,
+      "end": 88.275
+    },
+    {
+      "word": "simply",
+      "start": 88.65,
+      "end": 89.2375
+    },
+    {
+      "word": "sincere",
+      "start": 89.5875,
+      "end": 90.275
+    },
+    {
+      "word": "singer",
+      "start": 90.6625,
+      "end": 91.2
+    },
+    {
+      "word": "sink",
+      "start": 91.5875,
+      "end": 92.1
+    },
+    {
+      "word": "sir",
+      "start": 92.4625,
+      "end": 92.925
+    },
+    {
+      "word": "sit",
+      "start": 93.3125,
+      "end": 93.775
+    }
+  ]
+}

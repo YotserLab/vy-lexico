@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-003.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "attire",
+      "start": 0.1,
+      "end": 0.7375
+    },
+    {
+      "word": "attitude",
+      "start": 1.1125,
+      "end": 1.6375
+    },
+    {
+      "word": "attract",
+      "start": 2.0125,
+      "end": 2.6375
+    },
+    {
+      "word": "attractive",
+      "start": 2.9875,
+      "end": 3.775
+    },
+    {
+      "word": "attribute",
+      "start": 4.1625,
+      "end": 4.775
+    },
+    {
+      "word": "auburn",
+      "start": 5.1625,
+      "end": 5.6375
+    },
+    {
+      "word": "audacious",
+      "start": 6.025,
+      "end": 6.8125
+    },
+    {
+      "word": "audience",
+      "start": 7.1875,
+      "end": 7.8625
+    },
+    {
+      "word": "audio",
+      "start": 8.25,
+      "end": 8.675
+    },
+    {
+      "word": "auditorium",
+      "start": 9.0625,
+      "end": 9.85
+    },
+    {
+      "word": "augur",
+      "start": 10.25,
+      "end": 10.7375
+    },
+    {
+      "word": "aural",
+      "start": 11.1375,
+      "end": 11.5875
+    },
+    {
+      "word": "author",
+      "start": 11.95,
+      "end": 12.375
+    },
+    {
+      "word": "authority",
+      "start": 12.7375,
+      "end": 13.4375
+    },
+    {
+      "word": "autism",
+      "start": 13.8375,
+      "end": 14.5
+    },
+    {
+      "word": "autograph",
+      "start": 14.9,
+      "end": 15.5875
+    },
+    {
+      "word": "automatic",
+      "start": 15.975,
+      "end": 16.6875
+    },
+    {
+      "word": "automation",
+      "start": 17.075,
+      "end": 17.8625
+    },
+    {
+      "word": "autonomous",
+      "start": 18.2375,
+      "end": 18.9875
+    },
+    {
+      "word": "avail",
+      "start": 19.375,
+      "end": 19.95
+    },
+    {
+      "word": "available",
+      "start": 20.3375,
+      "end": 21.0625
+    },
+    {
+      "word": "avatar",
+      "start": 21.425,
+      "end": 22.175
+    },
+    {
+      "word": "aver",
+      "start": 22.525,
+      "end": 22.9875
+    },
+    {
+      "word": "averse",
+      "start": 23.375,
+      "end": 24.025
+    },
+    {
+      "word": "aviation",
+      "start": 24.4,
+      "end": 25.125
+    },
+    {
+      "word": "avoid",
+      "start": 25.4625,
+      "end": 26.0875
+    },
+    {
+      "word": "avow",
+      "start": 26.45,
+      "end": 26.9625
+    },
+    {
+      "word": "awaken",
+      "start": 27.325,
+      "end": 27.9625
+    },
+    {
+      "word": "award",
+      "start": 28.35,
+      "end": 28.925
+    },
+    {
+      "word": "awning",
+      "start": 29.2875,
+      "end": 29.8375
+    },
+    {
+      "word": "axe",
+      "start": 30.2375,
+      "end": 30.8
+    },
+    {
+      "word": "axis",
+      "start": 31.2,
+      "end": 31.925
+    },
+    {
+      "word": "axle",
+      "start": 32.3,
+      "end": 32.8625
+    },
+    {
+      "word": "baboon",
+      "start": 33.2375,
+      "end": 33.7375
+    },
+    {
+      "word": "backbone",
+      "start": 34.125,
+      "end": 34.7125
+    },
+    {
+      "word": "backer",
+      "start": 35.0875,
+      "end": 35.5125
+    },
+    {
+      "word": "backfire",
+      "start": 35.9,
+      "end": 36.5125
+    },
+    {
+      "word": "background",
+      "start": 36.8875,
+      "end": 37.525
+    },
+    {
+      "word": "backstage",
+      "start": 37.9125,
+      "end": 38.7
+    },
+    {
+      "word": "backward",
+      "start": 39.1,
+      "end": 39.5875
+    },
+    {
+      "word": "backyard",
+      "start": 39.975,
+      "end": 40.5625
+    },
+    {
+      "word": "badger",
+      "start": 40.9375,
+      "end": 41.4125
+    },
+    {
+      "word": "badly",
+      "start": 41.7875,
+      "end": 42.2625
+    },
+    {
+      "word": "baggage",
+      "start": 42.65,
+      "end": 43.2375
+    },
+    {
+      "word": "bail",
+      "start": 43.625,
+      "end": 44.0375
+    },
+    {
+      "word": "bait",
+      "start": 44.4125,
+      "end": 44.8
+    },
+    {
+      "word": "balance",
+      "start": 45.175,
+      "end": 45.725
+    },
+    {
+      "word": "bald",
+      "start": 46.1,
+      "end": 46.4875
+    },
+    {
+      "word": "bale",
+      "start": 46.8625,
+      "end": 47.2875
+    },
+    {
+      "word": "ballad",
+      "start": 47.675,
+      "end": 48.1375
+    },
+    {
+      "word": "ballerina",
+      "start": 48.5125,
+      "end": 49.2
+    },
+    {
+      "word": "ballistic",
+      "start": 49.5875,
+      "end": 50.2625
+    },
+    {
+      "word": "ballroom",
+      "start": 50.65,
+      "end": 51.1875
+    },
+    {
+      "word": "baluster",
+      "start": 51.55,
+      "end": 52.1375
+    },
+    {
+      "word": "bamboo",
+      "start": 52.5125,
+      "end": 53.0625
+    },
+    {
+      "word": "ban",
+      "start": 53.4375,
+      "end": 53.8375
+    },
+    {
+      "word": "bandit",
+      "start": 54.225,
+      "end": 54.75
+    },
+    {
+      "word": "bandwidth",
+      "start": 55.1125,
+      "end": 55.6625
+    },
+    {
+      "word": "bang",
+      "start": 56.0625,
+      "end": 56.5
+    },
+    {
+      "word": "bangle",
+      "start": 56.9,
+      "end": 57.4125
+    },
+    {
+      "word": "banister",
+      "start": 57.775,
+      "end": 58.3875
+    },
+    {
+      "word": "bankrupt",
+      "start": 58.75,
+      "end": 59.325
+    },
+    {
+      "word": "banquet",
+      "start": 59.7125,
+      "end": 60.2625
+    },
+    {
+      "word": "baptism",
+      "start": 60.6375,
+      "end": 61.3
+    },
+    {
+      "word": "baptize",
+      "start": 61.6875,
+      "end": 62.475
+    },
+    {
+      "word": "barbarian",
+      "start": 62.8625,
+      "end": 63.4625
+    },
+    {
+      "word": "barber",
+      "start": 63.8375,
+      "end": 64.25
+    },
+    {
+      "word": "bard",
+      "start": 64.6125,
+      "end": 64.975
+    },
+    {
+      "word": "barge",
+      "start": 65.35,
+      "end": 65.7875
+    },
+    {
+      "word": "bark",
+      "start": 66.1875,
+      "end": 66.5625
+    },
+    {
+      "word": "barley",
+      "start": 66.95,
+      "end": 67.4
+    },
+    {
+      "word": "barmaid",
+      "start": 67.7875,
+      "end": 68.3375
+    },
+    {
+      "word": "barnyard",
+      "start": 68.7375,
+      "end": 69.35
+    },
+    {
+      "word": "baron",
+      "start": 69.7375,
+      "end": 70.125
+    },
+    {
+      "word": "barrage",
+      "start": 70.5,
+      "end": 71.1
+    },
+    {
+      "word": "barren",
+      "start": 71.4875,
+      "end": 71.9
+    },
+    {
+      "word": "barrier",
+      "start": 72.2875,
+      "end": 72.8125
+    },
+    {
+      "word": "barter",
+      "start": 73.1875,
+      "end": 73.575
+    },
+    {
+      "word": "bash",
+      "start": 73.95,
+      "end": 74.4625
+    },
+    {
+      "word": "basic",
+      "start": 74.85,
+      "end": 75.3625
+    },
+    {
+      "word": "basilica",
+      "start": 75.7625,
+      "end": 76.4375
+    },
+    {
+      "word": "basis",
+      "start": 76.8375,
+      "end": 77.475
+    },
+    {
+      "word": "bass",
+      "start": 77.8625,
+      "end": 78.3375
+    },
+    {
+      "word": "batch",
+      "start": 78.7125,
+      "end": 79.2
+    },
+    {
+      "word": "bathrobe",
+      "start": 79.6,
+      "end": 80.15
+    },
+    {
+      "word": "battalion",
+      "start": 80.525,
+      "end": 81.225
+    },
+    {
+      "word": "batter",
+      "start": 81.6125,
+      "end": 82.0375
+    },
+    {
+      "word": "battle",
+      "start": 82.4125,
+      "end": 82.8
+    },
+    {
+      "word": "bawl",
+      "start": 83.1875,
+      "end": 83.575
+    },
+    {
+      "word": "bayou",
+      "start": 83.975,
+      "end": 84.4375
+    },
+    {
+      "word": "beaker",
+      "start": 84.8125,
+      "end": 85.225
+    },
+    {
+      "word": "beaming",
+      "start": 85.6125,
+      "end": 86.0875
+    },
+    {
+      "word": "beard",
+      "start": 86.4625,
+      "end": 86.8625
+    },
+    {
+      "word": "bearer",
+      "start": 87.25,
+      "end": 87.65
+    },
+    {
+      "word": "beatific",
+      "start": 88.025,
+      "end": 88.7375
+    },
+    {
+      "word": "beautify",
+      "start": 89.1125,
+      "end": 89.75
+    },
+    {
+      "word": "beckon",
+      "start": 90.1375,
+      "end": 90.55
+    },
+    {
+      "word": "bedding",
+      "start": 90.9375,
+      "end": 91.375
+    },
+    {
+      "word": "bedridden",
+      "start": 91.7125,
+      "end": 92.3
+    },
+    {
+      "word": "bedspread",
+      "start": 92.675,
+      "end": 93.3
+    }
+  ]
+}

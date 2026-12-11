@@ -1,0 +1,507 @@
+{
+  "audio": "basic-006.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "difference",
+      "start": 0.075,
+      "end": 0.675
+    },
+    {
+      "word": "different",
+      "start": 1.0625,
+      "end": 1.5375
+    },
+    {
+      "word": "difficult",
+      "start": 1.925,
+      "end": 2.45
+    },
+    {
+      "word": "dig",
+      "start": 2.8375,
+      "end": 3.2
+    },
+    {
+      "word": "dill",
+      "start": 3.575,
+      "end": 3.8375
+    },
+    {
+      "word": "dime",
+      "start": 3.85,
+      "end": 4.2875
+    },
+    {
+      "word": "dimple",
+      "start": 4.6625,
+      "end": 5.1375
+    },
+    {
+      "word": "diner",
+      "start": 5.5125,
+      "end": 5.95
+    },
+    {
+      "word": "ding",
+      "start": 6.325,
+      "end": 6.725
+    },
+    {
+      "word": "dinner",
+      "start": 7.1,
+      "end": 7.4375
+    },
+    {
+      "word": "dip",
+      "start": 7.8125,
+      "end": 8.1875
+    },
+    {
+      "word": "direct",
+      "start": 8.55,
+      "end": 9.05
+    },
+    {
+      "word": "direction",
+      "start": 9.425,
+      "end": 10.0375
+    },
+    {
+      "word": "director",
+      "start": 10.3875,
+      "end": 10.95
+    },
+    {
+      "word": "dirty",
+      "start": 11.35,
+      "end": 11.725
+    },
+    {
+      "word": "disagree",
+      "start": 12.1125,
+      "end": 12.6625
+    },
+    {
+      "word": "disappear",
+      "start": 13.0625,
+      "end": 13.7125
+    },
+    {
+      "word": "discover",
+      "start": 14.075,
+      "end": 14.7125
+    },
+    {
+      "word": "discuss",
+      "start": 15.0625,
+      "end": 15.7625
+    },
+    {
+      "word": "discussion",
+      "start": 16.1125,
+      "end": 16.825
+    },
+    {
+      "word": "disease",
+      "start": 17.2,
+      "end": 17.8875
+    },
+    {
+      "word": "dish",
+      "start": 18.25,
+      "end": 18.7125
+    },
+    {
+      "word": "disk",
+      "start": 19.0875,
+      "end": 19.5125
+    },
+    {
+      "word": "display",
+      "start": 19.9,
+      "end": 20.4875
+    },
+    {
+      "word": "distance",
+      "start": 20.85,
+      "end": 21.55
+    },
+    {
+      "word": "dive",
+      "start": 21.9125,
+      "end": 22.3375
+    },
+    {
+      "word": "divide",
+      "start": 22.725,
+      "end": 23.3375
+    },
+    {
+      "word": "dizzy",
+      "start": 23.7125,
+      "end": 24.1625
+    },
+    {
+      "word": "do",
+      "start": 24.525,
+      "end": 24.775
+    },
+    {
+      "word": "doctor",
+      "start": 25.125,
+      "end": 25.65
+    },
+    {
+      "word": "document",
+      "start": 26.025,
+      "end": 26.675
+    },
+    {
+      "word": "dodge",
+      "start": 27.05,
+      "end": 27.55
+    },
+    {
+      "word": "doe",
+      "start": 27.9375,
+      "end": 28.25
+    },
+    {
+      "word": "doll",
+      "start": 28.625,
+      "end": 29.0125
+    },
+    {
+      "word": "dollar",
+      "start": 29.4,
+      "end": 29.8625
+    },
+    {
+      "word": "dolphin",
+      "start": 30.225,
+      "end": 30.725
+    },
+    {
+      "word": "dome",
+      "start": 31.075,
+      "end": 31.5125
+    },
+    {
+      "word": "donkey",
+      "start": 31.8875,
+      "end": 32.375
+    },
+    {
+      "word": "donut",
+      "start": 32.75,
+      "end": 33.2
+    },
+    {
+      "word": "door",
+      "start": 33.55,
+      "end": 33.975
+    },
+    {
+      "word": "doorbell",
+      "start": 34.35,
+      "end": 34.925
+    },
+    {
+      "word": "doormat",
+      "start": 35.3,
+      "end": 35.85
+    },
+    {
+      "word": "dot",
+      "start": 36.2,
+      "end": 36.575
+    },
+    {
+      "word": "double",
+      "start": 37.225,
+      "end": 37.6375
+    },
+    {
+      "word": "doubt",
+      "start": 38.025,
+      "end": 38.45
+    },
+    {
+      "word": "dough",
+      "start": 38.8375,
+      "end": 39.125
+    },
+    {
+      "word": "down",
+      "start": 39.5125,
+      "end": 39.9125
+    },
+    {
+      "word": "downhill",
+      "start": 40.275,
+      "end": 40.8875
+    },
+    {
+      "word": "downstairs",
+      "start": 41.2625,
+      "end": 42.1375
+    },
+    {
+      "word": "downtown",
+      "start": 42.5,
+      "end": 43.075
+    },
+    {
+      "word": "dozen",
+      "start": 43.4375,
+      "end": 43.9125
+    },
+    {
+      "word": "draft",
+      "start": 44.3125,
+      "end": 44.875
+    },
+    {
+      "word": "drag",
+      "start": 45.2625,
+      "end": 45.7
+    },
+    {
+      "word": "drain",
+      "start": 46.075,
+      "end": 46.55
+    },
+    {
+      "word": "drake",
+      "start": 46.925,
+      "end": 47.35
+    },
+    {
+      "word": "drama",
+      "start": 47.7,
+      "end": 48.2125
+    },
+    {
+      "word": "draw",
+      "start": 48.575,
+      "end": 48.9875
+    },
+    {
+      "word": "drawer",
+      "start": 49.3375,
+      "end": 49.8
+    },
+    {
+      "word": "drawing",
+      "start": 50.1875,
+      "end": 50.7125
+    },
+    {
+      "word": "dream",
+      "start": 51.1,
+      "end": 51.55
+    },
+    {
+      "word": "dress",
+      "start": 51.9125,
+      "end": 52.4
+    },
+    {
+      "word": "drift",
+      "start": 52.775,
+      "end": 53.2625
+    },
+    {
+      "word": "drill",
+      "start": 53.65,
+      "end": 54.1125
+    },
+    {
+      "word": "drive",
+      "start": 54.4875,
+      "end": 55.0125
+    },
+    {
+      "word": "driver",
+      "start": 55.3875,
+      "end": 55.95
+    },
+    {
+      "word": "driveway",
+      "start": 56.3,
+      "end": 56.9625
+    },
+    {
+      "word": "drizzle",
+      "start": 57.3625,
+      "end": 57.8875
+    },
+    {
+      "word": "drool",
+      "start": 58.25,
+      "end": 58.725
+    },
+    {
+      "word": "drop",
+      "start": 59.0875,
+      "end": 59.525
+    },
+    {
+      "word": "drown",
+      "start": 59.8875,
+      "end": 60.3125
+    },
+    {
+      "word": "drug",
+      "start": 60.6875,
+      "end": 61.125
+    },
+    {
+      "word": "drum",
+      "start": 61.475,
+      "end": 61.875
+    },
+    {
+      "word": "drunk",
+      "start": 62.2625,
+      "end": 62.6875
+    },
+    {
+      "word": "dry",
+      "start": 63.0625,
+      "end": 63.4625
+    },
+    {
+      "word": "dryer",
+      "start": 63.8375,
+      "end": 64.3875
+    },
+    {
+      "word": "duckling",
+      "start": 64.75,
+      "end": 65.2875
+    },
+    {
+      "word": "dude",
+      "start": 65.6625,
+      "end": 66
+    },
+    {
+      "word": "due",
+      "start": 66.35,
+      "end": 66.725
+    },
+    {
+      "word": "duet",
+      "start": 67.1,
+      "end": 67.475
+    },
+    {
+      "word": "dull",
+      "start": 67.8375,
+      "end": 68.2
+    },
+    {
+      "word": "dumb",
+      "start": 68.575,
+      "end": 68.9125
+    },
+    {
+      "word": "dumpling",
+      "start": 69.2625,
+      "end": 69.825
+    },
+    {
+      "word": "dung",
+      "start": 70.2125,
+      "end": 70.675
+    },
+    {
+      "word": "dunk",
+      "start": 71.05,
+      "end": 71.4375
+    },
+    {
+      "word": "dust",
+      "start": 71.775,
+      "end": 72.35
+    },
+    {
+      "word": "dustpan",
+      "start": 72.725,
+      "end": 73.3625
+    },
+    {
+      "word": "dusty",
+      "start": 73.75,
+      "end": 74.2875
+    },
+    {
+      "word": "dwell",
+      "start": 74.65,
+      "end": 75.1125
+    },
+    {
+      "word": "dye",
+      "start": 75.4875,
+      "end": 75.8
+    },
+    {
+      "word": "each",
+      "start": 76.175,
+      "end": 76.6625
+    },
+    {
+      "word": "eagle",
+      "start": 77.0125,
+      "end": 77.5125
+    },
+    {
+      "word": "ear",
+      "start": 77.9,
+      "end": 78.3125
+    },
+    {
+      "word": "earache",
+      "start": 78.675,
+      "end": 79.125
+    },
+    {
+      "word": "early",
+      "start": 79.5,
+      "end": 79.95
+    },
+    {
+      "word": "earn",
+      "start": 80.3375,
+      "end": 80.7875
+    },
+    {
+      "word": "earth",
+      "start": 81.1625,
+      "end": 81.6375
+    },
+    {
+      "word": "earthquake",
+      "start": 82.0125,
+      "end": 82.7125
+    },
+    {
+      "word": "ease",
+      "start": 83.0625,
+      "end": 83.625
+    },
+    {
+      "word": "east",
+      "start": 84,
+      "end": 84.5125
+    },
+    {
+      "word": "eastern",
+      "start": 84.8875,
+      "end": 85.45
+    }
+  ]
+}
