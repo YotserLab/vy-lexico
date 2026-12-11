@@ -1,0 +1,122 @@
+import assert from 'node:assert/strict';
+import { cleanup, render } from '@testing-library/react';
+import { afterEach, test } from 'vitest';
+import { createElement } from 'react';
+import { IDictionaryCatalog } from '../data/dictionaryCatalog';
+import {
+  DictionaryEntry,
+  StudyPreferences,
+  StudySessionItem,
+} from '../domain/types';
+import { StudyMetrics } from '../hooks/useStudyEngine';
+import { WeeklyMonthlyRetentionStrategy } from '../services/spacedRepetitionStrategy';
+import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
+import { DictionaryView } from './DictionaryView';
+import { StudyWorkspace } from './StudyWorkspace';
+
+const strategy = new WeeklyMonthlyRetentionStrategy();
+const TODAY = '2025-01-10';
+
+afterEach(cleanup);
+
+function entry(en: string): DictionaryEntry {
+  return { id: en, en, pt: `pt-${en}`, pos: 'n', level: 'basic' };
+}
+
+function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {
+  return {
+    all: entries,
+    stats: {
+      total: entries.length,
+      byLevel: { basic: entries.length, intermediate: 0, advanced: 0 },
+    },
+    getById: (id) => entries.find((e) => e.id === id),
+    getByLevel: () => entries,
+  };
+}
+
+const noop = () => {};
+
+test('LEX-R06: dicionário pagina de 50 em 50 com contagem de resultados', () => {
+  const entries = Array.from({ length: 120 }, (_, i) => entry(`w${String(i).padStart(3, '0')}`));
+  const { container } = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog(entries),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+    }),
+  );
+  const text = container.textContent ?? '';
+  assert.ok(text.includes('120'), 'contagem total exibida');
+  assert.ok(text.includes('w000'), 'primeira entrada visível');
+  assert.ok(!text.includes('w050'), 'entrada 51 fora da primeira página');
+});
+
+function metrics(): StudyMetrics {
+  const byLevel = {
+    basic: { level: 'basic' as const, total: 1, studied: 0, weekly: 0, monthly: 0, mastered: 0 },
+    intermediate: { level: 'intermediate' as const, total: 0, studied: 0, weekly: 0, monthly: 0, mastered: 0 },
+    advanced: { level: 'advanced' as const, total: 0, studied: 0, weekly: 0, monthly: 0, mastered: 0 },
+  };
+  return {
+    totalCatalog: 1,
+    totalStudied: 0,
+    weeklyCount: 0,
+    monthlyCount: 0,
+    masteredCount: 0,
+    learnedManualCount: 0,
+    reviewLaterCount: 0,
+    dueWeeklyCount: 0,
+    dueMonthlyCount: 0,
+    newStudiedToday: 0,
+    reviewsToday: 0,
+    dailyNewGoal: 5,
+    streakDays: 0,
+    byLevel,
+    forecastNext30Days: [],
+  };
+}
+
+function renderWorkspace(showPronunciation: boolean) {
+  const item: StudySessionItem = { entry: entry('about'), record: null, queueType: 'new_today' };
+  const preferences: StudyPreferences = {
+    ...DEFAULT_PREFERENCES,
+    showPronunciation,
+    autoSpeak: false,
+  };
+  return render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [item],
+      metrics: metrics(),
+      preferences,
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+    }),
+  );
+}
+
+test('LEX-R08: transcrição figurada aparece só quando showPronunciation está ativo', () => {
+  const shown = renderWorkspace(true);
+  assert.ok((shown.container.textContent ?? '').includes('a-báut'), 'transcrição visível');
+  shown.unmount();
+
+  const hidden = renderWorkspace(false);
+  assert.ok(!(hidden.container.textContent ?? '').includes('a-báut'), 'transcrição oculta');
+});
