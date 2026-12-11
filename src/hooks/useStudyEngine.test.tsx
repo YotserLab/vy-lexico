@@ -182,3 +182,51 @@ test('IMP-R01/IMP-R03: alterar importância preserva registro de memória existe
   assert.equal(result.current.snapshot.importanceByWordId.w1, 5);
   assert.deepEqual(result.current.snapshot.records.w1, before, 'registro SRS permanece intacto');
 });
+
+test('IMP-R05: alterar importância da palavra atual não troca o card exibido', async () => {
+  const { result } = await setup();
+  const currentId = result.current.sessionQueue[0]?.entry.id;
+  assert.ok(currentId, 'há uma palavra atual na sessão');
+
+  act(() => result.current.setWordImportance(currentId, 1));
+
+  assert.equal(
+    result.current.sessionQueue[0]?.entry.id,
+    currentId,
+    'a palavra atual permanece no topo ao registrar importância',
+  );
+});
+
+test('IMP-R05: após responder, a estabilização não impede o avanço normal', async () => {
+  const { result } = await setup();
+  const currentId = result.current.sessionQueue[0]?.entry.id;
+  assert.ok(currentId, 'há uma palavra atual na sessão');
+
+  act(() => result.current.setWordImportance(currentId, 1));
+  assert.equal(result.current.sessionQueue[0]?.entry.id, currentId);
+
+  act(() => result.current.submitReview(currentId, 'good', 'new_today'));
+  assert.notEqual(
+    result.current.sessionQueue[0]?.entry.id,
+    currentId,
+    'responder libera a fila para avançar normalmente',
+  );
+});
+
+test('IMP-R05/STD-R12: preservar o card atual não infla a cota visível de novas', async () => {
+  const { result } = await setup();
+  const currentId = result.current.sessionQueue[0]?.entry.id;
+  assert.ok(currentId, 'há uma palavra atual na sessão');
+  const beforeNewCount = result.current.sessionQueue.filter(
+    (item) => item.queueType === 'new_today',
+  ).length;
+
+  act(() => result.current.setWordImportance(currentId, 1));
+
+  assert.equal(result.current.sessionQueue[0]?.entry.id, currentId);
+  assert.equal(
+    result.current.sessionQueue.filter((item) => item.queueType === 'new_today').length,
+    beforeNewCount,
+    'preservar o card não adiciona uma nova extra à sessão',
+  );
+});

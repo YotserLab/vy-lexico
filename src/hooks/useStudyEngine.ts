@@ -84,6 +84,8 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   const [completedRecallIdsToday, setCompletedRecallIdsToday] = useState<
     Set<string>
   >(() => new Set());
+  const [importancePinnedItem, setImportancePinnedItem] =
+    useState<StudySessionItem | null>(null);
 
   const [engineInfo, setEngineInfo] = useState<SqliteEngineInfo>({
     engine: 'sqlite-wasm',
@@ -138,7 +140,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [repository],
   );
 
-  const sessionQueue = useMemo<readonly StudySessionItem[]>(() => {
+  const baseSessionQueue = useMemo<readonly StudySessionItem[]>(() => {
     return buildRandomizedSessionQueue({
       catalog,
       snapshot,
@@ -157,6 +159,41 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     strategy,
     todayIso,
   ]);
+
+  const releaseImportancePin = useCallback((wordId?: string) => {
+    setImportancePinnedItem((current) => {
+      if (current === null) return current;
+      if (wordId === undefined || current.entry.id === wordId) return null;
+      return current;
+    });
+  }, []);
+
+  // IMP-R05: mantém o card ativo estável ao mudar importância, sem bloquear avanço após resposta/remoção
+  const sessionQueue = useMemo<readonly StudySessionItem[]>(() => {
+    if (!importancePinnedItem) return baseSessionQueue;
+    const pinnedIndex = baseSessionQueue.findIndex(
+      (item) => item.entry.id === importancePinnedItem.entry.id,
+    );
+    if (pinnedIndex === 0) return baseSessionQueue;
+    if (pinnedIndex === -1) {
+      const replacementIndex = baseSessionQueue.reduce(
+        (latest, item, index) =>
+          item.queueType === importancePinnedItem.queueType ? index : latest,
+        -1,
+      );
+      const withoutReplacement =
+        replacementIndex === -1
+          ? baseSessionQueue
+          : baseSessionQueue.filter((_, index) => index !== replacementIndex);
+      return [importancePinnedItem, ...withoutReplacement];
+    }
+    const pinnedItem = baseSessionQueue[pinnedIndex];
+    return [
+      pinnedItem,
+      ...baseSessionQueue.slice(0, pinnedIndex),
+      ...baseSessionQueue.slice(pinnedIndex + 1),
+    ];
+  }, [baseSessionQueue, importancePinnedItem]);
 
   const metrics = useMemo<StudyMetrics>(() => {
     const byLevel: Record<DifficultyLevel, LevelProgressSummary> = {
@@ -282,6 +319,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       quality: RecallQuality,
       queueType?: StudySessionItem['queueType'],
     ) => {
+      releaseImportancePin(wordId);
       const existing = snapshot.records[wordId] ?? null;
       const isNewWord = existing === null || existing.repetitions === 0;
       const isCorrect = quality !== 'forgot';
@@ -367,7 +405,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         lastStudyDate: todayIso,
       });
     },
-    [persist, snapshot, strategy, todayIso],
+    [persist, releaseImportancePin, snapshot, strategy, todayIso],
   );
 
   /**
@@ -376,6 +414,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
    */
   const toggleLearned = useCallback(
     (wordId: string) => {
+      releaseImportancePin(wordId);
       const existing = snapshot.records[wordId] ?? null;
       const nextRecords = { ...snapshot.records };
 
@@ -398,7 +437,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
       });
     },
-    [persist, snapshot, strategy, todayIso],
+    [persist, releaseImportancePin, snapshot, strategy, todayIso],
   );
 
   /**
@@ -407,6 +446,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
    */
   const markAsKnown = useCallback(
     (wordId: string, queueType?: StudySessionItem['queueType']) => {
+      releaseImportancePin(wordId);
       const existing = snapshot.records[wordId] ?? null;
       const nextRecords = {
         ...snapshot.records,
@@ -428,11 +468,12 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
       });
     },
-    [persist, snapshot, strategy, todayIso],
+    [persist, releaseImportancePin, snapshot, strategy, todayIso],
   );
 
   const toggleReviewLater = useCallback(
     (wordId: string, deferDays = 1) => {
+      releaseImportancePin(wordId);
       const existing = snapshot.records[wordId] ?? null;
       const nextRecords = { ...snapshot.records };
 
@@ -460,10 +501,11 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
       });
     },
-    [persist, snapshot, strategy, todayIso],
+    [persist, releaseImportancePin, snapshot, strategy, todayIso],
   );
 
   const studyReviewLaterWords = useCallback(() => {
+    releaseImportancePin();
     const reviewLaterIds = Object.values(snapshot.records)
       .filter((r) => r.manualStatus === 'review_later')
       .map((r) => r.wordId);
@@ -476,7 +518,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       ...snapshot,
       queuedWordIds: merged,
     });
-  }, [persist, snapshot]);
+  }, [persist, releaseImportancePin, snapshot]);
 
   const queueWordForToday = useCallback(
     (wordId: string) => {
@@ -491,18 +533,23 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
 
   const removeQueuedWord = useCallback(
     (wordId: string) => {
+      releaseImportancePin(wordId);
       persist({
         ...snapshot,
         queuedWordIds: snapshot.queuedWordIds.filter((id) => id !== wordId),
       });
     },
-    [persist, snapshot],
+    [persist, releaseImportancePin, snapshot],
   );
 
 
   // IMP-R01/IMP-R03: importância é metadado independente; padrão 3 remove personalização sem criar memória
   const setWordImportance = useCallback(
     (wordId: string, importance: WordImportanceLevel) => {
+      // IMP-R05: a nova prioridade não pode trocar a palavra que está sendo exibida
+      if (sessionQueue[0]?.entry.id === wordId) {
+        setImportancePinnedItem(sessionQueue[0]);
+      }
       const importanceByWordId = { ...snapshot.importanceByWordId };
       if (importance === DEFAULT_WORD_IMPORTANCE) {
         delete importanceByWordId[wordId];
@@ -515,12 +562,13 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         importanceByWordId,
       });
     },
-    [persist, snapshot],
+    [persist, sessionQueue, snapshot],
   );
 
   // STD-R14: direction/mode/level são preferências que não alteram o agendamento
   const updatePreferences = useCallback(
     (patch: Partial<StudyPreferences>) => {
+      releaseImportancePin();
       persist({
         ...snapshot,
         preferences: {
@@ -529,7 +577,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         },
       });
     },
-    [persist, snapshot],
+    [persist, releaseImportancePin, snapshot],
   );
 
   // STD-R12: extras aumentam a cota só na sessão em memória
@@ -538,23 +586,26 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   }, []);
 
   const reshuffleSession = useCallback(() => {
+    releaseImportancePin();
     setSessionSeed((prev) => prev + 1);
-  }, []);
+  }, [releaseImportancePin]);
 
   const loadDemoData = useCallback(() => {
     const demo = createDemoSnapshot(catalog, todayIso);
+    releaseImportancePin();
     setExtraNewAllowance(0);
     setCompletedRecallIdsToday(new Set());
     persist(demo);
-  }, [catalog, persist, todayIso]);
+  }, [catalog, persist, releaseImportancePin, todayIso]);
 
   const resetAllProgress = useCallback(async () => {
     const empty = await repository.clear();
+    releaseImportancePin();
     setExtraNewAllowance(0);
     setCompletedRecallIdsToday(new Set());
     setSnapshot(empty);
     setEngineInfo(repository.getEngineInfo());
-  }, [repository]);
+  }, [releaseImportancePin, repository]);
 
   const exportBackupJson = useCallback(() => {
     return repository.exportJson(snapshot);
@@ -563,12 +614,13 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   const importBackupJson = useCallback(
     async (rawJson: string) => {
       const imported = await repository.importJson(rawJson);
+      releaseImportancePin();
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
       setEngineInfo(repository.getEngineInfo());
     },
-    [repository],
+    [releaseImportancePin, repository],
   );
 
   const exportSqliteBinary = useCallback(() => {
@@ -578,12 +630,13 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   const importSqliteBinary = useCallback(
     async (bytes: Uint8Array) => {
       const imported = await repository.importSqliteBinary(bytes);
+      releaseImportancePin();
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
       setEngineInfo(repository.getEngineInfo());
     },
-    [repository],
+    [releaseImportancePin, repository],
   );
 
   return {

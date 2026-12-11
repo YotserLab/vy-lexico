@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import { cleanup, fireEvent, render } from '@testing-library/react';
-import { afterEach, test } from 'vitest';
+import { act, cleanup, fireEvent, render } from '@testing-library/react';
+import { afterEach, test, vi } from 'vitest';
 import { createElement } from 'react';
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
@@ -141,7 +141,7 @@ function memoryRecord(wordId: string): WordMemoryRecord {
   };
 }
 
-test('IMP-R04: controle de importância no estudo chama ação com wordId e nível', () => {
+test('IMP-R04/IMP-R06: controle de importância no estudo chama ação e confirma sem avançar', () => {
   const calls: Array<[string, number]> = [];
   const item: StudySessionItem = { entry: entry('about'), record: null, queueType: 'new_today' };
   const view = render(
@@ -166,6 +166,26 @@ test('IMP-R04: controle de importância no estudo chama ação com wordId e nív
 
   fireEvent.click(view.getByLabelText('Importância 5 de 5'));
   assert.deepEqual(calls, [['about', 5]]);
+  const feedback = view.getByRole('status');
+  assert.ok(feedback.textContent?.includes('Importância registrada'), 'confirmação acessível');
+  assert.ok(view.getByText('👍'), 'emoji positivo visível');
+});
+
+test('IMP-R06: confirmação visual positiva desaparece após curta duração', () => {
+  vi.useFakeTimers();
+  try {
+    const view = renderWorkspace(false);
+    fireEvent.click(view.getByLabelText('Importância 4 de 5'));
+    assert.ok(view.queryByText('👍'), 'emoji aparece imediatamente');
+
+    act(() => {
+      vi.advanceTimersByTime(1001);
+    });
+
+    assert.equal(view.queryByText('👍'), null, 'emoji some após a confirmação curta');
+  } finally {
+    vi.useRealTimers();
+  }
 });
 
 test('IMP-R04: dicionário mostra e altera a mesma importância persistida', () => {
