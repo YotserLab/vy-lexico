@@ -1,0 +1,101 @@
+rank	word	pos	level	current	converted	cmu	coverage	variants	allVariants	notes
+1	about	prep	basic	a-báut	a-báut	AH0 B AW1 T	cmu	1	AH0 B AW1 T	
+2	cherry	n	basic	tkhe-ri	tché-ri	CH EH1 R IY0	cmu	1	CH EH1 R IY0	
+3	clearly	adv	basic	klírlái	klír-li	K L IH1 R L IY0	cmu	1	K L IH1 R L IY0	
+4	close	v	basic	klôuz	klôuz	K L OW1 Z	cmu	2	K L OW1 S || K L OW1 Z	2 variants
+5	friendly	adj	basic	fríndlái	frénd-li	F R EH1 N D L IY0	cmu	2	F R EH1 N D L IY0 || F R EH1 N L IY0	2 variants
+6	present	n	basic	pre-sent	pré-zent	P R EH1 Z AH0 N T	cmu	3	P R EH1 Z AH0 N T || P R IY0 Z EH1 N T || P ER0 Z EH1 N T	3 variants
+7	record	n	basic	re-kord	ré-kerd	R EH1 K ER0 D	cmu	3	R AH0 K AO1 R D || R EH1 K ER0 D || R IH0 K AO1 R D	3 variants
+8	sleepy	adj	basic	slí-pái	slí-pi	S L IY1 P IY0	cmu	1	S L IY1 P IY0	
+9	beady	adj	advanced	bídái	bí-di	B IY1 D IY0	cmu	1	B IY1 D IY0	
+10	bedsheet	n	basic	bedshít			missing	0		missing cmudict
+11	aliment	n	intermediate	ali-ment			missing	0		missing cmudict
+12	abasement	n	advanced	abêiz-ment			missing	0		missing cmudict
+13	chive	n	basic	tkh-iv			missing	0		missing cmudict
+14	antonym	n	intermediate	anto-nim			missing	0		missing cmudict
+15	abnegate	v	advanced	abne-gêit			missing	0		missing cmudict
+16	dustpan	n	basic	dustpan			missing	0		missing cmudict
+17	baluster	n	intermediate	ba-luster			missing	0		missing cmudict
+18	abominate	v	advanced	a-bomi-nêit			missing	0		missing cmudict
+19	earache	n	basic	í-ratkh			missing	0		missing cmudict
+20	barmaid	n	intermediate	barmêid			missing	0		missing cmudict
+21	abstemious	adj	advanced	abstem-i-âs			missing	0		missing cmudict
+22	griddle	n	basic	grid-dôu			missing	0		missing cmudict
+23	beatific	adj	intermediate	bí-tifik			missing	0		missing cmudict
+24	acclivity	n	advanced	akli-viti			missing	0		missing cmudict
+25	gumdrop	n	basic	gumdrop			missing	0		missing cmudict
+26	bendable	adj	intermediate	bend-a-bôu			missing	0		missing cmudict
+27	achromatic	adj	advanced	atkhro-matik			missing	0		missing cmudict
+28	hairpin	n	basic	haêrpin			missing	0		missing cmudict
+29	betroth	v	intermediate	betroth			missing	0		missing cmudict
+30	acidulous	adj	advanced	asidâl-âs			missing	0		missing cmudict
+31	hangnail	n	basic	hangnêil			missing	0		missing cmudict
+32	bleat	v	intermediate	blít			missing	0		missing cmudict
+33	adduce	v	advanced	adiús			missing	0		missing cmudict
+34	headland	n	basic	hídland			missing	0		missing cmudict
+35	blench	v	intermediate	blentkh			missing	0		missing cmudict
+36	adumbrate	v	advanced	a-dumbrêit			missing	0		missing cmudict
+37	hibiscus	n	basic	hi-biskâs			missing	0		missing cmudict
+38	boater	n	intermediate	bôu-ter			missing	0		missing cmudict
+39	adventitious	adj	advanced	adventi-shâs			missing	0		missing cmudict
+40	address	n	basic	adres	é-dres	AE1 D R EH2 S	cmu	2	AE1 D R EH2 S || AH0 D R EH1 S	2 variants
+41	abuse	n	intermediate	abiúz	a-biús	AH0 B Y UW1 S	cmu	2	AH0 B Y UW1 S || AH0 B Y UW1 Z	2 variants
+42	absolve	v	advanced	absolv	ab-zálv	AH0 B Z AA1 L V	cmu	2	AH0 B Z AA1 L V || AE0 B Z AA1 L V	2 variants
+43	advice	n	basic	ad-váis	ed-váis	AE0 D V AY1 S	cmu	2	AE0 D V AY1 S || AH0 D V AY1 S	2 variants
+44	accept	v	intermediate	aksept	ek-sépt	AE0 K S EH1 P T	cmu	2	AE0 K S EH1 P T || AH0 K S EH1 P T	2 variants
+45	accountable	adj	advanced	akáunt-a-bôu	a-káun-ta-bal	AH0 K AW1 N T AH0 B AH0 L	cmu	2	AH0 K AW1 N T AH0 B AH0 L || AH0 K AW1 N AH0 B AH0 L	2 variants
+46	against	prep	basic	a-guénst	a-guénst	AH0 G EH1 N S T	cmu	2	AH0 G EH1 N S T || AH0 G EY1 N S T	2 variants
+47	accidental	adj	intermediate	aksi-dental	ek-sa-dén-tal	AE2 K S AH0 D EH1 N T AH0 L	cmu	2	AE2 K S AH0 D EH1 N T AH0 L || AE2 K S AH0 D EH1 N AH0 L	2 variants
+48	adage	n	advanced	ad-idj	é-dadj	AE1 D AH0 JH	cmu	2	AE1 D AH0 JH || AE1 D IH0 JH	2 variants
+49	aisle	n	basic	áil	áil	AY1 L	cmu	2	AY1 L || AY1 AH0 L	2 variants
+50	activist	n	intermediate	aktiv-ist	ék-ta-vast	AE1 K T AH0 V AH0 S T	cmu	2	AE1 K T AH0 V AH0 S T || AE1 K T IH0 V IH0 S T	2 variants
+51	additive	n	advanced	adit-iv	é-da-tiv	AE1 D AH0 T IH0 V	cmu	2	AE1 D AH0 T IH0 V || AE1 D IH0 T IH0 V	2 variants
+52	already	adv	basic	ól-ré-di	ol-ré-di	AO0 L R EH1 D IY0	cmu	2	AO0 L R EH1 D IY0 || AO0 R EH1 D IY0	2 variants
+53	actual	adj	intermediate	aktual	ék-tchu-al	AE1 K CH AH0 W AH0 L	cmu	2	AE1 K CH AH0 W AH0 L || AE1 K SH AH0 L	2 variants
+54	adhesive	n	advanced	adhes-iv	ed-hí-siv	AE0 D HH IY1 S IH0 V	cmu	2	AE0 D HH IY1 S IH0 V || AH0 D HH IY1 S IH0 V	2 variants
+55	always	adv	basic	ól-uêiz	ól-uêiz	AO1 L W EY2 Z	cmu	2	AO1 L W EY2 Z || AO1 L W IY0 Z	2 variants
+56	addict	n	intermediate	adikt	é-dikt	AE1 D IH2 K T	cmu	2	AH0 D IH1 K T || AE1 D IH2 K T	2 variants
+57	adolescent	n	advanced	a-dole-sent	e-da-lé-sent	AE2 D AH0 L EH1 S AH0 N T	cmu	2	AE2 D AH0 L EH1 S AH0 N T || AE2 D OW0 L EH1 S AH0 N T	2 variants
+58	anyone	pron	basic	é-ni-uân	é-ni-uân	EH1 N IY0 W AH2 N	cmu	2	EH1 N IY0 W AH2 N || EH1 N IY0 W AH0 N	2 variants
+59	additional	adj	intermediate	a-ditio-nal	a-dí-sha-nal	AH0 D IH1 SH AH0 N AH0 L	cmu	2	AH0 D IH1 SH AH0 N AH0 L || AH0 D IH1 SH N AH0 L	2 variants
+60	adversity	n	advanced	adversi-ti	ed-vêr-si-ti	AE0 D V ER1 S IH0 T IY2	cmu	2	AE0 D V ER1 S IH0 T IY2 || AH0 D V ER1 S IH0 T IY0	2 variants
+61	anywhere	adv	basic	a-niuhír	é-ni-uer	EH1 N IY0 W EH2 R	cmu	2	EH1 N IY0 W EH2 R || EH1 N IY0 HH W EH2 R	2 variants
+62	adequate	adj	intermediate	a-dekuêit	é-da-kuat	AE1 D AH0 K W AH0 T	cmu	2	AE1 D AH0 K W AH0 T || AE1 D AH0 K W EY2 T	2 variants
+63	affinity	n	advanced	a-fini-ti	a-fí-na-ti	AH0 F IH1 N AH0 T IY0	cmu	2	AH0 F IH1 N AH0 T IY0 || AH0 F IH1 N IH0 T IY0	2 variants
+64	around	prep	basic	a-ráund	er-áund	ER0 AW1 N D	cmu	2	ER0 AW1 N D || ER0 AW1 N	2 variants
+65	acorn	n	basic	akorn	êi-korn	EY1 K AO0 R N	cmu	1	EY1 K AO0 R N	
+66	abandon	v	intermediate	a-bandon	a-bén-dan	AH0 B AE1 N D AH0 N	cmu	1	AH0 B AE1 N D AH0 N	
+67	abacus	n	advanced	a-bakâs	é-ba-kas	AE1 B AH0 K AH0 S	cmu	1	AE1 B AH0 K AH0 S	
+68	act	v	basic	akt	ékt	AE1 K T	cmu	1	AE1 K T	
+69	abbey	n	intermediate	abi	é-bi	AE1 B IY0	cmu	1	AE1 B IY0	
+70	abalone	n	advanced	a-balôun	e-ba-lôu-ni	AE2 B AH0 L OW1 N IY0	cmu	1	AE2 B AH0 L OW1 N IY0	
+71	active	adj	basic	akt-iv	ék-tiv	AE1 K T IH0 V	cmu	1	AE1 K T IH0 V	
+72	ability	n	intermediate	a-bili-ti	a-bí-la-ti	AH0 B IH1 L AH0 T IY2	cmu	1	AH0 B IH1 L AH0 T IY2	
+73	abate	v	advanced	abêit	a-bêit	AH0 B EY1 T	cmu	1	AH0 B EY1 T	
+74	actor	n	basic	aktor	ék-ter	AE1 K T ER0	cmu	1	AE1 K T ER0	
+75	aboard	adv	intermediate	abórd	a-bórd	AH0 B AO1 R D	cmu	1	AH0 B AO1 R D	
+76	abattoir	n	advanced	a-batoêr	e-ba-tuár	AE2 B AH0 T W AA1 R	cmu	1	AE2 B AH0 T W AA1 R	
+77	actress	n	basic	aktres	ék-tras	AE1 K T R AH0 S	cmu	1	AE1 K T R AH0 S	
+78	absence	n	intermediate	absens	éb-sans	AE1 B S AH0 N S	cmu	1	AE1 B S AH0 N S	
+79	abbot	n	advanced	abot	é-bat	AE1 B AH0 T	cmu	1	AE1 B AH0 T	
+80	add	v	basic	ad	éd	AE1 D	cmu	1	AE1 D	
+81	absolute	adj	intermediate	abso-liút	éb-sa-lut	AE1 B S AH0 L UW2 T	cmu	1	AE1 B S AH0 L UW2 T	
+82	abbreviate	v	advanced	abre-viêit	a-brí-vi-êit	AH0 B R IY1 V IY0 EY2 T	cmu	1	AH0 B R IY1 V IY0 EY2 T	
+83	afternoon	n	basic	afternún	ef-ter-nún	AE2 F T ER0 N UW1 N	cmu	1	AE2 F T ER0 N UW1 N	
+84	absorb	v	intermediate	absorb	ab-zórb	AH0 B Z AO1 R B	cmu	1	AH0 B Z AO1 R B	
+85	abdicate	v	advanced	abdi-kêit	éb-da-kêit	AE1 B D AH0 K EY2 T	cmu	1	AE1 B D AH0 K EY2 T	
+86	airport	n	basic	aêrport	ér-port	EH1 R P AO2 R T	cmu	1	EH1 R P AO2 R T	
+87	absurd	adj	intermediate	absêrd	ab-sêrd	AH0 B S ER1 D	cmu	1	AH0 B S ER1 D	
+88	abduct	v	advanced	abdâkt	eb-dâkt	AE0 B D AH1 K T	cmu	1	AE0 B D AH1 K T	
+89	alike	adj	basic	aláik	a-láik	AH0 L AY1 K	cmu	1	AH0 L AY1 K	
+90	above	prep	basic	a-bâv	a-bâv	AH0 B AH1 V	cmu	1	AH0 B AH1 V	
+91	account	n	intermediate	a-káunt	a-káunt	AH0 K AW1 N T	cmu	1	AH0 K AW1 N T	
+92	abound	v	advanced	a-báund	a-báund	AH0 B AW1 N D	cmu	1	AH0 B AW1 N D	
+93	after	prep	basic	éf-ter	éf-ter	AE1 F T ER0	cmu	1	AE1 F T ER0	
+94	ache	n	intermediate	êik	êik	EY1 K	cmu	1	EY1 K	
+95	ail	v	advanced	êil	êil	EY1 L	cmu	1	EY1 L	
+96	age	n	basic	êidj	êidj	EY1 JH	cmu	1	EY1 JH	
+97	anyway	adv	intermediate	é-ni-uêi	é-ni-uêi	EH1 N IY0 W EY2	cmu	1	EH1 N IY0 W EY2	
+98	ailment	n	advanced	êil-ment	êil-ment	EY1 L M AH0 N T	cmu	1	EY1 L M AH0 N T	
+99	ago	adv	basic	a-gôu	a-gôu	AH0 G OW1	cmu	1	AH0 G OW1	
+100	approach	v	intermediate	a-prôutch	a-prôutch	AH0 P R OW1 CH	cmu	1	AH0 P R OW1 CH	

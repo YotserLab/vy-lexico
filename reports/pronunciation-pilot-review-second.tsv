@@ -1,0 +1,36 @@
+word	verdict	recommended_ptbr	reason
+close	fix-variant	klôuz	verbo é /kloʊz/; /s/ é a forma adjetiva
+record	fix-variant	ré-kerd	substantivo é /ˈrɛkərd/, com acento inicial
+addict	fix-variant	é-dikt	substantivo é /ˈædɪkt/; a-díkt corresponde ao verbo
+against	fix-converted	a-guénst	g duro precisa de u antes de e para leitura brasileira
+anyone	fix-converted	é-ni-uân	one é /wʌn/, não /won/
+bedsheet	missing-cmu	béd-shit	lacuna; /ˈbɛdʃiːt/
+aliment	missing-cmu	é-la-ment	lacuna; substantivo /ˈæləmənt/
+abasement	missing-cmu	a-bêiz-ment	lacuna; /əˈbeɪsmənt/
+chive	missing-cmu	tcháiv	lacuna; /tʃaɪv/
+antonym	missing-cmu	én-ta-nim	lacuna; /ˈæntənɪm/
+abnegate	missing-cmu	éb-na-guêit	lacuna; /ˈæbnəɡeɪt/
+dustpan	missing-cmu	dâst-pen	lacuna; /ˈdʌstˌpæn/
+baluster	missing-cmu	bé-las-ter	lacuna; /ˈbæləstər/
+abominate	missing-cmu	a-bá-ma-nêit	lacuna; /əˈbɑməneɪt/
+earache	missing-cmu	ír-êik	lacuna; /ˈɪrˌeɪk/
+barmaid	missing-cmu	bár-mêid	lacuna; /ˈbɑrˌmeɪd/
+abstemious	missing-cmu	ab-stí-mi-as	lacuna; /əbˈstiːmiəs/
+griddle	missing-cmu	grí-dal	lacuna; /ˈɡrɪdəl/
+beatific	missing-cmu	bi-a-tí-fik	lacuna; /ˌbiːəˈtɪfɪk/
+acclivity	missing-cmu	a-klí-va-ti	lacuna; /əˈklɪvəti/
+gumdrop	missing-cmu	gâm-drap	lacuna; /ˈɡʌmˌdrɑp/
+bendable	missing-cmu	bén-da-bal	lacuna; /ˈbɛndəbəl/
+achromatic	uncertain	a-krôu-má-tik	confirmar a primeira vogal; núcleo tônico é /ˈmæt/
+hairpin	missing-cmu	hér-pin	lacuna; /ˈhɛrˌpɪn/
+betroth	uncertain	bi-trôudh	provável /bɪˈtroʊð/; confirmar variante final com /θ/
+acidulous	uncertain	a-sí-dja-las	provável forma coalescida /əˈsɪdʒələs/; confirmar variante com /dju/
+hangnail	missing-cmu	héng-nêil	lacuna; /ˈhæŋˌneɪl/
+bleat	missing-cmu	blít	lacuna; /bliːt/
+adduce	missing-cmu	a-dús	lacuna; /əˈduːs/
+headland	missing-cmu	héd-land	lacuna; /ˈhɛdlənd/
+blench	missing-cmu	bléntch	lacuna; /blɛntʃ/
+adumbrate	missing-cmu	é-dam-brêit	lacuna; /ˈædəmˌbreɪt/
+hibiscus	uncertain	ai-bís-kas	/haɪˈbɪskəs/ é válido, mas há variante comum com /hɪ-/
+boater	missing-cmu	bôu-ter	lacuna; /ˈboʊtər/
+adventitious	missing-cmu	ed-van-tí-shas	lacuna; /ˌædvənˈtɪʃəs/

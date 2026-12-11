@@ -1,0 +1,1384 @@
+{
+  "source": {
+    "name": "CMU Pronouncing Dictionary",
+    "file": "tools/pronunciation/data/cmudict.dict",
+    "license": "tools/pronunciation/data/cmudict-LICENSE"
+  },
+  "totalLexiconWords": 7000,
+  "cmuCoverage": 6553,
+  "missingCmu": 447,
+  "conversionErrors": 0,
+  "rows": [
+    {
+      "word": "about",
+      "pos": "prep",
+      "level": "basic",
+      "current": "a-báut",
+      "cmu": "AH0 B AW1 T",
+      "variants": [
+        "AH0 B AW1 T"
+      ],
+      "converted": "a-báut",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 0
+    },
+    {
+      "word": "cherry",
+      "pos": "n",
+      "level": "basic",
+      "current": "tkhe-ri",
+      "cmu": "CH EH1 R IY0",
+      "variants": [
+        "CH EH1 R IY0"
+      ],
+      "converted": "tché-ri",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "clearly",
+      "pos": "adv",
+      "level": "basic",
+      "current": "klírlái",
+      "cmu": "K L IH1 R L IY0",
+      "variants": [
+        "K L IH1 R L IY0"
+      ],
+      "converted": "klír-li",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "close",
+      "pos": "v",
+      "level": "basic",
+      "current": "klôuz",
+      "cmu": "K L OW1 Z",
+      "variants": [
+        "K L OW1 S",
+        "K L OW1 Z"
+      ],
+      "converted": "klôuz",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 50
+    },
+    {
+      "word": "friendly",
+      "pos": "adj",
+      "level": "basic",
+      "current": "fríndlái",
+      "cmu": "F R EH1 N D L IY0",
+      "variants": [
+        "F R EH1 N D L IY0",
+        "F R EH1 N L IY0"
+      ],
+      "converted": "frénd-li",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "present",
+      "pos": "n",
+      "level": "basic",
+      "current": "pre-sent",
+      "cmu": "P R EH1 Z AH0 N T",
+      "variants": [
+        "P R EH1 Z AH0 N T",
+        "P R IY0 Z EH1 N T",
+        "P ER0 Z EH1 N T"
+      ],
+      "converted": "pré-zent",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "record",
+      "pos": "n",
+      "level": "basic",
+      "current": "re-kord",
+      "cmu": "R EH1 K ER0 D",
+      "variants": [
+        "R AH0 K AO1 R D",
+        "R EH1 K ER0 D",
+        "R IH0 K AO1 R D"
+      ],
+      "converted": "ré-kerd",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "sleepy",
+      "pos": "adj",
+      "level": "basic",
+      "current": "slí-pái",
+      "cmu": "S L IY1 P IY0",
+      "variants": [
+        "S L IY1 P IY0"
+      ],
+      "converted": "slí-pi",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "beady",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "bídái",
+      "cmu": "B IY1 D IY0",
+      "variants": [
+        "B IY1 D IY0"
+      ],
+      "converted": "bí-di",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "bedsheet",
+      "pos": "n",
+      "level": "basic",
+      "current": "bedshít",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "aliment",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "ali-ment",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "abasement",
+      "pos": "n",
+      "level": "advanced",
+      "current": "abêiz-ment",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "chive",
+      "pos": "n",
+      "level": "basic",
+      "current": "tkh-iv",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "antonym",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "anto-nim",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "abnegate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "abne-gêit",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "dustpan",
+      "pos": "n",
+      "level": "basic",
+      "current": "dustpan",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "baluster",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "ba-luster",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "abominate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "a-bomi-nêit",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "earache",
+      "pos": "n",
+      "level": "basic",
+      "current": "í-ratkh",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "barmaid",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "barmêid",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "abstemious",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "abstem-i-âs",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "griddle",
+      "pos": "n",
+      "level": "basic",
+      "current": "grid-dôu",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "beatific",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "bí-tifik",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "acclivity",
+      "pos": "n",
+      "level": "advanced",
+      "current": "akli-viti",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "gumdrop",
+      "pos": "n",
+      "level": "basic",
+      "current": "gumdrop",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "bendable",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "bend-a-bôu",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "achromatic",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "atkhro-matik",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "hairpin",
+      "pos": "n",
+      "level": "basic",
+      "current": "haêrpin",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "betroth",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "betroth",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "acidulous",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "asidâl-âs",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "hangnail",
+      "pos": "n",
+      "level": "basic",
+      "current": "hangnêil",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "bleat",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "blít",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "adduce",
+      "pos": "v",
+      "level": "advanced",
+      "current": "adiús",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "headland",
+      "pos": "n",
+      "level": "basic",
+      "current": "hídland",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "blench",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "blentkh",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "adumbrate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "a-dumbrêit",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "hibiscus",
+      "pos": "n",
+      "level": "basic",
+      "current": "hi-biskâs",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 100
+    },
+    {
+      "word": "boater",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "bôu-ter",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 101
+    },
+    {
+      "word": "adventitious",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "adventi-shâs",
+      "cmu": null,
+      "variants": [],
+      "converted": null,
+      "coverage": "missing",
+      "conversionError": null,
+      "riskScore": 102
+    },
+    {
+      "word": "address",
+      "pos": "n",
+      "level": "basic",
+      "current": "adres",
+      "cmu": "AE1 D R EH2 S",
+      "variants": [
+        "AE1 D R EH2 S",
+        "AH0 D R EH1 S"
+      ],
+      "converted": "é-dres",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "abuse",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "abiúz",
+      "cmu": "AH0 B Y UW1 S",
+      "variants": [
+        "AH0 B Y UW1 S",
+        "AH0 B Y UW1 Z"
+      ],
+      "converted": "a-biús",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "absolve",
+      "pos": "v",
+      "level": "advanced",
+      "current": "absolv",
+      "cmu": "AH0 B Z AA1 L V",
+      "variants": [
+        "AH0 B Z AA1 L V",
+        "AE0 B Z AA1 L V"
+      ],
+      "converted": "ab-zálv",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "advice",
+      "pos": "n",
+      "level": "basic",
+      "current": "ad-váis",
+      "cmu": "AE0 D V AY1 S",
+      "variants": [
+        "AE0 D V AY1 S",
+        "AH0 D V AY1 S"
+      ],
+      "converted": "ed-váis",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "accept",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "aksept",
+      "cmu": "AE0 K S EH1 P T",
+      "variants": [
+        "AE0 K S EH1 P T",
+        "AH0 K S EH1 P T"
+      ],
+      "converted": "ek-sépt",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "accountable",
+      "pos": "adj",
+      "level": "advanced",
+      "current": "akáunt-a-bôu",
+      "cmu": "AH0 K AW1 N T AH0 B AH0 L",
+      "variants": [
+        "AH0 K AW1 N T AH0 B AH0 L",
+        "AH0 K AW1 N AH0 B AH0 L"
+      ],
+      "converted": "a-káun-ta-bal",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "against",
+      "pos": "prep",
+      "level": "basic",
+      "current": "a-guénst",
+      "cmu": "AH0 G EH1 N S T",
+      "variants": [
+        "AH0 G EH1 N S T",
+        "AH0 G EY1 N S T"
+      ],
+      "converted": "a-guénst",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 50
+    },
+    {
+      "word": "accidental",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "aksi-dental",
+      "cmu": "AE2 K S AH0 D EH1 N T AH0 L",
+      "variants": [
+        "AE2 K S AH0 D EH1 N T AH0 L",
+        "AE2 K S AH0 D EH1 N AH0 L"
+      ],
+      "converted": "ek-sa-dén-tal",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "adage",
+      "pos": "n",
+      "level": "advanced",
+      "current": "ad-idj",
+      "cmu": "AE1 D AH0 JH",
+      "variants": [
+        "AE1 D AH0 JH",
+        "AE1 D IH0 JH"
+      ],
+      "converted": "é-dadj",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "aisle",
+      "pos": "n",
+      "level": "basic",
+      "current": "áil",
+      "cmu": "AY1 L",
+      "variants": [
+        "AY1 L",
+        "AY1 AH0 L"
+      ],
+      "converted": "áil",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 50
+    },
+    {
+      "word": "activist",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "aktiv-ist",
+      "cmu": "AE1 K T AH0 V AH0 S T",
+      "variants": [
+        "AE1 K T AH0 V AH0 S T",
+        "AE1 K T IH0 V IH0 S T"
+      ],
+      "converted": "ék-ta-vast",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "additive",
+      "pos": "n",
+      "level": "advanced",
+      "current": "adit-iv",
+      "cmu": "AE1 D AH0 T IH0 V",
+      "variants": [
+        "AE1 D AH0 T IH0 V",
+        "AE1 D IH0 T IH0 V"
+      ],
+      "converted": "é-da-tiv",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "already",
+      "pos": "adv",
+      "level": "basic",
+      "current": "ól-ré-di",
+      "cmu": "AO0 L R EH1 D IY0",
+      "variants": [
+        "AO0 L R EH1 D IY0",
+        "AO0 R EH1 D IY0"
+      ],
+      "converted": "ol-ré-di",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "actual",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "aktual",
+      "cmu": "AE1 K CH AH0 W AH0 L",
+      "variants": [
+        "AE1 K CH AH0 W AH0 L",
+        "AE1 K SH AH0 L"
+      ],
+      "converted": "ék-tchu-al",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "adhesive",
+      "pos": "n",
+      "level": "advanced",
+      "current": "adhes-iv",
+      "cmu": "AE0 D HH IY1 S IH0 V",
+      "variants": [
+        "AE0 D HH IY1 S IH0 V",
+        "AH0 D HH IY1 S IH0 V"
+      ],
+      "converted": "ed-hí-siv",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "always",
+      "pos": "adv",
+      "level": "basic",
+      "current": "ól-uêiz",
+      "cmu": "AO1 L W EY2 Z",
+      "variants": [
+        "AO1 L W EY2 Z",
+        "AO1 L W IY0 Z"
+      ],
+      "converted": "ól-uêiz",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 50
+    },
+    {
+      "word": "addict",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "adikt",
+      "cmu": "AE1 D IH2 K T",
+      "variants": [
+        "AH0 D IH1 K T",
+        "AE1 D IH2 K T"
+      ],
+      "converted": "é-dikt",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "adolescent",
+      "pos": "n",
+      "level": "advanced",
+      "current": "a-dole-sent",
+      "cmu": "AE2 D AH0 L EH1 S AH0 N T",
+      "variants": [
+        "AE2 D AH0 L EH1 S AH0 N T",
+        "AE2 D OW0 L EH1 S AH0 N T"
+      ],
+      "converted": "e-da-lé-sent",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "anyone",
+      "pos": "pron",
+      "level": "basic",
+      "current": "é-ni-uân",
+      "cmu": "EH1 N IY0 W AH2 N",
+      "variants": [
+        "EH1 N IY0 W AH2 N",
+        "EH1 N IY0 W AH0 N"
+      ],
+      "converted": "é-ni-uân",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 50
+    },
+    {
+      "word": "additional",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "a-ditio-nal",
+      "cmu": "AH0 D IH1 SH AH0 N AH0 L",
+      "variants": [
+        "AH0 D IH1 SH AH0 N AH0 L",
+        "AH0 D IH1 SH N AH0 L"
+      ],
+      "converted": "a-dí-sha-nal",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "adversity",
+      "pos": "n",
+      "level": "advanced",
+      "current": "adversi-ti",
+      "cmu": "AE0 D V ER1 S IH0 T IY2",
+      "variants": [
+        "AE0 D V ER1 S IH0 T IY2",
+        "AH0 D V ER1 S IH0 T IY0"
+      ],
+      "converted": "ed-vêr-si-ti",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "anywhere",
+      "pos": "adv",
+      "level": "basic",
+      "current": "a-niuhír",
+      "cmu": "EH1 N IY0 W EH2 R",
+      "variants": [
+        "EH1 N IY0 W EH2 R",
+        "EH1 N IY0 HH W EH2 R"
+      ],
+      "converted": "é-ni-uer",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "adequate",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "a-dekuêit",
+      "cmu": "AE1 D AH0 K W AH0 T",
+      "variants": [
+        "AE1 D AH0 K W AH0 T",
+        "AE1 D AH0 K W EY2 T"
+      ],
+      "converted": "é-da-kuat",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 61
+    },
+    {
+      "word": "affinity",
+      "pos": "n",
+      "level": "advanced",
+      "current": "a-fini-ti",
+      "cmu": "AH0 F IH1 N AH0 T IY0",
+      "variants": [
+        "AH0 F IH1 N AH0 T IY0",
+        "AH0 F IH1 N IH0 T IY0"
+      ],
+      "converted": "a-fí-na-ti",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 62
+    },
+    {
+      "word": "around",
+      "pos": "prep",
+      "level": "basic",
+      "current": "a-ráund",
+      "cmu": "ER0 AW1 N D",
+      "variants": [
+        "ER0 AW1 N D",
+        "ER0 AW1 N"
+      ],
+      "converted": "er-áund",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 60
+    },
+    {
+      "word": "acorn",
+      "pos": "n",
+      "level": "basic",
+      "current": "akorn",
+      "cmu": "EY1 K AO0 R N",
+      "variants": [
+        "EY1 K AO0 R N"
+      ],
+      "converted": "êi-korn",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "abandon",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "a-bandon",
+      "cmu": "AH0 B AE1 N D AH0 N",
+      "variants": [
+        "AH0 B AE1 N D AH0 N"
+      ],
+      "converted": "a-bén-dan",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abacus",
+      "pos": "n",
+      "level": "advanced",
+      "current": "a-bakâs",
+      "cmu": "AE1 B AH0 K AH0 S",
+      "variants": [
+        "AE1 B AH0 K AH0 S"
+      ],
+      "converted": "é-ba-kas",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "act",
+      "pos": "v",
+      "level": "basic",
+      "current": "akt",
+      "cmu": "AE1 K T",
+      "variants": [
+        "AE1 K T"
+      ],
+      "converted": "ékt",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "abbey",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "abi",
+      "cmu": "AE1 B IY0",
+      "variants": [
+        "AE1 B IY0"
+      ],
+      "converted": "é-bi",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abalone",
+      "pos": "n",
+      "level": "advanced",
+      "current": "a-balôun",
+      "cmu": "AE2 B AH0 L OW1 N IY0",
+      "variants": [
+        "AE2 B AH0 L OW1 N IY0"
+      ],
+      "converted": "e-ba-lôu-ni",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "active",
+      "pos": "adj",
+      "level": "basic",
+      "current": "akt-iv",
+      "cmu": "AE1 K T IH0 V",
+      "variants": [
+        "AE1 K T IH0 V"
+      ],
+      "converted": "ék-tiv",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "ability",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "a-bili-ti",
+      "cmu": "AH0 B IH1 L AH0 T IY2",
+      "variants": [
+        "AH0 B IH1 L AH0 T IY2"
+      ],
+      "converted": "a-bí-la-ti",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "abêit",
+      "cmu": "AH0 B EY1 T",
+      "variants": [
+        "AH0 B EY1 T"
+      ],
+      "converted": "a-bêit",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "actor",
+      "pos": "n",
+      "level": "basic",
+      "current": "aktor",
+      "cmu": "AE1 K T ER0",
+      "variants": [
+        "AE1 K T ER0"
+      ],
+      "converted": "ék-ter",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "aboard",
+      "pos": "adv",
+      "level": "intermediate",
+      "current": "abórd",
+      "cmu": "AH0 B AO1 R D",
+      "variants": [
+        "AH0 B AO1 R D"
+      ],
+      "converted": "a-bórd",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abattoir",
+      "pos": "n",
+      "level": "advanced",
+      "current": "a-batoêr",
+      "cmu": "AE2 B AH0 T W AA1 R",
+      "variants": [
+        "AE2 B AH0 T W AA1 R"
+      ],
+      "converted": "e-ba-tuár",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "actress",
+      "pos": "n",
+      "level": "basic",
+      "current": "aktres",
+      "cmu": "AE1 K T R AH0 S",
+      "variants": [
+        "AE1 K T R AH0 S"
+      ],
+      "converted": "ék-tras",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "absence",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "absens",
+      "cmu": "AE1 B S AH0 N S",
+      "variants": [
+        "AE1 B S AH0 N S"
+      ],
+      "converted": "éb-sans",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abbot",
+      "pos": "n",
+      "level": "advanced",
+      "current": "abot",
+      "cmu": "AE1 B AH0 T",
+      "variants": [
+        "AE1 B AH0 T"
+      ],
+      "converted": "é-bat",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "add",
+      "pos": "v",
+      "level": "basic",
+      "current": "ad",
+      "cmu": "AE1 D",
+      "variants": [
+        "AE1 D"
+      ],
+      "converted": "éd",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "absolute",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "abso-liút",
+      "cmu": "AE1 B S AH0 L UW2 T",
+      "variants": [
+        "AE1 B S AH0 L UW2 T"
+      ],
+      "converted": "éb-sa-lut",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abbreviate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "abre-viêit",
+      "cmu": "AH0 B R IY1 V IY0 EY2 T",
+      "variants": [
+        "AH0 B R IY1 V IY0 EY2 T"
+      ],
+      "converted": "a-brí-vi-êit",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "afternoon",
+      "pos": "n",
+      "level": "basic",
+      "current": "afternún",
+      "cmu": "AE2 F T ER0 N UW1 N",
+      "variants": [
+        "AE2 F T ER0 N UW1 N"
+      ],
+      "converted": "ef-ter-nún",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "absorb",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "absorb",
+      "cmu": "AH0 B Z AO1 R B",
+      "variants": [
+        "AH0 B Z AO1 R B"
+      ],
+      "converted": "ab-zórb",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abdicate",
+      "pos": "v",
+      "level": "advanced",
+      "current": "abdi-kêit",
+      "cmu": "AE1 B D AH0 K EY2 T",
+      "variants": [
+        "AE1 B D AH0 K EY2 T"
+      ],
+      "converted": "éb-da-kêit",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "airport",
+      "pos": "n",
+      "level": "basic",
+      "current": "aêrport",
+      "cmu": "EH1 R P AO2 R T",
+      "variants": [
+        "EH1 R P AO2 R T"
+      ],
+      "converted": "ér-port",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "absurd",
+      "pos": "adj",
+      "level": "intermediate",
+      "current": "absêrd",
+      "cmu": "AH0 B S ER1 D",
+      "variants": [
+        "AH0 B S ER1 D"
+      ],
+      "converted": "ab-sêrd",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 11
+    },
+    {
+      "word": "abduct",
+      "pos": "v",
+      "level": "advanced",
+      "current": "abdâkt",
+      "cmu": "AE0 B D AH1 K T",
+      "variants": [
+        "AE0 B D AH1 K T"
+      ],
+      "converted": "eb-dâkt",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 12
+    },
+    {
+      "word": "alike",
+      "pos": "adj",
+      "level": "basic",
+      "current": "aláik",
+      "cmu": "AH0 L AY1 K",
+      "variants": [
+        "AH0 L AY1 K"
+      ],
+      "converted": "a-láik",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 10
+    },
+    {
+      "word": "above",
+      "pos": "prep",
+      "level": "basic",
+      "current": "a-bâv",
+      "cmu": "AH0 B AH1 V",
+      "variants": [
+        "AH0 B AH1 V"
+      ],
+      "converted": "a-bâv",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 0
+    },
+    {
+      "word": "account",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "a-káunt",
+      "cmu": "AH0 K AW1 N T",
+      "variants": [
+        "AH0 K AW1 N T"
+      ],
+      "converted": "a-káunt",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 1
+    },
+    {
+      "word": "abound",
+      "pos": "v",
+      "level": "advanced",
+      "current": "a-báund",
+      "cmu": "AH0 B AW1 N D",
+      "variants": [
+        "AH0 B AW1 N D"
+      ],
+      "converted": "a-báund",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 2
+    },
+    {
+      "word": "after",
+      "pos": "prep",
+      "level": "basic",
+      "current": "éf-ter",
+      "cmu": "AE1 F T ER0",
+      "variants": [
+        "AE1 F T ER0"
+      ],
+      "converted": "éf-ter",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 0
+    },
+    {
+      "word": "ache",
+      "pos": "n",
+      "level": "intermediate",
+      "current": "êik",
+      "cmu": "EY1 K",
+      "variants": [
+        "EY1 K"
+      ],
+      "converted": "êik",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 1
+    },
+    {
+      "word": "ail",
+      "pos": "v",
+      "level": "advanced",
+      "current": "êil",
+      "cmu": "EY1 L",
+      "variants": [
+        "EY1 L"
+      ],
+      "converted": "êil",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 2
+    },
+    {
+      "word": "age",
+      "pos": "n",
+      "level": "basic",
+      "current": "êidj",
+      "cmu": "EY1 JH",
+      "variants": [
+        "EY1 JH"
+      ],
+      "converted": "êidj",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 0
+    },
+    {
+      "word": "anyway",
+      "pos": "adv",
+      "level": "intermediate",
+      "current": "é-ni-uêi",
+      "cmu": "EH1 N IY0 W EY2",
+      "variants": [
+        "EH1 N IY0 W EY2"
+      ],
+      "converted": "é-ni-uêi",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 1
+    },
+    {
+      "word": "ailment",
+      "pos": "n",
+      "level": "advanced",
+      "current": "êil-ment",
+      "cmu": "EY1 L M AH0 N T",
+      "variants": [
+        "EY1 L M AH0 N T"
+      ],
+      "converted": "êil-ment",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 2
+    },
+    {
+      "word": "ago",
+      "pos": "adv",
+      "level": "basic",
+      "current": "a-gôu",
+      "cmu": "AH0 G OW1",
+      "variants": [
+        "AH0 G OW1"
+      ],
+      "converted": "a-gôu",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 0
+    },
+    {
+      "word": "approach",
+      "pos": "v",
+      "level": "intermediate",
+      "current": "a-prôutch",
+      "cmu": "AH0 P R OW1 CH",
+      "variants": [
+        "AH0 P R OW1 CH"
+      ],
+      "converted": "a-prôutch",
+      "coverage": "cmu",
+      "conversionError": null,
+      "riskScore": 1
+    }
+  ]
+}
