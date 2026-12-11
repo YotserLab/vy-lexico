@@ -3,16 +3,19 @@ import { Bookmark, CheckCircle2 } from 'lucide-react';
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
   DailyActivityLog,
+  DEFAULT_WORD_IMPORTANCE,
   DIFFICULTY_CEFR,
   DIFFICULTY_LABELS,
   DifficultyLevel,
   STAGE_LABELS,
+  WordImportanceLevel,
   WordMemoryRecord,
 } from '../domain/types';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { formatRelativeDuePt, formatShortDatePt } from '../services/dateUtils';
 import { ISpacedRepetitionStrategy } from '../services/spacedRepetitionStrategy';
 import { ProgressDashboardSection } from './ProgressDashboardSection';
+import { ImportanceSelector } from './ImportanceSelector';
 
 interface RetentionViewProps {
   readonly catalog: IDictionaryCatalog;
@@ -25,6 +28,8 @@ interface RetentionViewProps {
   readonly onToggleReviewLater: (wordId: string, deferDays?: number) => void;
   readonly onStudyReviewLater: () => void;
   readonly onGoToStudy: () => void;
+  readonly importanceByWordId: Record<string, WordImportanceLevel>;
+  readonly onSetWordImportance: (wordId: string, importance: WordImportanceLevel) => void;
 }
 
 type AgendaFilter = 'all' | 'weekly' | 'monthly' | 'learned' | 'review_later';
@@ -42,6 +47,8 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
   onToggleReviewLater,
   onStudyReviewLater,
   onGoToStudy,
+  importanceByWordId,
+  onSetWordImportance,
 }) => {
   const [selectedDayOffset, setSelectedDayOffset] = useState<number>(0);
   const [agendaFilter, setAgendaFilter] = useState<AgendaFilter>('all');
@@ -396,6 +403,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                   <th className="py-3 pr-3 pl-6">Palavra</th>
                   <th className="px-3 py-3">Tradução</th>
                   <th className="px-3 py-3">Etapa / Marcação</th>
+                  <th className="px-3 py-3">Importância</th>
                   <th className="px-3 py-3">Próxima revisão</th>
                   <th className="py-3 pr-6 pl-3 text-right">Ações</th>
                 </tr>
@@ -438,6 +446,13 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                             {STAGE_LABELS[record.stage]}
                           </span>
                         )}
+                      </td>
+                      <td className="px-3 py-3 whitespace-nowrap">
+                        <ImportanceSelector
+                          compact
+                          value={importanceByWordId[entry.id] ?? DEFAULT_WORD_IMPORTANCE}
+                          onChange={(importance) => onSetWordImportance(entry.id, importance)}
+                        />
                       </td>
                       <td className="px-3 py-3 text-xs whitespace-nowrap text-slate-700">
                         {isLearned ? (

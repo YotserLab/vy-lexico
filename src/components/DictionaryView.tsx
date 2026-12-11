@@ -10,13 +10,16 @@ import {
   Volume2,
 } from 'lucide-react';
 import { IDictionaryCatalog, normalizeText } from '../data/dictionaryCatalog';
+import { ImportanceSelector } from './ImportanceSelector';
 import {
   DIFFICULTY_CEFR,
   DIFFICULTY_LABELS,
   DifficultyLevel,
+  DEFAULT_WORD_IMPORTANCE,
   PartOfSpeech,
   POS_LABELS,
   RetentionPhase,
+  WordImportanceLevel,
   WordMemoryRecord,
 } from '../domain/types';
 import { formatRelativeDuePt } from '../services/dateUtils';
@@ -39,6 +42,8 @@ interface DictionaryViewProps {
   readonly onToggleReviewLater: (wordId: string, deferDays?: number) => void;
   readonly onStudyReviewLater: () => void;
   readonly onGoToStudy: () => void;
+  readonly importanceByWordId: Record<string, WordImportanceLevel>;
+  readonly onSetWordImportance: (wordId: string, importance: WordImportanceLevel) => void;
 }
 
 // LEX-R06: paginação de 50 em 50 com contagem de resultados
@@ -64,6 +69,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   onToggleReviewLater,
   onStudyReviewLater,
   onGoToStudy,
+  importanceByWordId,
+  onSetWordImportance,
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [levelFilter, setLevelFilter] = useState<DifficultyLevel | 'all'>('all');
@@ -304,6 +311,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                     Nível · Classe
                   </th>
                   <th className="hidden px-3 py-3 sm:table-cell">Status</th>
+                  <th className="px-3 py-3">Importância</th>
                   <th className="py-3 pr-5 pl-3 text-right">Ações</th>
                 </tr>
               </thead>
@@ -395,6 +403,14 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                             · {formatRelativeDuePt(record.nextReviewDate, todayIso)}
                           </span>
                         )}
+                      </td>
+
+                      <td className="px-3 py-3.5 whitespace-nowrap">
+                        <ImportanceSelector
+                          compact
+                          value={importanceByWordId[entry.id] ?? DEFAULT_WORD_IMPORTANCE}
+                          onChange={(importance) => onSetWordImportance(entry.id, importance)}
+                        />
                       </td>
 
                       <td className="py-3.5 pr-5 pl-3 text-right whitespace-nowrap">

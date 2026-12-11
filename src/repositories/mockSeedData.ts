@@ -119,6 +119,7 @@ export function createDemoSnapshot(
     records,
     dailyLogs,
     queuedWordIds: [],
+    importanceByWordId: {},
     preferences: {
       ...DEFAULT_PREFERENCES,
       activeLevelFilter: 'all',

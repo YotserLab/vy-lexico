@@ -42,7 +42,7 @@ beforeEach(() => {
 test('PER-R01/PER-R02: init cria snapshot vazio persistido e reabre com dados intactos', async () => {
   const repo = makeRepo();
   const empty = await repo.init();
-  assert.equal(empty.version, 2);
+  assert.equal(empty.version, 3);
   assert.deepEqual(empty.records, {});
   assert.ok(blob && blob.byteLength > 0, 'binário exportado para o blob store');
 
@@ -99,7 +99,7 @@ test('PER-R05: binário corrompido é descartado e o banco recriado vazio', asyn
   const repo = makeRepo();
   const snap = await repo.init();
   assert.deepEqual(snap.records, {});
-  assert.equal(snap.version, 2);
+  assert.equal(snap.version, 3);
 });
 
 test('PER-R06: banco antigo sem manual_status recebe coluna com default auto', async () => {
@@ -215,6 +215,41 @@ test('PER-R11: preferências padrão são 5/dia, basic, en-pt, flashcard, edge/a
   assert.equal(snap.preferences.ttsProvider, 'edge');
   assert.equal(snap.preferences.ttsVoice, 'en-US-AvaMultilingualNeural');
   assert.equal(snap.preferences.ttsRate, 0.95);
+});
+
+test('IMP-R01/IMP-R03/PER-R13: importância personalizada persiste independente de word_memory', async () => {
+  const repo = makeRepo();
+  await repo.init();
+  const snap = mutable(createEmptySnapshot());
+  snap.importanceByWordId = { about: 5, bean: 1 };
+  await repo.save(snap);
+
+  const restored = await makeRepo().init();
+  assert.equal(restored.importanceByWordId.about, 5);
+  assert.equal(restored.importanceByWordId.bean, 1);
+  assert.deepEqual(restored.records, {}, 'não cria registro de memória');
+});
+
+test('PER-R08: importação descarta importância fora do intervalo inteiro 1–5', async () => {
+  const repo = makeRepo();
+  await repo.init();
+  const raw = JSON.stringify({
+    records: {},
+    dailyLogs: {},
+    queuedWordIds: [],
+    importanceByWordId: {
+      zero: 0,
+      six: 6,
+      fraction: 2.5,
+      stringy: '5',
+      valid: 4,
+    },
+    preferences: {},
+    streakDays: 0,
+    lastStudyDate: null,
+  });
+  const imported = await repo.importJson(raw);
+  assert.deepEqual(imported.importanceByWordId, { valid: 4 });
 });
 
 test('PER-R12: fila de palavras manuais preserva ordem de inserção', async () => {

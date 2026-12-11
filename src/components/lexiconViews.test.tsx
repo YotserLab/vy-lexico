@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { cleanup, render } from '@testing-library/react';
+import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, test } from 'vitest';
 import { createElement } from 'react';
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
@@ -7,11 +7,13 @@ import {
   DictionaryEntry,
   StudyPreferences,
   StudySessionItem,
+  WordMemoryRecord,
 } from '../domain/types';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { WeeklyMonthlyRetentionStrategy } from '../services/spacedRepetitionStrategy';
 import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
 import { DictionaryView } from './DictionaryView';
+import { RetentionView } from './RetentionView';
 import { StudyWorkspace } from './StudyWorkspace';
 
 const strategy = new WeeklyMonthlyRetentionStrategy();
@@ -53,6 +55,8 @@ test('LEX-R06: dicionário pagina de 50 em 50 com contagem de resultados', () =>
       onToggleReviewLater: noop,
       onStudyReviewLater: noop,
       onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
     }),
   );
   const text = container.textContent ?? '';
@@ -108,6 +112,8 @@ function renderWorkspace(showPronunciation: boolean) {
       onUpdatePreferences: noop,
       onRequestExtraWords: noop,
       onOpenDictionary: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
     }),
   );
 }
@@ -119,4 +125,93 @@ test('LEX-R08: transcrição figurada aparece só quando showPronunciation está
 
   const hidden = renderWorkspace(false);
   assert.ok(!(hidden.container.textContent ?? '').includes('a-báut'), 'transcrição oculta');
+});
+
+function memoryRecord(wordId: string): WordMemoryRecord {
+  return {
+    wordId,
+    stage: 1,
+    intervalDays: 2,
+    repetitions: 1,
+    lapses: 0,
+    manualStatus: 'auto',
+    firstStudiedDate: '2025-01-08',
+    lastReviewedDate: '2025-01-09',
+    nextReviewDate: '2025-01-10',
+  };
+}
+
+test('IMP-R04: controle de importância no estudo chama ação com wordId e nível', () => {
+  const calls: Array<[string, number]> = [];
+  const item: StudySessionItem = { entry: entry('about'), record: null, queueType: 'new_today' };
+  const view = render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [item],
+      metrics: metrics(),
+      preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+      importanceByWordId: { about: 3 },
+      onSetWordImportance: (wordId: string, importance: number) => calls.push([wordId, importance]),
+    }),
+  );
+
+  fireEvent.click(view.getByLabelText('Importância 5 de 5'));
+  assert.deepEqual(calls, [['about', 5]]);
+});
+
+test('IMP-R04: dicionário mostra e altera a mesma importância persistida', () => {
+  const calls: Array<[string, number]> = [];
+  const view = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog([entry('about')]),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: { about: 4 },
+      onSetWordImportance: (wordId: string, importance: number) => calls.push([wordId, importance]),
+    }),
+  );
+
+  assert.equal(view.getByLabelText('Importância 4 de 5').getAttribute('aria-checked'), 'true');
+  fireEvent.click(view.getByLabelText('Importância 2 de 5'));
+  assert.deepEqual(calls, [['about', 2]]);
+});
+
+test('IMP-R04: agenda de progresso mostra controle de importância', () => {
+  const records = { about: memoryRecord('about') };
+  const view = render(
+    createElement(RetentionView, {
+      catalog: makeCatalog([entry('about')]),
+      records,
+      dailyLogs: {},
+      metrics: metrics(),
+      strategy,
+      todayIso: TODAY,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: { about: 5 },
+      onSetWordImportance: noop,
+    }),
+  );
+
+  assert.equal(view.getByLabelText('Importância 5 de 5').getAttribute('aria-checked'), 'true');
 });

@@ -54,10 +54,11 @@ function memRecord(wordId: string, partial: Partial<WordMemoryRecord> = {}): Wor
 
 function snapshot(partial: Partial<StudyStoreSnapshot> = {}): StudyStoreSnapshot {
   return {
-    version: 2,
+    version: 3,
     records: {},
     dailyLogs: {},
     queuedWordIds: [],
+    importanceByWordId: {},
     preferences: {
       dailyNewGoal: 5,
       activeLevelFilter: 'basic',
@@ -180,4 +181,46 @@ test('STD-R13: nível esgotado de novas resulta em fila sem new_today', () => {
   }
   const queue = build(pool, snapshot({ records }));
   assert.equal(queue.filter((i) => i.queueType === 'new_today').length, 0);
+});
+
+test('IMP-R02/STD-R07: ordenação final prioriza importância 5 antes de 1', () => {
+  const snap = snapshot({
+    queuedWordIds: ['basic0', 'basic1'],
+    importanceByWordId: { basic0: 1, basic1: 5 },
+  });
+  const queue = build(pool, snap);
+  const idxLow = queue.findIndex((i) => i.entry.id === 'basic0');
+  const idxHigh = queue.findIndex((i) => i.entry.id === 'basic1');
+  assert.ok(idxHigh >= 0 && idxLow >= 0, 'ambas entram pela fila manual');
+  assert.ok(idxHigh < idxLow, 'maior importância aparece primeiro');
+});
+
+test('IMP-R02/STD-R13: seleção de novas prioriza maior importância sem alterar a cota', () => {
+  const snap = snapshot({
+    importanceByWordId: { basic9: 5, basic8: 1 },
+  });
+  const queue = build(pool, snap);
+  const newIds = queue.filter((i) => i.queueType === 'new_today').map((i) => i.entry.id);
+  assert.equal(newIds.length, 5, 'cota de novas não muda');
+  assert.ok(newIds.includes('basic9'), 'importância 5 entra na seleção');
+  assert.ok(!newIds.includes('basic8'), 'importância 1 fica depois das demais no mesmo pool');
+});
+
+test('IMP-R02/STD-R10: reforço aleatório prioriza candidatos de maior importância', () => {
+  const records: Record<string, WordMemoryRecord> = {};
+  for (let i = 0; i < 4; i++) {
+    records[`basic${i}`] = memRecord(`basic${i}`, {
+      nextReviewDate: '2025-02-01',
+      lastReviewedDate: '2025-01-05',
+    });
+  }
+  const snap = snapshot({
+    records,
+    importanceByWordId: { basic3: 5, basic0: 1 },
+  });
+  const queue = build(pool, snap);
+  const recallIds = queue.filter((i) => i.queueType === 'random_recall').map((i) => i.entry.id);
+  assert.equal(recallIds.length, 3);
+  assert.ok(recallIds.includes('basic3'), 'importância 5 é selecionada');
+  assert.ok(!recallIds.includes('basic0'), 'importância 1 fica fora quando há 3 candidatos mais prioritários');
 });
