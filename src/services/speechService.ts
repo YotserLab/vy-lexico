@@ -27,6 +27,10 @@ export interface ISpeechAdapter {
   clearCache(): Promise<void>;
 }
 
+function speechLog(step: string, detail: unknown): void {
+  console.info('[speech]', step, detail);
+}
+
 /**
  * Adaptador de pronúncia com estratégia em camadas:
  * 1) Cache local persistente em IndexedDB (reprodução instantânea e 100% offline)
@@ -67,6 +71,7 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     };
   }
 
+  // AUD-R07: novo speak cancela o anterior; texto vazio não é sintetizado; AUD-R09: provider browser usa Web Speech direto
   public speakEnglish(text: string, rateOverride?: number): void {
     const cleaned = text.replace(/\s+/g, ' ').trim();
     if (!this.isSupported || !cleaned) return;
@@ -74,6 +79,7 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     this.stop();
     const token = ++this.playbackToken;
     const effectiveRate = rateOverride ?? this.config.rate;
+    speechLog('speak', { texto: cleaned, provider: this.config.provider, voz: this.config.voice, rate: effectiveRate });
 
     if (this.config.provider === 'browser') {
       this.speakViaBrowser(cleaned, effectiveRate);
@@ -124,6 +130,7 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     await this.cacheStore.clear();
   }
 
+  // AUD-R01: cadeia cache IndexedDB → /api/tts → fallback navegador; AUD-R05: offline/erro cai no TTS do navegador
   private async speakViaCachedEdge(
     text: string,
     voice: EdgeTtsVoiceId,
@@ -137,10 +144,12 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
       // 1) Verifica cache persistente IndexedDB primeiro (funciona 100% offline)
       let audioBuffer = await this.cacheStore.get(cacheKey);
       if (token !== this.playbackToken) return;
+      speechLog(audioBuffer ? 'cache hit' : 'cache miss', { texto: text, voz: voice, rate: rateLabel });
 
       // 2) Se não estiver em cache, busca na Cloudflare Function /api/tts
       if (!audioBuffer) {
         if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+          speechLog('offline, usando fallback do navegador', text);
           this.speakViaBrowser(text, rate);
           return;
         }
@@ -157,11 +166,13 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     } catch (err) {
       if (token !== this.playbackToken) return;
       if (err instanceof DOMException && err.name === 'AbortError') return;
+      speechLog('erro, usando fallback do navegador', err instanceof Error ? `${err.name}: ${err.message}` : err);
       // Fallback transparente para o TTS do navegador em caso de falha de rede ou bloqueio de autoplay
       this.speakViaBrowser(text, rate);
     }
   }
 
+  // AUD-R10: requisições simultâneas da mesma chave compartilham a Promise em voo; AUD-R08: resposta não-áudio ou vazia é erro
   private fetchAndCacheAudio(
     text: string,
     voice: EdgeTtsVoiceId,
@@ -198,6 +209,7 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
         if (buffer.byteLength === 0) {
           throw new Error('Áudio retornado vazio.');
         }
+        speechLog('tts baixado', `${(buffer.byteLength / 1024).toFixed(1)} KiB`);
         void this.cacheStore.put(cacheKey, buffer);
         return buffer;
       })
@@ -234,15 +246,34 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
       }
     };
 
-    audio.addEventListener('ended', cleanup, { once: true });
-    audio.addEventListener('error', cleanup, { once: true });
+    audio.addEventListener('ended', () => {
+      speechLog('fim da reprodução', `${audio.duration.toFixed(2)}s tocados`);
+      cleanup();
+    }, { once: true });
+    audio.addEventListener('error', () => {
+      if (this.currentAudio === audio) {
+        speechLog('erro no elemento de áudio', audio.error ? `code ${audio.error.code}: ${audio.error.message}` : 'desconhecido');
+      }
+      cleanup();
+    }, { once: true });
 
-    await audio.play();
+    speechLog('play() chamado', `${(audioBuffer.byteLength / 1024).toFixed(1)} KiB em blob`);
+    try {
+      await audio.play();
+      speechLog('reproduzindo', 'play() aceito pelo navegador');
+    } catch (err) {
+      speechLog('play() rejeitado', err instanceof Error ? `${err.name}: ${err.message}` : err);
+      throw err;
+    }
   }
 
   private speakViaBrowser(text: string, rate: number): void {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+      speechLog('fallback indisponível', 'speechSynthesis não existe neste navegador');
+      return;
+    }
     try {
+      speechLog('fallback navegador', text);
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = 'en-US';
