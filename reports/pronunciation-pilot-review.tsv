@@ -1,0 +1,51 @@
+word	verdict	recommended_ptbr	reason	status
+cherry	current-error-evidence	tché-ri	current usa o cluster ambíguo tkh para /tʃ/; converted tché-ri está correto	validated-no-change
+clearly	current-error-evidence	klír-li	current transforma o final /li/ em lái; erro segmental grave	validated-no-change
+close	fix-variant	klôuz	para pos v o americano usa /z/ final; a primeira variante com /s/ corresponde ao adjetivo/advérbio	applied-existing-rule
+friendly	current-error-evidence	frénd-li	current transforma o final /li/ em lái; erro segmental grave	validated-no-change
+record	fix-variant	ré-kerd	para pos n a tônica é inicial e a segunda variante R EH1 K ER0 D é a adequada; a primeira é a forma verbal	applied-existing-rule
+sleepy	current-error-evidence	slí-pi	current transforma o final /i/ em pái; erro segmental grave	validated-no-change
+beady	current-error-evidence	bí-di	current transforma o final /i/ em dái; erro segmental grave	validated-no-change
+bedsheet	missing-cmu	béd-shít	ausente do CMU; /ˈbɛdˌʃiːt/ é transparente como composto bed+sheet	provisional-needs-validation
+aliment	missing-cmu	é-li-ment	ausente do CMU; o substantivo americano é /ˈælɪmənt/, com tônica inicial	provisional-needs-validation
+abasement	missing-cmu	a-bêis-ment	ausente do CMU; /əˈbeɪsmənt/, com tônica na segunda sílaba	provisional-needs-validation
+chive	missing-cmu	tcháiv	ausente do CMU; /tʃaɪv/, também confirmado pela entrada plural chives	provisional-needs-validation
+antonym	missing-cmu	én-ta-nim	ausente do CMU; /ˈæntənɪm/, com tônica inicial	provisional-needs-validation
+abnegate	missing-cmu	éb-ni-guêit	ausente do CMU; /ˈæbnɪɡeɪt/; gu é necessário para preservar /g/ antes de e em PT-BR	provisional-needs-validation
+dustpan	missing-cmu	dâst-pén	ausente do CMU; /ˈdʌstˌpæn/, com tônica primária no primeiro elemento	provisional-needs-validation
+baluster	missing-cmu	bé-las-ter	ausente do CMU; /ˈbæləstɚ/, com tônica inicial	provisional-needs-validation
+abominate	missing-cmu	a-bá-ma-nêit	ausente do CMU; americano /əˈbɑːməneɪt/, com tônica em bá	provisional-needs-validation
+earache	missing-cmu	ír-êik	ausente do CMU; americano /ˈɪrˌeɪk/; current í-ratkh é gravemente incorreto	provisional-needs-validation
+barmaid	missing-cmu	bár-mêid	ausente do CMU; /ˈbɑrˌmeɪd/, composto com tônica primária inicial	provisional-needs-validation
+abstemious	missing-cmu	eb-stí-mi-as	ausente do CMU; /æbˈstiːmiəs/, com tônica em stí	provisional-needs-validation
+griddle	missing-cmu	grí-dôu	ausente do CMU; /ˈɡrɪdəl/, com tônica inicial e /l/ final escuro/silábico	provisional-needs-validation
+beatific	missing-cmu	bi-a-tí-fik	ausente do CMU; /ˌbiːəˈtɪfɪk/, com tônica em tí	provisional-needs-validation
+acclivity	missing-cmu	a-klí-va-ti	ausente do CMU; /əˈklɪvəti/, com tônica na segunda sílaba	provisional-needs-validation
+gumdrop	missing-cmu	gâm-dráp	ausente do CMU; americano /ˈɡʌmˌdrɑːp/, com tônica primária inicial	provisional-needs-validation
+bendable	missing-cmu	bén-da-bôu	ausente do CMU; /ˈbɛndəbəl/, com tônica inicial e /l/ final escuro/silábico	provisional-needs-validation
+achromatic	missing-cmu	ek-ra-má-tik	ausente do CMU; /ˌækrəˈmætɪk/ é a variante americana principal; também existe variante inicial /eɪ/	provisional-questioned
+hairpin	missing-cmu	hér-pin	ausente do CMU; americano /ˈhɛrˌpɪn/, com tônica inicial	provisional-needs-validation
+betroth	missing-cmu	bi-trôudh	ausente do CMU; variante americana principal /bɪˈtroʊð/; existe também /-ˈtrɔθ/	provisional-needs-validation
+acidulous	missing-cmu	a-sí-dja-las	ausente do CMU; americano /əˈsɪdʒələs/, com tônica na segunda sílaba	provisional-needs-validation
+hangnail	missing-cmu	héng-nêil	ausente do CMU; /ˈhæŋˌneɪl/, com tônica primária inicial	provisional-needs-validation
+bleat	missing-cmu	blít	ausente do CMU; /bliːt/; current já estava essencialmente correto	provisional-validated-by-dictionaryapi
+adduce	missing-cmu	a-dús	ausente do CMU; americano preferencial /əˈduːs/; /əˈdjuːs/ é variante possível	provisional-needs-validation
+headland	missing-cmu	héd-land	ausente do CMU; americano /ˈhɛdlənd/ ou /ˈhɛdˌlænd/, ambos com tônica inicial	provisional-needs-validation
+blench	missing-cmu	bléntch	ausente do CMU; /blɛntʃ/, monossílabo com /tʃ/ final	provisional-needs-validation
+adumbrate	missing-cmu	é-dam-brêit	ausente do CMU; variante lexicográfica principal /ˈædəmˌbreɪt/, com tônica inicial	provisional-needs-validation
+hibiscus	missing-cmu	hai-bís-kas	ausente do CMU; americano preferencial /haɪˈbɪskəs/; /hɪ-/ também é registrado	provisional-validated-by-dictionaryapi
+boater	missing-cmu	bôu-ter	ausente do CMU; /ˈboʊtər/; current já estava essencialmente correto	provisional-needs-validation
+adventitious	missing-cmu	ed-ven-tí-shas	ausente do CMU; /ˌædvənˈtɪʃəs/ ou /ˌædvenˈtɪʃəs/, com tônica em tí	provisional-needs-validation
+abuse	current-error-evidence	a-biús	para o substantivo o final americano é /s/, não /z/; current abiúz confunde o contraste lexical	applied-explicit-rule
+against	fix-converted	a-guénst	em PT-BR /g/ antes de e deve ser grafado gu; génst induz leitura com /ʒ/	applied
+actual	fix-converted	ék-tchu-al	a forma americana didática preferencial é /ˈæk.tʃu.əl/; tcha-ual introduz uma redução extra e pouco natural	applied
+addict	fix-variant	é-dikt	para pos n a segunda variante AE1 D IH2 K T é a adequada; a primeira tem tônica final e corresponde ao verbo	applied
+anyone	fix-converted	é-ni-uân	/wʌn/ é uma sílaba plena com acento secundário; uon é uma sequência pouco natural e não representa bem /wʌn/	applied
+additional	current-error-evidence	a-dí-sha-nal	current a-ditio-nal perde o /ʃ/ característico de -itional e sugere uma sequência inexistente	validated-no-change
+anywhere	current-error-evidence	é-ni-uer	current desloca a tônica para o final e distorce o primeiro elemento; a tônica primária é inicial	validated-no-change
+adequate	current-error-evidence	é-da-kuat	como adjetivo americano é /ˈædɪkwət/, sem /eɪt/ final; current usa indevidamente o padrão verbal -ate	validated-no-change
+abacus	current-error-evidence	é-ba-kas	current acentua explicitamente o final; a tônica americana é inicial	validated-no-change
+abalone	current-error-evidence	e-ba-lôu-ni	current coloca a tônica no final e omite a sílaba final /ni/; a tônica americana é em lôu	validated-no-change
+absolute	current-error-evidence	éb-sa-lut	para o adjetivo a tônica primária é inicial, com /luːt/ secundário; current sugere tônica exclusivamente final	validated-no-change
+abbreviate	current-error-evidence	a-brí-vi-êit	current sugere tônica final, mas a tônica primária americana é brí	validated-no-change
+abdicate	current-error-evidence	éb-da-kêit	current sugere tônica final, mas a tônica primária americana é inicial	validated-no-change
