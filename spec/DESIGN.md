@@ -69,7 +69,7 @@ graph TD
 - **D01**: SQLite WASM + IndexedDB em vez de backend próprio: app single-user offline-first sem custo de servidor (NF01, NF04)
 - **D02**: Edge TTS read-aloud por engenharia reversa em vez de API paga de TTS: custo zero com voz neural de alta qualidade
 - **D03**: Cache de áudio em 3 camadas (IndexedDB cliente, edge cache imutável, R2 opcional) para reprodução instantânea e offline
-- **D04**: Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno (7.000 palavras) torna o custo irrelevante e elimina divergência de estado
+- **D04**: Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno do catálogo léxico torna o custo irrelevante e elimina divergência de estado
 - **D05**: Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
 - **D06**: Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
 - **D07**: Expandir o catálogo para 8.311 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
