@@ -24,7 +24,7 @@ export default defineConfig(() => {
           name: 'VY Lexico — Dicionário e Memória EN–PT',
           short_name: 'VY Lexico',
           description:
-            'Dicionário inglês-português com 7.000 palavras em 3 níveis, repetição espaçada semanal e revisão mensal offline.',
+            'Dicionário inglês-português com 8.311 palavras e expressões em 3 níveis, repetição espaçada semanal e revisão mensal offline.',
           lang: 'pt-BR',
           theme_color: '#0F4C81',
           background_color: '#F8FAFC',
