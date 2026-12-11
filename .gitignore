@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+.kiro
+.wrangler/
+public/banco/
+tools/edge-tts/edge-tts
