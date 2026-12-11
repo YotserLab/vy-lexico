@@ -16,7 +16,7 @@ const validManifest = {
   ],
 };
 
-test('AUD-R12: parseSpriteManifest accepts a valid manifest (área experimental de sprites)', () => {
+test('AUD-R12: parseSpriteManifest accepts a valid manifest (infraestrutura isolada de sprites)', () => {
   const manifest = parseSpriteManifest(validManifest);
   assert.equal(manifest.audio, 'basic-001.mp3');
   assert.equal(manifest.clips.length, 2);

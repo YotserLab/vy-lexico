@@ -9,7 +9,7 @@ function formatSeconds(seconds: number): string {
   return `${seconds.toFixed(1)}s`;
 }
 
-// AUD-R12: área experimental de sprite isolada do fluxo de estudo
+// AUD-R12: componente experimental órfão; sprites são infraestrutura isolada do fluxo de estudo
 export const SpriteAudioTest: React.FC = () => {
   const player = useMemo(
     () => new AudioSpritePlayer('/audio/sprites/basic-001.json'),
