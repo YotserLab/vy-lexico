@@ -1,0 +1,53 @@
+# HANDOFF
+
+## Estado atual — 2026-12-10
+
+- Gerenciador de pacotes padronizado para **pnpm 12.16.1** via campo `packageManager` em `package.json`.
+- `bun.lock` foi removido; a instalação canônica passa a ser `pnpm-lock.yaml`.
+- `pnpm-workspace.yaml` registra as decisões de permissão:
+  - `esbuild`: build permitido;
+  - `@google/genai` e `protobufjs`: builds negados por não serem necessários em tempo de instalação;
+  - `dotenv`: agent skills negadas por não serem necessárias ao runtime.
+- `esbuild` foi alinhado para `^0.28.0`; a instalação resolveu `0.28.2`, compatível com o peer exigido por `vite@8.4.2`.
+- Verificações executadas após a mudança: `pnpm install --frozen-lockfile`, `pnpm run lint` e `pnpm run build`.
+- Scan OSV executado em 2026-12-11 com `osv-scanner` 2.7.1: 1 vulnerabilidade baixa em `minimatch@11.0.8` no `pnpm-lock.yaml`, com correção disponível em `11.0.10`; o bump não foi aplicado porque alterações de dependência exigem alinhamento prévio.
+- `public/banco/` permanece não versionado e agora está explicitamente ignorado no `.gitignore`, junto de `.wrangler/` e do binário compilado `tools/edge-tts/edge-tts`.
+
+- Existe um utilitário Go independente em `tools/edge-tts/` para gerar audio sprites diretamente do Edge TTS: um MP3 em lote e um manifesto JSON com `start`/`end` por palavra. Uso: `cd tools/edge-tts && go run . -n 20 -level basic -out audio`.
+- O Edge TTS rejeita SSML customizado com `<break>`; o utilitário usa texto simples com ponto após cada palavra e captura `WordBoundary` para mapear tempos. Alguns boundaries incluem pontuação final no texto retornado (ex.: `ant.`); o gerador normaliza essa pontuação apenas para validar o texto. O timeout padrão do gerador agora escala com a quantidade de palavras (`max(60, n*2)` segundos), podendo ser sobrescrito com `-timeout`.
+- A área experimental de teste de audio sprite foi removida de **Ajustes** em 2026-12-11. Os sprites e serviços de suporte continuam disponíveis como infraestrutura, mas não há UI experimental ativa; `SpriteAudioTest.tsx` permanece no working tree como código órfão não importado.
+- O teste TypeScript do parser/tempos do sprite pode ser executado com `pnpm test`.
+
+- Existe um piloto isolado de melhoria de pronúncia PT-BR em `tools/pronunciation/` + `src/services/arpabetPronunciation.ts` + `src/services/pronunciationPilot.ts`. Ele **não altera a UI nem o serviço de produção**; apenas gera relatórios comparativos.
+- CMUdict está em `tools/pronunciation/data/cmudict.dict` com licença em `tools/pronunciation/data/cmudict-LICENSE`. Cobertura medida: 6.553/7.000 palavras; 447 ausentes; 0 erros de conversão no protótipo.
+- O piloto de 100 palavras e duas revisões independentes por agentes estão consolidados em `reports/pronunciation-pilot-evaluation.md`, com dados em `pronunciation-pilot.tsv/json` e revisões estruturadas em `pronunciation-pilot-review.tsv` e `pronunciation-pilot-review-second.tsv`.
+- Decisão atual da pronúncia: conversão CMU é promissora para palavras cobertas, mas ainda não deve ser aplicada em massa; fazer um segundo piloto ampliado. Palavras ausentes do CMUdict exigem fonte/revisão adicional e uma política editorial PT-BR antes de curadoria. Permanecem abertos os padrões de acento secundário `AE2`, heterônimos não curados, finais silábicos e fallback morfológico.
+- **Correção futura pendente:** tratar as 447 palavras ausentes do CMUdict listadas em `reports/pronunciation-missing-cmu.tsv`. Priorizar as 120 básicas/intermediárias; antes disso definir convenção editorial PT-BR e revisar em lotes com validação cruzada. Não aplicar fallback morfológico automaticamente sem revisão.
+- Para regenerar o piloto de pronúncia: `pnpm exec tsx tools/pronunciation/generatePilot.ts`.
+- **Geração de audio sprites concluída e validada (2026-12-10):** 72 sprites cobrindo as 7.000 palavras (basic=2334, intermediate=2333, advanced=2333), voz `en-US-AvaMultilingualNeural` em velocidade normal (`+0%`), saída em `public/audio/sprites` (~42 MiB, ~114 min de áudio). Índice mestre palavra→sprite em `public/audio/sprites/index.json`. Validação completa passou: `pnpm exec tsx tools/edge-tts/validateSprites.ts public/audio/sprites 7000` → OK. Houve apenas 2 retries transitórios de rede (connection reset), recuperados automaticamente. Retomada/regeneração incremental: `cd tools/edge-tts && go run . -batch -n 100 -level all -out ../../public/audio/sprites -rate '0%' -workers 2 -retries 3 -timeout 240`.
+- **Pendência PWA:** os sprites de `public/audio/sprites` ainda não fazem parte do precache do Workbox; reprodução offline dos sprites depende de integração futura do índice/sprites ao fluxo de estudo.
+- Validador de sprites: `pnpm exec tsx tools/edge-tts/validateSprites.ts public/audio/sprites 7000` (já executado com sucesso após o batch).
+
+- **vy-spec adopt concluído com FINISHED (2026-12-10):** spec completo do comportamento existente em `spec/` — 4 domínios (study STD, lexicon LEX, speech AUD, persistence PER), 46 regras, 71 itens de checklist, 44 tasks done. Rastreabilidade total: cada regra tem comentário de ID no código e cobertura de teste. Relatórios em `spec/SPEC.md` e `spec/DESIGN.md` (este último agora com diagrama mermaid de arquitetura via campo `architecture_mermaid` do plan.yaml, recurso novo da skill). Protocolo vy-spec registrado no `AGENTS.md` do projeto: mudanças de comportamento exigem atualizar o spec antes (`/vy-spec feature`).
+- **Infra de teste migrada para vitest:** `pnpm test` agora roda `vitest run` (jsdom) em vez de `tsx --test`. Novas devDependencies: `vitest`, `jsdom`, `@testing-library/react`, `fake-indexeddb`. O wasm do sql.js é resolvido em testes Node via alias para `test/sqlWasmShim.ts` em `vitest.config.ts`. 82 testes em 13 arquivos, todos passando. Scan OSV posterior encontrou apenas `minimatch@11.0.8` com correção em `11.0.10` (severidade baixa), ainda pendente de decisão de bump.
+
+- **Identidade e publicação Cloudflare Pages (2026-12-11):** app renomeado para **VY Lexico** na UI, metadados/PWA, `package.json` e `wrangler.jsonc`; nome técnico do projeto Pages: `vy-lexico`. Projeto criado na conta Cloudflare **Candido** e produção ativa em `https://vy-lexico.pages.dev/`.
+- O 522 inicial em `vy-lexico.pages.dev` foi causado pela ausência de qualquer deployment ativo; após o primeiro upload passou a retornar HTTP 200. O deployment atual foi refeito após remover a área experimental e também retornou HTTP 200.
+- `/api/tts` foi validado em produção com resposta `audio/mpeg`, MP3 válido e `Cache-Control: public, max-age=31536000, immutable`.
+- `vy-lexico.yotserlab.com` foi adicionado como domínio customizado do Pages, mas permanece `pending` porque o DNS ainda não resolve. Falta criar na zona `yotserlab.com` o registro `CNAME vy-lexico -> vy-lexico.pages.dev` com proxy ativado.
+- O build Vite agora remove `dist/banco` automaticamente; `public/banco/` permanece local, não versionado e fora do artefato público.
+- Novo script de deploy: `pnpm run deploy` executa build e publica `dist` no Pages (`--project-name vy-lexico --branch main`).
+- Scan trufflehog antes da publicação: filesystem sem achados; scan textual do histórico teve 1 achado não verificado do detector Box, triado como falso positivo correspondente à constante pública hex32 usada pelo Edge TTS em `shared/edgeTtsCore.ts` — nenhum valor de secret foi copiado para logs.
+- **Versão e slugs públicos (2026-12-11):** versão única definida em `package.json` como `0.1.0` e exibida no rodapé como `VY Lexico v0.1.0`; alterar a versão apenas em `package.json`. Rotas SPA implementadas: `/estudar`, `/dicionario`, `/progresso` e `/ajustes`; `/` permanece alias da view de estudo, e botões voltar/avançar sincronizam a view via `popstate`. Produção validada com HTTP 200 nos quatro slugs.
+- **Versionamento Git organizado (2026-12-11):** o trabalho acumulado foi separado em 11 commits convencionais locais na branch `main`, que está 11 commits à frente de `origin/main` e ainda não foi enviada ao remoto. Trufflehog filesystem não encontrou secrets antes do versionamento.
+
+## Comandos úteis
+
+```sh
+pnpm install --frozen-lockfile
+pnpm run dev
+pnpm run lint
+pnpm test
+pnpm run build
+pnpm run deploy
+```
