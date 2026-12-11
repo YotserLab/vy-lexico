@@ -1,7 +1,8 @@
 import React from 'react';
 import { PWAInstallButton } from './PWAInstallButton';
+import type { AppView } from '../services/appRoutes';
 
-export type AppView = 'study' | 'dictionary' | 'retention' | 'settings';
+export type { AppView } from '../services/appRoutes';
 
 interface TopBarProps {
   readonly activeView: AppView;
@@ -38,7 +39,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           onClick={() => onNavigate('study')}
           className="font-display shrink-0 cursor-pointer text-xl font-semibold tracking-tight text-slate-900 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81]"
         >
-          Léxico
+          VY Lexico
         </button>
 
         {/* Zona 2: Links de navegação limpos em uma única linha */}

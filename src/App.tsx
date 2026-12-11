@@ -1,14 +1,15 @@
-import { useState } from 'react';
+import { version as appVersion } from '../package.json';
 import { DictionaryView } from './components/DictionaryView';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { RetentionView } from './components/RetentionView';
 import { SettingsView } from './components/SettingsView';
 import { StudyWorkspace } from './components/StudyWorkspace';
-import { AppView, TopBar } from './components/TopBar';
+import { TopBar } from './components/TopBar';
+import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
 
 export default function App() {
-  const [activeView, setActiveView] = useState<AppView>('study');
+  const { activeView, navigateToView } = useAppRouter();
   const engine = useStudyEngine();
 
   return (
@@ -16,7 +17,7 @@ export default function App() {
       <TopBar
         activeView={activeView}
         pendingCount={engine.sessionQueue.length}
-        onNavigate={setActiveView}
+        onNavigate={navigateToView}
       />
 
       <main className="flex-1">
@@ -53,7 +54,7 @@ export default function App() {
                 onReshuffleSession={engine.reshuffleSession}
                 onUpdatePreferences={engine.updatePreferences}
                 onRequestExtraWords={engine.requestExtraWords}
-                onOpenDictionary={() => setActiveView('dictionary')}
+                onOpenDictionary={() => navigateToView('dictionary')}
               />
             )}
 
@@ -70,7 +71,7 @@ export default function App() {
                 onToggleLearned={engine.toggleLearned}
                 onToggleReviewLater={engine.toggleReviewLater}
                 onStudyReviewLater={engine.studyReviewLaterWords}
-                onGoToStudy={() => setActiveView('study')}
+                onGoToStudy={() => navigateToView('study')}
               />
             )}
 
@@ -85,7 +86,7 @@ export default function App() {
                 onToggleLearned={engine.toggleLearned}
                 onToggleReviewLater={engine.toggleReviewLater}
                 onStudyReviewLater={engine.studyReviewLaterWords}
-                onGoToStudy={() => setActiveView('study')}
+                onGoToStudy={() => navigateToView('study')}
               />
             )}
 
@@ -109,7 +110,7 @@ export default function App() {
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-5 text-xs text-slate-500 sm:px-6 lg:px-8">
           <span>
-            Léxico · Dicionário EN–PT (
+            VY Lexico v{appVersion} · Dicionário EN–PT (
             {engine.catalog.stats.total.toLocaleString('pt-BR')} palavras em 3
             níveis)
           </span>

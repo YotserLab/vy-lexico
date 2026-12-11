@@ -32,6 +32,7 @@ const IS_PRODUCTION =
  * Cache LRU em memória para ambiente de desenvolvimento / servidor Node,
  * espelhando o comportamento do Edge Cache do Cloudflare Pages.
  */
+// AUD-R06: cache LRU de 1000 entradas no servidor Node de desenvolvimento
 const MAX_CACHE_ENTRIES = 1000;
 const audioCache = new Map<string, Uint8Array>();
 
@@ -279,7 +280,7 @@ self.addEventListener('activate', (event) => {
   }
 
   httpServer.listen(PORT, '0.0.0.0', () => {
-    console.log(`Léxico server running on http://0.0.0.0:${PORT}`);
+    console.log(`VY Lexico server running on http://0.0.0.0:${PORT}`);
   });
 }
 
