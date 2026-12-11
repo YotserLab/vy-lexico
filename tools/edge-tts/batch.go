@@ -139,6 +139,7 @@ func buildBatchIndex(outDir string, jobs []spriteJob, voice, rate string, chunkS
 		Entries:   make([]batchIndexEntry, 0),
 	}
 	for _, job := range jobs {
+		// AUD-R12: o índice só inclui sprites previamente validados e completos
 		if err := validateSpriteJob(outDir, job, voice, rate); err != nil {
 			return batchIndex{}, fmt.Errorf("%s inválido: %w", job.BaseName, err)
 		}
@@ -188,6 +189,7 @@ func writeBatchIndex(outDir string, index batchIndex) (string, error) {
 }
 
 func processSpriteJob(outDir string, job spriteJob, voice, rateLabel string, timeoutSeconds, retries int) error {
+	// AUD-R12: sprites completos são preservados para retomada incremental do batch
 	if err := validateSpriteJob(outDir, job, voice, rateLabel); err == nil {
 		fmt.Printf("[skip] %s já está completo\n", job.BaseName)
 		return nil

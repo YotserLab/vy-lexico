@@ -2,7 +2,17 @@ import type { EdgeTtsVoiceId } from '../../shared/edgeTtsCore';
 
 export type DifficultyLevel = 'basic' | 'intermediate' | 'advanced';
 
-export type PartOfSpeech = 'n' | 'v' | 'adj' | 'adv' | 'prep' | 'conj' | 'pron' | 'int';
+export type PartOfSpeech =
+  | 'n'
+  | 'v'
+  | 'adj'
+  | 'adv'
+  | 'prep'
+  | 'conj'
+  | 'pron'
+  | 'int'
+  | 'det'
+  | 'num';
 
 export interface DictionaryEntry {
   readonly id: string;
@@ -104,6 +114,8 @@ export const POS_LABELS: Record<PartOfSpeech, string> = {
   conj: 'Conjunção',
   pron: 'Pronome',
   int: 'Interjeição',
+  det: 'Determinante',
+  num: 'Numeral',
 };
 
 export const STAGE_LABELS: Record<RetentionStage, string> = {
