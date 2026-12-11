@@ -159,3 +159,26 @@ test('STD-R14: direction/mode são preferências sem efeito no agendamento', asy
   assert.equal(rec.stage, 1, 'agendamento segue a estratégia normal');
   assert.equal(rec.intervalDays, 1);
 });
+
+test('IMP-R01/IMP-R03: definir importância não cria memória nem conta estudo; padrão 3 remove personalização', async () => {
+  const { result } = await setup();
+
+  act(() => result.current.setWordImportance('w0', 4));
+  assert.equal(result.current.snapshot.importanceByWordId.w0, 4);
+  assert.equal(result.current.snapshot.records.w0, undefined, 'não cria word_memory');
+  assert.deepEqual(result.current.snapshot.dailyLogs, {}, 'não conta como estudo');
+
+  act(() => result.current.setWordImportance('w0', 3));
+  assert.equal(result.current.snapshot.importanceByWordId.w0, undefined, 'padrão 3 remove personalização');
+});
+
+test('IMP-R01/IMP-R03: alterar importância preserva registro de memória existente', async () => {
+  const initial = mutable(createEmptySnapshot());
+  initial.records.w1 = existingRecord('w1');
+  const before = initial.records.w1;
+  const { result } = await setup(initial);
+
+  act(() => result.current.setWordImportance('w1', 5));
+  assert.equal(result.current.snapshot.importanceByWordId.w1, 5);
+  assert.deepEqual(result.current.snapshot.records.w1, before, 'registro SRS permanece intacto');
+});

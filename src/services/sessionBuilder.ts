@@ -1,7 +1,9 @@
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
+  DEFAULT_WORD_IMPORTANCE,
   StudySessionItem,
   StudyStoreSnapshot,
+  WordImportanceLevel,
 } from '../domain/types';
 import { ISpacedRepetitionStrategy } from './spacedRepetitionStrategy';
 
@@ -17,14 +19,20 @@ function hashScore(seedKey: string): number {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
-function stableShuffleByKey<T>(
+// IMP-R02: maior importância vem primeiro; empates continuam aleatórios e estáveis pela seed
+function stablePriorityShuffleByKey<T>(
   items: readonly T[],
   keyPrefix: string,
   getId: (item: T) => string,
+  getImportance: (item: T) => WordImportanceLevel,
 ): T[] {
   return [...items]
-    .map((item) => ({ item, score: hashScore(`${keyPrefix}:${getId(item)}`) }))
-    .sort((a, b) => a.score - b.score)
+    .map((item) => ({
+      item,
+      importance: getImportance(item),
+      score: hashScore(`${keyPrefix}:${getId(item)}`),
+    }))
+    .sort((a, b) => b.importance - a.importance || a.score - b.score)
     .map((x) => x.item);
 }
 
@@ -63,6 +71,8 @@ export function buildRandomizedSessionQueue(
   } = params;
 
   const seedPrefix = `${todayIso}:${snapshot.preferences.activeLevelFilter}:${sessionSeed}`;
+  const importanceOf = (wordId: string): WordImportanceLevel =>
+    snapshot.importanceByWordId[wordId] ?? DEFAULT_WORD_IMPORTANCE;
   const todayLog = snapshot.dailyLogs[todayIso];
   const reviewsDoneToday = todayLog?.reviewsCompleted ?? 0;
 
@@ -114,10 +124,12 @@ export function buildRandomizedSessionQueue(
     RANDOM_RECALL_TARGET - recallItems.length - alreadyCompletedRecalls,
   );
   if (extraRecallNeeded > 0 && nonDueStudiedCandidates.length > 0) {
-    const pickedRecall = stableShuffleByKey(
+    // IMP-R02/STD-R10: reforço seleciona primeiro maior importância, desempatando pela seed
+    const pickedRecall = stablePriorityShuffleByKey(
       nonDueStudiedCandidates,
       `${seedPrefix}:recall`,
       (item) => item.entry.id,
+      (item) => importanceOf(item.entry.id),
     ).slice(0, extraRecallNeeded);
     for (const item of pickedRecall) {
       if (includedIds.has(item.entry.id)) continue;
@@ -157,10 +169,12 @@ export function buildRandomizedSessionQueue(
       (entry) => !snapshot.records[entry.id] && !includedIds.has(entry.id),
     );
 
-    const shuffledNew = stableShuffleByKey(
+    // IMP-R02/STD-R13: novas mantêm as restrições de nível/elegibilidade, mas priorizam importância
+    const shuffledNew = stablePriorityShuffleByKey(
       unstudiedPool,
       `${seedPrefix}:new`,
       (entry) => entry.id,
+      (entry) => importanceOf(entry.id),
     );
     for (const entry of shuffledNew) {
       if (newTodayItems.length >= remainingNew) break;
@@ -175,9 +189,11 @@ export function buildRandomizedSessionQueue(
 
   // 5) Intercala aleatoriamente as palavras novas com as palavras para lembrar
   const combined = [...manualQueued, ...recallItems, ...newTodayItems];
-  return stableShuffleByKey(
+  // IMP-R02/STD-R07: ordenação final por importância decrescente com desempate estável
+  return stablePriorityShuffleByKey(
     combined,
     `${seedPrefix}:order`,
     (item) => item.entry.id,
+    (item) => importanceOf(item.entry.id),
   );
 }

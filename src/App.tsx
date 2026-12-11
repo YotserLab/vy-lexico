@@ -55,6 +55,8 @@ export default function App() {
                 onUpdatePreferences={engine.updatePreferences}
                 onRequestExtraWords={engine.requestExtraWords}
                 onOpenDictionary={() => navigateToView('dictionary')}
+                importanceByWordId={engine.snapshot.importanceByWordId}
+                onSetWordImportance={engine.setWordImportance}
               />
             )}
 
@@ -72,6 +74,8 @@ export default function App() {
                 onToggleReviewLater={engine.toggleReviewLater}
                 onStudyReviewLater={engine.studyReviewLaterWords}
                 onGoToStudy={() => navigateToView('study')}
+                importanceByWordId={engine.snapshot.importanceByWordId}
+                onSetWordImportance={engine.setWordImportance}
               />
             )}
 
@@ -87,6 +91,8 @@ export default function App() {
                 onToggleReviewLater={engine.toggleReviewLater}
                 onStudyReviewLater={engine.studyReviewLaterWords}
                 onGoToStudy={() => navigateToView('study')}
+                importanceByWordId={engine.snapshot.importanceByWordId}
+                onSetWordImportance={engine.setWordImportance}
               />
             )}
 

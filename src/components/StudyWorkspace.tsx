@@ -12,8 +12,10 @@ import {
   X,
 } from 'lucide-react';
 import { normalizeText } from '../data/dictionaryCatalog';
+import { ImportanceSelector } from './ImportanceSelector';
 import {
   DIFFICULTY_CEFR,
+  DEFAULT_WORD_IMPORTANCE,
   DIFFICULTY_LABELS,
   DifficultyLevel,
   POS_LABELS,
@@ -21,6 +23,7 @@ import {
   STAGE_LABELS,
   StudyPreferences,
   StudySessionItem,
+  WordImportanceLevel,
 } from '../domain/types';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { formatIntervalLabel, formatShortDatePt } from '../services/dateUtils';
@@ -49,6 +52,8 @@ interface StudyWorkspaceProps {
   readonly onUpdatePreferences: (patch: Partial<StudyPreferences>) => void;
   readonly onRequestExtraWords: (count?: number) => void;
   readonly onOpenDictionary: () => void;
+  readonly importanceByWordId: Record<string, WordImportanceLevel>;
+  readonly onSetWordImportance: (wordId: string, importance: WordImportanceLevel) => void;
 }
 
 const LEVEL_OPTIONS: readonly { id: DifficultyLevel | 'all'; label: string }[] = [
@@ -118,6 +123,8 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   onUpdatePreferences,
   onRequestExtraWords,
   onOpenDictionary,
+  importanceByWordId,
+  onSetWordImportance,
 }) => {
   const currentItem = sessionQueue[0] ?? null;
   const upcomingItems = sessionQueue.slice(1, 5);
@@ -131,6 +138,9 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   const inputRef = useRef<HTMLInputElement>(null);
 
   const currentWordId = currentItem?.entry.id ?? null;
+  const currentImportance = currentItem
+    ? importanceByWordId[currentItem.entry.id] ?? DEFAULT_WORD_IMPORTANCE
+    : DEFAULT_WORD_IMPORTANCE;
   const isNewWordCard =
     currentItem !== null &&
     (currentItem.queueType === 'new_today' ||
@@ -410,24 +420,31 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                   <span>{POS_LABELS[currentItem.entry.pos]}</span>
                 </div>
 
-                <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={handleMarkAlreadyRemembered}
-                    title="Marcar como já aprendida (não conta nas 5 novas de hoje)"
-                    className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-emerald-600 hover:text-emerald-700"
-                  >
-                    <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                    Já aprendi
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleDeferReviewLater}
-                    className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-amber-600 hover:text-amber-700"
-                  >
-                    <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
-                    Revisar depois
-                  </button>
+                <div className="flex flex-col items-end gap-2">
+                  <ImportanceSelector
+                    value={currentImportance}
+                    onChange={(importance) => onSetWordImportance(currentItem.entry.id, importance)}
+                    label="Importância"
+                  />
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={handleMarkAlreadyRemembered}
+                      title="Marcar como já aprendida (não conta nas 5 novas de hoje)"
+                      className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-emerald-600 hover:text-emerald-700"
+                    >
+                      <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      Já aprendi
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleDeferReviewLater}
+                      className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-amber-600 hover:text-amber-700"
+                    >
+                      <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
+                      Revisar depois
+                    </button>
+                  </div>
                 </div>
               </div>
 

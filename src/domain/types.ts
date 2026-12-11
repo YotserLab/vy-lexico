@@ -39,6 +39,10 @@ export type RetentionPhase = 'new' | 'weekly' | 'monthly' | 'mastered';
 
 export type ManualWordStatus = 'auto' | 'learned' | 'review_later';
 
+// IMP-R01: importância personalizada 1–5; ausência de personalização equivale a 3
+export type WordImportanceLevel = 1 | 2 | 3 | 4 | 5;
+export const DEFAULT_WORD_IMPORTANCE: WordImportanceLevel = 3;
+
 export interface WordMemoryRecord {
   readonly wordId: string;
   readonly stage: RetentionStage;
@@ -77,6 +81,7 @@ export interface StudyStoreSnapshot {
   readonly records: Record<string, WordMemoryRecord>;
   readonly dailyLogs: Record<string, DailyActivityLog>;
   readonly queuedWordIds: readonly string[];
+  readonly importanceByWordId: Record<string, WordImportanceLevel>;
   readonly preferences: StudyPreferences;
   readonly streakDays: number;
   readonly lastStudyDate: string | null;

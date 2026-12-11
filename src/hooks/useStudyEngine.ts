@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { dictionaryCatalog, IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
+  DEFAULT_WORD_IMPORTANCE,
   DifficultyLevel,
   RecallQuality,
   StudyPreferences,
   StudySessionItem,
   StudyStoreSnapshot,
+  WordImportanceLevel,
   WordMemoryRecord,
 } from '../domain/types';
 import { createDemoSnapshot } from '../repositories/mockSeedData';
@@ -497,6 +499,25 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [persist, snapshot],
   );
 
+
+  // IMP-R01/IMP-R03: importância é metadado independente; padrão 3 remove personalização sem criar memória
+  const setWordImportance = useCallback(
+    (wordId: string, importance: WordImportanceLevel) => {
+      const importanceByWordId = { ...snapshot.importanceByWordId };
+      if (importance === DEFAULT_WORD_IMPORTANCE) {
+        delete importanceByWordId[wordId];
+      } else {
+        importanceByWordId[wordId] = importance;
+      }
+
+      persist({
+        ...snapshot,
+        importanceByWordId,
+      });
+    },
+    [persist, snapshot],
+  );
+
   // STD-R14: direction/mode/level são preferências que não alteram o agendamento
   const updatePreferences = useCallback(
     (patch: Partial<StudyPreferences>) => {
@@ -582,6 +603,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     studyReviewLaterWords,
     queueWordForToday,
     removeQueuedWord,
+    setWordImportance,
     updatePreferences,
     requestExtraWords,
     reshuffleSession,

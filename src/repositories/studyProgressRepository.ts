@@ -6,6 +6,7 @@ import {
   RetentionStage,
   StudyPreferences,
   StudyStoreSnapshot,
+  WordImportanceLevel,
   WordMemoryRecord,
 } from '../domain/types';
 import {
@@ -14,7 +15,7 @@ import {
 } from '../../shared/edgeTtsCore';
 import { IBinaryBlobStore, sqliteBlobStore } from './indexedDbBlobStore';
 
-export const STORE_VERSION = 2;
+export const STORE_VERSION = 3;
 const LEGACY_LOCAL_STORAGE_KEY = 'lexico_en_pt_progress_v1';
 
 // PER-R11: preferências padrão (5/dia, basic, en-pt, flashcard, edge/Ava/0.95)
@@ -36,6 +37,7 @@ export function createEmptySnapshot(): StudyStoreSnapshot {
     records: {},
     dailyLogs: {},
     queuedWordIds: [],
+    importanceByWordId: {},
     preferences: { ...DEFAULT_PREFERENCES },
     streakDays: 0,
     lastStudyDate: null,
@@ -86,6 +88,11 @@ const SCHEMA_SQL = `
     position INTEGER NOT NULL
   );
 
+  CREATE TABLE IF NOT EXISTS word_importance (
+    word_id TEXT PRIMARY KEY,
+    importance INTEGER NOT NULL
+  );
+
   CREATE TABLE IF NOT EXISTS app_meta (
     key TEXT PRIMARY KEY,
     value TEXT NOT NULL
@@ -103,6 +110,14 @@ function clampStage(raw: number): RetentionStage {
   if (raw <= 0) return 0;
   if (raw >= 5) return 5;
   return raw as RetentionStage;
+}
+
+
+// IMP-R01/IMP-R03/PER-R08: só inteiros 1–5 são válidos; o padrão 3 não é persistido como personalização
+function normalizeImportance(raw: unknown): WordImportanceLevel | null {
+  if (typeof raw !== 'number' || !Number.isInteger(raw)) return null;
+  if (raw < 1 || raw > 5) return null;
+  return raw as WordImportanceLevel;
 }
 
 function normalizeManualStatus(raw: unknown): ManualWordStatus {
@@ -157,6 +172,18 @@ function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
     };
   }
 
+  const rawImportance =
+    typeof obj.importanceByWordId === 'object' && obj.importanceByWordId !== null
+      ? (obj.importanceByWordId as Record<string, unknown>)
+      : {};
+  const importanceByWordId: Record<string, WordImportanceLevel> = {};
+  for (const [wordId, rawValue] of Object.entries(rawImportance)) {
+    const importance = normalizeImportance(rawValue);
+    if (importance !== null && importance !== 3) {
+      importanceByWordId[wordId] = importance;
+    }
+  }
+
   const rawPrefs =
     typeof obj.preferences === 'object' && obj.preferences !== null
       ? (obj.preferences as Partial<StudyPreferences>)
@@ -167,6 +194,7 @@ function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
     records: normalizedRecords,
     dailyLogs: normalizedLogs,
     queuedWordIds: (obj.queuedWordIds as unknown[]).map(String),
+    importanceByWordId,
     preferences: {
       ...DEFAULT_PREFERENCES,
       ...rawPrefs,
@@ -309,6 +337,20 @@ export class SqliteWasmProgressRepository
     }
     queueStmt.free();
 
+    // IMP-R03/PER-R13: importância independe de word_memory; ausência/padrão 3 não viram personalização
+    const importanceByWordId: Record<string, WordImportanceLevel> = {};
+    const importanceStmt = database.prepare(
+      'SELECT word_id, importance FROM word_importance',
+    );
+    while (importanceStmt.step()) {
+      const row = importanceStmt.getAsObject();
+      const importance = normalizeImportance(row.importance);
+      if (importance !== null && importance !== 3) {
+        importanceByWordId[String(row.word_id)] = importance;
+      }
+    }
+    importanceStmt.free();
+
     const meta = new Map<string, string>();
     const metaStmt = database.prepare('SELECT key, value FROM app_meta');
     while (metaStmt.step()) {
@@ -339,6 +381,7 @@ export class SqliteWasmProgressRepository
       records,
       dailyLogs,
       queuedWordIds,
+      importanceByWordId,
       preferences,
       streakDays,
       lastStudyDate,
@@ -397,6 +440,17 @@ export class SqliteWasmProgressRepository
         insertQueue.run([wordId, idx]);
       });
       insertQueue.free();
+
+      database.run('DELETE FROM word_importance;');
+      const insertImportance = database.prepare(
+        'INSERT INTO word_importance (word_id, importance) VALUES (?, ?)',
+      );
+      for (const [wordId, importance] of Object.entries(snapshot.importanceByWordId)) {
+        if (importance !== 3) {
+          insertImportance.run([wordId, importance]);
+        }
+      }
+      insertImportance.free();
 
       const upsertMeta = database.prepare(
         'INSERT OR REPLACE INTO app_meta (key, value) VALUES (?, ?)',
