@@ -135,13 +135,17 @@
 - `IMP-R02` Importância influencia seleção e ordenação da fila em ordem decrescente (5→1), com empates pela ordem estável da seed, sem alterar cotas, elegibilidade, stages, intervalos ou nextReviewDate.
 - `IMP-R03` Definir importância não cria registro de memória nem conta como estudo; alterar para o padrão 3 remove a personalização persistida.
 - `IMP-R04` O usuário pode alterar a importância no card de estudo, no dicionário e na agenda de progresso; todas as visões refletem o mesmo valor persistido.
+- `IMP-R05` Alterar a importância da palavra atual não substitui nem interrompe o card ativo; a nova prioridade vale para o restante da fila e o card é liberado ao responder, remover ou reorganizar a sessão.
+- `IMP-R06` Alterar a importância exibe uma confirmação visual positiva curta no próprio seletor, sem navegar, avançar a sessão ou registrar resposta de estudo.
 
 **Stories:**
-- `IMP-UC01` [P2] Estudante define importância de 1 a 5 para controlar a prioridade de relembrar palavras (IMP-R01, IMP-R02, IMP-R03, IMP-R04)
+- `IMP-UC01` [P2] Estudante define importância de 1 a 5 para controlar a prioridade de relembrar palavras (IMP-R01, IMP-R02, IMP-R03, IMP-R04, IMP-R05, IMP-R06)
   - Given palavra sem importância explícita, when a fila é montada, then ela é tratada como importância 3
   - Given duas palavras elegíveis com importância 5 e 1, when a fila é montada, then a de importância 5 aparece antes da de importância 1
   - Given palavra ainda não estudada, when define importância 4, then nenhum registro de memória é criado e a cota diária não muda
   - Given importância alterada no dicionário, when abre estudo ou progresso, then o mesmo valor aparece nessas visões
+  - Given card atual em estudo, when altera sua importância, then a mesma palavra permanece ativa e nenhuma resposta é registrada
+  - Given importância alterada em qualquer visão, when o controle confirma, then uma indicação visual positiva curta aparece no próprio seletor
 
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
@@ -251,10 +255,12 @@
 - [x] `T49` Prioritize session queue selection and ordering by importance (IMP-UC01, P2) after T48
 - [x] `T50` Add study engine action for word importance (IMP-UC01, P2) after T48
 - [x] `T51` Surface importance controls in study, dictionary and progress (IMP-UC01, P2) after T49, T50
+- [x] `T52` Keep active card stable and confirm importance changes (IMP-UC01, P2) after T51
 
 ## Changelog (features)
 - `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
 - `002-word-importance` [done] Adicionar importância pessoal 1–5 por palavra para priorizar seleção e ordenação da fila sem alterar o agendamento principal de repetição. (adds: IMP-R01, IMP-R02, IMP-R03, IMP-R04, PER-R13; changes: STD-R07, STD-R10, STD-R13, PER-R01, PER-R02, PER-R08)
+- `003-importance-session-stability` [approved] Manter a palavra atual estável ao alterar importância e exibir confirmação visual positiva curta, evitando avanço acidental da sessão. (adds: IMP-R05, IMP-R06)
 
 ---
 Gate status: OK
