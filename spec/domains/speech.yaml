@@ -19,7 +19,7 @@ rules:
   AUD-R09: Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
   AUD-R10: Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
   AUD-R11: A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
-  AUD-R12: Existe área experimental em Ajustes que reproduz trechos de um sprite MP3 via Web Audio API, isolada do fluxo de estudo; os 72 sprites pré-gerados das 7.000 palavras ainda não integram a reprodução principal.
+  AUD-R12: Não há UI experimental de sprites ativa; os 72 sprites pré-gerados permanecem apenas como infraestrutura isolada, cobrem somente o catálogo original de 7.000 palavras, não cobrem as 1.311 entradas comuns adicionadas e ainda não integram a reprodução principal.
 use_cases:
   AUD-UC01:
     priority: P1

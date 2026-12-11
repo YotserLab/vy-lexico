@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 002-word-importance
+status: done
+summary: Adicionar importância pessoal 1–5 por palavra para priorizar seleção e ordenação da fila sem alterar o agendamento principal de repetição.
+adds: [IMP-R01, IMP-R02, IMP-R03, IMP-R04, PER-R13]
+changes: [STD-R07, STD-R10, STD-R13, PER-R01, PER-R02, PER-R08]
+removes: []
+use_cases: [IMP-UC01]
+tasks: [T48, T49, T50, T51]

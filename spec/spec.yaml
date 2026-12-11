@@ -1,12 +1,12 @@
 # Root spec. One sentence per item. Text containing ": " needs quotes.
 spec_version: 3
 size: M
-vision: PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.
+vision: PWA offline-first para um estudante brasileiro memorizar 8.311 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.
 users:
   student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
 scope:
   - sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório
-  - dicionário pesquisável de 7.000 palavras EN-PT em 3 níveis
+  - dicionário pesquisável de 8.311 palavras e expressões EN-PT em 3 níveis
   - acompanhamento de retenção, streak e previsão de revisões
   - pronúncia neural Edge TTS com cache offline e fallback do navegador
   - backup/restauração local em JSON e SQLite
@@ -16,7 +16,7 @@ out_of_scope:
   - integração dos audio sprites pré-gerados ao fluxo de estudo (experimental)
   - correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado)
   - compartilhamento social, notificações push e gamificação além do streak
-domains: [study, lexicon, speech, persistence]
+domains: [study, lexicon, speech, persistence, importance]
 non_functional:
   NF01: O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
   NF02: A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
@@ -33,6 +33,8 @@ assumptions:
   A03: O texto das palavras enviado ao Microsoft Edge TTS não é considerado dado pessoal sensível.
   A04: As transcrições PT-BR figuradas atuais são heurísticas aproximadas e sabidamente imperfeitas; a melhoria é trabalho futuro já registrado.
   A05: A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
+  A06: A expansão usa o vocabulário de referência do vy-englishimmersion como fila editorial aprovada pelo usuário, incluindo expressões multiword e variantes de grafia.
+  A07: Traduções importadas são normalizadas por regras e exceções manuais, mas ainda podem exigir revisão editorial fina posterior.
 open_questions: []
 discarded_packs:
   auth: "app local single-user sem contas nem login"

@@ -137,3 +137,53 @@ T41: {title: "Converge STD-R09: no test", rules: ["STD-R09"], status: done}
 T42: {title: "Converge STD-R11: no test", rules: ["STD-R11"], status: done, story: "STD-UC03"}
 T43: {title: "Converge STD-R12: no test", rules: ["STD-R12"], status: done, story: "STD-UC01"}
 T44: {title: "Converge STD-R14: no test", rules: ["STD-R14"], status: done}
+
+T45:
+  title: "Support canonical display casing and extended POS tags"
+  rules: [LEX-R02, LEX-R03]
+  files: [src/domain/types.ts, src/data/dictionaryCatalog.ts, src/data/dictionaryCatalog.test.ts]
+  status: done
+T46:
+  title: "Generate curated common vocabulary expansion data"
+  story: LEX-UC04
+  rules: [LEX-R01, LEX-R02, LEX-R04, LEX-R09, LEX-R10]
+  decisions: [D07]
+  depends_on: [T45]
+  files: [tools/import_common_vocabulary.py, src/data/lexicon/basicCommonVocabulary.ts, src/data/lexicon/intermediateCommonVocabulary.ts, src/data/lexicon/advancedCommonVocabulary.ts, src/data/dictionaryCatalog.ts]
+  status: done
+T47:
+  title: "Document expanded sprite coverage gap"
+  rules: [AUD-R12]
+  depends_on: [T46]
+  files: [spec/domains/speech.yaml, HANDOFF.md]
+  status: done
+
+T48:
+  title: "Persist custom word importance in local snapshot"
+  story: IMP-UC01
+  rules: [IMP-R01, IMP-R03, PER-R01, PER-R02, PER-R08, PER-R13]
+  decisions: [D08]
+  depends_on: [T01]
+  files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/repositories/studyProgressRepository.test.ts, src/repositories/mockSeedData.ts]
+  status: done
+T49:
+  title: "Prioritize session queue selection and ordering by importance"
+  story: IMP-UC01
+  rules: [IMP-R02, STD-R07, STD-R10, STD-R13]
+  depends_on: [T48]
+  files: [src/services/sessionBuilder.ts, src/services/sessionBuilder.test.ts]
+  status: done
+T50:
+  title: "Add study engine action for word importance"
+  story: IMP-UC01
+  rules: [IMP-R01, IMP-R03]
+  depends_on: [T48]
+  files: [src/hooks/useStudyEngine.ts, src/hooks/useStudyEngine.test.tsx]
+  status: done
+T51:
+  title: "Surface importance controls in study, dictionary and progress"
+  story: IMP-UC01
+  rules: [IMP-R04]
+  depends_on: [T49, T50]
+  files: [src/components/ImportanceSelector.tsx, src/components/StudyWorkspace.tsx, src/components/DictionaryView.tsx, src/components/RetentionView.tsx, src/components/lexiconViews.test.tsx, src/App.tsx]
+  status: done
