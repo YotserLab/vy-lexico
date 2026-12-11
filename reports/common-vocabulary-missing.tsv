@@ -1,0 +1,1312 @@
+word	pos	cefr	levels_all	category	priority	translation_ref	reference_rows	in_american_oxford_3000	in_american_oxford_5000	google_10k_rank	spelling_variant_in_current
+a	other	A1	A1	core function	P1	um	1	true	true	5	
+again	adverb	A1	A1	core function	P1	de novo	1	true	true	515	
+all	adverb/other/pronoun	A1	A1/A2	core function	P1	tudo	3	true	true	25	
+and	conjunction	A1	A1	core function	P1	e	1	true	true	3	
+as	adverb/conjunction/preposition	A1	A1/A2	core function	P1	como	3	true	true	23	
+be	other/verb	A1	A1	core function	P1	ser	2	true	true	19	
+by	adverb/preposition	A1	A1/B1	core function	P1	por	2	true	true	11	
+every	other	A1	A1	core function	P1	cada	1	true	true	393	
+have	other/verb	A1	A1/A2	core function	P1	tem	2	true	true	26	
+her	other/pronoun	A1	A1	core function	P1	ela	2	true	true	138	
+him	pronoun	A1	A1	core function	P1	ele	1	true	true	321	
+must	verb	A1	A1	core function	P1	deve	1	true	true	218	
+my	other	A1	A1	core function	P1	meu	1	true	true	39	
+not	adverb	A1	A1	core function	P1	não	1	true	true	17	
+once	adverb/conjunction	A1	A1/B1	core function	P1	uma vez	2	true	true	705	
+other	adjective/pronoun	A1	A1	core function	P1	outro	2	true	true	46	
+out	adverb/preposition	A1	A1	core function	P1	fora	2	true	true	60	
+she	pronoun	A1	A1	core function	P1	ela	1	true	true	170	
+than	conjunction/preposition	A1	A1	core function	P1	do que	2	true	true	99	
+the	other	A1	A1	core function	P1	o	1	true	true	1	
+their	other	A1	A1	core function	P1	seu	1	true	true	58	
+to	other/preposition	A1	A1	core function	P1	para	2	true	true	4	
+with	preposition	A1	A1	core function	P1	com	1	true	true	13	
+would	verb	A1	A1	core function	P1	faria	1	true	true	86	
+across	adverb/preposition	A1	A1	single lexeme	P1	através	2	true	true	1057	
+activity	noun	A1	A1	single lexeme	P1	atividade	1	true	true	1015	
+adult	adjective/noun	A1	A1/A2	single lexeme	P1	adulto	2	true	true	821	
+afraid	adjective	A1	A1	single lexeme	P1	com medo	1	true	true	5795	
+answer	noun/verb	A1	A1	single lexeme	P1	resposta	2	true	true	1251	
+apple	noun	A1	A1	single lexeme	P1	maçã	1	true	true	1643	
+aunt	noun	A1	A1	single lexeme	P1	tia	1	true	true		
+baby	noun	A1	A1	single lexeme	P1	querido	1	true	true	669	
+bad	adjective	A1	A1	single lexeme	P1	ruim	1	true	true	841	
+band	noun	A1	A1	single lexeme	P1	banda	1	true	true	1173	
+bath	noun	A1	A1	single lexeme	P1	banho	1	true	true	2601	
+beach	noun	A1	A1	single lexeme	P1	praia	1	true	true	757	
+bed	noun	A1	A1	single lexeme	P1	cama	1	true	true	1260	
+before	adverb/conjunction/preposition	A1	A1/A2	single lexeme	P1	antes	3	true	true	230	
+beginning	noun	A1	A1	single lexeme	P1	começando	1	true	true	1674	
+between	adverb/preposition	A1	A1/A2	single lexeme	P1	entre	2	true	true	260	
+bike	noun	A1	A1	single lexeme	P1	bicicleta	1	true	true	3155	
+birthday	noun	A1	A1	single lexeme	P1	aniversário	1	true	true	2634	
+black	adjective/noun	A1	A1	single lexeme	P1	preto	2	true	true	271	
+blonde	adjective	A1	A1	single lexeme	P1	loira	1	false	false	3160	
+bottle	noun	A1	A1	single lexeme	P1	garrafa	1	true	true	4030	
+breakfast	noun	A1	A1	single lexeme	P1	café da manhã	1	true	true	2237	
+build	verb	A1	A1	single lexeme	P1	construir	1	true	true	1048	
+bye	other	A1	A1	single lexeme	P1	tchau	1	true	true	8526	
+cannot	verb	A1	A1	single lexeme	P1	não pode	1	true	true		
+career	noun	A1	A1	single lexeme	P1	carreira	1	true	true	1125	
+cat	noun	A1	A1	single lexeme	P1	gato	1	true	true	1760	
+chart	noun/verb	A1	A1/B2	single lexeme	P1	gráfico	2	true	true	2299	
+choose	verb	A1	A1	single lexeme	P1	escolher	1	true	true	892	
+climb	noun/verb	A1	A1/B1	single lexeme	P1	escalar	2	true	true	9251	
+cold	adjective/noun	A1	A1	single lexeme	P1	frio	2	true	true	1986	
+computer	noun	A1	A1	single lexeme	P1	computador	1	true	true	312	
+cook	noun/verb	A1	A1/A2	single lexeme	P1	cozinhar	2	true	true	3139	
+cooking	noun	A1	A1	single lexeme	P1	cozinhando	1	true	true	3219	
+cost	noun/verb	A1	A1	single lexeme	P1	custo	2	true	true	489	
+cousin	noun	A1	A1	single lexeme	P1	primo	1	true	true		
+create	verb	A1	A1	single lexeme	P1	criar	1	true	true	568	
+culture	noun	A1	A1	single lexeme	P1	cultura	1	true	true	1172	
+cup	noun	A1	A1	single lexeme	P1	xícara	1	true	true	1822	
+customer	noun	A1	A1	single lexeme	P1	cliente	1	true	true	404	
+dancing	noun	A1	A1	single lexeme	P1	dançando	1	true	true	4728	
+description	noun	A1	A1	single lexeme	P1	descrição	1	true	true	379	
+dialogue	noun	A1	A1	single lexeme	P1	diálogo	1	true	true	5495	
+dictionary	noun	A1	A1	single lexeme	P1	dicionário	1	true	true	1985	
+dog	noun	A1	A1	single lexeme	P1	cachorro	1	true	true	1047	
+drink	noun/verb	A1	A1	single lexeme	P1	beber	2	true	true	2724	
+during	preposition	A1	A1	single lexeme	P1	durante	1	true	true	355	
+easy	adjective	A1	A1	single lexeme	P1	fácil	1	true	true	621	
+eleven	other	A1	A1	single lexeme	P1	onze	1	true	true	8875	
+euro	noun	A1	A1	single lexeme	P1	euro	1	true	true	3026	
+explain	verb	A1	A1	single lexeme	P1	explicar	1	true	true	3082	
+fall	noun/verb	A1	A1/A2	single lexeme	P1	cair	2	true	true	1232	
+favourite	adjective/noun	A1	A1	single lexeme	P1	favorito	2	true	true	1311	
+fill	verb	A1	A1	single lexeme	P1	preencher	1	true	true	2291	
+final	adjective/noun	A1	A1/A2	single lexeme	P1	final	2	true	true	820	
+finish	noun/verb	A1	A1/A2	single lexeme	P1	terminar	2	true	true	2674	
+fish	noun/verb	A1	A1/A2	single lexeme	P1	peixe	2	true	true	1563	
+five	other	A1	A1	single lexeme	P1	cinco	1	true	true	764	
+food	noun	A1	A1	single lexeme	P1	comida	1	true	true	418	
+friend	noun	A1	A1	single lexeme	P1	amigo	1	true	true	503	
+get	verb	A1	A1	single lexeme	P1	obter	1	true	true	77	
+give	verb	A1	A1	single lexeme	P1	dar	1	true	true	555	
+good	adjective/noun	A1	A1/A2	single lexeme	P1	bom	2	true	true	155	
+grandmother	noun	A1	A1	single lexeme	P1	avó	1	true	true		
+green	adjective/noun	A1	A1	single lexeme	P1	verde	2	true	true	733	
+grow	verb	A1	A1	single lexeme	P1	crescer	1	true	true	2923	
+head	noun/verb	A1	A1/B1	single lexeme	P1	cabeça	2	true	true	692	
+hi	other	A1	A1	single lexeme	P1	oi	1	true	true	1186	
+ice	noun	A1	A1	single lexeme	P1	gelo	1	true	true	1960	
+important	adjective	A1	A1	single lexeme	P1	importante	1	true	true	573	
+improve	verb	A1	A1	single lexeme	P1	melhorar	1	true	true	1326	
+include	verb	A1	A1	single lexeme	P1	incluir	1	true	true	408	
+interest	noun/verb	A1	A1	single lexeme	P1	interesse	2	true	true	653	
+interview	noun/verb	A1	A1	single lexeme	P1	entrevista	2	true	true	2455	
+introduce	verb	A1	A1	single lexeme	P1	apresentar	1	true	true	5050	
+island	noun	A1	A1	single lexeme	P1	ilha	1	true	true	781	
+jeans	noun	A1	A1	single lexeme	P1	jeans	1	true	true	5445	
+join	verb	A1	A1	single lexeme	P1	junte-se	1	true	true	439	
+journey	noun	A1	A1	single lexeme	P1	jornada	1	true	true	3782	
+keep	verb	A1	A1	single lexeme	P1	manter	1	true	true	656	
+know	verb	A1	A1	single lexeme	P1	sabe	1	true	true	201	
+large	adjective	A1	A1	single lexeme	P1	grande	1	true	true	462	
+later	adjective/adverb	A1	A1/A2	single lexeme	P1	mais tarde	2	true	true	944	
+laugh	noun/verb	A1	A1	single lexeme	P1	rir	2	true	true	6263	
+leg	noun	A1	A1	single lexeme	P1	perna	1	true	true	4093	
+let	verb	A1	A1	single lexeme	P1	deixe	1	true	true	543	
+life	noun	A1	A1	single lexeme	P1	vida	1	true	true	200	
+list	noun/verb	A1	A1	single lexeme	P1	lista	2	true	true	107	
+live	adjective/adverb/verb	A1	A1/B1	single lexeme	P1	viver	3	true	true	461	
+local	adjective/noun	A1	A1/B1	single lexeme	P1	locais	2	true	true	237	
+long	adjective/adverb	A1	A1	single lexeme	P1	longo	2	true	true	264	
+lot	adverb/other/pronoun	A1	A1	single lexeme	P1	muito	3	true	true	748	
+lunch	noun	A1	A1	single lexeme	P1	almoço	1	true	true	3584	
+main	adjective	A1	A1	single lexeme	P1	principal	1	true	true	373	
+make	noun/verb	A1	A1/B2	single lexeme	P1	fazer	2	true	true	132	
+man	noun	A1	A1	single lexeme	P1	cara	1	true	true	413	
+many	other/pronoun	A1	A1	single lexeme	P1	muitos	2	true	true	184	
+match	noun/verb	A1	A1	single lexeme	P1	combinar	2	true	true	1536	
+meal	noun	A1	A1	single lexeme	P1	refeição	1	true	true	5091	
+meaning	noun	A1	A1	single lexeme	P1	significado	1	true	true	2764	
+meeting	noun	A1	A1	single lexeme	P1	reunião	1	true	true	650	
+mile	noun	A1	A1	single lexeme	P1	milha	1	true	true	3417	
+milk	noun	A1	A1	single lexeme	P1	leite	1	true	true	3567	
+miss	verb	A1	A1	single lexeme	P1	senhorita	1	true	true	2032	
+model	noun/verb	A1	A1/B2	single lexeme	P1	modelo	2	true	true	476	
+money	noun	A1	A1	single lexeme	P1	dinheiro	1	true	true	391	
+mouse	noun	A1	A1	single lexeme	P1	rato	1	true	true	2382	
+move	noun/verb	A1	A1/B1	single lexeme	P1	mover	2	true	true	1142	
+movie	noun	A1	A1	single lexeme	P1	filme	1	true	true	490	
+mum	noun	A1	A1	single lexeme	P1	mãe	1	false	false		
+museum	noun	A1	A1	single lexeme	P1	museu	1	true	true	1744	
+near	adjective/adverb/preposition	A1	A1	single lexeme	P1	perto	3	true	true	989	
+need	noun/verb	A1	A1/A2/B1	single lexeme	P1	preciso	3	true	true	183	
+neighbour	noun	A1	A1	single lexeme	P1	vizinho	1	true	true	9191	
+never	adverb	A1	A1	single lexeme	P1	nunca	1	true	true	520	
+news	noun	A1	A1	single lexeme	P1	notícias	1	true	true	59	
+next	adjective/adverb/noun	A1	A1/B1	single lexeme	P1	próximo	3	true	true	121	
+night	noun	A1	A1	single lexeme	P1	noite	1	true	true	594	
+nine	other	A1	A1	single lexeme	P1	nove	1	true	true	2910	
+ninety	other	A1	A1	single lexeme	P1	noventa	1	true	true		
+nothing	pronoun	A1	A1	single lexeme	P1	nada	1	true	true	1099	
+o'clock	adverb	A1	A1	single lexeme	P1	horas	1	true	true		
+off	adverb/preposition	A1	A1	single lexeme	P1	desligado	2	true	true	225	
+often	adverb	A1	A1	single lexeme	P1	frequentemente	1	true	true	866	
+oh	other	A1	A1	single lexeme	P1	ah	1	true	true	995	
+onion	noun	A1	A1	single lexeme	P1	cebola	1	true	true	8560	
+opinion	noun	A1	A1	single lexeme	P1	opinião	1	true	true	1471	
+page	noun	A1	A1	single lexeme	P1	página	1	true	true	38	
+painting	noun	A1	A1	single lexeme	P1	pintura	1	true	true	3480	
+paper	noun	A1	A1	single lexeme	P1	papel	1	true	true	577	
+paragraph	noun	A1	A1	single lexeme	P1	parágrafo	1	true	true	3095	
+park	noun/verb	A1	A1	single lexeme	P1	parque	2	true	true	549	
+partner	noun	A1	A1	single lexeme	P1	parceiro	1	true	true	1557	
+passport	noun	A1	A1	single lexeme	P1	passaporte	1	true	true	6597	
+past	adjective/adverb/noun/preposition	A1	A1/A2	single lexeme	P1	passado	4	true	true	758	
+pay	noun/verb	A1	A1/A2	single lexeme	P1	pagar	2	true	true	599	
+pen	noun	A1	A1	single lexeme	P1	caneta	1	true	true	4269	
+pepper	noun	A1	A1	single lexeme	P1	pimenta	1	true	true	6300	
+period	noun	A1	A1	single lexeme	P1	período	1	true	true	766	
+person	noun	A1	A1	single lexeme	P1	pessoa	1	true	true	532	
+phone	noun/verb	A1	A1	single lexeme	P1	telefone	2	true	true	255	
+phrase	noun	A1	A1	single lexeme	P1	frase	1	true	true	5017	
+piano	noun	A1	A1	single lexeme	P1	piano	1	true	true	3763	
+piece	noun	A1	A1	single lexeme	P1	peça	1	true	true	1852	
+place	noun/verb	A1	A1/B1	single lexeme	P1	lugar	2	true	true	316	
+plane	noun	A1	A1	single lexeme	P1	avião	1	true	true	4010	
+plant	noun/verb	A1	A1/A2	single lexeme	P1	plantar	2	true	true	1549	
+player	noun	A1	A1	single lexeme	P1	jogador	1	true	true	863	
+point	noun/verb	A1	A1/B1	single lexeme	P1	ponto	2	true	true	438	
+police	noun	A1	A1	single lexeme	P1	polícia	1	true	true	1262	
+policeman	noun	A1	A1	single lexeme	P1	policial	1	true	true		
+pool	noun	A1	A1	single lexeme	P1	piscina	1	true	true	1554	
+popular	adjective	A1	A1	single lexeme	P1	popular	1	true	true	675	
+positive	adjective/noun	A1	A1/B2	single lexeme	P1	positivo	2	true	true	1467	
+possible	adjective	A1	A1	single lexeme	P1	possível	1	true	true	633	
+post	noun/verb	A1	A1	single lexeme	P1	postar	2	true	true	137	
+pound	noun	A1	A1	single lexeme	P1	libra	1	true	true	4910	
+prefer	verb	A1	A1	single lexeme	P1	prefiro	1	true	true	4351	
+prepare	verb	A1	A1	single lexeme	P1	preparar	1	true	true	3552	
+pretty	adjective/adverb	A1	A1	single lexeme	P1	bonito	2	true	true	1597	
+product	noun	A1	A1	single lexeme	P1	produto	1	true	true	135	
+purple	adjective/noun	A1	A1	single lexeme	P1	roxo	2	true	true	4374	
+quarter	noun	A1	A1	single lexeme	P1	trimestre	1	true	true	2229	
+question	noun/verb	A1	A1/A2	single lexeme	P1	pergunta	2	true	true	592	
+quiet	adjective	A1	A1	single lexeme	P1	quieto	1	true	true	4205	
+radio	noun	A1	A1	single lexeme	P1	rádio	1	true	true	693	
+rain	noun/verb	A1	A1	single lexeme	P1	chuva	2	true	true	2947	
+read	verb	A1	A1	single lexeme	P1	leia	1	true	true	180	
+reading	noun	A1	A1	single lexeme	P1	lendo	1	true	true	839	
+real	adjective	A1	A1	single lexeme	P1	verdadeiro	1	true	true	212	
+really	adverb	A1	A1	single lexeme	P1	realmente	1	true	true	472	
+red	adjective/noun	A1	A1	single lexeme	P1	vermelho	2	true	true	554	
+relax	verb	A1	A1	single lexeme	P1	relaxe	1	true	true	6781	
+remember	verb	A1	A1	single lexeme	P1	lembre-se	1	true	true	979	
+report	noun/verb	A1	A1/A2	single lexeme	P1	relatório	2	true	true	224	
+restaurant	noun	A1	A1	single lexeme	P1	restaurante	1	true	true	1704	
+rice	noun	A1	A1	single lexeme	P1	arroz	1	true	true	3534	
+river	noun	A1	A1	single lexeme	P1	rio	1	true	true	1027	
+room	noun	A1	A1	single lexeme	P1	quarto	1	true	true	433	
+routine	adjective/noun	A1	A1/B2	single lexeme	P1	rotina	2	true	true	5269	
+rule	noun/verb	A1	A1/B1	single lexeme	P1	regra	2	true	true	1419	
+run	noun/verb	A1	A1/A2	single lexeme	P1	correr	2	true	true	672	
+sad	adjective	A1	A1	single lexeme	P1	triste	1	true	true	5071	
+salad	noun	A1	A1	single lexeme	P1	salada	1	true	true	6737	
+salt	noun	A1	A1	single lexeme	P1	sal	1	true	true	3047	
+school	noun	A1	A1	single lexeme	P1	escola	1	true	true	165	
+sea	noun	A1	A1	single lexeme	P1	mar	1	true	true	1320	
+section	noun	A1	A1	single lexeme	P1	seção	1	true	true	293	
+send	verb	A1	A1	single lexeme	P1	enviar	1	true	true	233	
+seven	other	A1	A1	single lexeme	P1	sete	1	true	true	1855	
+share	noun/verb	A1	A1/B1	single lexeme	P1	compartilhar	2	true	true	660	
+shower	noun	A1	A1	single lexeme	P1	chuveiro	1	true	true	3608	
+similar	adjective	A1	A1	single lexeme	P1	semelhante	1	true	true	661	
+sing	verb	A1	A1	single lexeme	P1	cantar	1	true	true	5694	
+sister	noun	A1	A1	single lexeme	P1	irmã	1	true	true	3078	
+six	other	A1	A1	single lexeme	P1	seis	1	true	true	1121	
+skirt	noun	A1	A1	single lexeme	P1	saia	1	true	true	6185	
+sleep	noun/verb	A1	A1/A2	single lexeme	P1	dormir	2	true	true	2705	
+somebody	pronoun	A1	A1	single lexeme	P1	alguém	1	true	true	5704	
+someone	pronoun	A1	A1	single lexeme	P1	alguém	1	true	true	1062	
+sometimes	adverb	A1	A1	single lexeme	P1	às vezes	1	true	true	1737	
+son	noun	A1	A1	single lexeme	P1	filho	1	true	true	1417	
+soon	adverb	A1	A1	single lexeme	P1	em breve	1	true	true	1052	
+sorry	adjective/other	A1	A1	single lexeme	P1	desculpe	2	true	true	2263	
+sound	noun/verb	A1	A1	single lexeme	P1	som	2	true	true	803	
+south	adjective/adverb/noun	A1	A1	single lexeme	P1	sul	3	true	true	286	
+space	noun	A1	A1	single lexeme	P1	espaço	1	true	true	642	
+speak	verb	A1	A1	single lexeme	P1	falar	1	true	true	2544	
+spell	verb	A1	A1	single lexeme	P1	feitiço	1	true	true	6986	
+spelling	noun	A1	A1	single lexeme	P1	ortografia	1	true	true	7733	
+spring	noun/verb	A1	A1/B2	single lexeme	P1	primavera	2	true	true	1249	
+stand	noun/verb	A1	A1/B2	single lexeme	P1	ficar de pé	2	true	true	1778	
+star	noun/verb	A1	A1/A2	single lexeme	P1	estrela	2	true	true	639	
+start	noun/verb	A1	A1/A2	single lexeme	P1	começar	2	true	true	474	
+statement	noun	A1	A1	single lexeme	P1	declaração	1	true	true	795	
+still	adjective/adverb	A1	A1/B1	single lexeme	P1	ainda	2	true	true	390	
+strong	adjective	A1	A1	single lexeme	P1	forte	1	true	true	1340	
+student	noun	A1	A1	single lexeme	P1	estudante	1	true	true	542	
+study	noun/verb	A1	A1	single lexeme	P1	estudar	2	true	true	508	
+success	noun	A1	A1	single lexeme	P1	sucesso	1	true	true	1386	
+sugar	noun	A1	A1	single lexeme	P1	açúcar	1	true	true	3383	
+sun	noun	A1	A1	single lexeme	P1	sol	1	true	true	645	
+supermarket	noun	A1	A1	single lexeme	P1	supermercado	1	true	true		
+sure	adjective/adverb	A1	A1/A2	single lexeme	P1	claro	2	true	true	716	
+swim	noun/verb	A1	A1/B1	single lexeme	P1	nadar	2	true	true	6845	
+swimming	noun	A1	A1	single lexeme	P1	natação	1	true	true	3628	
+tall	adjective	A1	A1	single lexeme	P1	alto	1	true	true	4724	
+taxi	noun	A1	A1	single lexeme	P1	táxi	1	true	true	7789	
+teacher	noun	A1	A1	single lexeme	P1	professor	1	true	true	1712	
+teenager	noun	A1	A1	single lexeme	P1	adolescente	1	true	true		
+television	noun	A1	A1	single lexeme	P1	televisão	1	true	true	1615	
+tennis	noun	A1	A1	single lexeme	P1	tênis	1	true	true	2960	
+text	noun	A1	A1	single lexeme	P1	texto	1	true	true	349	
+thanks	noun/other	A1	A1	single lexeme	P1	obrigado	2	true	true	877	
+think	verb	A1	A1	single lexeme	P1	pense	1	true	true	325	
+thirsty	adjective	A1	A1	single lexeme	P1	sedento	1	true	true		
+thousand	other	A1	A1	single lexeme	P1	mil	1	true	true	4040	
+through	adverb/preposition	A1	A1	single lexeme	P1	através	2	true	true	166	
+time	noun/verb	A1	A1/B2	single lexeme	P1	hora	2	true	true	50	
+today	adverb/noun	A1	A1	single lexeme	P1	hoje	2	true	true	284	
+together	adverb	A1	A1	single lexeme	P1	juntos	1	true	true	849	
+tomato	noun	A1	A1	single lexeme	P1	tomate	1	true	true	9324	
+tonight	adverb/noun	A1	A1	single lexeme	P1	esta noite	2	true	true	3612	
+town	noun	A1	A1	single lexeme	P1	cidade	1	true	true	888	
+train	noun/verb	A1	A1/A2	single lexeme	P1	treinar	2	true	true	2505	
+try	noun/verb	A1	A1/B2	single lexeme	P1	tente	2	true	true	684	
+turn	noun/verb	A1	A1	single lexeme	P1	virar	2	true	true	1007	
+twelve	other	A1	A1	single lexeme	P1	doze	1	true	true	5671	
+twice	adverb	A1	A1	single lexeme	P1	duas vezes	1	true	true	3691	
+type	noun/verb	A1	A1/B1	single lexeme	P1	tipo	2	true	true	235	
+understand	verb	A1	A1	single lexeme	P1	entender	1	true	true	1312	
+upstairs	adjective/adverb	A1	A1/A2	single lexeme	P1	lá em cima	2	true	true		
+use	noun/verb	A1	A1/A2	single lexeme	P1	usar	2	true	true	61	
+useful	adjective	A1	A1	single lexeme	P1	útil	1	true	true	1412	
+vacation	noun	A1	A1	single lexeme	P1	férias	1	true	true	1504	
+vegetable	noun	A1	A1	single lexeme	P1	vegetal	1	true	true	7658	
+village	noun	A1	A1	single lexeme	P1	aldeia	1	true	true	1933	
+wait	noun/verb	A1	A1/A2	single lexeme	P1	espere	2	true	true	2071	
+wake	verb	A1	A1	single lexeme	P1	acordar	1	true	true	4774	
+wall	noun	A1	A1	single lexeme	P1	parede	1	true	true	1374	
+wash	noun/verb	A1	A1/A2	single lexeme	P1	lavar	2	true	true	5204	
+water	noun/verb	A1	A1/B1	single lexeme	P1	água	2	true	true	334	
+way	adverb/noun	A1	A1/B2	single lexeme	P1	caminho	2	true	true	203	
+wear	verb	A1	A1	single lexeme	P1	desgaste	1	true	true	2664	
+website	noun	A1	A1	single lexeme	P1	site	1	true	true	275	
+week	noun	A1	A1	single lexeme	P1	semana	1	true	true	458	
+weekend	noun	A1	A1	single lexeme	P1	fim de semana	1	true	true	2281	
+west	adjective/adverb/noun	A1	A1	single lexeme	P1	oeste	3	true	true	444	
+white	adjective/noun	A1	A1	single lexeme	P1	branco	2	true	true	348	
+win	noun/verb	A1	A1/B1	single lexeme	P1	vencer	2	true	true	1240	
+window	noun	A1	A1	single lexeme	P1	janela	1	true	true	777	
+wine	noun	A1	A1	single lexeme	P1	vinho	1	true	true	1399	
+word	noun	A1	A1	single lexeme	P1	palavra	1	true	true	810	
+worker	noun	A1	A1	single lexeme	P1	trabalhador	1	true	true	4335	
+write	verb	A1	A1	single lexeme	P1	escrever	1	true	true	614	
+writing	noun	A1	A1	single lexeme	P1	escrevendo	1	true	true	968	
+yellow	adjective/noun	A1	A1	single lexeme	P1	amarelo	2	true	true	983	
+yesterday	adverb/noun	A1	A1	single lexeme	P1	ontem	2	true	true	2326	
+young	adjective/noun	A1	A1/B1	single lexeme	P1	jovem	2	true	true	571	
+April	noun	A1	A1	calendar/acronym/capitalized	P1	abril	1	true	true	519	
+CD	noun	A1	A1	calendar/acronym/capitalized	P1	cd	1	true	true	389	
+December	noun	A1	A1	calendar/acronym/capitalized	P1	dezembro	1	true	true	405	
+DVD	noun	A1	A1	calendar/acronym/capitalized	P1	dvd	1	true	true	256	
+February	noun	A1	A1	calendar/acronym/capitalized	P1	fevereiro	1	true	true	609	
+Friday	noun	A1	A1	calendar/acronym/capitalized	P1	sexta-feira	1	true	true	939	
+I	pronoun	A1	A1	calendar/acronym/capitalized	P1	eu	1	true	true	14	
+it	noun/pronoun	A1	A1/B1	calendar/acronym/capitalized	P1	isso	2	true	true	16	
+January	noun	A1	A1	calendar/acronym/capitalized	P1	janeiro	1	true	true	194	
+July	noun	A1	A1	calendar/acronym/capitalized	P1	julho	1	true	true	498	
+June	noun	A1	A1	calendar/acronym/capitalized	P1	junho	1	true	true	467	
+March	noun	A1	A1	calendar/acronym/capitalized	P1	março	1	true	true	492	
+May	noun/verb	A1	A1/A2	calendar/acronym/capitalized	P1	pode	2	true	true	55	
+Monday	noun	A1	A1	calendar/acronym/capitalized	P1	segunda-feira	1	true	true	1013	
+November	noun	A1	A1	calendar/acronym/capitalized	P1	novembro	1	true	true	469	
+October	noun	A1	A1	calendar/acronym/capitalized	P1	outubro	1	true	true	468	
+OK	adjective/adverb/other	A1	A1	calendar/acronym/capitalized	P1	ok	3	true	true	1161	
+Saturday	noun	A1	A1	calendar/acronym/capitalized	P1	sábado	1	true	true	1169	
+September	noun	A1	A1	calendar/acronym/capitalized	P1	setembro	1	true	true	494	
+Sunday	noun	A1	A1	calendar/acronym/capitalized	P1	domingo	1	true	true	1075	
+T-shirt	noun	A1	A1	calendar/acronym/capitalized	P1	camiseta	1	true	true		
+Thursday	noun	A1	A1	calendar/acronym/capitalized	P1	quinta-feira	1	true	true	1183	
+Tuesday	noun	A1	A1	calendar/acronym/capitalized	P1	terça-feira	1	true	true	1149	
+TV	noun	A1	A1	calendar/acronym/capitalized	P1	televisão	1	true	true	483	
+Wednesday	noun	A1	A1	calendar/acronym/capitalized	P1	quarta-feira	1	true	true	1198	
+have to	verb	A1	A1	multiword/hyphenated	P1	tem que	1	false	false		
+ice cream	noun	A1	A1	multiword/hyphenated	P1	sorvete	1	false	false		
+next to	preposition	A1	A1	multiword/hyphenated	P1	ao lado	1	false	false		
+no one	pronoun	A1	A1	multiword/hyphenated	P1	ninguém	1	false	false		
+might	verb	A2	A2	core function	P1	poderia	1	true	true	634	
+shall	verb	A2	A2	core function	P1	deve	1	true	true	386	
+such	other/pronoun	A2	A2	core function	P1	tal	2	true	true	144	
+whose	other/pronoun	A2	A2	core function	P1	cujo	2	true	true	1881	
+able	adjective	A2	A2	single lexeme	P1	capaz	1	true	true	727	
+abroad	adverb	A2	A2	single lexeme	P1	no exterior	1	true	true	4605	
+accident	noun	A2	A2	single lexeme	P1	acidente	1	true	true	3865	
+achieve	verb	A2	A2	single lexeme	P1	alcançar	1	true	true	2866	
+actually	adverb	A2	A2	single lexeme	P1	na verdade	1	true	true	1156	
+advertise	verb	A2	A2	single lexeme	P1	anunciar	1	true	true	986	
+advertisement	noun	A2	A2	single lexeme	P1	anúncio	1	true	true	2322	
+advertising	noun	A2	A2	single lexeme	P1	publicidade	1	true	true	890	
+ah	other	A2	A2	single lexeme	P1	ah	1	true	true	4962	
+along	adverb/preposition	A2	A2	single lexeme	P1	junto	2	true	true	965	
+among	preposition	A2	A2	single lexeme	P1	entre	1	true	true	966	
+app	noun	A2	A2	single lexeme	P1	aplicativo	1	true	true	5355	
+appearance	noun	A2	A2	single lexeme	P1	aparência	1	true	true	4235	
+architect	noun	A2	A2	single lexeme	P1	arquiteto	1	true	true	6719	
+argument	noun	A2	A2	single lexeme	P1	argumento	1	true	true	2077	
+army	noun	A2	A2	single lexeme	P1	exército	1	true	true	1840	
+athlete	noun	A2	A2	single lexeme	P1	atleta	1	true	true		
+attention	noun/other	A2	A2	single lexeme	P1	atenção	2	true	true	1836	
+average	adjective/noun/verb	A2	A2/B1	single lexeme	P1	média	3	true	true	774	
+bar	noun/verb	A2	A2/B2	single lexeme	P1	barra	2	true	true	1042	
+based	adjective	A2	A2	single lexeme	P1	baseado	1	true	true	265	
+behave	verb	A2	A2	single lexeme	P1	comportar-se	1	true	true		
+belong	verb	A2	A2	single lexeme	P1	pertencer	1	true	true	6558	
+benefit	noun/verb	A2	A2/B1	single lexeme	P1	benefício	2	true	true	1727	
+billion	other	A2	A2	single lexeme	P1	bilhão	1	true	true	2522	
+boil	verb	A2	A2	single lexeme	P1	ferver	1	true	true		
+businessman	noun	A2	A2	single lexeme	P1	empresário	1	true	true		
+camping	noun	A2	A2	single lexeme	P1	acampar	1	true	true	4018	
+cartoon	noun	A2	A2	single lexeme	P1	desenho animado	1	true	true	3738	
+certainly	adverb	A2	A2	single lexeme	P1	certamente	1	true	true	2894	
+chemistry	noun	A2	A2	single lexeme	P1	química	1	true	true	3184	
+clever	adjective	A2	A2	single lexeme	P1	inteligente	1	true	true		
+closed	adjective	A2	A2	single lexeme	P1	fechado	1	true	true	1958	
+clothing	noun	A2	A2	single lexeme	P1	roupas	1	true	true	1110	
+coast	noun	A2	A2	single lexeme	P1	costa	1	true	true	1726	
+community	noun	A2	A2	single lexeme	P1	comunidade	1	true	true	250	
+condition	noun	A2	A2	single lexeme	P1	condição	1	true	true	1067	
+connected	adjective	A2	A2	single lexeme	P1	conectado	1	true	true	2792	
+continent	noun	A2	A2	single lexeme	P1	continente	1	true	true	9952	
+correctly	adverb	A2	A2	single lexeme	P1	corretamente	1	true	true	4996	
+creative	adjective	A2	A2	single lexeme	P1	criativo	1	true	true	1725	
+criminal	adjective/noun	A2	A2/B1	single lexeme	P1	criminoso	2	true	true	2384	
+crowd	noun	A2	A2	single lexeme	P1	multidão	1	true	true	5598	
+daily	adjective/adverb	A2	A2/B1	single lexeme	P1	diariamente	2	true	true	756	
+dead	adjective	A2	A2	single lexeme	P1	morto	1	true	true	1700	
+designer	noun	A2	A2	single lexeme	P1	desenhista	1	true	true	2589	
+detective	noun	A2	A2	single lexeme	P1	detetive	1	true	true	9630	
+device	noun	A2	A2	single lexeme	P1	dispositivo	1	true	true	1634	
+differently	adverb	A2	A2	single lexeme	P1	diferentemente	1	true	true	8898	
+digital	adjective	A2	A2	single lexeme	P1	digitais	1	true	true	365	
+divorced	adjective	A2	A2	single lexeme	P1	divorciado	1	true	true		
+download	noun/verb	A2	A2	single lexeme	P1	baixar	2	true	true	319	
+driving	noun	A2	A2	single lexeme	P1	dirigindo	1	true	true	2023	
+education	noun	A2	A2	single lexeme	P1	educação	1	true	true	242	
+electrical	adjective	A2	A2	single lexeme	P1	elétrica	1	true	true	2353	
+electronic	adjective	A2	A2	single lexeme	P1	eletrônico	1	true	true	1055	
+employ	verb	A2	A2	single lexeme	P1	empregar	1	true	true	9099	
+employee	noun	A2	A2	single lexeme	P1	funcionário	1	true	true	1792	
+enormous	adjective	A2	A2	single lexeme	P1	enorme	1	true	true	8121	
+environment	noun	A2	A2	single lexeme	P1	meio ambiente	1	true	true	786	
+evidence	noun	A2	A2	single lexeme	P1	evidência	1	true	true	1306	
+exactly	adverb	A2	A2	single lexeme	P1	exatamente	1	true	true	2506	
+exist	verb	A2	A2	single lexeme	P1	existir	1	true	true	3042	
+explanation	noun	A2	A2	single lexeme	P1	explicação	1	true	true	4474	
+extreme	adjective/noun	A2	A2/B2	single lexeme	P1	extremo	2	true	true	2685	
+extremely	adverb	A2	A2	single lexeme	P1	extremamente	1	true	true	3175	
+factor	noun	A2	A2	single lexeme	P1	fator	1	true	true	2090	
+fail	verb	A2	A2	single lexeme	P1	falhar	1	true	true	2636	
+female	adjective/noun	A2	A2	single lexeme	P1	feminino	2	true	true	1236	
+field	noun	A2	A2	single lexeme	P1	campo	1	true	true	574	
+firstly	adverb	A2	A2	single lexeme	P1	em primeiro lugar	1	false	false		
+fishing	noun	A2	A2	single lexeme	P1	pesca	1	true	true	1991	
+flying	adjective/noun	A2	A2	single lexeme	P1	voando	2	true	true	3992	
+following	adjective/noun/preposition	A2	A2/B1/B2	single lexeme	P1	seguindo	3	true	true	318	
+fortunately	adverb	A2	A2	single lexeme	P1	felizmente	1	true	true		
+frog	noun	A2	A2	single lexeme	P1	sapo	1	true	true	7293	
+gap	noun	A2	A2	single lexeme	P1	lacuna	1	true	true	4114	
+goal	noun	A2	A2	single lexeme	P1	objetivo	1	true	true	1896	
+god	noun	A2	A2	single lexeme	P1	deus	1	true	true	690	
+gold	adjective/noun	A2	A2	single lexeme	P1	ouro	2	true	true	740	
+gun	noun	A2	A2	single lexeme	P1	arma	1	true	true	3335	
+happily	adverb	A2	A2	single lexeme	P1	felizmente	1	true	true		
+height	noun	A2	A2	single lexeme	P1	altura	1	true	true	2577	
+hero	noun	A2	A2	single lexeme	P1	herói	1	true	true	5294	
+herself	pronoun	A2	A2	single lexeme	P1	ela mesma	1	true	true	4946	
+hold	noun/verb	A2	A2/B2	single lexeme	P1	segure	2	true	true	1275	
+human	adjective/noun	A2	A2	single lexeme	P1	humano	2	true	true	481	
+identify	verb	A2	A2	single lexeme	P1	identificar	1	true	true	2244	
+illness	noun	A2	A2	single lexeme	P1	doença	1	true	true	5235	
+included	adjective	A2	A2	single lexeme	P1	incluído	1	true	true	872	
+including	preposition	A2	A2	single lexeme	P1	incluindo	1	true	true	341	
+increase	noun/verb	A2	A2	single lexeme	P1	aumentar	2	true	true	985	
+incredible	adjective	A2	A2	single lexeme	P1	incrível	1	true	true	5642	
+independent	adjective	A2	A2	single lexeme	P1	independente	1	true	true	1264	
+individual	adjective/noun	A2	A2	single lexeme	P1	indivíduo	2	true	true	842	
+industry	noun	A2	A2	single lexeme	P1	indústria	1	true	true	479	
+informal	adjective	A2	A2	single lexeme	P1	informal	1	true	true	7210	
+inside	adjective/adverb/noun/preposition	A2	A2	single lexeme	P1	dentro	4	true	true	1090	
+instruction	noun	A2	A2	single lexeme	P1	instrução	1	true	true	3075	
+instructor	noun	A2	A2	single lexeme	P1	instrutor	1	true	true	4139	
+intelligent	adjective	A2	A2	single lexeme	P1	inteligente	1	true	true	4767	
+international	adjective	A2	A2	single lexeme	P1	internacional	1	true	true	215	
+invention	noun	A2	A2	single lexeme	P1	invenção	1	true	true	7155	
+invite	verb	A2	A2	single lexeme	P1	convidar	1	true	true	5412	
+involve	verb	A2	A2	single lexeme	P1	envolver	1	true	true	5419	
+itself	pronoun	A2	A2	single lexeme	P1	em si	1	true	true	1625	
+jam	noun	A2	A2	single lexeme	P1	geléia	1	true	true	5259	
+jewellery	noun	A2	A2	single lexeme	P1	jóias	1	true	true	4020	
+joke	noun/verb	A2	A2	single lexeme	P1	piada	2	true	true	6675	
+kid	noun	A2	A2	single lexeme	P1	garoto	1	true	true	3435	
+king	noun	A2	A2	single lexeme	P1	rei	1	true	true	1012	
+knife	noun	A2	A2	single lexeme	P1	faca	1	true	true	5631	
+knock	noun/verb	A2	A2/B1	single lexeme	P1	bater	2	true	true	9810	
+lady	noun	A2	A2	single lexeme	P1	senhora	1	true	true	2715	
+lamp	noun	A2	A2	single lexeme	P1	lâmpada	1	true	true	4652	
+laughter	noun	A2	A2	single lexeme	P1	riso	1	true	true		
+law	noun	A2	A2	single lexeme	P1	lei	1	true	true	332	
+lazy	adjective	A2	A2	single lexeme	P1	preguiçoso	1	true	true	9125	
+leader	noun	A2	A2	single lexeme	P1	líder	1	true	true	2047	
+learning	noun	A2	A2	single lexeme	P1	aprendendo	1	true	true	670	
+least	adverb/other/pronoun	A2	A2	single lexeme	P1	menos	3	true	true	710	
+lecture	noun/verb	A2	A2	single lexeme	P1	palestra	2	true	true	4316	
+lemon	noun	A2	A2	single lexeme	P1	limão	1	true	true	6659	
+less	adverb/other/pronoun	A2	A2	single lexeme	P1	menos	3	true	true	535	
+level	adjective/noun/verb	A2	A2/B1/B2	single lexeme	P1	nível	3	true	true	364	
+likely	adjective	A2	A2	single lexeme	P1	provável	1	true	true	1481	
+link	noun/verb	A2	A2	single lexeme	P1	ligação	2	true	true	282	
+listener	noun	A2	A2	single lexeme	P1	ouvinte	1	true	true		
+lorry	noun	A2	A2	single lexeme	P1	caminhão	1	false	false		
+loudly	adverb	A2	A2	single lexeme	P1	alto	1	true	true		
+lovely	adjective	A2	A2	single lexeme	P1	adorável	1	false	false	4836	
+low	adjective/adverb/noun	A2	A2/B2	single lexeme	P1	baixo	3	true	true	402	
+lucky	adjective	A2	A2	single lexeme	P1	sorte	1	true	true	4797	
+mail	noun/verb	A2	A2	single lexeme	P1	correio	2	true	true	195	
+mark	noun/verb	A2	A2	single lexeme	P1	marcar	2	true	true	834	
+material	adjective/noun	A2	A2/B2	single lexeme	P1	materiais	2	true	true	812	
+mathematics	noun	A2	A2	single lexeme	P1	matemática	1	true	true	3097	
+maths	noun	A2	A2	single lexeme	P1	matemática	1	false	false		
+media	noun	A2	A2	single lexeme	P1	mídia	1	true	true	331	
+medicine	noun	A2	A2	single lexeme	P1	remédio	1	true	true	1273	
+memory	noun	A2	A2	single lexeme	P1	memória	1	true	true	556	
+mention	noun/verb	A2	A2/B1	single lexeme	P1	mencionar	2	true	true	3935	
+metal	noun	A2	A2	single lexeme	P1	metálico	1	true	true	1466	
+method	noun	A2	A2	single lexeme	P1	método	1	true	true	951	
+middle	adjective/noun	A2	A2	single lexeme	P1	meio	2	true	true	1141	
+mind	noun/verb	A2	A2	single lexeme	P1	mente	2	true	true	1074	
+mobile	adjective/noun	A2	A2	single lexeme	P1	móvel	2	false	true	534	
+monkey	noun	A2	A2	single lexeme	P1	macaco	1	true	true	6182	
+moon	noun	A2	A2	single lexeme	P1	lua	1	true	true	2801	
+mostly	adverb	A2	A2	single lexeme	P1	principalmente	1	true	true	2913	
+motorcycle	noun	A2	A2	single lexeme	P1	motocicleta	1	true	true	4539	
+musical	adjective/noun	A2	A2/B1	single lexeme	P1	musical	2	true	true	1785	
+narrow	adjective/verb	A2	A2/B2	single lexeme	P1	estreito	2	true	true	3889	
+nature	noun	A2	A2	single lexeme	P1	natureza	1	true	true	1002	
+neck	noun	A2	A2	single lexeme	P1	pescoço	1	true	true	4094	
+neither	adverb/other/pronoun	A2	A2/B1	single lexeme	P1	nem	3	true	true	3360	
+noisy	adjective	A2	A2	single lexeme	P1	barulhento	1	true	true		
+normal	adjective/noun	A2	A2/B1	single lexeme	P1	normais	2	true	true	1458	
+normally	adverb	A2	A2	single lexeme	P1	normalmente	1	true	true	3704	
+novel	noun	A2	A2	single lexeme	P1	romance	1	true	true	3456	
+nowhere	adverb	A2	A2	single lexeme	P1	lugar nenhum	1	true	true	9381	
+nut	noun	A2	A2	single lexeme	P1	noz	1	true	true	8494	
+officer	noun	A2	A2	single lexeme	P1	oficial	1	true	true	1697	
+onto	preposition	A2	A2	single lexeme	P1	para	1	true	true	2948	
+option	noun	A2	A2	single lexeme	P1	opção	1	true	true	1313	
+ordinary	adjective	A2	A2	single lexeme	P1	comum	1	true	true	4690	
+organization	noun	A2	A2	single lexeme	P1	organização	1	true	true	1070	
+organize	verb	A2	A2	single lexeme	P1	organizar	1	true	true	7411	
+owner	noun	A2	A2	single lexeme	P1	proprietário	1	true	true	1409	
+palace	noun	A2	A2	single lexeme	P1	palácio	1	true	true	4669	
+particular	adjective	A2	A2	single lexeme	P1	particular	1	true	true	1113	
+pattern	noun	A2	A2	single lexeme	P1	padrão	1	true	true	2357	
+peace	noun	A2	A2	single lexeme	P1	paz	1	true	true	1720	
+perform	verb	A2	A2	single lexeme	P1	executar	1	true	true	2614	
+permission	noun	A2	A2	single lexeme	P1	permissão	1	true	true	2024	
+pet	noun	A2	A2	single lexeme	P1	animal de estimação	1	true	true	1803	
+physics	noun	A2	A2	single lexeme	P1	física	1	true	true	2681	
+pilot	noun	A2	A2	single lexeme	P1	piloto	1	true	true	3447	
+plate	noun	A2	A2	single lexeme	P1	placa	1	true	true	3157	
+pleased	adjective	A2	A2	single lexeme	P1	satisfeito	1	true	true	5012	
+pop	adjective/noun	A2	A2	single lexeme	P1	pop	2	true	true	1523	
+possession	noun	A2	A2	single lexeme	P1	posse	1	true	true	6648	
+possibility	noun	A2	A2	single lexeme	P1	possibilidade	1	true	true	4175	
+prison	noun	A2	A2	single lexeme	P1	prisão	1	true	true	4390	
+process	noun	A2	A2	single lexeme	P1	processo	1	true	true	431	
+professional	adjective/noun	A2	A2/B2	single lexeme	P1	profissional	2	true	true	635	
+progress	noun/verb	A2	A2/B2	single lexeme	P1	progresso	2	true	true	1728	
+promise	noun/verb	A2	A2	single lexeme	P1	promessa	2	true	true	4348	
+provide	verb	A2	A2	single lexeme	P1	fornecer	1	true	true	416	
+pub	noun	A2	A2	single lexeme	P1	pub	1	false	false	3268	
+public	adjective/noun	A2	A2	single lexeme	P1	público	2	true	true	162	
+quality	noun	A2	A2	single lexeme	P1	qualidade	1	true	true	392	
+rather	adverb	A2	A2	single lexeme	P1	em vez disso	1	true	true	1094	
+recent	adjective	A2	A2	single lexeme	P1	recente	1	true	true	548	
+reception	noun	A2	A2	single lexeme	P1	recepção	1	true	true	4989	
+recognize	verb	A2	A2	single lexeme	P1	reconhecer	1	true	true	4730	
+recording	noun	A2	A2	single lexeme	P1	gravação	1	true	true	2756	
+refer	verb	A2	A2	single lexeme	P1	consulte	1	true	true	2884	
+region	noun	A2	A2	single lexeme	P1	região	1	true	true	780	
+relationship	noun	A2	A2	single lexeme	P1	relacionamento	1	true	true	1715	
+repair	noun/verb	A2	A2/B1	single lexeme	P1	reparar	2	true	true	1666	
+replace	verb	A2	A2	single lexeme	P1	substituir	1	true	true	3368	
+researcher	noun	A2	A2	single lexeme	P1	pesquisador	1	true	true	8938	
+respond	verb	A2	A2	single lexeme	P1	responder	1	true	true	3224	
+ring	noun/verb	A2	A2	single lexeme	P1	anel	2	true	true	1517	
+rise	noun/verb	A2	A2/B1	single lexeme	P1	subir	2	true	true	2703	
+running	noun	A2	A2	single lexeme	P1	correndo	1	true	true	1103	
+sadly	adverb	A2	A2	single lexeme	P1	infelizmente	1	true	true		
+sailing	noun	A2	A2	single lexeme	P1	velejar	1	true	true	6507	
+sale	noun	A2	A2	single lexeme	P1	venda	1	true	true	425	
+scary	adjective	A2	A2	single lexeme	P1	assustador	1	true	true	9392	
+screen	noun/verb	A2	A2/B2	single lexeme	P1	tela	2	true	true	1049	
+season	noun	A2	A2	single lexeme	P1	temporada	1	true	true	1060	
+secondly	adverb	A2	A2	single lexeme	P1	em segundo lugar	1	false	true		
+secret	adjective/noun	A2	A2	single lexeme	P1	segredo	2	true	true	2600	
+sense	noun/verb	A2	A2/B2	single lexeme	P1	sentido	2	true	true	1568	
+separate	adjective/verb	A2	A2/B1	single lexeme	P1	separado	2	true	true	2228	
+serve	verb	A2	A2	single lexeme	P1	servir	1	true	true	2202	
+sheet	noun	A2	A2	single lexeme	P1	folha	1	true	true	1853	
+ship	noun/verb	A2	A2/B2	single lexeme	P1	navio	2	true	true	1348	
+shoulder	noun	A2	A2	single lexeme	P1	ombro	1	true	true	5380	
+since	adverb/conjunction/preposition	A2	A2/B1	single lexeme	P1	desde	3	true	true	340	
+singing	noun	A2	A2	single lexeme	P1	cantando	1	true	true	6018	
+single	adjective/noun	A2	A2	single lexeme	P1	solteiro	2	true	true	578	
+site	noun	A2	A2	single lexeme	P1	local	1	true	true	52	
+size	noun	A2	A2	single lexeme	P1	tamanho	1	true	true	337	
+ski	adjective/noun/verb	A2	A2	single lexeme	P1	esquiar	3	true	true	2777	
+skiing	noun	A2	A2	single lexeme	P1	esquiar	1	true	true	5620	
+skin	noun	A2	A2	single lexeme	P1	pele	1	true	true	1509	
+slowly	adverb	A2	A2	single lexeme	P1	lentamente	1	true	true	5074	
+smartphone	noun	A2	A2	single lexeme	P1	smartphone	1	true	true		
+smell	noun/verb	A2	A2	single lexeme	P1	cheiro	2	true	true	8314	
+smoke	noun/verb	A2	A2	single lexeme	P1	fumaça	2	true	true	4236	
+smoking	noun	A2	A2	single lexeme	P1	fumar	1	true	true	2856	
+soap	noun	A2	A2	single lexeme	P1	sabonete	1	true	true	5253	
+social	adjective	A2	A2	single lexeme	P1	sociais	1	true	true	558	
+sock	noun	A2	A2	single lexeme	P1	meia	1	true	true		
+soft	adjective	A2	A2	single lexeme	P1	macio	1	true	true	2052	
+soldier	noun	A2	A2	single lexeme	P1	soldado	1	true	true	6153	
+solve	verb	A2	A2	single lexeme	P1	resolver	1	true	true	4953	
+speech	noun	A2	A2	single lexeme	P1	discurso	1	true	true	2557	
+spoon	noun	A2	A2	single lexeme	P1	colher	1	true	true		
+stomach	noun	A2	A2	single lexeme	P1	estômago	1	true	true	7838	
+storm	noun	A2	A2	single lexeme	P1	tempestade	1	true	true	3413	
+straight	adjective/adverb	A2	A2	single lexeme	P1	direto	2	true	true	2442	
+strange	adjective	A2	A2	single lexeme	P1	estranho	1	true	true	3929	
+stupid	adjective	A2	A2	single lexeme	P1	estúpido	1	true	true	4775	
+suddenly	adverb	A2	A2	single lexeme	P1	de repente	1	true	true	5557	
+suggestion	noun	A2	A2	single lexeme	P1	sugestão	1	true	true	6151	
+surprised	adjective	A2	A2	single lexeme	P1	surpreso	1	true	true	6106	
+surprising	adjective	A2	A2	single lexeme	P1	surpreendente	1	true	true	9457	
+survey	noun/verb	A2	A2/B2	single lexeme	P1	pesquisa	2	true	true	1288	
+symbol	noun	A2	A2	single lexeme	P1	símbolo	1	true	true	3244	
+system	noun	A2	A2	single lexeme	P1	sistema	1	true	true	136	
+tablet	noun	A2	A2	single lexeme	P1	comprimido	1	true	true	5933	
+task	noun	A2	A2	single lexeme	P1	tarefa	1	true	true	2035	
+teaching	noun	A2	A2	single lexeme	P1	ensinando	1	true	true	1448	
+teenage	adjective	A2	A2	single lexeme	P1	adolescente	1	true	true	5252	
+term	noun/verb	A2	A2/B2	single lexeme	P1	prazo	2	true	true	676	
+themselves	pronoun	A2	A2	single lexeme	P1	eles mesmos	1	true	true	1745	
+thick	adjective	A2	A2	single lexeme	P1	grosso	1	true	true	4800	
+thin	adjective	A2	A2	single lexeme	P1	magro	1	true	true	4349	
+thinking	noun	A2	A2	single lexeme	P1	pensando	1	true	true	1972	
+tie	noun/verb	A2	A2	single lexeme	P1	gravata	2	true	true	4607	
+tool	noun	A2	A2	single lexeme	P1	ferramenta	1	true	true	1247	
+top	adjective/noun	A2	A2	single lexeme	P1	topo	2	true	true	104	
+touch	noun/verb	A2	A2/B1	single lexeme	P1	tocar	2	true	true	2192	
+tour	noun/verb	A2	A2/B1	single lexeme	P1	passeio	2	true	true	1080	
+tourism	noun	A2	A2	single lexeme	P1	turismo	1	true	true	2423	
+towards	preposition	A2	A2	single lexeme	P1	em direção	1	false	false	2194	
+traditional	adjective	A2	A2	single lexeme	P1	tradicional	1	true	true	1721	
+traveller	noun	A2	A2	single lexeme	P1	viajante	1	true	true	4778	
+truck	noun	A2	A2	single lexeme	P1	caminhão	1	true	true	2477	
+twin	adjective/noun	A2	A2	single lexeme	P1	gêmeo	2	true	true	3663	
+underground	adjective/adverb	A2	A2	single lexeme	P1	subterrâneo	2	true	true	4221	
+understanding	noun	A2	A2	single lexeme	P1	compreensão	1	true	true	1670	
+unfortunately	adverb	A2	A2	single lexeme	P1	infelizmente	1	true	true	4184	
+unhappy	adjective	A2	A2	single lexeme	P1	infeliz	1	true	true		
+unit	noun	A2	A2	single lexeme	P1	unidade	1	true	true	855	
+united	adjective	A2	A2	single lexeme	P1	unidos	1	true	true	210	
+unusual	adjective	A2	A2	single lexeme	P1	incomum	1	true	true	5261	
+user	noun	A2	A2	single lexeme	P1	usuário	1	true	true	185	
+van	noun	A2	A2	single lexeme	P1	furgão	1	true	true	1496	
+variety	noun	A2	A2	single lexeme	P1	variedade	1	true	true	1657	
+view	noun/verb	A2	A2/B1	single lexeme	P1	ver	2	true	true	79	
+voice	noun	A2	A2	single lexeme	P1	voz	1	true	true	1252	
+war	noun	A2	A2	single lexeme	P1	guerra	1	true	true	615	
+washing	noun	A2	A2	single lexeme	P1	lavar	1	true	true	7162	
+wave	noun/verb	A2	A2/B1	single lexeme	P1	onda	2	true	true	3233	
+weak	adjective	A2	A2	single lexeme	P1	fraco	1	true	true	4981	
+wheel	noun	A2	A2	single lexeme	P1	roda	1	true	true	3043	
+whole	adjective/noun	A2	A2/B1	single lexeme	P1	inteiro	2	true	true	941	
+winner	noun	A2	A2	single lexeme	P1	vencedor	1	true	true	3462	
+wood	noun	A2	A2	single lexeme	P1	madeira	1	true	true	1623	
+working	adjective	A2	A2	single lexeme	P1	trabalhando	1	true	true	528	
+worried	adjective	A2	A2	single lexeme	P1	preocupado	1	true	true	8343	
+worse	adjective/adverb/noun	A2	A2/B1/B2	single lexeme	P1	pior	3	true	true	4423	
+worst	adjective/adverb/noun	A2	A2/B1/B2	single lexeme	P1	pior	3	true	true	4165	
+wow	other	A2	A2	single lexeme	P1	uau	1	true	true	3718	
+yours	pronoun	A2	A2	single lexeme	P1	seu	1	true	true	3600	
+according to	preposition	A2	A2	multiword/hyphenated	P1	de acordo com	1	false	false		
+all right	adjective/adverb/other	A2	A2	multiword/hyphenated	P1	tudo bem	3	false	false		
+any more	adverb	A2	A2	multiword/hyphenated	P1	mais	1	false	false		
+per cent	adjective/adverb/noun	A2	A2	multiword/hyphenated	P1	por cento	3	false	false		
+used to	verb	A2	A2	multiword/hyphenated	P1	costumava	1	false	false		
+absolutely	adverb	B1	B1	single lexeme	P2	absolutamente	1	true	true	3582	
+academic	adjective/noun	B1	B1/B2	single lexeme	P2	acadêmico	2	true	true	1506	
+accommodation	noun	B1	B1	single lexeme	P2	alojamento	1	false	true	1349	
+achievement	noun	B1	B1	single lexeme	P2	conquista	1	true	true	5127	
+ad	noun	B1	B1	single lexeme	P2	anúncio	1	true	true	1029	
+addition	noun	B1	B1	single lexeme	P2	adição	1	true	true	1096	
+admire	verb	B1	B1	single lexeme	P2	admirar	1	true	true		
+advanced	adjective	B1	B1	single lexeme	P2	avançado	1	true	true	443	
+alarm	noun/verb	B1	B1/B2	single lexeme	P2	alarme	2	true	true	4148	
+alcohol	noun	B1	B1	single lexeme	P2	álcool	1	true	true	3073	
+amazed	adjective	B1	B1	single lexeme	P2	espantado	1	true	true		
+ambition	noun	B1	B1	single lexeme	P2	ambição	1	true	true		
+analysis	noun	B1	B1	single lexeme	P2	análise	1	true	true	626	
+announce	verb	B1	B1	single lexeme	P2	anunciar	1	true	true	5539	
+annoyed	adjective	B1	B1	single lexeme	P2	irritado	1	true	true		
+annoying	adjective	B1	B1	single lexeme	P2	irritante	1	true	true	9416	
+apart	adverb	B1	B1	single lexeme	P2	à parte	1	true	true	4244	
+appreciate	verb	B1	B1	single lexeme	P2	aprecio	1	true	true	4831	
+approximately	adverb	B1	B1	single lexeme	P2	aproximadamente	1	true	true	2248	
+assist	verb	B1	B1	single lexeme	P2	ajudar	1	true	true	2644	
+attach	verb	B1	B1	single lexeme	P2	anexar	1	true	true	6448	
+backwards	adverb	B1	B1	single lexeme	P2	para trás	1	false	false		
+battery	noun	B1	B1	single lexeme	P2	bateria	1	true	true	1606	
+beauty	noun	B1	B1	single lexeme	P2	beleza	1	true	true	918	
+bee	noun	B1	B1	single lexeme	P2	abelha	1	true	true	6885	
+border	noun/verb	B1	B1/B2	single lexeme	P2	fronteira	2	true	true	3282	
+brand	noun/verb	B1	B1	single lexeme	P2	marca	2	true	true	974	
+breathing	noun	B1	B1	single lexeme	P2	respirando	1	true	true	8195	
+bride	noun	B1	B1	single lexeme	P2	noiva	1	true	true	6890	
+category	noun	B1	B1	single lexeme	P2	categoria	1	true	true	459	
+celebration	noun	B1	B1	single lexeme	P2	celebração	1	true	true	6245	
+client	noun	B1	B1	single lexeme	P2	cliente	1	true	true	1160	
+collection	noun	B1	B1	single lexeme	P2	coleção	1	true	true	744	
+coloured	adjective	B1	B1	single lexeme	P2	colorido	1	true	true	6087	
+combine	verb	B1	B1	single lexeme	P2	combinar	1	true	true	5038	
+commit	verb	B1	B1	single lexeme	P2	comprometer	1	true	true	4105	
+communication	noun	B1	B1	single lexeme	P2	comunicação	1	true	true	1257	
+competitive	adjective	B1	B1	single lexeme	P2	competitivo	1	true	true	3041	
+conclude	verb	B1	B1	single lexeme	P2	concluir	1	true	true	8648	
+confident	adjective	B1	B1	single lexeme	P2	confiante	1	true	true	7608	
+confused	adjective	B1	B1	single lexeme	P2	confuso	1	true	true	6878	
+connection	noun	B1	B1	single lexeme	P2	conexão	1	true	true	1327	
+continuous	adjective	B1	B1	single lexeme	P2	contínuo	1	true	true	3450	
+covered	adjective	B1	B1	single lexeme	P2	coberto	1	true	true	2146	
+currency	noun	B1	B1	single lexeme	P2	moeda	1	true	true	1912	
+damage	noun/verb	B1	B1	single lexeme	P2	dano	2	true	true	2266	
+decorate	verb	B1	B1	single lexeme	P2	decorar	1	true	true		
+define	verb	B1	B1	single lexeme	P2	definir	1	true	true	2233	
+definite	adjective	B1	B1	single lexeme	P2	definitivo	1	true	true		
+definition	noun	B1	B1	single lexeme	P2	definição	1	true	true	1786	
+departure	noun	B1	B1	single lexeme	P2	partida	1	true	true	5374	
+despite	preposition	B1	B1	single lexeme	P2	apesar	1	true	true	2813	
+determine	verb	B1	B1	single lexeme	P2	determinar	1	true	true	1914	
+determined	adjective	B1	B1	single lexeme	P2	determinado	1	true	true	2328	
+development	noun	B1	B1	single lexeme	P2	desenvolvimento	1	true	true	223	
+diagram	noun	B1	B1	single lexeme	P2	diagrama	1	true	true	6435	
+diamond	noun	B1	B1	single lexeme	P2	diamante	1	true	true	2048	
+difficulty	noun	B1	B1	single lexeme	P2	dificuldade	1	true	true	5311	
+directly	adverb	B1	B1	single lexeme	P2	diretamente	1	true	true	1413	
+dirt	noun	B1	B1	single lexeme	P2	sujeira	1	true	true	7182	
+disadvantage	noun	B1	B1	single lexeme	P2	desvantagem	1	true	true		
+disappointed	adjective	B1	B1	single lexeme	P2	decepcionado	1	true	true	9704	
+disappointing	adjective	B1	B1	single lexeme	P2	decepcionante	1	true	true		
+discount	noun/verb	B1	B1/B2	single lexeme	P2	desconto	2	true	true	975	
+dislike	noun/verb	B1	B1	single lexeme	P2	não gosto	2	true	true		
+documentary	noun	B1	B1	single lexeme	P2	documentário	1	true	true	5984	
+dressed	adjective	B1	B1	single lexeme	P2	vestido	1	true	true	8743	
+duty	noun	B1	B1	single lexeme	P2	dever	1	true	true	2487	
+editor	noun	B1	B1	single lexeme	P2	editor	1	true	true	1220	
+educate	verb	B1	B1	single lexeme	P2	educar	1	true	true		
+educated	adjective	B1	B1	single lexeme	P2	educado	1	true	true	9302	
+educational	adjective	B1	B1	single lexeme	P2	educacional	1	true	true	1463	
+effectively	adverb	B1	B1	single lexeme	P2	efetivamente	1	true	true	3750	
+effort	noun	B1	B1	single lexeme	P2	esforço	1	true	true	1992	
+element	noun	B1	B1	single lexeme	P2	elemento	1	true	true	2222	
+embarrassed	adjective	B1	B1	single lexeme	P2	envergonhado	1	true	true		
+embarrassing	adjective	B1	B1	single lexeme	P2	constrangedor	1	true	true		
+emergency	noun	B1	B1	single lexeme	P2	emergência	1	true	true	1909	
+emotion	noun	B1	B1	single lexeme	P2	emoção	1	true	true		
+employment	noun	B1	B1	single lexeme	P2	emprego	1	true	true	1024	
+engaged	adjective	B1	B1	single lexeme	P2	engajado	1	true	true	5300	
+engineering	noun	B1	B1	single lexeme	P2	engenharia	1	true	true	931	
+entertain	verb	B1	B1	single lexeme	P2	entreter	1	true	true		
+entrance	noun	B1	B1	single lexeme	P2	entrada	1	true	true	5207	
+environmental	adjective	B1	B1	single lexeme	P2	ambiental	1	true	true	990	
+episode	noun	B1	B1	single lexeme	P2	episódio	1	true	true	3466	
+essential	adjective	B1	B1	single lexeme	P2	essencial	1	true	true	2131	
+eventually	adverb	B1	B1	single lexeme	P2	eventualmente	1	true	true	4025	
+examine	verb	B1	B1	single lexeme	P2	examinar	1	true	true	5064	
+exhibition	noun	B1	B1	single lexeme	P2	exposição	1	true	true	4350	
+expand	verb	B1	B1	single lexeme	P2	expandir	1	true	true	3129	
+expected	adjective	B1	B1	single lexeme	P2	esperado	1	true	true	1516	
+expedition	noun	B1	B1	single lexeme	P2	expedição	1	false	true		
+experienced	adjective	B1	B1	single lexeme	P2	experiente	1	true	true	3142	
+explosion	noun	B1	B1	single lexeme	P2	explosão	1	true	true	9053	
+export	noun/verb	B1	B1	single lexeme	P2	exportar	2	true	true	3101	
+fairly	adverb	B1	B1	single lexeme	P2	razoavelmente	1	true	true	4762	
+fascinating	adjective	B1	B1	single lexeme	P2	fascinante	1	true	true	9253	
+fashionable	adjective	B1	B1	single lexeme	P2	na moda	1	true	true		
+fighting	noun	B1	B1	single lexeme	P2	lutando	1	true	true	3676	
+fitness	noun	B1	B1	single lexeme	P2	condicionamento físico	1	true	true	1469	
+fixed	adjective	B1	B1	single lexeme	P2	fixo	1	true	true	1672	
+flow	noun/verb	B1	B1	single lexeme	P2	fluxo	2	true	true	1767	
+force	noun/verb	B1	B1	single lexeme	P2	força	2	true	true	1022	
+forever	adverb	B1	B1	single lexeme	P2	para sempre	1	true	true	4085	
+freeze	verb	B1	B1	single lexeme	P2	congelar	1	true	true	9443	
+frequently	adverb	B1	B1	single lexeme	P2	frequentemente	1	true	true	2481	
+frightened	adjective	B1	B1	single lexeme	P2	assustado	1	true	true		
+frightening	adjective	B1	B1	single lexeme	P2	assustador	1	true	true		
+function	noun/verb	B1	B1/B2	single lexeme	P2	função	2	true	true	853	
+generally	adverb	B1	B1	single lexeme	P2	geralmente	1	true	true	2006	
+global	adjective	B1	B1	single lexeme	P2	mundial	1	true	true	857	
+goods	noun	B1	B1	single lexeme	P2	bens	1	true	true	1574	
+graduate	noun/verb	B1	B1	single lexeme	P2	graduado	2	true	true	1965	
+growth	noun	B1	B1	single lexeme	P2	crescimento	1	true	true	1009	
+headline	noun	B1	B1	single lexeme	P2	manchete	1	true	true	8112	
+heating	noun	B1	B1	single lexeme	P2	aquecimento	1	true	true	4092	
+heavily	adverb	B1	B1	single lexeme	P2	fortemente	1	true	true	7216	
+highlight	noun/verb	B1	B1	single lexeme	P2	destacar	2	true	true	6031	
+horrible	adjective	B1	B1	single lexeme	P2	horrível	1	true	true	8709	
+identity	noun	B1	B1	single lexeme	P2	identidade	1	true	true	2932	
+ignore	verb	B1	B1	single lexeme	P2	ignorar	1	true	true	4719	
+illegal	adjective	B1	B1	single lexeme	P2	ilegal	1	true	true	3556	
+imaginary	adjective	B1	B1	single lexeme	P2	imaginário	1	true	true		
+immediate	adjective	B1	B1	single lexeme	P2	imediato	1	true	true	3122	
+impact	noun/verb	B1	B1	single lexeme	P2	impacto	2	true	true	1336	
+import	noun/verb	B1	B1	single lexeme	P2	importar	2	true	true	2780	
+importance	noun	B1	B1	single lexeme	P2	importância	1	true	true	2946	
+impressive	adjective	B1	B1	single lexeme	P2	impressionante	1	true	true	6716	
+incredibly	adverb	B1	B1	single lexeme	P2	incrivelmente	1	true	true		
+indoors	adverb	B1	B1	single lexeme	P2	dentro de casa	1	true	true		
+ingredient	noun	B1	B1	single lexeme	P2	ingrediente	1	true	true		
+injure	verb	B1	B1	single lexeme	P2	ferir	1	true	true		
+injured	adjective	B1	B1	single lexeme	P2	ferido	1	true	true	7042	
+innocent	adjective	B1	B1	single lexeme	P2	inocente	1	true	true	7271	
+intelligence	noun	B1	B1	single lexeme	P2	inteligência	1	true	true	2526	
+intention	noun	B1	B1	single lexeme	P2	intenção	1	true	true	7295	
+investigate	verb	B1	B1	single lexeme	P2	investigar	1	true	true	6166	
+involved	adjective	B1	B1	single lexeme	P2	envolvido	1	true	true	1376	
+judge	noun/verb	B1	B1	single lexeme	P2	juiz	2	true	true	2567	
+keen	adjective	B1	B1	single lexeme	P2	interessado	1	false	true	9217	
+keyboard	noun	B1	B1	single lexeme	P2	teclado	1	true	true	3574	
+killing	noun	B1	B1	single lexeme	P2	matando	1	true	true	5377	
+kiss	noun/verb	B1	B1	single lexeme	P2	beijo	2	true	true	4618	
+label	noun/verb	B1	B1	single lexeme	P2	rótulo	2	true	true	1971	
+laboratory	noun	B1	B1	single lexeme	P2	laboratório	1	true	true	2493	
+lack	noun/verb	B1	B1	single lexeme	P2	falta	2	true	true	2498	
+lay	verb	B1	B1	single lexeme	P2	deitar	1	true	true	4324	
+leading	adjective	B1	B1	single lexeme	P2	liderando	1	true	true	1465	
+length	noun	B1	B1	single lexeme	P2	comprimento	1	true	true	1155	
+limit	noun/verb	B1	B1	single lexeme	P2	limite	2	true	true	2110	
+lip	noun	B1	B1	single lexeme	P2	lábio	1	true	true	7498	
+literature	noun	B1	B1	single lexeme	P2	literatura	1	true	true	1769	
+located	adjective	B1	B1	single lexeme	P2	localizado	1	true	true	1216	
+location	noun	B1	B1	single lexeme	P2	localização	1	true	true	346	
+loss	noun	B1	B1	single lexeme	P2	perda	1	true	true	972	
+luxury	adjective/noun	B1	B1	single lexeme	P2	luxo	2	true	true	2890	
+mad	adjective	B1	B1	single lexeme	P2	louco	1	true	true	4248	
+mall	noun	B1	B1	single lexeme	P2	shopping	1	true	true	4518	
+management	noun	B1	B1	single lexeme	P2	gestão	1	true	true	205	
+marriage	noun	B1	B1	single lexeme	P2	casamento	1	true	true	2594	
+meanwhile	adverb	B1	B1	single lexeme	P2	enquanto isso	1	true	true	7240	
+mix	noun/verb	B1	B1	single lexeme	P2	misturar	2	true	true	2456	
+murder	noun/verb	B1	B1	single lexeme	P2	assassinato	2	true	true	4553	
+nail	noun	B1	B1	single lexeme	P2	prego	1	true	true	6667	
+native	adjective/noun	B1	B1	single lexeme	P2	nativo	2	true	true	2290	
+naturally	adverb	B1	B1	single lexeme	P2	naturalmente	1	true	true	5931	
+necessarily	adverb	B1	B1	single lexeme	P2	necessariamente	1	true	true	4386	
+northern	adjective	B1	B1	single lexeme	P2	norte	1	true	true	1530	
+nuclear	adjective	B1	B1	single lexeme	P2	nuclear	1	true	true	2380	
+obviously	adverb	B1	B1	single lexeme	P2	obviamente	1	true	true	4417	
+occasion	noun	B1	B1	single lexeme	P2	ocasião	1	true	true	5463	
+occur	verb	B1	B1	single lexeme	P2	ocorrer	1	true	true	3110	
+odd	adjective	B1	B1	single lexeme	P2	estranho	1	true	true	5451	
+operation	noun	B1	B1	single lexeme	P2	operação	1	true	true	1389	
+organized	adjective	B1	B1	single lexeme	P2	organizado	1	true	true	3997	
+organizer	noun	B1	B1	single lexeme	P2	organizador	1	true	true	8493	
+originally	adverb	B1	B1	single lexeme	P2	originalmente	1	true	true	2744	
+ought	verb	B1	B1	single lexeme	P2	deveria	1	true	true	7624	
+ours	pronoun	B1	B1	single lexeme	P2	nosso	1	true	true	9828	
+outdoors	adverb	B1	B1	single lexeme	P2	ao ar livre	1	true	true	2887	
+painful	adjective	B1	B1	single lexeme	P2	doloroso	1	true	true	9372	
+participate	verb	B1	B1	single lexeme	P2	participe	1	true	true	3136	
+particularly	adverb	B1	B1	single lexeme	P2	particularmente	1	true	true	1940	
+passion	noun	B1	B1	single lexeme	P2	paixão	1	true	true	4973	
+percentage	noun	B1	B1	single lexeme	P2	porcentagem	1	true	true	3111	
+perfectly	adverb	B1	B1	single lexeme	P2	perfeitamente	1	true	true	5872	
+performance	noun	B1	B1	single lexeme	P2	desempenho	1	true	true	557	
+personally	adverb	B1	B1	single lexeme	P2	pessoalmente	1	true	true	4712	
+persuade	verb	B1	B1	single lexeme	P2	persuadir	1	true	true		
+photographer	noun	B1	B1	single lexeme	P2	fotógrafo	1	true	true	5525	
+photography	noun	B1	B1	single lexeme	P2	fotografia	1	true	true	1500	
+pipe	noun	B1	B1	single lexeme	P2	tubo	1	true	true	4312	
+planning	noun	B1	B1	single lexeme	P2	planejamento	1	true	true	767	
+pleasant	adjective	B1	B1	single lexeme	P2	agradável	1	true	true	5538	
+plot	noun/verb	B1	B1/B2	single lexeme	P2	enredo	2	true	true	3870	
+plus	adjective/conjunction/noun/preposition	B1	B1/B2	single lexeme	P2	mais	4	true	true	844	
+poet	noun	B1	B1	single lexeme	P2	poeta	1	true	true	8482	
+poisonous	adjective	B1	B1	single lexeme	P2	venenoso	1	true	true		
+political	adjective	B1	B1	single lexeme	P2	político	1	true	true	984	
+politician	noun	B1	B1	single lexeme	P2	político	1	true	true		
+politics	noun	B1	B1	single lexeme	P2	política	1	true	true	1556	
+portrait	noun	B1	B1	single lexeme	P2	retrato	1	true	true	5895	
+pot	noun	B1	B1	single lexeme	P2	pote	1	true	true	5100	
+poverty	noun	B1	B1	single lexeme	P2	pobreza	1	true	true	3761	
+powder	noun	B1	B1	single lexeme	P2	pó	1	true	true	5200	
+practical	adjective	B1	B1	single lexeme	P2	prático	1	true	true	2735	
+prayer	noun	B1	B1	single lexeme	P2	oração	1	true	true	4201	
+prediction	noun	B1	B1	single lexeme	P2	previsão	1	true	true	7912	
+prepared	adjective	B1	B1	single lexeme	P2	preparado	1	true	true	2447	
+presentation	noun	B1	B1	single lexeme	P2	apresentação	1	true	true	2161	
+pressure	noun	B1	B1	single lexeme	P2	pressão	1	true	true	1608	
+previous	adjective	B1	B1	single lexeme	P2	anterior	1	true	true	367	
+previously	adverb	B1	B1	single lexeme	P2	anteriormente	1	true	true	2846	
+priest	noun	B1	B1	single lexeme	P2	padre	1	true	true	7708	
+princess	noun	B1	B1	single lexeme	P2	princesa	1	true	true	4517	
+printing	noun	B1	B1	single lexeme	P2	impressão	1	true	true	2294	
+private	adjective	B1	B1	single lexeme	P2	privado	1	true	true	397	
+producer	noun	B1	B1	single lexeme	P2	produtor	1	true	true	4208	
+profession	noun	B1	B1	single lexeme	P2	profissão	1	true	true	6576	
+profit	noun	B1	B1	single lexeme	P2	lucro	1	true	true	2314	
+properly	adverb	B1	B1	single lexeme	P2	corretamente	1	true	true	3542	
+property	noun	B1	B1	single lexeme	P2	propriedade	1	true	true	387	
+proud	adjective	B1	B1	single lexeme	P2	orgulhoso	1	true	true	4132	
+punishment	noun	B1	B1	single lexeme	P2	punição	1	true	true	7790	
+qualification	noun	B1	B1	single lexeme	P2	qualificação	1	true	true	8406	
+qualified	adjective	B1	B1	single lexeme	P2	qualificado	1	true	true	3344	
+quit	verb	B1	B1	single lexeme	P2	desistir	1	true	true	6027	
+quotation	noun	B1	B1	single lexeme	P2	cotação	1	true	true		
+quote	noun/verb	B1	B1	single lexeme	P2	citar	2	true	true	561	
+racing	noun	B1	B1	single lexeme	P2	corrida	1	true	true	2234	
+range	noun/verb	B1	B1/B2	single lexeme	P2	alcance	2	true	true	605	
+reaction	noun	B1	B1	single lexeme	P2	reação	1	true	true	3960	
+reality	noun	B1	B1	single lexeme	P2	realidade	1	true	true	2515	
+receipt	noun	B1	B1	single lexeme	P2	recibo	1	true	true	4688	
+recommendation	noun	B1	B1	single lexeme	P2	recomendação	1	true	true	3991	
+reference	noun	B1	B1	single lexeme	P2	referência	1	true	true	666	
+regularly	adverb	B1	B1	single lexeme	P2	regularmente	1	true	true	4851	
+reject	verb	B1	B1	single lexeme	P2	rejeitar	1	true	true	8574	
+related	adjective	B1	B1	single lexeme	P2	relacionado	1	true	true	298	
+relation	noun	B1	B1	single lexeme	P2	relação	1	true	true	3391	
+relaxed	adjective	B1	B1	single lexeme	P2	relaxado	1	true	true		
+relaxing	adjective	B1	B1	single lexeme	P2	relaxante	1	true	true		
+reliable	adjective	B1	B1	single lexeme	P2	confiável	1	true	true	3639	
+religious	adjective	B1	B1	single lexeme	P2	religioso	1	true	true	2235	
+remain	verb	B1	B1	single lexeme	P2	permanecer	1	true	true	2590	
+remote	adjective	B1	B1	single lexeme	P2	remoto	1	true	true	1639	
+repeated	adjective	B1	B1	single lexeme	P2	repetido	1	true	true	6170	
+represent	verb	B1	B1	single lexeme	P2	representar	1	true	true	2976	
+reservation	noun	B1	B1	single lexeme	P2	reserva	1	true	true	3538	
+resource	noun	B1	B1	single lexeme	P2	recurso	1	true	true	804	
+responsibility	noun	B1	B1	single lexeme	P2	responsabilidade	1	true	true	1487	
+retire	verb	B1	B1	single lexeme	P2	aposentar-se	1	true	true		
+retired	adjective	B1	B1	single lexeme	P2	aposentado	1	true	true	5778	
+revise	verb	B1	B1	single lexeme	P2	revisar	1	true	true		
+robot	noun	B1	B1	single lexeme	P2	robô	1	true	true	5191	
+roll	noun/verb	B1	B1	single lexeme	P2	rolar	2	true	true	2595	
+romantic	adjective	B1	B1	single lexeme	P2	romântico	1	true	true	5059	
+rope	noun	B1	B1	single lexeme	P2	corda	1	true	true	8050	
+rough	adjective	B1	B1	single lexeme	P2	áspero	1	true	true	5548	
+royal	adjective	B1	B1	single lexeme	P2	real	1	true	true	1808	
+rugby	noun	B1	B1	single lexeme	P2	rúgbi	1	false	false	5077	
+safety	noun	B1	B1	single lexeme	P2	segurança	1	true	true	714	
+sample	noun/verb	B1	B1/B2	single lexeme	P2	amostra	2	true	true	1165	
+scientific	adjective	B1	B1	single lexeme	P2	científico	1	true	true	1929	
+sculpture	noun	B1	B1	single lexeme	P2	escultura	1	true	true	7761	
+secondary	adjective	B1	B1	single lexeme	P2	secundário	1	true	true	2766	
+security	noun	B1	B1	single lexeme	P2	segurança	1	true	true	299	
+seriously	adverb	B1	B1	single lexeme	P2	sério	1	true	true	4587	
+setting	noun	B1	B1	single lexeme	P2	configuração	1	true	true	1775	
+sex	noun	B1	B1	single lexeme	P2	sexo	1	true	true	182	
+sexual	adjective	B1	B1	single lexeme	P2	sexual	1	true	true	2387	
+sharp	adjective	B1	B1	single lexeme	P2	afiado	1	true	true	3091	
+shell	noun	B1	B1	single lexeme	P2	concha	1	true	true	3616	
+shift	noun/verb	B1	B1/B2	single lexeme	P2	mudança	2	true	true	3711	
+shoot	verb	B1	B1	single lexeme	P2	atirar	1	true	true	5175	
+shy	adjective	B1	B1	single lexeme	P2	tímido	1	true	true		
+sight	noun	B1	B1	single lexeme	P2	visão	1	true	true	4976	
+signal	noun/verb	B1	B1	single lexeme	P2	sinal	2	true	true	2383	
+silent	adjective	B1	B1	single lexeme	P2	silencioso	1	true	true	5152	
+silly	adjective	B1	B1	single lexeme	P2	bobo	1	true	true	8155	
+similarity	noun	B1	B1	single lexeme	P2	semelhança	1	true	true		
+similarly	adverb	B1	B1	single lexeme	P2	da mesma forma	1	true	true	6129	
+slightly	adverb	B1	B1	single lexeme	P2	ligeiramente	1	true	true	2643	
+soil	noun	B1	B1	single lexeme	P2	solo	1	true	true	3202	
+specifically	adverb	B1	B1	single lexeme	P2	especificamente	1	true	true	2971	
+spending	noun	B1	B1	single lexeme	P2	gastando	1	true	true	3745	
+spicy	adjective	B1	B1	single lexeme	P2	picante	1	true	true		
+spoken	adjective	B1	B1	single lexeme	P2	falado	1	true	true	6044	
+spot	noun/verb	B1	B1/B2	single lexeme	P2	local	2	true	true	2915	
+staff	noun	B1	B1	single lexeme	P2	pessoal	1	true	true	511	
+statistic	noun	B1	B1	single lexeme	P2	estatística	1	true	true		
+statue	noun	B1	B1	single lexeme	P2	estátua	1	true	true		
+strength	noun	B1	B1	single lexeme	P2	força	1	true	true	2814	
+string	noun	B1	B1	single lexeme	P2	corda	1	true	true	1567	
+strongly	adverb	B1	B1	single lexeme	P2	fortemente	1	true	true	4254	
+substance	noun	B1	B1	single lexeme	P2	substância	1	true	true	4308	
+successfully	adverb	B1	B1	single lexeme	P2	com sucesso	1	true	true	3978	
+suitable	adjective	B1	B1	single lexeme	P2	adequado	1	true	true	3580	
+summarize	verb	B1	B1	single lexeme	P2	resumir	1	true	true		
+summary	noun	B1	B1	single lexeme	P2	resumo	1	true	true	1006	
+supply	noun/verb	B1	B1	single lexeme	P2	fornecimento	2	true	true	1098	
+supporter	noun	B1	B1	single lexeme	P2	apoiador	1	true	true		
+switch	noun/verb	B1	B1/B2	single lexeme	P2	mudar	2	true	true	1810	
+talented	adjective	B1	B1	single lexeme	P2	talentoso	1	true	true	8670	
+technical	adjective	B1	B1	single lexeme	P2	técnico	1	true	true	776	
+tend	verb	B1	B1	single lexeme	P2	cuidar	1	true	true	4855	
+theirs	pronoun	B1	B1	single lexeme	P2	deles	1	true	true		
+theory	noun	B1	B1	single lexeme	P2	teoria	1	true	true	1649	
+therefore	adverb	B1	B1	single lexeme	P2	portanto	1	true	true	1303	
+though	adverb/conjunction	B1	B1	single lexeme	P2	embora	2	true	true	874	
+throat	noun	B1	B1	single lexeme	P2	garganta	1	true	true	4718	
+throughout	adverb/preposition	B1	B1	single lexeme	P2	por toda parte	2	true	true	1620	
+tight	adjective	B1	B1	single lexeme	P2	apertado	1	true	true	3986	
+tin	noun	B1	B1	single lexeme	P2	estanho	1	false	false	5873	
+totally	adverb	B1	B1	single lexeme	P2	totalmente	1	true	true	3156	
+translation	noun	B1	B1	single lexeme	P2	tradução	1	true	true	2616	
+trick	noun/verb	B1	B1	single lexeme	P2	truque	2	true	true	7167	
+tube	noun	B1	B1	single lexeme	P2	tubo	1	true	true	4116	
+typically	adverb	B1	B1	single lexeme	P2	normalmente	1	true	true	3874	
+tyre	noun	B1	B1	single lexeme	P2	pneu	1	false	false		
+ugly	adjective	B1	B1	single lexeme	P2	feio	1	true	true	7689	
+unable	adjective	B1	B1	single lexeme	P2	incapaz	1	true	true	3646	
+uncomfortable	adjective	B1	B1	single lexeme	P2	desconfortável	1	true	true		
+unemployment	noun	B1	B1	single lexeme	P2	desemprego	1	true	true	6530	
+union	noun	B1	B1	single lexeme	P2	união	1	true	true	1106	
+unless	conjunction	B1	B1	single lexeme	P2	a menos que	1	true	true	1577	
+unlikely	adjective	B1	B1	single lexeme	P2	improvável	1	true	true	7056	
+unnecessary	adjective	B1	B1	single lexeme	P2	desnecessário	1	true	true	9462	
+unpleasant	adjective	B1	B1	single lexeme	P2	desagradável	1	true	true		
+update	noun/verb	B1	B1	single lexeme	P2	atualizar	2	true	true	796	
+valuable	adjective	B1	B1	single lexeme	P2	valioso	1	true	true	4080	
+version	noun	B1	B1	single lexeme	P2	versão	1	true	true	292	
+volunteer	noun/verb	B1	B1	single lexeme	P2	voluntário	2	true	true	3396	
+waste	adjective/noun/verb	B1	B1	single lexeme	P2	desperdício	3	true	true	1980	
+whatever	other/pronoun	B1	B1	single lexeme	P2	tanto faz	2	true	true	2501	
+whenever	conjunction	B1	B1	single lexeme	P2	sempre que	1	true	true	4745	
+whether	conjunction	B1	B1	single lexeme	P2	se	1	true	true	760	
+within	preposition	B1	B1	single lexeme	P2	dentro	1	true	true	251	
+wonder	noun/verb	B1	B1	single lexeme	P2	maravilha	2	true	true	3339	
+worldwide	adjective/adverb	B1	B1	single lexeme	P2	em todo o mundo	2	true	true	1325	
+written	adjective	B1	B1	single lexeme	P2	escrito	1	true	true	815	
+old-fashioned	adjective	B1	B1	multiword/hyphenated	P2	antiquado	1	true	true		
+acceptable	adjective	B2	B2	single lexeme	P3	aceitável	1	true	true	4670	
+administration	noun	B2	B2	single lexeme	P3	administração	1	true	true	1041	
+advance	adjective/noun/verb	B2	B2	single lexeme	P3	avançar	3	true	true	1837	
+afterwards	adverb	B2	B2	single lexeme	P3	depois	1	false	false	9046	
+agency	noun	B2	B2	single lexeme	P3	agência	1	true	true	1011	
+aggressive	adjective	B2	B2	single lexeme	P3	agressivo	1	true	true	7750	
+aid	noun/verb	B2	B2	single lexeme	P3	ajuda	2	true	true	1652	
+alter	verb	B2	B2	single lexeme	P3	alterar	1	true	true	7413	
+angle	noun	B2	B2	single lexeme	P3	ângulo	1	true	true	4157	
+anxious	adjective	B2	B2	single lexeme	P3	ansioso	1	true	true		
+apparently	adverb	B2	B2	single lexeme	P3	aparentemente	1	true	true	4395	
+approve	verb	B2	B2	single lexeme	P3	aprovar	1	true	true	6468	
+armed	adjective	B2	B2	single lexeme	P3	armado	1	true	true	4848	
+arms	noun	B2	B2	single lexeme	P3	braços	1	true	true	2860	
+ashamed	adjective	B2	B2	single lexeme	P3	vergonha	1	true	true		
+aspect	noun	B2	B2	single lexeme	P3	aspecto	1	true	true	4489	
+associated	adjective	B2	B2	single lexeme	P3	associado	1	true	true	1241	
+attempt	noun/verb	B2	B2	single lexeme	P3	tentativa	2	true	true	3056	
+bacteria	noun	B2	B2	single lexeme	P3	bactérias	1	true	true	7615	
+basically	adverb	B2	B2	single lexeme	P3	basicamente	1	true	true	5271	
+being	noun	B2	B2	single lexeme	P3	sendo	1	true	true	277	
+bent	adjective	B2	B2	single lexeme	P3	dobrado	1	true	true	9985	
+brief	adjective	B2	B2	single lexeme	P3	breve	1	true	true	2436	
+bullet	noun	B2	B2	single lexeme	P3	bala	1	true	true	7679	
+bush	noun	B2	B2	single lexeme	P3	arbusto	1	true	true	1122	
+cable	noun	B2	B2	single lexeme	P3	cabo	1	true	true	1143	
+calculate	verb	B2	B2	single lexeme	P3	calcular	1	true	true	3852	
+capture	noun/verb	B2	B2	single lexeme	P3	capturar	2	true	true	4006	
+chairman	noun	B2	B2	single lexeme	P3	presidente	1	true	true	2719	
+chief	adjective/noun	B2	B2	single lexeme	P3	chefe	2	true	true	1793	
+cite	verb	B2	B2	single lexeme	P3	citar	1	true	true	7982	
+civil	adjective	B2	B2	single lexeme	P3	civil	1	true	true	1668	
+closely	adverb	B2	B2	single lexeme	P3	de perto	1	true	true	4584	
+collapse	noun/verb	B2	B2	single lexeme	P3	colapso	2	true	true	7052	
+combination	noun	B2	B2	single lexeme	P3	combinação	1	true	true	2810	
+commonly	adverb	B2	B2	single lexeme	P3	comumente	1	true	true	5523	
+complicated	adjective	B2	B2	single lexeme	P3	complicado	1	true	true	7037	
+concentration	noun	B2	B2	single lexeme	P3	concentração	1	true	true	4321	
+concern	noun/verb	B2	B2	single lexeme	P3	preocupação	2	true	true	3115	
+concerned	adjective	B2	B2	single lexeme	P3	preocupado	1	true	true	3025	
+confusing	adjective	B2	B2	single lexeme	P3	confuso	1	true	true		
+conscious	adjective	B2	B2	single lexeme	P3	consciente	1	true	true	8872	
+construct	verb	B2	B2	single lexeme	P3	construir	1	true	true	7004	
+construction	noun	B2	B2	single lexeme	P3	construção	1	true	true	904	
+contribution	noun	B2	B2	single lexeme	P3	contribuição	1	true	true	3626	
+convinced	adjective	B2	B2	single lexeme	P3	convencido	1	true	true	8933	
+core	adjective/noun	B2	B2	single lexeme	P3	núcleo	2	true	true	1617	
+council	noun	B2	B2	single lexeme	P3	conselho	1	true	true	698	
+creation	noun	B2	B2	single lexeme	P3	criação	1	true	true	2710	
+crisis	noun	B2	B2	single lexeme	P3	crise	1	true	true	3752	
+criterion	noun	B2	B2	single lexeme	P3	critério	1	true	true	8767	
+critic	noun	B2	B2	single lexeme	P3	crítico	1	true	true		
+critical	adjective	B2	B2	single lexeme	P3	crítico	1	true	true	1783	
+criticize	verb	B2	B2	single lexeme	P3	criticar	1	true	true		
+crop	noun	B2	B2	single lexeme	P3	colheita	1	true	true	5648	
+crucial	adjective	B2	B2	single lexeme	P3	crucial	1	true	true	6242	
+curve	noun/verb	B2	B2	single lexeme	P3	curva	2	true	true	5714	
+curved	adjective	B2	B2	single lexeme	P3	curvo	1	true	true		
+debate	noun/verb	B2	B2	single lexeme	P3	debate	2	true	true	3284	
+decent	adjective	B2	B2	single lexeme	P3	decente	1	true	true	7256	
+declare	verb	B2	B2	single lexeme	P3	declarar	1	true	true	9348	
+decline	noun/verb	B2	B2	single lexeme	P3	declínio	2	true	true	5615	
+decrease	noun/verb	B2	B2	single lexeme	P3	diminuir	2	true	true	4933	
+deeply	adverb	B2	B2	single lexeme	P3	profundamente	1	true	true	7529	
+defeat	noun/verb	B2	B2	single lexeme	P3	derrota	2	true	true	8135	
+defence	noun	B2	B2	single lexeme	P3	defesa	1	true	true	4979	
+deliberate	adjective	B2	B2	single lexeme	P3	deliberado	1	true	true		
+deliberately	adverb	B2	B2	single lexeme	P3	deliberadamente	1	true	true		
+delight	noun/verb	B2	B2	single lexeme	P3	delícia	2	false	false	9338	
+delighted	adjective	B2	B2	single lexeme	P3	encantado	1	false	true		
+demand	noun/verb	B2	B2	single lexeme	P3	demanda	2	true	true	1829	
+demonstrate	verb	B2	B2	single lexeme	P3	demonstrar	1	true	true	4615	
+depressed	adjective	B2	B2	single lexeme	P3	deprimido	1	true	true		
+depressing	adjective	B2	B2	single lexeme	P3	deprimente	1	true	true		
+depth	noun	B2	B2	single lexeme	P3	profundidade	1	true	true	2499	
+desire	noun/verb	B2	B2	single lexeme	P3	desejo	2	true	true	4015	
+desperate	adjective	B2	B2	single lexeme	P3	desesperado	1	true	true	6496	
+detailed	adjective	B2	B2	single lexeme	P3	detalhado	1	true	true	1579	
+detect	verb	B2	B2	single lexeme	P3	detectar	1	true	true	7029	
+disc	noun	B2	B2	single lexeme	P3	disco	1	false	false	2355	
+discipline	noun	B2	B2	single lexeme	P3	disciplina	1	true	true	5491	
+dishonest	adjective	B2	B2	single lexeme	P3	desonesto	1	true	true		
+dismiss	verb	B2	B2	single lexeme	P3	demitir	1	true	true		
+distribute	verb	B2	B2	single lexeme	P3	distribuir	1	true	true	6874	
+distribution	noun	B2	B2	single lexeme	P3	distribuição	1	true	true	1219	
+division	noun	B2	B2	single lexeme	P3	divisão	1	true	true	1147	
+dominate	verb	B2	B2	single lexeme	P3	dominar	1	true	true		
+downwards	adverb	B2	B2	single lexeme	P3	para baixo	1	false	false		
+edition	noun	B2	B2	single lexeme	P3	edição	1	true	true	719	
+efficient	adjective	B2	B2	single lexeme	P3	eficiente	1	true	true	3315	
+elderly	adjective	B2	B2	single lexeme	P3	idoso	1	true	true	6976	
+elsewhere	adverb	B2	B2	single lexeme	P3	em outro lugar	1	true	true	4598	
+emerge	verb	B2	B2	single lexeme	P3	emergir	1	true	true		
+emotional	adjective	B2	B2	single lexeme	P3	emocional	1	true	true	5027	
+emphasis	noun	B2	B2	single lexeme	P3	ênfase	1	true	true	4487	
+emphasize	verb	B2	B2	single lexeme	P3	enfatizar	1	true	true		
+enable	verb	B2	B2	single lexeme	P3	habilitar	1	true	true	2041	
+encounter	noun/verb	B2	B2	single lexeme	P3	encontro	2	true	true	7693	
+enhance	verb	B2	B2	single lexeme	P3	melhorar	1	true	true	3400	
+enquiry	noun	B2	B2	single lexeme	P3	inquérito	1	false	false	7168	
+ensure	verb	B2	B2	single lexeme	P3	garantir	1	true	true	1372	
+enthusiasm	noun	B2	B2	single lexeme	P3	entusiasmo	1	true	true		
+enthusiastic	adjective	B2	B2	single lexeme	P3	entusiasmado	1	true	true		
+entirely	adverb	B2	B2	single lexeme	P3	inteiramente	1	true	true	4569	
+estate	noun	B2	B2	single lexeme	P3	propriedade	1	true	true	450	
+evaluate	verb	B2	B2	single lexeme	P3	avaliar	1	true	true	4360	
+evil	adjective/noun	B2	B2	single lexeme	P3	mal	2	true	true	3009	
+examination	noun	B2	B2	single lexeme	P3	exame	1	true	true	3467	
+executive	adjective/noun	B2	B2	single lexeme	P3	executivo	2	true	true	1102	
+expectation	noun	B2	B2	single lexeme	P3	expectativa	1	true	true		
+expense	noun	B2	B2	single lexeme	P3	despesa	1	true	true	4510	
+exploration	noun	B2	B2	single lexeme	P3	exploração	1	true	true	5829	
+expose	verb	B2	B2	single lexeme	P3	expor	1	true	true		
+extent	noun	B2	B2	single lexeme	P3	extensão	1	true	true	3090	
+external	adjective	B2	B2	single lexeme	P3	externo	1	true	true	1642	
+extraordinary	adjective	B2	B2	single lexeme	P3	extraordinário	1	true	true	6982	
+facility	noun	B2	B2	single lexeme	P3	instalação	1	true	true	1865	
+feather	noun	B2	B2	single lexeme	P3	pena	1	true	true		
+feedback	noun	B2	B2	single lexeme	P3	comentários	1	true	true	514	
+finance	noun/verb	B2	B2	single lexeme	P3	finanças	2	true	true	830	
+finding	noun	B2	B2	single lexeme	P3	encontrar	1	true	true	2176	
+flexible	adjective	B2	B2	single lexeme	P3	flexível	1	true	true	3722	
+folding	adjective	B2	B2	single lexeme	P3	dobrável	1	true	true	7878	
+fortune	noun	B2	B2	single lexeme	P3	fortuna	1	true	true	5816	
+frequency	noun	B2	B2	single lexeme	P3	frequência	1	true	true	2671	
+fully	adverb	B2	B2	single lexeme	P3	totalmente	1	true	true	1691	
+funding	noun	B2	B2	single lexeme	P3	financiamento	1	true	true	1729	
+furthermore	adverb	B2	B2	single lexeme	P3	além disso	1	true	true	5574	
+gain	noun/verb	B2	B2	single lexeme	P3	ganhar	2	true	true	2491	
+generate	verb	B2	B2	single lexeme	P3	gerar	1	true	true	3965	
+genre	noun	B2	B2	single lexeme	P3	gênero	1	true	true	3393	
+govern	verb	B2	B2	single lexeme	P3	governar	1	true	true		
+gradually	adverb	B2	B2	single lexeme	P3	gradualmente	1	true	true	9033	
+grand	adjective	B2	B2	single lexeme	P3	grandioso	1	true	true	1450	
+grant	noun/verb	B2	B2	single lexeme	P3	conceder	2	true	true	1732	
+hell	noun	B2	B2	single lexeme	P3	inferno	1	true	true	3340	
+hunting	noun	B2	B2	single lexeme	P3	caça	1	true	true	3707	
+illustrate	verb	B2	B2	single lexeme	P3	ilustrar	1	true	true		
+illustration	noun	B2	B2	single lexeme	P3	ilustração	1	true	true	7001	
+imagination	noun	B2	B2	single lexeme	P3	imaginação	1	true	true	7999	
+impatient	adjective	B2	B2	single lexeme	P3	impaciente	1	true	true		
+imply	verb	B2	B2	single lexeme	P3	implicar	1	true	true		
+impress	verb	B2	B2	single lexeme	P3	impressionar	1	true	true		
+impressed	adjective	B2	B2	single lexeme	P3	impressionado	1	true	true	8478	
+incident	noun	B2	B2	single lexeme	P3	incidente	1	true	true	4926	
+increasingly	adverb	B2	B2	single lexeme	P3	cada vez mais	1	true	true	5266	
+industrial	adjective	B2	B2	single lexeme	P3	industriais	1	true	true	1222	
+infection	noun	B2	B2	single lexeme	P3	infecção	1	true	true	4507	
+inform	verb	B2	B2	single lexeme	P3	informar	1	true	true	5526	
+initially	adverb	B2	B2	single lexeme	P3	inicialmente	1	true	true	5799	
+initiative	noun	B2	B2	single lexeme	P3	iniciativa	1	true	true	3455	
+inquiry	noun	B2	B2	single lexeme	P3	inquérito	1	true	true	4400	
+insight	noun	B2	B2	single lexeme	P3	visão	1	true	true	4791	
+inspire	verb	B2	B2	single lexeme	P3	inspirar	1	true	true		
+instance	noun	B2	B2	single lexeme	P3	instância	1	true	true	2965	
+institute	noun	B2	B2	single lexeme	P3	instituto	1	true	true	1043	
+institution	noun	B2	B2	single lexeme	P3	instituição	1	true	true	3146	
+insurance	noun	B2	B2	single lexeme	P3	seguro	1	true	true	383	
+intended	adjective	B2	B2	single lexeme	P3	pretendido	1	true	true	2193	
+interpret	verb	B2	B2	single lexeme	P3	interpretar	1	true	true		
+interrupt	verb	B2	B2	single lexeme	P3	interromper	1	true	true		
+investigation	noun	B2	B2	single lexeme	P3	investigação	1	true	true	3143	
+justify	verb	B2	B2	single lexeme	P3	justificar	1	true	true	9531	
+landscape	noun	B2	B2	single lexeme	P3	paisagem	1	true	true	3779	
+largely	adverb	B2	B2	single lexeme	P3	em grande parte	1	true	true	5537	
+launch	noun/verb	B2	B2	single lexeme	P3	lançamento	2	true	true	3232	
+leadership	noun	B2	B2	single lexeme	P3	liderança	1	true	true	2231	
+licence	noun	B2	B2	single lexeme	P3	licença	1	true	true	5486	
+limited	adjective	B2	B2	single lexeme	P3	limitado	1	true	true	751	
+logical	adjective	B2	B2	single lexeme	P3	lógico	1	true	true	5754	
+loose	adjective	B2	B2	single lexeme	P3	solto	1	true	true	5227	
+maintain	verb	B2	B2	single lexeme	P3	manter	1	true	true	2422	
+majority	noun	B2	B2	single lexeme	P3	maioria	1	true	true	2791	
+massive	adjective	B2	B2	single lexeme	P3	enorme	1	true	true	3754	
+master	noun/verb	B2	B2	single lexeme	P3	mestre	2	true	true	1314	
+matching	adjective	B2	B2	single lexeme	P3	correspondência	1	true	true	2311	
+measurement	noun	B2	B2	single lexeme	P3	medição	1	true	true	3627	
+melt	verb	B2	B2	single lexeme	P3	derreter	1	true	true		
+mineral	noun	B2	B2	single lexeme	P3	minerais	1	true	true	5811	
+minister	noun	B2	B2	single lexeme	P3	ministro	1	true	true	1870	
+minority	noun	B2	B2	single lexeme	P3	minoria	1	true	true	4956	
+mission	noun	B2	B2	single lexeme	P3	missão	1	true	true	1565	
+mixed	adjective	B2	B2	single lexeme	P3	misturado	1	true	true	3036	
+modify	verb	B2	B2	single lexeme	P3	modificar	1	true	true	3475	
+moral	adjective/noun	B2	B2	single lexeme	P3	moral	2	true	true	4904	
+multiple	adjective	B2	B2	single lexeme	P3	múltiplo	1	true	true	1217	
+mysterious	adjective	B2	B2	single lexeme	P3	misterioso	1	true	true	9735	
+neat	adjective	B2	B2	single lexeme	P3	legal	1	true	true		
+nerve	noun	B2	B2	single lexeme	P3	nervo	1	true	true	8377	
+nevertheless	adverb	B2	B2	single lexeme	P3	no entanto	1	true	true	6932	
+notion	noun	B2	B2	single lexeme	P3	noção	1	true	true	7727	
+numerous	adjective	B2	B2	single lexeme	P3	numerosos	1	true	true	3726	
+obey	verb	B2	B2	single lexeme	P3	obedecer	1	true	true		
+objective	adjective/noun	B2	B2	single lexeme	P3	objetivo	2	true	true	3381	
+obligation	noun	B2	B2	single lexeme	P3	obrigação	1	true	true	4772	
+observation	noun	B2	B2	single lexeme	P3	observação	1	true	true	5336	
+observe	verb	B2	B2	single lexeme	P3	observar	1	true	true	7591	
+occasionally	adverb	B2	B2	single lexeme	P3	ocasionalmente	1	true	true	6326	
+offence	noun	B2	B2	single lexeme	P3	ofensa	1	true	true	7144	
+offend	verb	B2	B2	single lexeme	P3	ofender	1	true	true		
+offensive	adjective	B2	B2	single lexeme	P3	ofensivo	1	true	true	6274	
+opening	noun	B2	B2	single lexeme	P3	abertura	1	true	true	2265	
+oppose	verb	B2	B2	single lexeme	P3	opor-se	1	true	true		
+opposed	adjective	B2	B2	single lexeme	P3	oposição	1	true	true	6114	
+opposition	noun	B2	B2	single lexeme	P3	oposição	1	true	true	5349	
+outcome	noun	B2	B2	single lexeme	P3	resultado	1	true	true	4829	
+overall	adjective/adverb	B2	B2	single lexeme	P3	geral	2	true	true	1025	
+owe	verb	B2	B2	single lexeme	P3	devo	1	true	true		
+pace	noun/verb	B2	B2	single lexeme	P3	ritmo	2	true	true	5321	
+parliament	noun	B2	B2	single lexeme	P3	parlamento	1	false	true	4287	
+participant	noun	B2	B2	single lexeme	P3	participante	1	true	true	6588	
+partly	adverb	B2	B2	single lexeme	P3	parcialmente	1	true	true	4866	
+passage	noun	B2	B2	single lexeme	P3	passagem	1	true	true	5723	
+perspective	noun	B2	B2	single lexeme	P3	perspectiva	1	true	true	3493	
+phenomenon	noun	B2	B2	single lexeme	P3	fenômeno	1	true	true	8866	
+pointed	adjective	B2	B2	single lexeme	P3	apontado	1	true	true	5801	
+popularity	noun	B2	B2	single lexeme	P3	popularidade	1	true	true	4399	
+potential	adjective/noun	B2	B2	single lexeme	P3	potencial	2	true	true	1224	
+praise	noun/verb	B2	B2	single lexeme	P3	elogio	2	true	true	6760	
+preparation	noun	B2	B2	single lexeme	P3	preparação	1	true	true	3055	
+presence	noun	B2	B2	single lexeme	P3	presença	1	true	true	2782	
+preserve	verb	B2	B2	single lexeme	P3	preservar	1	true	true	6750	
+prime	adjective	B2	B2	single lexeme	P3	principal	1	true	true	2108	
+principle	noun	B2	B2	single lexeme	P3	princípio	1	true	true	4225	
+priority	noun	B2	B2	single lexeme	P3	prioridade	1	true	true	2424	
+privacy	noun	B2	B2	single lexeme	P3	privacidade	1	true	true	175	
+procedure	noun	B2	B2	single lexeme	P3	procedimento	1	true	true	2230	
+proof	noun	B2	B2	single lexeme	P3	prova	1	true	true	2957	
+protection	noun	B2	B2	single lexeme	P3	proteção	1	true	true	914	
+psychologist	noun	B2	B2	single lexeme	P3	psicólogo	1	true	true		
+publication	noun	B2	B2	single lexeme	P3	publicação	1	true	true	1492	
+pupil	noun	B2	B2	single lexeme	P3	aluno	1	false	false		
+purchase	noun/verb	B2	B2	single lexeme	P3	comprar	2	true	true	952	
+pursue	verb	B2	B2	single lexeme	P3	perseguir	1	true	true	7546	
+rapid	adjective	B2	B2	single lexeme	P3	rápido	1	true	true	3809	
+rapidly	adverb	B2	B2	single lexeme	P3	rapidamente	1	true	true	5427	
+realistic	adjective	B2	B2	single lexeme	P3	realista	1	true	true	6775	
+reasonable	adjective	B2	B2	single lexeme	P3	razoável	1	true	true	2937	
+recall	verb	B2	B2	single lexeme	P3	lembrar	1	true	true	5370	
+recover	verb	B2	B2	single lexeme	P3	recuperar	1	true	true	6356	
+reduction	noun	B2	B2	single lexeme	P3	redução	1	true	true	2750	
+regard	noun/verb	B2	B2	single lexeme	P3	respeito	2	true	true	3876	
+regional	adjective	B2	B2	single lexeme	P3	regionais	1	true	true	1037	
+regret	noun/verb	B2	B2	single lexeme	P3	arrependimento	2	true	true		
+regulation	noun	B2	B2	single lexeme	P3	regulamento	1	true	true	2748	
+relatively	adverb	B2	B2	single lexeme	P3	relativamente	1	true	true	3727	
+relief	noun	B2	B2	single lexeme	P3	alívio	1	true	true	2940	
+representative	adjective/noun	B2	B2	single lexeme	P3	representante	2	true	true	2670	
+reputation	noun	B2	B2	single lexeme	P3	reputação	1	true	true	5708	
+requirement	noun	B2	B2	single lexeme	P3	requisito	1	true	true	3277	
+rescue	noun/verb	B2	B2	single lexeme	P3	resgate	2	true	true	4572	
+reserve	noun/verb	B2	B2	single lexeme	P3	reserva	2	true	true	2268	
+resist	verb	B2	B2	single lexeme	P3	resistir	1	true	true	9957	
+reveal	verb	B2	B2	single lexeme	P3	revelar	1	true	true	7124	
+revolution	noun	B2	B2	single lexeme	P3	revolução	1	true	true	3771	
+rhythm	noun	B2	B2	single lexeme	P3	ritmo	1	true	true	8028	
+rid	verb	B2	B2	single lexeme	P3	livrar	1	true	true	7381	
+rubber	adjective/noun	B2	B2	single lexeme	P3	borracha	2	true	true	4036	
+rush	noun/verb	B2	B2	single lexeme	P3	pressa	2	true	true	4640	
+satisfied	adjective	B2	B2	single lexeme	P3	satisfeito	1	true	true	4671	
+satisfy	verb	B2	B2	single lexeme	P3	satisfazer	1	true	true	6680	
+saving	noun	B2	B2	single lexeme	P3	salvando	1	true	true	3544	
+scale	noun	B2	B2	single lexeme	P3	escala	1	true	true	1777	
+scheme	noun	B2	B2	single lexeme	P3	esquema	1	false	false	2803	
+sector	noun	B2	B2	single lexeme	P3	setor	1	true	true	1685	
+seek	verb	B2	B2	single lexeme	P3	procurar	1	true	true	3171	
+select	verb	B2	B2	single lexeme	P3	selecione	1	true	true	453	
+selection	noun	B2	B2	single lexeme	P3	seleção	1	true	true	1076	
+sensitive	adjective	B2	B2	single lexeme	P3	sensível	1	true	true	3826	
+session	noun	B2	B2	single lexeme	P3	sessão	1	true	true	1498	
+severe	adjective	B2	B2	single lexeme	P3	grave	1	true	true	3964	
+shadow	noun	B2	B2	single lexeme	P3	sombra	1	true	true	4505	
+shame	noun	B2	B2	single lexeme	P3	vergonha	1	true	true	8184	
+shock	noun/verb	B2	B2	single lexeme	P3	choque	2	true	true	4602	
+shocked	adjective	B2	B2	single lexeme	P3	chocado	1	true	true		
+shooting	noun	B2	B2	single lexeme	P3	tiro	1	true	true	4589	
+shot	noun	B2	B2	single lexeme	P3	tiro	1	true	true	1967	
+significant	adjective	B2	B2	single lexeme	P3	significativo	1	true	true	1406	
+significantly	adverb	B2	B2	single lexeme	P3	significativamente	1	true	true	3604	
+slide	noun/verb	B2	B2	single lexeme	P3	deslizar	2	true	true	3394	
+slip	verb	B2	B2	single lexeme	P3	escorregar	1	true	true	5110	
+slope	noun/verb	B2	B2	single lexeme	P3	declive	2	true	true	8479	
+specialist	adjective/noun	B2	B2	single lexeme	P3	especialista	2	true	true	3138	
+species	noun	B2	B2	single lexeme	P3	espécie	1	true	true	1860	
+spiritual	adjective	B2	B2	single lexeme	P3	espiritual	1	true	true	3706	
+sponsor	noun/verb	B2	B2	single lexeme	P3	patrocinador	2	true	true	2366	
+stable	adjective	B2	B2	single lexeme	P3	estável	1	true	true	3947	
+steady	adjective	B2	B2	single lexeme	P3	constante	1	true	true	7181	
+steep	adjective	B2	B2	single lexeme	P3	íngreme	1	true	true		
+sticky	adjective	B2	B2	single lexeme	P3	pegajoso	1	true	true	9246	
+stream	noun	B2	B2	single lexeme	P3	transmitir	1	true	true	2094	
+stretch	noun/verb	B2	B2	single lexeme	P3	esticar	2	true	true	5572	
+submit	verb	B2	B2	single lexeme	P3	enviar	1	true	true	868	
+surrounding	adjective	B2	B2	single lexeme	P3	ao redor	1	true	true	4396	
+suspect	noun/verb	B2	B2	single lexeme	P3	suspeito	2	true	true	6236	
+sweep	verb	B2	B2	single lexeme	P3	varrer	1	true	true		
+tale	noun	B2	B2	single lexeme	P3	conto	1	true	true	6089	
+tear	noun/verb	B2	B2	single lexeme	P3	lágrima	2	true	true	9356	
+temporary	adjective	B2	B2	single lexeme	P3	temporário	1	true	true	3606	
+threat	noun	B2	B2	single lexeme	P3	ameaça	1	true	true	3891	
+thus	adverb	B2	B2	single lexeme	P3	assim	1	true	true	1373	
+tone	noun	B2	B2	single lexeme	P3	tom	1	true	true	4082	
+transform	verb	B2	B2	single lexeme	P3	transformar	1	true	true	7650	
+trial	noun	B2	B2	single lexeme	P3	julgamento	1	true	true	1452	
+tropical	adjective	B2	B2	single lexeme	P3	tropical	1	true	true	4362	
+truly	adverb	B2	B2	single lexeme	P3	verdadeiramente	1	true	true	3478	
+tunnel	noun	B2	B2	single lexeme	P3	túnel	1	true	true	6860	
+ultimately	adverb	B2	B2	single lexeme	P3	em última análise	1	true	true	5915	
+unconscious	adjective	B2	B2	single lexeme	P3	inconsciente	1	true	true		
+unexpected	adjective	B2	B2	single lexeme	P3	inesperado	1	true	true	8101	
+universe	noun	B2	B2	single lexeme	P3	universo	1	true	true	3484	
+upper	adjective	B2	B2	single lexeme	P3	superior	1	true	true	2105	
+upwards	adverb	B2	B2	single lexeme	P3	para cima	1	false	false		
+urge	verb	B2	B2	single lexeme	P3	insistir	1	true	true	9811	
+venue	noun	B2	B2	single lexeme	P3	local	1	true	true	4755	
+victory	noun	B2	B2	single lexeme	P3	vitória	1	true	true	4277	
+violence	noun	B2	B2	single lexeme	P3	violência	1	true	true	2720	
+vision	noun	B2	B2	single lexeme	P3	visão	1	true	true	1886	
+visual	adjective	B2	B2	single lexeme	P3	visuais	1	true	true	1655	
+vitamin	noun	B2	B2	single lexeme	P3	vitamina	1	true	true	5014	
+wealth	noun	B2	B2	single lexeme	P3	riqueza	1	true	true	4723	
+whereas	conjunction	B2	B2	single lexeme	P3	enquanto	1	true	true	4647	
+whisper	noun/verb	B2	B2	single lexeme	P3	sussurrar	2	true	true		
+widely	adverb	B2	B2	single lexeme	P3	amplamente	1	true	true	5015	
+wildlife	noun	B2	B2	single lexeme	P3	vida selvagem	1	true	true	3215	
+zone	noun	B2	B2	single lexeme	P3	zona	1	true	true	1757	
+long-term	adjective/adverb	B2	B2	multiword/hyphenated	P3	longo prazo	2	true	true		
