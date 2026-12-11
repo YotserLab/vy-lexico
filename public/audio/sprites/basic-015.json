@@ -1,0 +1,507 @@
+{
+  "audio": "basic-015.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "lump",
+      "start": 0.0625,
+      "end": 0.55
+    },
+    {
+      "word": "lung",
+      "start": 0.9375,
+      "end": 1.3875
+    },
+    {
+      "word": "machine",
+      "start": 1.75,
+      "end": 2.325
+    },
+    {
+      "word": "magazine",
+      "start": 2.6625,
+      "end": 3.4
+    },
+    {
+      "word": "magic",
+      "start": 3.775,
+      "end": 4.4875
+    },
+    {
+      "word": "maid",
+      "start": 4.8625,
+      "end": 5.3375
+    },
+    {
+      "word": "mailbox",
+      "start": 5.7,
+      "end": 6.4375
+    },
+    {
+      "word": "mainly",
+      "start": 6.8375,
+      "end": 7.4125
+    },
+    {
+      "word": "major",
+      "start": 7.775,
+      "end": 8.3
+    },
+    {
+      "word": "male",
+      "start": 8.675,
+      "end": 9.2
+    },
+    {
+      "word": "mama",
+      "start": 9.5625,
+      "end": 10.0625
+    },
+    {
+      "word": "manage",
+      "start": 10.4125,
+      "end": 11.025
+    },
+    {
+      "word": "manager",
+      "start": 11.375,
+      "end": 12
+    },
+    {
+      "word": "manner",
+      "start": 12.3875,
+      "end": 12.9125
+    },
+    {
+      "word": "map",
+      "start": 13.2625,
+      "end": 13.825
+    },
+    {
+      "word": "marathon",
+      "start": 14.1875,
+      "end": 14.8625
+    },
+    {
+      "word": "marble",
+      "start": 15.2125,
+      "end": 15.75
+    },
+    {
+      "word": "margin",
+      "start": 16.0875,
+      "end": 16.7625
+    },
+    {
+      "word": "market",
+      "start": 17.1,
+      "end": 17.675
+    },
+    {
+      "word": "married",
+      "start": 18.075,
+      "end": 18.6375
+    },
+    {
+      "word": "marry",
+      "start": 19.0125,
+      "end": 19.5375
+    },
+    {
+      "word": "mass",
+      "start": 19.8875,
+      "end": 20.55
+    },
+    {
+      "word": "mat",
+      "start": 20.9375,
+      "end": 21.4625
+    },
+    {
+      "word": "mate",
+      "start": 21.85,
+      "end": 22.3375
+    },
+    {
+      "word": "math",
+      "start": 22.7,
+      "end": 23.3
+    },
+    {
+      "word": "matter",
+      "start": 23.675,
+      "end": 24.1875
+    },
+    {
+      "word": "max",
+      "start": 24.5375,
+      "end": 24.95
+    },
+    {
+      "word": "maybe",
+      "start": 24.9625,
+      "end": 25.5
+    },
+    {
+      "word": "me",
+      "start": 25.9,
+      "end": 26.325
+    },
+    {
+      "word": "meadow",
+      "start": 26.7,
+      "end": 27.1875
+    },
+    {
+      "word": "mean",
+      "start": 27.575,
+      "end": 28.0875
+    },
+    {
+      "word": "means",
+      "start": 28.4625,
+      "end": 29.125
+    },
+    {
+      "word": "measure",
+      "start": 29.475,
+      "end": 30.05
+    },
+    {
+      "word": "meat",
+      "start": 30.425,
+      "end": 30.8875
+    },
+    {
+      "word": "medal",
+      "start": 31.2375,
+      "end": 31.7375
+    },
+    {
+      "word": "medical",
+      "start": 32.1,
+      "end": 32.7
+    },
+    {
+      "word": "medium",
+      "start": 33.0625,
+      "end": 33.5625
+    },
+    {
+      "word": "meet",
+      "start": 33.95,
+      "end": 34.45
+    },
+    {
+      "word": "melon",
+      "start": 34.8125,
+      "end": 35.275
+    },
+    {
+      "word": "member",
+      "start": 35.625,
+      "end": 36.15
+    },
+    {
+      "word": "mend",
+      "start": 36.5125,
+      "end": 37.05
+    },
+    {
+      "word": "mental",
+      "start": 37.4,
+      "end": 38.0375
+    },
+    {
+      "word": "menu",
+      "start": 38.3875,
+      "end": 38.975
+    },
+    {
+      "word": "mere",
+      "start": 39.375,
+      "end": 39.725
+    },
+    {
+      "word": "mess",
+      "start": 40.075,
+      "end": 40.7125
+    },
+    {
+      "word": "message",
+      "start": 41.0875,
+      "end": 41.725
+    },
+    {
+      "word": "meter",
+      "start": 42.1,
+      "end": 42.5875
+    },
+    {
+      "word": "mice",
+      "start": 42.9625,
+      "end": 43.5625
+    },
+    {
+      "word": "microwave",
+      "start": 43.95,
+      "end": 44.725
+    },
+    {
+      "word": "midday",
+      "start": 45.1125,
+      "end": 45.575
+    },
+    {
+      "word": "midnight",
+      "start": 45.975,
+      "end": 46.5375
+    },
+    {
+      "word": "mild",
+      "start": 46.925,
+      "end": 47.4
+    },
+    {
+      "word": "military",
+      "start": 47.4125,
+      "end": 48
+    },
+    {
+      "word": "mill",
+      "start": 48.3625,
+      "end": 48.9375
+    },
+    {
+      "word": "million",
+      "start": 49.175,
+      "end": 49.7
+    },
+    {
+      "word": "mine",
+      "start": 50.0375,
+      "end": 50.55
+    },
+    {
+      "word": "minor",
+      "start": 50.9125,
+      "end": 51.425
+    },
+    {
+      "word": "minus",
+      "start": 51.7875,
+      "end": 52.3625
+    },
+    {
+      "word": "minute",
+      "start": 52.725,
+      "end": 53.2
+    },
+    {
+      "word": "mirror",
+      "start": 53.575,
+      "end": 54.0625
+    },
+    {
+      "word": "missing",
+      "start": 54.4375,
+      "end": 54.95
+    },
+    {
+      "word": "mist",
+      "start": 55.3125,
+      "end": 55.975
+    },
+    {
+      "word": "mistake",
+      "start": 56.3375,
+      "end": 56.9375
+    },
+    {
+      "word": "mixture",
+      "start": 57.3,
+      "end": 57.9125
+    },
+    {
+      "word": "mode",
+      "start": 58.2875,
+      "end": 58.8125
+    },
+    {
+      "word": "modern",
+      "start": 59.1625,
+      "end": 59.6625
+    },
+    {
+      "word": "modest",
+      "start": 60,
+      "end": 60.65
+    },
+    {
+      "word": "moment",
+      "start": 61.0375,
+      "end": 61.5375
+    },
+    {
+      "word": "monitor",
+      "start": 61.8875,
+      "end": 62.4875
+    },
+    {
+      "word": "monster",
+      "start": 62.85,
+      "end": 63.475
+    },
+    {
+      "word": "month",
+      "start": 63.825,
+      "end": 64.3
+    },
+    {
+      "word": "mood",
+      "start": 64.6625,
+      "end": 65.15
+    },
+    {
+      "word": "mop",
+      "start": 65.5375,
+      "end": 66.075
+    },
+    {
+      "word": "more",
+      "start": 66.45,
+      "end": 66.9
+    },
+    {
+      "word": "morning",
+      "start": 67.25,
+      "end": 67.7875
+    },
+    {
+      "word": "most",
+      "start": 68.1625,
+      "end": 68.7875
+    },
+    {
+      "word": "mother",
+      "start": 69.15,
+      "end": 69.575
+    },
+    {
+      "word": "motor",
+      "start": 69.9375,
+      "end": 70.4625
+    },
+    {
+      "word": "mount",
+      "start": 70.8375,
+      "end": 71.2625
+    },
+    {
+      "word": "mountain",
+      "start": 71.6375,
+      "end": 72.175
+    },
+    {
+      "word": "mouth",
+      "start": 72.5625,
+      "end": 73.125
+    },
+    {
+      "word": "movement",
+      "start": 73.475,
+      "end": 74.0625
+    },
+    {
+      "word": "much",
+      "start": 74.4375,
+      "end": 74.975
+    },
+    {
+      "word": "mud",
+      "start": 75.35,
+      "end": 75.8
+    },
+    {
+      "word": "multiply",
+      "start": 76.175,
+      "end": 76.725
+    },
+    {
+      "word": "muscle",
+      "start": 77.1375,
+      "end": 77.65
+    },
+    {
+      "word": "mushroom",
+      "start": 77.9875,
+      "end": 78.6
+    },
+    {
+      "word": "music",
+      "start": 78.9625,
+      "end": 79.575
+    },
+    {
+      "word": "musician",
+      "start": 79.9375,
+      "end": 80.575
+    },
+    {
+      "word": "mustard",
+      "start": 80.9625,
+      "end": 81.475
+    },
+    {
+      "word": "myself",
+      "start": 81.85,
+      "end": 82.5375
+    },
+    {
+      "word": "mystery",
+      "start": 82.8875,
+      "end": 83.5125
+    },
+    {
+      "word": "name",
+      "start": 83.925,
+      "end": 84.4875
+    },
+    {
+      "word": "napkin",
+      "start": 84.8375,
+      "end": 85.45
+    },
+    {
+      "word": "nation",
+      "start": 85.8375,
+      "end": 86.425
+    },
+    {
+      "word": "national",
+      "start": 86.775,
+      "end": 87.4375
+    },
+    {
+      "word": "natural",
+      "start": 87.825,
+      "end": 88.5
+    },
+    {
+      "word": "navy",
+      "start": 88.8875,
+      "end": 89.4375
+    },
+    {
+      "word": "nearby",
+      "start": 89.8375,
+      "end": 90.425
+    },
+    {
+      "word": "nearly",
+      "start": 90.8125,
+      "end": 91.375
+    }
+  ]
+}

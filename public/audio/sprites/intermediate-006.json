@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-006.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bulk",
+      "start": 0.0875,
+      "end": 0.4375
+    },
+    {
+      "word": "bulky",
+      "start": 0.8375,
+      "end": 1.2875
+    },
+    {
+      "word": "bull",
+      "start": 1.675,
+      "end": 2.1625
+    },
+    {
+      "word": "bulldog",
+      "start": 2.55,
+      "end": 3.0625
+    },
+    {
+      "word": "bulldozer",
+      "start": 3.4625,
+      "end": 4.1
+    },
+    {
+      "word": "bullfight",
+      "start": 4.5,
+      "end": 5.1
+    },
+    {
+      "word": "bullion",
+      "start": 5.4875,
+      "end": 5.975
+    },
+    {
+      "word": "bullish",
+      "start": 6.35,
+      "end": 6.875
+    },
+    {
+      "word": "bullseye",
+      "start": 7.2625,
+      "end": 7.8625
+    },
+    {
+      "word": "bum",
+      "start": 8.2625,
+      "end": 8.6125
+    },
+    {
+      "word": "bumblebee",
+      "start": 8.975,
+      "end": 9.575
+    },
+    {
+      "word": "bump",
+      "start": 9.9625,
+      "end": 10.3125
+    },
+    {
+      "word": "bumper",
+      "start": 10.7125,
+      "end": 11.15
+    },
+    {
+      "word": "bumpkin",
+      "start": 11.55,
+      "end": 12.0375
+    },
+    {
+      "word": "bundle",
+      "start": 12.425,
+      "end": 12.9
+    },
+    {
+      "word": "bung",
+      "start": 13.3,
+      "end": 13.6625
+    },
+    {
+      "word": "bunion",
+      "start": 14.0625,
+      "end": 14.5
+    },
+    {
+      "word": "bunkhouse",
+      "start": 14.9,
+      "end": 15.55
+    },
+    {
+      "word": "bunting",
+      "start": 15.9375,
+      "end": 16.45
+    },
+    {
+      "word": "buoyant",
+      "start": 16.825,
+      "end": 17.275
+    },
+    {
+      "word": "bureau",
+      "start": 17.6625,
+      "end": 18.1125
+    },
+    {
+      "word": "burgeon",
+      "start": 18.4875,
+      "end": 19
+    },
+    {
+      "word": "burglar",
+      "start": 19.3625,
+      "end": 19.8625
+    },
+    {
+      "word": "burglary",
+      "start": 20.225,
+      "end": 20.75
+    },
+    {
+      "word": "burial",
+      "start": 21.125,
+      "end": 21.6625
+    },
+    {
+      "word": "burlesque",
+      "start": 22.0125,
+      "end": 22.675
+    },
+    {
+      "word": "burnout",
+      "start": 23.0625,
+      "end": 23.5625
+    },
+    {
+      "word": "burr",
+      "start": 23.95,
+      "end": 24.2625
+    },
+    {
+      "word": "bury",
+      "start": 24.6375,
+      "end": 25.075
+    },
+    {
+      "word": "bushing",
+      "start": 25.4625,
+      "end": 25.925
+    },
+    {
+      "word": "busker",
+      "start": 26.325,
+      "end": 26.8375
+    },
+    {
+      "word": "bustle",
+      "start": 27.2375,
+      "end": 27.6875
+    },
+    {
+      "word": "butane",
+      "start": 28.075,
+      "end": 28.6125
+    },
+    {
+      "word": "butler",
+      "start": 28.9875,
+      "end": 29.3875
+    },
+    {
+      "word": "butte",
+      "start": 29.7875,
+      "end": 30.2
+    },
+    {
+      "word": "buttermilk",
+      "start": 30.6,
+      "end": 31.2125
+    },
+    {
+      "word": "butterscotch",
+      "start": 31.55,
+      "end": 32.275
+    },
+    {
+      "word": "buttock",
+      "start": 32.6625,
+      "end": 33.075
+    },
+    {
+      "word": "buyout",
+      "start": 33.4625,
+      "end": 33.9375
+    },
+    {
+      "word": "buzz",
+      "start": 34.3,
+      "end": 34.775
+    },
+    {
+      "word": "buzzer",
+      "start": 35.1625,
+      "end": 35.5875
+    },
+    {
+      "word": "bygone",
+      "start": 35.9875,
+      "end": 36.55
+    },
+    {
+      "word": "byline",
+      "start": 36.95,
+      "end": 37.4625
+    },
+    {
+      "word": "byproduct",
+      "start": 37.85,
+      "end": 38.5375
+    },
+    {
+      "word": "byway",
+      "start": 38.9375,
+      "end": 39.4375
+    },
+    {
+      "word": "cabaret",
+      "start": 39.8,
+      "end": 40.425
+    },
+    {
+      "word": "cabby",
+      "start": 40.825,
+      "end": 41.325
+    },
+    {
+      "word": "cabin",
+      "start": 41.6875,
+      "end": 42.2
+    },
+    {
+      "word": "cacao",
+      "start": 42.5875,
+      "end": 43.075
+    },
+    {
+      "word": "cackle",
+      "start": 43.4625,
+      "end": 43.975
+    },
+    {
+      "word": "caddie",
+      "start": 44.3375,
+      "end": 44.7875
+    },
+    {
+      "word": "cadet",
+      "start": 45.15,
+      "end": 45.65
+    },
+    {
+      "word": "cadre",
+      "start": 46.05,
+      "end": 46.45
+    },
+    {
+      "word": "cafeteria",
+      "start": 46.825,
+      "end": 47.675
+    },
+    {
+      "word": "caffeine",
+      "start": 48.05,
+      "end": 48.6125
+    },
+    {
+      "word": "cagey",
+      "start": 49,
+      "end": 49.525
+    },
+    {
+      "word": "cajole",
+      "start": 49.8875,
+      "end": 50.4375
+    },
+    {
+      "word": "calabash",
+      "start": 50.8125,
+      "end": 51.525
+    },
+    {
+      "word": "calcium",
+      "start": 51.8875,
+      "end": 52.55
+    },
+    {
+      "word": "calculation",
+      "start": 52.95,
+      "end": 53.7875
+    },
+    {
+      "word": "calculator",
+      "start": 54.1875,
+      "end": 54.925
+    },
+    {
+      "word": "caldron",
+      "start": 55.3125,
+      "end": 55.9125
+    },
+    {
+      "word": "caliber",
+      "start": 56.2875,
+      "end": 56.85
+    },
+    {
+      "word": "caliper",
+      "start": 57.2375,
+      "end": 57.7875
+    },
+    {
+      "word": "calligraphy",
+      "start": 58.175,
+      "end": 58.925
+    },
+    {
+      "word": "callow",
+      "start": 59.325,
+      "end": 59.825
+    },
+    {
+      "word": "callus",
+      "start": 60.2,
+      "end": 60.8375
+    },
+    {
+      "word": "calorie",
+      "start": 61.2,
+      "end": 61.7375
+    },
+    {
+      "word": "cam",
+      "start": 62.125,
+      "end": 62.5125
+    },
+    {
+      "word": "camber",
+      "start": 62.8875,
+      "end": 63.3875
+    },
+    {
+      "word": "camisole",
+      "start": 63.75,
+      "end": 64.4625
+    },
+    {
+      "word": "camouflage",
+      "start": 64.85,
+      "end": 65.5875
+    },
+    {
+      "word": "campaign",
+      "start": 65.975,
+      "end": 66.65
+    },
+    {
+      "word": "camphor",
+      "start": 67.0125,
+      "end": 67.55
+    },
+    {
+      "word": "campus",
+      "start": 67.9375,
+      "end": 68.5875
+    },
+    {
+      "word": "cancan",
+      "start": 68.9875,
+      "end": 69.6
+    },
+    {
+      "word": "cancer",
+      "start": 69.9875,
+      "end": 70.5125
+    },
+    {
+      "word": "candid",
+      "start": 70.8875,
+      "end": 71.425
+    },
+    {
+      "word": "candidate",
+      "start": 71.8125,
+      "end": 72.4875
+    },
+    {
+      "word": "candor",
+      "start": 72.8625,
+      "end": 73.3875
+    },
+    {
+      "word": "canister",
+      "start": 73.7625,
+      "end": 74.45
+    },
+    {
+      "word": "canned",
+      "start": 74.8375,
+      "end": 75.35
+    },
+    {
+      "word": "cannery",
+      "start": 75.7375,
+      "end": 76.2375
+    },
+    {
+      "word": "cannon",
+      "start": 76.6125,
+      "end": 77.025
+    },
+    {
+      "word": "canny",
+      "start": 77.375,
+      "end": 77.8625
+    },
+    {
+      "word": "canoe",
+      "start": 78.2375,
+      "end": 78.75
+    },
+    {
+      "word": "canopy",
+      "start": 79.1375,
+      "end": 79.65
+    },
+    {
+      "word": "cantaloupe",
+      "start": 80.05,
+      "end": 80.7625
+    },
+    {
+      "word": "cantata",
+      "start": 81.1125,
+      "end": 81.7125
+    },
+    {
+      "word": "canteen",
+      "start": 82.1,
+      "end": 82.8
+    },
+    {
+      "word": "canticle",
+      "start": 83.1875,
+      "end": 83.8
+    },
+    {
+      "word": "canton",
+      "start": 84.2125,
+      "end": 84.65
+    },
+    {
+      "word": "canvas",
+      "start": 85.05,
+      "end": 85.7125
+    },
+    {
+      "word": "canvass",
+      "start": 86.075,
+      "end": 86.725
+    },
+    {
+      "word": "capable",
+      "start": 87.1125,
+      "end": 87.7125
+    },
+    {
+      "word": "capacity",
+      "start": 88.0875,
+      "end": 88.825
+    },
+    {
+      "word": "caper",
+      "start": 89.2,
+      "end": 89.675
+    },
+    {
+      "word": "capitalism",
+      "start": 90.05,
+      "end": 90.8625
+    },
+    {
+      "word": "capitalist",
+      "start": 91.25,
+      "end": 92.0125
+    },
+    {
+      "word": "capon",
+      "start": 92.4125,
+      "end": 92.9875
+    }
+  ]
+}

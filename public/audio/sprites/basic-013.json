@@ -1,0 +1,507 @@
+{
+  "audio": "basic-013.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "hopper",
+      "start": 0.05,
+      "end": 0.5
+    },
+    {
+      "word": "hopscotch",
+      "start": 0.8375,
+      "end": 1.575
+    },
+    {
+      "word": "horizon",
+      "start": 1.925,
+      "end": 2.65
+    },
+    {
+      "word": "horizontal",
+      "start": 3.0625,
+      "end": 3.8375
+    },
+    {
+      "word": "horn",
+      "start": 4.2375,
+      "end": 4.6375
+    },
+    {
+      "word": "horoscope",
+      "start": 5.025,
+      "end": 5.7
+    },
+    {
+      "word": "horrendous",
+      "start": 6.0375,
+      "end": 6.775
+    },
+    {
+      "word": "horrid",
+      "start": 7.175,
+      "end": 7.5625
+    },
+    {
+      "word": "horror",
+      "start": 7.975,
+      "end": 8.375
+    },
+    {
+      "word": "horse",
+      "start": 8.7875,
+      "end": 9.325
+    },
+    {
+      "word": "horsefly",
+      "start": 9.7625,
+      "end": 10.325
+    },
+    {
+      "word": "horseradish",
+      "start": 10.7375,
+      "end": 11.5875
+    },
+    {
+      "word": "horseshoe",
+      "start": 12,
+      "end": 12.5875
+    },
+    {
+      "word": "hospice",
+      "start": 12.9375,
+      "end": 13.6625
+    },
+    {
+      "word": "hospital",
+      "start": 14.0125,
+      "end": 14.675
+    },
+    {
+      "word": "host",
+      "start": 15.0875,
+      "end": 15.675
+    },
+    {
+      "word": "hostel",
+      "start": 16.0375,
+      "end": 16.6125
+    },
+    {
+      "word": "hostile",
+      "start": 17,
+      "end": 17.575
+    },
+    {
+      "word": "hot",
+      "start": 17.975,
+      "end": 18.4125
+    },
+    {
+      "word": "hotdog",
+      "start": 18.7875,
+      "end": 19.35
+    },
+    {
+      "word": "hotel",
+      "start": 19.75,
+      "end": 20.3
+    },
+    {
+      "word": "hothouse",
+      "start": 20.7,
+      "end": 21.375
+    },
+    {
+      "word": "hour",
+      "start": 21.75,
+      "end": 22.1875
+    },
+    {
+      "word": "hourglass",
+      "start": 22.5625,
+      "end": 23.375
+    },
+    {
+      "word": "house",
+      "start": 23.7625,
+      "end": 24.3
+    },
+    {
+      "word": "houseboat",
+      "start": 24.7,
+      "end": 25.325
+    },
+    {
+      "word": "household",
+      "start": 25.7375,
+      "end": 26.35
+    },
+    {
+      "word": "houseplant",
+      "start": 26.7125,
+      "end": 27.4
+    },
+    {
+      "word": "housewife",
+      "start": 27.8,
+      "end": 28.5875
+    },
+    {
+      "word": "housing",
+      "start": 28.975,
+      "end": 29.625
+    },
+    {
+      "word": "hovel",
+      "start": 29.9625,
+      "end": 30.4
+    },
+    {
+      "word": "how",
+      "start": 30.7875,
+      "end": 31.1125
+    },
+    {
+      "word": "howdy",
+      "start": 31.5125,
+      "end": 31.9875
+    },
+    {
+      "word": "however",
+      "start": 32.325,
+      "end": 32.9125
+    },
+    {
+      "word": "hub",
+      "start": 33.3,
+      "end": 33.6625
+    },
+    {
+      "word": "hubcap",
+      "start": 34.025,
+      "end": 34.5375
+    },
+    {
+      "word": "huddle",
+      "start": 34.875,
+      "end": 35.325
+    },
+    {
+      "word": "hue",
+      "start": 35.7375,
+      "end": 36.1125
+    },
+    {
+      "word": "hug",
+      "start": 36.5,
+      "end": 36.8625
+    },
+    {
+      "word": "huge",
+      "start": 37.2625,
+      "end": 37.8
+    },
+    {
+      "word": "hula",
+      "start": 38.1875,
+      "end": 38.475
+    },
+    {
+      "word": "hullabaloo",
+      "start": 38.875,
+      "end": 39.4875
+    },
+    {
+      "word": "hum",
+      "start": 39.8625,
+      "end": 40.3125
+    },
+    {
+      "word": "humane",
+      "start": 40.6875,
+      "end": 41.2
+    },
+    {
+      "word": "humanity",
+      "start": 41.5625,
+      "end": 42.2875
+    },
+    {
+      "word": "humbug",
+      "start": 42.7125,
+      "end": 43.1875
+    },
+    {
+      "word": "humdrum",
+      "start": 43.5375,
+      "end": 44.0625
+    },
+    {
+      "word": "humidifier",
+      "start": 44.425,
+      "end": 45.2
+    },
+    {
+      "word": "humiliate",
+      "start": 45.5375,
+      "end": 46.3125
+    },
+    {
+      "word": "hummingbird",
+      "start": 46.675,
+      "end": 47.3125
+    },
+    {
+      "word": "hummus",
+      "start": 47.6625,
+      "end": 48.2625
+    },
+    {
+      "word": "humor",
+      "start": 48.6,
+      "end": 49.0875
+    },
+    {
+      "word": "hunch",
+      "start": 49.4875,
+      "end": 50.05
+    },
+    {
+      "word": "hundred",
+      "start": 50.4375,
+      "end": 50.925
+    },
+    {
+      "word": "hung",
+      "start": 51.325,
+      "end": 51.7
+    },
+    {
+      "word": "hungry",
+      "start": 52.1,
+      "end": 52.5875
+    },
+    {
+      "word": "hunt",
+      "start": 52.975,
+      "end": 53.4375
+    },
+    {
+      "word": "hunter",
+      "start": 53.825,
+      "end": 54.3
+    },
+    {
+      "word": "hurdle",
+      "start": 54.6625,
+      "end": 55.05
+    },
+    {
+      "word": "hurrah",
+      "start": 55.425,
+      "end": 55.775
+    },
+    {
+      "word": "hurry",
+      "start": 56.125,
+      "end": 56.5
+    },
+    {
+      "word": "hurt",
+      "start": 56.9,
+      "end": 57.3125
+    },
+    {
+      "word": "hurtle",
+      "start": 57.6625,
+      "end": 58.0875
+    },
+    {
+      "word": "husband",
+      "start": 58.4625,
+      "end": 59.0125
+    },
+    {
+      "word": "husky",
+      "start": 59.3625,
+      "end": 59.9
+    },
+    {
+      "word": "hustle",
+      "start": 60.3125,
+      "end": 60.775
+    },
+    {
+      "word": "hut",
+      "start": 61.15,
+      "end": 61.5625
+    },
+    {
+      "word": "hyacinth",
+      "start": 61.9625,
+      "end": 62.65
+    },
+    {
+      "word": "hydrant",
+      "start": 63.025,
+      "end": 63.55
+    },
+    {
+      "word": "hydraulic",
+      "start": 63.8875,
+      "end": 64.6
+    },
+    {
+      "word": "hyena",
+      "start": 65,
+      "end": 65.5625
+    },
+    {
+      "word": "hype",
+      "start": 65.95,
+      "end": 66.375
+    },
+    {
+      "word": "hyper",
+      "start": 66.775,
+      "end": 67.275
+    },
+    {
+      "word": "hypnotize",
+      "start": 67.6625,
+      "end": 68.525
+    },
+    {
+      "word": "idea",
+      "start": 68.9,
+      "end": 69.4875
+    },
+    {
+      "word": "ideal",
+      "start": 69.85,
+      "end": 70.375
+    },
+    {
+      "word": "if",
+      "start": 70.7625,
+      "end": 71.15
+    },
+    {
+      "word": "ill",
+      "start": 71.5375,
+      "end": 71.9625
+    },
+    {
+      "word": "image",
+      "start": 72.2375,
+      "end": 72.75
+    },
+    {
+      "word": "imagine",
+      "start": 73.1,
+      "end": 73.7125
+    },
+    {
+      "word": "immediately",
+      "start": 74.075,
+      "end": 74.7875
+    },
+    {
+      "word": "impossible",
+      "start": 75.1625,
+      "end": 75.8625
+    },
+    {
+      "word": "in",
+      "start": 76.2375,
+      "end": 76.5375
+    },
+    {
+      "word": "inch",
+      "start": 76.9125,
+      "end": 77.375
+    },
+    {
+      "word": "income",
+      "start": 77.775,
+      "end": 78.3
+    },
+    {
+      "word": "indeed",
+      "start": 78.675,
+      "end": 79.2625
+    },
+    {
+      "word": "index",
+      "start": 79.6375,
+      "end": 80.25
+    },
+    {
+      "word": "indoor",
+      "start": 80.65,
+      "end": 81.2
+    },
+    {
+      "word": "infant",
+      "start": 81.5875,
+      "end": 82.1375
+    },
+    {
+      "word": "information",
+      "start": 82.5125,
+      "end": 83.3875
+    },
+    {
+      "word": "initial",
+      "start": 83.7625,
+      "end": 84.375
+    },
+    {
+      "word": "injury",
+      "start": 84.7625,
+      "end": 85.2375
+    },
+    {
+      "word": "ink",
+      "start": 85.6,
+      "end": 86.025
+    },
+    {
+      "word": "inner",
+      "start": 86.425,
+      "end": 86.775
+    },
+    {
+      "word": "insect",
+      "start": 87.1625,
+      "end": 87.7625
+    },
+    {
+      "word": "insist",
+      "start": 88.1375,
+      "end": 88.875
+    },
+    {
+      "word": "instead",
+      "start": 89.2625,
+      "end": 89.95
+    },
+    {
+      "word": "instrument",
+      "start": 90.325,
+      "end": 90.9125
+    },
+    {
+      "word": "intend",
+      "start": 91.275,
+      "end": 91.9625
+    },
+    {
+      "word": "interested",
+      "start": 92.3625,
+      "end": 93.0625
+    }
+  ]
+}

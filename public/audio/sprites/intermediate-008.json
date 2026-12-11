@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-008.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "chamois",
+      "start": 0.075,
+      "end": 0.6375
+    },
+    {
+      "word": "champion",
+      "start": 1.0375,
+      "end": 1.7
+    },
+    {
+      "word": "championship",
+      "start": 2.0875,
+      "end": 2.9875
+    },
+    {
+      "word": "chancery",
+      "start": 3.3875,
+      "end": 4.0375
+    },
+    {
+      "word": "chandler",
+      "start": 4.4125,
+      "end": 5
+    },
+    {
+      "word": "changeover",
+      "start": 5.3875,
+      "end": 6.125
+    },
+    {
+      "word": "chaos",
+      "start": 6.4875,
+      "end": 7.1625
+    },
+    {
+      "word": "chap",
+      "start": 7.525,
+      "end": 7.825
+    },
+    {
+      "word": "chaplain",
+      "start": 7.8375,
+      "end": 8.4375
+    },
+    {
+      "word": "char",
+      "start": 8.8375,
+      "end": 9.1875
+    },
+    {
+      "word": "characteristic",
+      "start": 9.2,
+      "end": 10.1125
+    },
+    {
+      "word": "chariot",
+      "start": 10.4875,
+      "end": 11.15
+    },
+    {
+      "word": "charity",
+      "start": 11.525,
+      "end": 12.1
+    },
+    {
+      "word": "charm",
+      "start": 12.4875,
+      "end": 13.0125
+    },
+    {
+      "word": "charming",
+      "start": 13.3875,
+      "end": 13.9625
+    },
+    {
+      "word": "charnel",
+      "start": 14.35,
+      "end": 14.8625
+    },
+    {
+      "word": "chary",
+      "start": 15.2375,
+      "end": 15.775
+    },
+    {
+      "word": "chase",
+      "start": 16.1625,
+      "end": 16.725
+    },
+    {
+      "word": "chasten",
+      "start": 17.125,
+      "end": 17.7
+    },
+    {
+      "word": "chateau",
+      "start": 18.1,
+      "end": 18.6625
+    },
+    {
+      "word": "chatterbox",
+      "start": 19.05,
+      "end": 19.85
+    },
+    {
+      "word": "chatty",
+      "start": 20.25,
+      "end": 20.75
+    },
+    {
+      "word": "chauvinism",
+      "start": 21.1375,
+      "end": 21.9
+    },
+    {
+      "word": "cheat",
+      "start": 22.2875,
+      "end": 22.7625
+    },
+    {
+      "word": "checkbook",
+      "start": 23.1375,
+      "end": 23.7625
+    },
+    {
+      "word": "checkers",
+      "start": 24.1625,
+      "end": 24.825
+    },
+    {
+      "word": "checkmate",
+      "start": 25.2125,
+      "end": 25.8625
+    },
+    {
+      "word": "checkpoint",
+      "start": 26.2375,
+      "end": 26.8875
+    },
+    {
+      "word": "cheddar",
+      "start": 27.275,
+      "end": 27.7375
+    },
+    {
+      "word": "cheery",
+      "start": 28.125,
+      "end": 28.6375
+    },
+    {
+      "word": "cheesecake",
+      "start": 29.025,
+      "end": 29.725
+    },
+    {
+      "word": "chemical",
+      "start": 30.1125,
+      "end": 30.7125
+    },
+    {
+      "word": "chemist",
+      "start": 31.0625,
+      "end": 31.6625
+    },
+    {
+      "word": "chenille",
+      "start": 32.0125,
+      "end": 32.725
+    },
+    {
+      "word": "cherish",
+      "start": 33.1,
+      "end": 33.7625
+    },
+    {
+      "word": "chessboard",
+      "start": 34.125,
+      "end": 34.775
+    },
+    {
+      "word": "chevron",
+      "start": 35.175,
+      "end": 35.8
+    },
+    {
+      "word": "chew",
+      "start": 36.175,
+      "end": 36.6
+    },
+    {
+      "word": "chic",
+      "start": 36.9625,
+      "end": 37.525
+    },
+    {
+      "word": "chickpea",
+      "start": 37.9375,
+      "end": 38.45
+    },
+    {
+      "word": "chide",
+      "start": 38.85,
+      "end": 39.35
+    },
+    {
+      "word": "chiffon",
+      "start": 39.725,
+      "end": 40.35
+    },
+    {
+      "word": "chigger",
+      "start": 40.75,
+      "end": 41.1875
+    },
+    {
+      "word": "chihuahua",
+      "start": 41.5625,
+      "end": 42.125
+    },
+    {
+      "word": "childbirth",
+      "start": 42.525,
+      "end": 43.2625
+    },
+    {
+      "word": "childlike",
+      "start": 43.65,
+      "end": 44.325
+    },
+    {
+      "word": "chilliness",
+      "start": 44.725,
+      "end": 45.475
+    },
+    {
+      "word": "chilly",
+      "start": 45.8625,
+      "end": 46.2625
+    },
+    {
+      "word": "chimpanzee",
+      "start": 46.625,
+      "end": 47.425
+    },
+    {
+      "word": "china",
+      "start": 47.7875,
+      "end": 48.3
+    },
+    {
+      "word": "chink",
+      "start": 48.6875,
+      "end": 49.1625
+    },
+    {
+      "word": "chintz",
+      "start": 49.5625,
+      "end": 50.1875
+    },
+    {
+      "word": "chipmunk",
+      "start": 50.55,
+      "end": 51.1
+    },
+    {
+      "word": "chiropractor",
+      "start": 51.475,
+      "end": 52.35
+    },
+    {
+      "word": "chloroform",
+      "start": 52.725,
+      "end": 53.5125
+    },
+    {
+      "word": "chock",
+      "start": 53.8875,
+      "end": 54.4
+    },
+    {
+      "word": "choir",
+      "start": 54.775,
+      "end": 55.3
+    },
+    {
+      "word": "choker",
+      "start": 55.7,
+      "end": 56.225
+    },
+    {
+      "word": "cholera",
+      "start": 56.6,
+      "end": 57.075
+    },
+    {
+      "word": "choosey",
+      "start": 57.4625,
+      "end": 58.0625
+    },
+    {
+      "word": "choppy",
+      "start": 58.45,
+      "end": 58.9875
+    },
+    {
+      "word": "chord",
+      "start": 59.35,
+      "end": 59.7625
+    },
+    {
+      "word": "choreograph",
+      "start": 60.1625,
+      "end": 60.95
+    },
+    {
+      "word": "chortle",
+      "start": 61.3375,
+      "end": 61.85
+    },
+    {
+      "word": "chowder",
+      "start": 62.2375,
+      "end": 62.7875
+    },
+    {
+      "word": "chromatic",
+      "start": 63.175,
+      "end": 63.925
+    },
+    {
+      "word": "chromosome",
+      "start": 64.325,
+      "end": 65.025
+    },
+    {
+      "word": "chronic",
+      "start": 65.425,
+      "end": 65.9625
+    },
+    {
+      "word": "chrysalis",
+      "start": 66.325,
+      "end": 67.0125
+    },
+    {
+      "word": "chubby",
+      "start": 67.425,
+      "end": 67.9125
+    },
+    {
+      "word": "chuckle",
+      "start": 68.325,
+      "end": 68.8375
+    },
+    {
+      "word": "chug",
+      "start": 69.2125,
+      "end": 69.5875
+    },
+    {
+      "word": "chum",
+      "start": 69.9625,
+      "end": 70.375
+    },
+    {
+      "word": "chump",
+      "start": 70.7625,
+      "end": 71.2375
+    },
+    {
+      "word": "churchyard",
+      "start": 71.6375,
+      "end": 72.325
+    },
+    {
+      "word": "chute",
+      "start": 72.6875,
+      "end": 73.1625
+    },
+    {
+      "word": "cicada",
+      "start": 73.5125,
+      "end": 74.2375
+    },
+    {
+      "word": "cigar",
+      "start": 74.6,
+      "end": 75.125
+    },
+    {
+      "word": "cigarette",
+      "start": 75.5125,
+      "end": 76.0625
+    },
+    {
+      "word": "cinch",
+      "start": 76.4375,
+      "end": 77.0125
+    },
+    {
+      "word": "cinematic",
+      "start": 77.375,
+      "end": 78.175
+    },
+    {
+      "word": "circa",
+      "start": 78.5625,
+      "end": 79.1375
+    },
+    {
+      "word": "circadian",
+      "start": 79.5125,
+      "end": 80.2125
+    },
+    {
+      "word": "circular",
+      "start": 80.6125,
+      "end": 81.2875
+    },
+    {
+      "word": "circulate",
+      "start": 81.675,
+      "end": 82.4125
+    },
+    {
+      "word": "circumflex",
+      "start": 82.8,
+      "end": 83.7125
+    },
+    {
+      "word": "circumstance",
+      "start": 84.1,
+      "end": 85.05
+    },
+    {
+      "word": "cirrhosis",
+      "start": 85.425,
+      "end": 86.3125
+    },
+    {
+      "word": "cirrus",
+      "start": 86.7,
+      "end": 87.3
+    },
+    {
+      "word": "citation",
+      "start": 87.7,
+      "end": 88.4875
+    },
+    {
+      "word": "citizen",
+      "start": 88.8625,
+      "end": 89.5
+    },
+    {
+      "word": "citizenship",
+      "start": 89.8625,
+      "end": 90.675
+    },
+    {
+      "word": "citron",
+      "start": 91.025,
+      "end": 91.6625
+    },
+    {
+      "word": "citrus",
+      "start": 92.025,
+      "end": 92.725
+    },
+    {
+      "word": "civic",
+      "start": 93.125,
+      "end": 93.6625
+    },
+    {
+      "word": "civilian",
+      "start": 93.675,
+      "end": 94.325
+    },
+    {
+      "word": "civility",
+      "start": 94.675,
+      "end": 95.3125
+    },
+    {
+      "word": "clack",
+      "start": 95.6875,
+      "end": 96.2
+    },
+    {
+      "word": "claim",
+      "start": 96.6,
+      "end": 97.1375
+    },
+    {
+      "word": "claimant",
+      "start": 97.5125,
+      "end": 98.075
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "audio": "basic-004.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "childhood",
+      "start": 0.075,
+      "end": 0.675
+    },
+    {
+      "word": "chill",
+      "start": 1.0625,
+      "end": 1.55
+    },
+    {
+      "word": "chime",
+      "start": 1.9375,
+      "end": 2.4125
+    },
+    {
+      "word": "chin",
+      "start": 2.8,
+      "end": 3.225
+    },
+    {
+      "word": "chip",
+      "start": 3.5875,
+      "end": 3.8875
+    },
+    {
+      "word": "chirp",
+      "start": 4.275,
+      "end": 4.675
+    },
+    {
+      "word": "chive",
+      "start": 5.0625,
+      "end": 5.575
+    },
+    {
+      "word": "chocolate",
+      "start": 5.975,
+      "end": 6.6125
+    },
+    {
+      "word": "choice",
+      "start": 6.9875,
+      "end": 7.575
+    },
+    {
+      "word": "choke",
+      "start": 7.9625,
+      "end": 8.45
+    },
+    {
+      "word": "chop",
+      "start": 8.825,
+      "end": 9.2625
+    },
+    {
+      "word": "chopstick",
+      "start": 9.65,
+      "end": 10.3625
+    },
+    {
+      "word": "chorus",
+      "start": 10.75,
+      "end": 11.2875
+    },
+    {
+      "word": "chunk",
+      "start": 11.675,
+      "end": 12.1625
+    },
+    {
+      "word": "church",
+      "start": 12.5625,
+      "end": 13.1375
+    },
+    {
+      "word": "cinema",
+      "start": 13.5,
+      "end": 14.0125
+    },
+    {
+      "word": "cinnamon",
+      "start": 14.3625,
+      "end": 14.9
+    },
+    {
+      "word": "circle",
+      "start": 15.2875,
+      "end": 15.8375
+    },
+    {
+      "word": "city",
+      "start": 16.1875,
+      "end": 16.6375
+    },
+    {
+      "word": "clamp",
+      "start": 17,
+      "end": 17.5375
+    },
+    {
+      "word": "class",
+      "start": 17.925,
+      "end": 18.5375
+    },
+    {
+      "word": "classmate",
+      "start": 18.9,
+      "end": 19.625
+    },
+    {
+      "word": "classroom",
+      "start": 19.9875,
+      "end": 20.65
+    },
+    {
+      "word": "claw",
+      "start": 21.0375,
+      "end": 21.475
+    },
+    {
+      "word": "clean",
+      "start": 21.8375,
+      "end": 22.35
+    },
+    {
+      "word": "clear",
+      "start": 22.725,
+      "end": 23.2125
+    },
+    {
+      "word": "clearly",
+      "start": 23.575,
+      "end": 24.1
+    },
+    {
+      "word": "clerk",
+      "start": 24.475,
+      "end": 24.9
+    },
+    {
+      "word": "click",
+      "start": 25.2875,
+      "end": 25.7125
+    },
+    {
+      "word": "cliff",
+      "start": 26.1,
+      "end": 26.6125
+    },
+    {
+      "word": "cling",
+      "start": 26.9875,
+      "end": 27.475
+    },
+    {
+      "word": "clip",
+      "start": 27.85,
+      "end": 28.3125
+    },
+    {
+      "word": "clock",
+      "start": 28.7,
+      "end": 29.1875
+    },
+    {
+      "word": "clog",
+      "start": 29.55,
+      "end": 29.9875
+    },
+    {
+      "word": "close",
+      "start": 30.3625,
+      "end": 30.9625
+    },
+    {
+      "word": "closet",
+      "start": 31.325,
+      "end": 31.9
+    },
+    {
+      "word": "cloth",
+      "start": 32.2875,
+      "end": 32.8125
+    },
+    {
+      "word": "clothes",
+      "start": 33.1875,
+      "end": 33.8
+    },
+    {
+      "word": "cloud",
+      "start": 34.1875,
+      "end": 34.7125
+    },
+    {
+      "word": "cloudy",
+      "start": 35.1,
+      "end": 35.65
+    },
+    {
+      "word": "clove",
+      "start": 36.025,
+      "end": 36.55
+    },
+    {
+      "word": "clown",
+      "start": 36.9375,
+      "end": 37.425
+    },
+    {
+      "word": "club",
+      "start": 37.8,
+      "end": 38.25
+    },
+    {
+      "word": "clump",
+      "start": 38.6375,
+      "end": 39.0625
+    },
+    {
+      "word": "coach",
+      "start": 39.4375,
+      "end": 39.9625
+    },
+    {
+      "word": "coal",
+      "start": 40.3375,
+      "end": 40.85
+    },
+    {
+      "word": "coat",
+      "start": 41.225,
+      "end": 41.6375
+    },
+    {
+      "word": "cob",
+      "start": 42,
+      "end": 42.3875
+    },
+    {
+      "word": "cobweb",
+      "start": 42.7625,
+      "end": 43.25
+    },
+    {
+      "word": "cockroach",
+      "start": 43.625,
+      "end": 44.35
+    },
+    {
+      "word": "cocoa",
+      "start": 44.75,
+      "end": 45.275
+    },
+    {
+      "word": "code",
+      "start": 45.6375,
+      "end": 46.075
+    },
+    {
+      "word": "coffee",
+      "start": 46.4625,
+      "end": 47
+    },
+    {
+      "word": "coil",
+      "start": 47.375,
+      "end": 47.8875
+    },
+    {
+      "word": "coin",
+      "start": 48.25,
+      "end": 48.7125
+    },
+    {
+      "word": "collar",
+      "start": 49.1125,
+      "end": 49.575
+    },
+    {
+      "word": "collect",
+      "start": 49.95,
+      "end": 50.4375
+    },
+    {
+      "word": "college",
+      "start": 50.8375,
+      "end": 51.4375
+    },
+    {
+      "word": "color",
+      "start": 51.825,
+      "end": 52.2375
+    },
+    {
+      "word": "colt",
+      "start": 52.6125,
+      "end": 53.05
+    },
+    {
+      "word": "come",
+      "start": 53.45,
+      "end": 53.8375
+    },
+    {
+      "word": "comet",
+      "start": 54.175,
+      "end": 54.5875
+    },
+    {
+      "word": "comfort",
+      "start": 54.975,
+      "end": 55.575
+    },
+    {
+      "word": "common",
+      "start": 55.925,
+      "end": 56.3125
+    },
+    {
+      "word": "company",
+      "start": 56.7125,
+      "end": 57.25
+    },
+    {
+      "word": "compare",
+      "start": 57.6375,
+      "end": 58.1875
+    },
+    {
+      "word": "compass",
+      "start": 58.5875,
+      "end": 59.2125
+    },
+    {
+      "word": "complete",
+      "start": 59.6,
+      "end": 60.2125
+    },
+    {
+      "word": "concert",
+      "start": 60.575,
+      "end": 61.1875
+    },
+    {
+      "word": "cone",
+      "start": 61.575,
+      "end": 62.0625
+    },
+    {
+      "word": "connect",
+      "start": 62.425,
+      "end": 62.9125
+    },
+    {
+      "word": "continue",
+      "start": 63.3,
+      "end": 63.9625
+    },
+    {
+      "word": "control",
+      "start": 64.325,
+      "end": 64.9875
+    },
+    {
+      "word": "conversation",
+      "start": 65.375,
+      "end": 66.225
+    },
+    {
+      "word": "cooker",
+      "start": 66.5875,
+      "end": 67.0125
+    },
+    {
+      "word": "cookie",
+      "start": 67.4125,
+      "end": 67.8875
+    },
+    {
+      "word": "cool",
+      "start": 68.25,
+      "end": 68.7125
+    },
+    {
+      "word": "copper",
+      "start": 69.075,
+      "end": 69.5625
+    },
+    {
+      "word": "copy",
+      "start": 69.95,
+      "end": 70.4625
+    },
+    {
+      "word": "coral",
+      "start": 70.85,
+      "end": 71.2875
+    },
+    {
+      "word": "cork",
+      "start": 71.6625,
+      "end": 72.0625
+    },
+    {
+      "word": "corn",
+      "start": 72.4375,
+      "end": 72.9
+    },
+    {
+      "word": "corner",
+      "start": 73.2625,
+      "end": 73.725
+    },
+    {
+      "word": "correct",
+      "start": 74.075,
+      "end": 74.575
+    },
+    {
+      "word": "costume",
+      "start": 74.9375,
+      "end": 75.5375
+    },
+    {
+      "word": "cot",
+      "start": 75.9,
+      "end": 76.3
+    },
+    {
+      "word": "cotton",
+      "start": 76.65,
+      "end": 77.0875
+    },
+    {
+      "word": "cough",
+      "start": 77.45,
+      "end": 77.95
+    },
+    {
+      "word": "could",
+      "start": 78.3125,
+      "end": 78.65
+    },
+    {
+      "word": "count",
+      "start": 79.0375,
+      "end": 79.525
+    },
+    {
+      "word": "country",
+      "start": 79.9125,
+      "end": 80.475
+    },
+    {
+      "word": "county",
+      "start": 80.85,
+      "end": 81.3625
+    },
+    {
+      "word": "couple",
+      "start": 81.7375,
+      "end": 82.15
+    },
+    {
+      "word": "courage",
+      "start": 82.5375,
+      "end": 83.1
+    },
+    {
+      "word": "course",
+      "start": 83.475,
+      "end": 84.025
+    },
+    {
+      "word": "court",
+      "start": 84.3875,
+      "end": 84.825
+    },
+    {
+      "word": "cove",
+      "start": 85.2,
+      "end": 85.675
+    },
+    {
+      "word": "cover",
+      "start": 86.0625,
+      "end": 86.4875
+    },
+    {
+      "word": "cow",
+      "start": 86.875,
+      "end": 87.3125
+    },
+    {
+      "word": "crab",
+      "start": 87.6875,
+      "end": 88.15
+    }
+  ]
+}

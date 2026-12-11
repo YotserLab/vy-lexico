@@ -1,0 +1,507 @@
+{
+  "audio": "basic-021.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "stroke",
+      "start": 0.0625,
+      "end": 0.6125
+    },
+    {
+      "word": "structure",
+      "start": 0.9875,
+      "end": 1.6125
+    },
+    {
+      "word": "struggle",
+      "start": 1.95,
+      "end": 2.575
+    },
+    {
+      "word": "studio",
+      "start": 2.95,
+      "end": 3.5625
+    },
+    {
+      "word": "stuff",
+      "start": 3.925,
+      "end": 4.525
+    },
+    {
+      "word": "style",
+      "start": 4.9,
+      "end": 5.5
+    },
+    {
+      "word": "subject",
+      "start": 5.8625,
+      "end": 6.525
+    },
+    {
+      "word": "succeed",
+      "start": 6.875,
+      "end": 7.525
+    },
+    {
+      "word": "successful",
+      "start": 7.875,
+      "end": 8.65
+    },
+    {
+      "word": "suck",
+      "start": 9.025,
+      "end": 9.5
+    },
+    {
+      "word": "sudden",
+      "start": 9.8625,
+      "end": 10.4
+    },
+    {
+      "word": "suffer",
+      "start": 10.7625,
+      "end": 11.3125
+    },
+    {
+      "word": "suggest",
+      "start": 11.675,
+      "end": 12.425
+    },
+    {
+      "word": "suit",
+      "start": 12.775,
+      "end": 13.275
+    },
+    {
+      "word": "suitcase",
+      "start": 13.6625,
+      "end": 14.425
+    },
+    {
+      "word": "sum",
+      "start": 14.8,
+      "end": 15.2125
+    },
+    {
+      "word": "summer",
+      "start": 15.55,
+      "end": 16.075
+    },
+    {
+      "word": "sunlight",
+      "start": 16.475,
+      "end": 17.0625
+    },
+    {
+      "word": "sunrise",
+      "start": 17.425,
+      "end": 18.175
+    },
+    {
+      "word": "sunset",
+      "start": 18.55,
+      "end": 19.175
+    },
+    {
+      "word": "super",
+      "start": 19.55,
+      "end": 20.1
+    },
+    {
+      "word": "supper",
+      "start": 20.45,
+      "end": 20.95
+    },
+    {
+      "word": "support",
+      "start": 21.325,
+      "end": 21.9375
+    },
+    {
+      "word": "suppose",
+      "start": 22.2875,
+      "end": 23.0875
+    },
+    {
+      "word": "surely",
+      "start": 23.5,
+      "end": 24.1
+    },
+    {
+      "word": "surface",
+      "start": 24.475,
+      "end": 25.225
+    },
+    {
+      "word": "surgery",
+      "start": 25.575,
+      "end": 26.225
+    },
+    {
+      "word": "surprise",
+      "start": 26.6,
+      "end": 27.375
+    },
+    {
+      "word": "surround",
+      "start": 27.7125,
+      "end": 28.4
+    },
+    {
+      "word": "survive",
+      "start": 28.75,
+      "end": 29.475
+    },
+    {
+      "word": "swallow",
+      "start": 29.8375,
+      "end": 30.5125
+    },
+    {
+      "word": "swan",
+      "start": 30.8625,
+      "end": 31.45
+    },
+    {
+      "word": "swear",
+      "start": 31.8,
+      "end": 32.4125
+    },
+    {
+      "word": "sweater",
+      "start": 32.7625,
+      "end": 33.3625
+    },
+    {
+      "word": "sweet",
+      "start": 33.725,
+      "end": 34.3125
+    },
+    {
+      "word": "swell",
+      "start": 34.6625,
+      "end": 35.25
+    },
+    {
+      "word": "swing",
+      "start": 35.5875,
+      "end": 36.225
+    },
+    {
+      "word": "sword",
+      "start": 36.575,
+      "end": 37.125
+    },
+    {
+      "word": "sympathy",
+      "start": 37.5,
+      "end": 38.125
+    },
+    {
+      "word": "symptom",
+      "start": 38.525,
+      "end": 39.175
+    },
+    {
+      "word": "table",
+      "start": 39.5625,
+      "end": 40.1
+    },
+    {
+      "word": "tail",
+      "start": 40.475,
+      "end": 40.9625
+    },
+    {
+      "word": "take",
+      "start": 41.3375,
+      "end": 41.825
+    },
+    {
+      "word": "talent",
+      "start": 42.2,
+      "end": 42.675
+    },
+    {
+      "word": "talk",
+      "start": 43.075,
+      "end": 43.525
+    },
+    {
+      "word": "tame",
+      "start": 43.9125,
+      "end": 44.375
+    },
+    {
+      "word": "tank",
+      "start": 44.7375,
+      "end": 45.1875
+    },
+    {
+      "word": "tape",
+      "start": 45.5875,
+      "end": 46.0125
+    },
+    {
+      "word": "target",
+      "start": 46.375,
+      "end": 46.8875
+    },
+    {
+      "word": "taste",
+      "start": 47.2875,
+      "end": 47.8375
+    },
+    {
+      "word": "tax",
+      "start": 48.225,
+      "end": 48.7875
+    },
+    {
+      "word": "tea",
+      "start": 49.1875,
+      "end": 49.5125
+    },
+    {
+      "word": "teach",
+      "start": 49.8875,
+      "end": 50.4
+    },
+    {
+      "word": "team",
+      "start": 50.8,
+      "end": 51.275
+    },
+    {
+      "word": "tease",
+      "start": 51.65,
+      "end": 52.2375
+    },
+    {
+      "word": "technique",
+      "start": 52.6125,
+      "end": 53.15
+    },
+    {
+      "word": "technology",
+      "start": 53.55,
+      "end": 54.3
+    },
+    {
+      "word": "telephone",
+      "start": 54.6875,
+      "end": 55.3125
+    },
+    {
+      "word": "tell",
+      "start": 55.6625,
+      "end": 56.075
+    },
+    {
+      "word": "temperature",
+      "start": 56.4625,
+      "end": 57.075
+    },
+    {
+      "word": "temple",
+      "start": 57.45,
+      "end": 57.95
+    },
+    {
+      "word": "ten",
+      "start": 58.325,
+      "end": 58.75
+    },
+    {
+      "word": "tender",
+      "start": 59.1125,
+      "end": 59.6
+    },
+    {
+      "word": "tense",
+      "start": 59.975,
+      "end": 60.5125
+    },
+    {
+      "word": "tent",
+      "start": 60.875,
+      "end": 61.325
+    },
+    {
+      "word": "terrible",
+      "start": 61.7,
+      "end": 62.325
+    },
+    {
+      "word": "test",
+      "start": 62.6875,
+      "end": 63.225
+    },
+    {
+      "word": "textbook",
+      "start": 63.6,
+      "end": 64.3
+    },
+    {
+      "word": "thank",
+      "start": 64.7125,
+      "end": 65.125
+    },
+    {
+      "word": "thankful",
+      "start": 65.5,
+      "end": 66.05
+    },
+    {
+      "word": "that",
+      "start": 66.425,
+      "end": 66.875
+    },
+    {
+      "word": "theater",
+      "start": 67.3125,
+      "end": 67.725
+    },
+    {
+      "word": "them",
+      "start": 68.0875,
+      "end": 68.3875
+    },
+    {
+      "word": "theme",
+      "start": 68.7375,
+      "end": 69.2875
+    },
+    {
+      "word": "then",
+      "start": 69.65,
+      "end": 70.1875
+    },
+    {
+      "word": "there",
+      "start": 70.55,
+      "end": 71.05
+    },
+    {
+      "word": "these",
+      "start": 71.4375,
+      "end": 71.95
+    },
+    {
+      "word": "they",
+      "start": 72.3375,
+      "end": 72.7
+    },
+    {
+      "word": "thief",
+      "start": 73.075,
+      "end": 73.6
+    },
+    {
+      "word": "thing",
+      "start": 73.9375,
+      "end": 74.45
+    },
+    {
+      "word": "third",
+      "start": 74.8125,
+      "end": 75.325
+    },
+    {
+      "word": "thirst",
+      "start": 75.7,
+      "end": 76.275
+    },
+    {
+      "word": "thirteen",
+      "start": 76.6625,
+      "end": 77.275
+    },
+    {
+      "word": "this",
+      "start": 77.6125,
+      "end": 78.1375
+    },
+    {
+      "word": "thorough",
+      "start": 78.6125,
+      "end": 79.0375
+    },
+    {
+      "word": "those",
+      "start": 79.4125,
+      "end": 79.925
+    },
+    {
+      "word": "thought",
+      "start": 80.2625,
+      "end": 80.7875
+    },
+    {
+      "word": "thread",
+      "start": 81.15,
+      "end": 81.6125
+    },
+    {
+      "word": "threaten",
+      "start": 82.05,
+      "end": 82.5
+    },
+    {
+      "word": "three",
+      "start": 82.9,
+      "end": 83.375
+    },
+    {
+      "word": "throne",
+      "start": 83.7375,
+      "end": 84.2625
+    },
+    {
+      "word": "throw",
+      "start": 84.6375,
+      "end": 85.1375
+    },
+    {
+      "word": "thunder",
+      "start": 85.5875,
+      "end": 86.05
+    },
+    {
+      "word": "ticket",
+      "start": 86.4375,
+      "end": 86.8875
+    },
+    {
+      "word": "tickle",
+      "start": 87.25,
+      "end": 87.7
+    },
+    {
+      "word": "tidy",
+      "start": 88.0875,
+      "end": 88.625
+    },
+    {
+      "word": "tiger",
+      "start": 89.0125,
+      "end": 89.55
+    },
+    {
+      "word": "tile",
+      "start": 89.9375,
+      "end": 90.4375
+    },
+    {
+      "word": "till",
+      "start": 90.825,
+      "end": 91.2625
+    },
+    {
+      "word": "timber",
+      "start": 91.6375,
+      "end": 92.0625
+    }
+  ]
+}

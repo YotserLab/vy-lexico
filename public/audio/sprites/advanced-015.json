@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-015.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "fealty",
+      "start": 0.15,
+      "end": 0.6875
+    },
+    {
+      "word": "feign",
+      "start": 1.0375,
+      "end": 1.55
+    },
+    {
+      "word": "felicitous",
+      "start": 1.9375,
+      "end": 2.675
+    },
+    {
+      "word": "feral",
+      "start": 3.125,
+      "end": 3.625
+    },
+    {
+      "word": "fester",
+      "start": 4.0125,
+      "end": 4.575
+    },
+    {
+      "word": "fete",
+      "start": 4.9625,
+      "end": 5.4625
+    },
+    {
+      "word": "fetish",
+      "start": 5.9125,
+      "end": 6.4625
+    },
+    {
+      "word": "fiat",
+      "start": 6.85,
+      "end": 7.35
+    },
+    {
+      "word": "fief",
+      "start": 7.725,
+      "end": 8.2875
+    },
+    {
+      "word": "filial",
+      "start": 8.7625,
+      "end": 9.2625
+    },
+    {
+      "word": "filigree",
+      "start": 9.7,
+      "end": 10.3
+    },
+    {
+      "word": "fissure",
+      "start": 10.7625,
+      "end": 11.2125
+    },
+    {
+      "word": "flabbergast",
+      "start": 11.6,
+      "end": 12.475
+    },
+    {
+      "word": "flagrant",
+      "start": 12.8625,
+      "end": 13.4875
+    },
+    {
+      "word": "flak",
+      "start": 13.8625,
+      "end": 14.3625
+    },
+    {
+      "word": "fleeting",
+      "start": 14.75,
+      "end": 15.3125
+    },
+    {
+      "word": "flit",
+      "start": 15.7125,
+      "end": 16.175
+    },
+    {
+      "word": "flotsam",
+      "start": 16.5375,
+      "end": 17.175
+    },
+    {
+      "word": "foible",
+      "start": 17.5875,
+      "end": 18.0375
+    },
+    {
+      "word": "forbear",
+      "start": 18.45,
+      "end": 19.025
+    },
+    {
+      "word": "forebode",
+      "start": 19.45,
+      "end": 20.0125
+    },
+    {
+      "word": "forestall",
+      "start": 20.4,
+      "end": 21.025
+    },
+    {
+      "word": "forswear",
+      "start": 21.4,
+      "end": 22.1125
+    },
+    {
+      "word": "fortuitous",
+      "start": 22.575,
+      "end": 23.425
+    },
+    {
+      "word": "fractious",
+      "start": 23.9,
+      "end": 24.575
+    },
+    {
+      "word": "franchiser",
+      "start": 25.0125,
+      "end": 25.775
+    },
+    {
+      "word": "fraudulent",
+      "start": 26.2125,
+      "end": 26.825
+    },
+    {
+      "word": "frenetic",
+      "start": 27.225,
+      "end": 27.825
+    },
+    {
+      "word": "frippery",
+      "start": 28.25,
+      "end": 28.7875
+    },
+    {
+      "word": "frugality",
+      "start": 29.2125,
+      "end": 29.9375
+    },
+    {
+      "word": "fulminate",
+      "start": 30.35,
+      "end": 31.0375
+    },
+    {
+      "word": "funereal",
+      "start": 31.45,
+      "end": 32.2375
+    },
+    {
+      "word": "furtive",
+      "start": 32.65,
+      "end": 33.075
+    },
+    {
+      "word": "gainsay",
+      "start": 33.45,
+      "end": 34.0875
+    },
+    {
+      "word": "gamut",
+      "start": 34.45,
+      "end": 34.9
+    },
+    {
+      "word": "gargantuan",
+      "start": 35.25,
+      "end": 36.05
+    },
+    {
+      "word": "garner",
+      "start": 36.425,
+      "end": 36.875
+    },
+    {
+      "word": "gauche",
+      "start": 37.2625,
+      "end": 37.7375
+    },
+    {
+      "word": "gelatinous",
+      "start": 38.1125,
+      "end": 38.9625
+    },
+    {
+      "word": "generality",
+      "start": 39.35,
+      "end": 40.0875
+    },
+    {
+      "word": "genocide",
+      "start": 40.475,
+      "end": 41.125
+    },
+    {
+      "word": "gentrify",
+      "start": 41.5125,
+      "end": 42.2125
+    },
+    {
+      "word": "germane",
+      "start": 42.5875,
+      "end": 43.175
+    },
+    {
+      "word": "gerrymandering",
+      "start": 43.5625,
+      "end": 44.425
+    },
+    {
+      "word": "gesticulate",
+      "start": 44.775,
+      "end": 45.65
+    },
+    {
+      "word": "giddy",
+      "start": 46.0375,
+      "end": 46.4
+    },
+    {
+      "word": "glacial",
+      "start": 46.7625,
+      "end": 47.375
+    },
+    {
+      "word": "glimmering",
+      "start": 47.75,
+      "end": 48.4
+    },
+    {
+      "word": "gossamer",
+      "start": 48.7625,
+      "end": 49.3625
+    },
+    {
+      "word": "gourmand",
+      "start": 49.7375,
+      "end": 50.4
+    },
+    {
+      "word": "grandiose",
+      "start": 50.7875,
+      "end": 51.6375
+    },
+    {
+      "word": "gratuitous",
+      "start": 52.0125,
+      "end": 52.8625
+    },
+    {
+      "word": "gregarious",
+      "start": 53.225,
+      "end": 54.0875
+    },
+    {
+      "word": "groveling",
+      "start": 54.4625,
+      "end": 55.0875
+    },
+    {
+      "word": "guileless",
+      "start": 55.475,
+      "end": 56.15
+    },
+    {
+      "word": "gustatory",
+      "start": 56.5125,
+      "end": 57.2
+    },
+    {
+      "word": "hackneyed",
+      "start": 57.55,
+      "end": 58.1875
+    },
+    {
+      "word": "hale",
+      "start": 58.6125,
+      "end": 59.0125
+    },
+    {
+      "word": "hamstring",
+      "start": 59.4125,
+      "end": 60.1
+    },
+    {
+      "word": "harbinger",
+      "start": 60.5125,
+      "end": 61.125
+    },
+    {
+      "word": "harrow",
+      "start": 61.5375,
+      "end": 62.0125
+    },
+    {
+      "word": "hegemony",
+      "start": 62.4125,
+      "end": 63.0875
+    },
+    {
+      "word": "heliocentric",
+      "start": 63.4875,
+      "end": 64.5375
+    },
+    {
+      "word": "heraldry",
+      "start": 64.9125,
+      "end": 65.5875
+    },
+    {
+      "word": "herculean",
+      "start": 66.0125,
+      "end": 66.7625
+    },
+    {
+      "word": "hermetic",
+      "start": 67.1125,
+      "end": 67.775
+    },
+    {
+      "word": "heterogeneous",
+      "start": 68.1375,
+      "end": 69.15
+    },
+    {
+      "word": "hoary",
+      "start": 69.5875,
+      "end": 70.0125
+    },
+    {
+      "word": "hodgepodge",
+      "start": 70.375,
+      "end": 71.125
+    },
+    {
+      "word": "homogeneous",
+      "start": 71.5,
+      "end": 72.4
+    },
+    {
+      "word": "honorific",
+      "start": 72.75,
+      "end": 73.375
+    },
+    {
+      "word": "hubris",
+      "start": 73.75,
+      "end": 74.3375
+    },
+    {
+      "word": "husbandry",
+      "start": 74.7125,
+      "end": 75.375
+    },
+    {
+      "word": "hypochondriac",
+      "start": 75.725,
+      "end": 76.6625
+    },
+    {
+      "word": "ideologue",
+      "start": 77.0375,
+      "end": 77.7125
+    },
+    {
+      "word": "idyllic",
+      "start": 78.0875,
+      "end": 78.7
+    },
+    {
+      "word": "ignoble",
+      "start": 79.075,
+      "end": 79.8375
+    },
+    {
+      "word": "ignominy",
+      "start": 80.1875,
+      "end": 80.8125
+    },
+    {
+      "word": "imbibe",
+      "start": 81.1875,
+      "end": 81.725
+    },
+    {
+      "word": "imbue",
+      "start": 82.0875,
+      "end": 82.65
+    },
+    {
+      "word": "immutable",
+      "start": 83.025,
+      "end": 83.6875
+    },
+    {
+      "word": "impeccable",
+      "start": 84.075,
+      "end": 84.8625
+    },
+    {
+      "word": "impenetrable",
+      "start": 85.25,
+      "end": 86.175
+    },
+    {
+      "word": "imperious",
+      "start": 86.5625,
+      "end": 87.475
+    },
+    {
+      "word": "impertinent",
+      "start": 87.85,
+      "end": 88.575
+    },
+    {
+      "word": "impetuous",
+      "start": 88.95,
+      "end": 89.9125
+    },
+    {
+      "word": "implacable",
+      "start": 90.2875,
+      "end": 91.025
+    },
+    {
+      "word": "impolitic",
+      "start": 91.4,
+      "end": 92.1875
+    },
+    {
+      "word": "importune",
+      "start": 92.5875,
+      "end": 93.2875
+    },
+    {
+      "word": "impresario",
+      "start": 93.675,
+      "end": 94.575
+    },
+    {
+      "word": "impudent",
+      "start": 94.95,
+      "end": 95.5
+    },
+    {
+      "word": "impunity",
+      "start": 95.8875,
+      "end": 96.525
+    },
+    {
+      "word": "inadvertently",
+      "start": 96.9,
+      "end": 97.65
+    },
+    {
+      "word": "inanimate",
+      "start": 98.05,
+      "end": 98.6875
+    },
+    {
+      "word": "incandescent",
+      "start": 99.0875,
+      "end": 99.925
+    },
+    {
+      "word": "incapacitate",
+      "start": 100.3125,
+      "end": 101.2875
+    },
+    {
+      "word": "incendiary",
+      "start": 101.675,
+      "end": 102.5875
+    },
+    {
+      "word": "incisive",
+      "start": 102.975,
+      "end": 103.7625
+    },
+    {
+      "word": "incognito",
+      "start": 104.15,
+      "end": 104.9875
+    },
+    {
+      "word": "incommunicado",
+      "start": 105.375,
+      "end": 106.3875
+    }
+  ]
+}

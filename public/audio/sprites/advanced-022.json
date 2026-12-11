@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-022.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "strive",
+      "start": 0.05,
+      "end": 0.725
+    },
+    {
+      "word": "stubborn",
+      "start": 1.0875,
+      "end": 1.6625
+    },
+    {
+      "word": "studious",
+      "start": 2.05,
+      "end": 2.8125
+    },
+    {
+      "word": "stump",
+      "start": 3.2,
+      "end": 3.725
+    },
+    {
+      "word": "stupefy",
+      "start": 4.1125,
+      "end": 4.825
+    },
+    {
+      "word": "sturdy",
+      "start": 5.2,
+      "end": 5.7875
+    },
+    {
+      "word": "stymie",
+      "start": 6.1375,
+      "end": 6.7625
+    },
+    {
+      "word": "subjective",
+      "start": 7.125,
+      "end": 7.85
+    },
+    {
+      "word": "sublime",
+      "start": 8.2,
+      "end": 8.8375
+    },
+    {
+      "word": "submission",
+      "start": 9.2,
+      "end": 9.95
+    },
+    {
+      "word": "subordinate",
+      "start": 10.3375,
+      "end": 11.1
+    },
+    {
+      "word": "subscribe",
+      "start": 11.4625,
+      "end": 12.125
+    },
+    {
+      "word": "subside",
+      "start": 12.475,
+      "end": 13.15
+    },
+    {
+      "word": "subsidy",
+      "start": 13.55,
+      "end": 14.1875
+    },
+    {
+      "word": "substantial",
+      "start": 14.55,
+      "end": 15.3875
+    },
+    {
+      "word": "substitute",
+      "start": 15.775,
+      "end": 16.475
+    },
+    {
+      "word": "subtlety",
+      "start": 16.8375,
+      "end": 17.55
+    },
+    {
+      "word": "subvert",
+      "start": 17.9,
+      "end": 18.4625
+    },
+    {
+      "word": "succulent",
+      "start": 18.85,
+      "end": 19.5375
+    },
+    {
+      "word": "sufficient",
+      "start": 19.9125,
+      "end": 20.675
+    },
+    {
+      "word": "suffuse",
+      "start": 21.025,
+      "end": 21.8875
+    },
+    {
+      "word": "sultry",
+      "start": 22.2375,
+      "end": 22.8875
+    },
+    {
+      "word": "summon",
+      "start": 23.25,
+      "end": 23.7
+    },
+    {
+      "word": "sundry",
+      "start": 24.0875,
+      "end": 24.675
+    },
+    {
+      "word": "supercilious",
+      "start": 25.0625,
+      "end": 26.1
+    },
+    {
+      "word": "superimpose",
+      "start": 26.475,
+      "end": 27.4375
+    },
+    {
+      "word": "superlative",
+      "start": 27.8,
+      "end": 28.5875
+    },
+    {
+      "word": "superstition",
+      "start": 28.9875,
+      "end": 29.8625
+    },
+    {
+      "word": "supine",
+      "start": 30.25,
+      "end": 30.775
+    },
+    {
+      "word": "supplement",
+      "start": 31.1125,
+      "end": 31.8
+    },
+    {
+      "word": "supposition",
+      "start": 32.2,
+      "end": 33
+    },
+    {
+      "word": "supreme",
+      "start": 33.35,
+      "end": 34.0375
+    },
+    {
+      "word": "surge",
+      "start": 34.4125,
+      "end": 35.05
+    },
+    {
+      "word": "surmount",
+      "start": 35.4,
+      "end": 36.0375
+    },
+    {
+      "word": "surreal",
+      "start": 36.3875,
+      "end": 37.0875
+    },
+    {
+      "word": "surrogate",
+      "start": 37.475,
+      "end": 38.175
+    },
+    {
+      "word": "suspend",
+      "start": 38.525,
+      "end": 39.25
+    },
+    {
+      "word": "suspicious",
+      "start": 39.6,
+      "end": 40.475
+    },
+    {
+      "word": "sustenance",
+      "start": 40.8375,
+      "end": 41.5875
+    },
+    {
+      "word": "swagger",
+      "start": 41.95,
+      "end": 42.6125
+    },
+    {
+      "word": "swarthy",
+      "start": 43.0125,
+      "end": 43.6
+    },
+    {
+      "word": "swelter",
+      "start": 43.975,
+      "end": 44.675
+    },
+    {
+      "word": "swill",
+      "start": 45.025,
+      "end": 45.6375
+    },
+    {
+      "word": "swirl",
+      "start": 45.975,
+      "end": 46.6125
+    },
+    {
+      "word": "syllable",
+      "start": 47,
+      "end": 47.6125
+    },
+    {
+      "word": "sylvan",
+      "start": 47.9875,
+      "end": 48.55
+    },
+    {
+      "word": "sympathetic",
+      "start": 48.95,
+      "end": 49.775
+    },
+    {
+      "word": "synapse",
+      "start": 50.1375,
+      "end": 50.8125
+    },
+    {
+      "word": "syndicate",
+      "start": 51.175,
+      "end": 51.8375
+    },
+    {
+      "word": "synonym",
+      "start": 52.225,
+      "end": 52.825
+    },
+    {
+      "word": "synthesis",
+      "start": 53.2125,
+      "end": 54.0625
+    },
+    {
+      "word": "systemic",
+      "start": 54.425,
+      "end": 55.175
+    },
+    {
+      "word": "tabular",
+      "start": 55.55,
+      "end": 56.15
+    },
+    {
+      "word": "tact",
+      "start": 56.55,
+      "end": 57.025
+    },
+    {
+      "word": "taint",
+      "start": 57.3875,
+      "end": 57.85
+    },
+    {
+      "word": "talon",
+      "start": 58.25,
+      "end": 58.5875
+    },
+    {
+      "word": "tandem",
+      "start": 58.975,
+      "end": 59.575
+    },
+    {
+      "word": "tangible",
+      "start": 59.975,
+      "end": 60.6125
+    },
+    {
+      "word": "taper",
+      "start": 61.0125,
+      "end": 61.5
+    },
+    {
+      "word": "tariff",
+      "start": 61.875,
+      "end": 62.4
+    },
+    {
+      "word": "tart",
+      "start": 62.775,
+      "end": 63.1875
+    },
+    {
+      "word": "tattle",
+      "start": 63.5625,
+      "end": 64.0125
+    },
+    {
+      "word": "tautology",
+      "start": 64.4,
+      "end": 65.1375
+    },
+    {
+      "word": "taxonomy",
+      "start": 65.525,
+      "end": 66.2875
+    },
+    {
+      "word": "teem",
+      "start": 66.6625,
+      "end": 67.1375
+    },
+    {
+      "word": "temerity",
+      "start": 67.525,
+      "end": 68.1375
+    },
+    {
+      "word": "temperate",
+      "start": 68.525,
+      "end": 69.0875
+    },
+    {
+      "word": "tempo",
+      "start": 69.475,
+      "end": 69.9875
+    },
+    {
+      "word": "tempt",
+      "start": 70.3625,
+      "end": 70.7875
+    },
+    {
+      "word": "tenacious",
+      "start": 71.1875,
+      "end": 71.975
+    },
+    {
+      "word": "tendency",
+      "start": 72.375,
+      "end": 73.0375
+    },
+    {
+      "word": "tenor",
+      "start": 73.4375,
+      "end": 73.85
+    },
+    {
+      "word": "tenuous",
+      "start": 74.2375,
+      "end": 74.95
+    },
+    {
+      "word": "terminal",
+      "start": 75.35,
+      "end": 75.9125
+    },
+    {
+      "word": "terminus",
+      "start": 76.2875,
+      "end": 76.9625
+    },
+    {
+      "word": "terse",
+      "start": 77.35,
+      "end": 77.8625
+    },
+    {
+      "word": "testimony",
+      "start": 78.25,
+      "end": 78.95
+    },
+    {
+      "word": "textile",
+      "start": 79.325,
+      "end": 80.05
+    },
+    {
+      "word": "theocracy",
+      "start": 80.45,
+      "end": 81.1375
+    },
+    {
+      "word": "theoretical",
+      "start": 81.55,
+      "end": 82.2625
+    },
+    {
+      "word": "thermal",
+      "start": 82.7125,
+      "end": 83.1625
+    },
+    {
+      "word": "thespian",
+      "start": 83.55,
+      "end": 84.125
+    },
+    {
+      "word": "threadbare",
+      "start": 84.525,
+      "end": 85.15
+    },
+    {
+      "word": "thrifty",
+      "start": 85.5625,
+      "end": 86.1375
+    },
+    {
+      "word": "throb",
+      "start": 86.5125,
+      "end": 87.025
+    },
+    {
+      "word": "throttle",
+      "start": 87.4375,
+      "end": 87.95
+    },
+    {
+      "word": "tier",
+      "start": 88.325,
+      "end": 88.7625
+    },
+    {
+      "word": "timid",
+      "start": 89.125,
+      "end": 89.5
+    },
+    {
+      "word": "tinder",
+      "start": 89.9,
+      "end": 90.375
+    },
+    {
+      "word": "tinker",
+      "start": 90.75,
+      "end": 91.225
+    },
+    {
+      "word": "titanic",
+      "start": 91.6,
+      "end": 92.3125
+    },
+    {
+      "word": "titular",
+      "start": 92.7,
+      "end": 93.2625
+    },
+    {
+      "word": "toil",
+      "start": 93.6625,
+      "end": 94.1625
+    },
+    {
+      "word": "tolerance",
+      "start": 94.525,
+      "end": 95.2125
+    },
+    {
+      "word": "tome",
+      "start": 95.5875,
+      "end": 95.9
+    },
+    {
+      "word": "topple",
+      "start": 96.275,
+      "end": 96.7375
+    },
+    {
+      "word": "torque",
+      "start": 97.0875,
+      "end": 97.5
+    },
+    {
+      "word": "torso",
+      "start": 97.9,
+      "end": 98.4625
+    },
+    {
+      "word": "totem",
+      "start": 98.85,
+      "end": 99.3375
+    },
+    {
+      "word": "touchy",
+      "start": 99.725,
+      "end": 100.2
+    }
+  ]
+}

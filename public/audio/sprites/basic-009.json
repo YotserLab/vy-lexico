@@ -1,0 +1,507 @@
+{
+  "audio": "basic-009.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "formal",
+      "start": 0.15,
+      "end": 0.65
+    },
+    {
+      "word": "former",
+      "start": 1.0375,
+      "end": 1.625
+    },
+    {
+      "word": "forth",
+      "start": 2.0125,
+      "end": 2.5875
+    },
+    {
+      "word": "fortress",
+      "start": 3.0625,
+      "end": 3.7125
+    },
+    {
+      "word": "forty",
+      "start": 4.1,
+      "end": 4.625
+    },
+    {
+      "word": "forward",
+      "start": 5.0375,
+      "end": 5.55
+    },
+    {
+      "word": "foster",
+      "start": 5.925,
+      "end": 6.5
+    },
+    {
+      "word": "found",
+      "start": 6.8625,
+      "end": 7.4125
+    },
+    {
+      "word": "fountain",
+      "start": 7.8375,
+      "end": 8.275
+    },
+    {
+      "word": "fourteen",
+      "start": 8.6875,
+      "end": 9.2875
+    },
+    {
+      "word": "fourth",
+      "start": 9.6875,
+      "end": 10.1875
+    },
+    {
+      "word": "fowl",
+      "start": 10.55,
+      "end": 11.075
+    },
+    {
+      "word": "fox",
+      "start": 11.4375,
+      "end": 12.0375
+    },
+    {
+      "word": "frame",
+      "start": 12.4,
+      "end": 12.975
+    },
+    {
+      "word": "frank",
+      "start": 13.375,
+      "end": 13.9
+    },
+    {
+      "word": "fray",
+      "start": 14.3,
+      "end": 14.7625
+    },
+    {
+      "word": "free",
+      "start": 15.125,
+      "end": 15.65
+    },
+    {
+      "word": "freedom",
+      "start": 16.0875,
+      "end": 16.6375
+    },
+    {
+      "word": "freeway",
+      "start": 17.0625,
+      "end": 17.6625
+    },
+    {
+      "word": "freezer",
+      "start": 18.125,
+      "end": 18.725
+    },
+    {
+      "word": "fresh",
+      "start": 19.1,
+      "end": 19.6875
+    },
+    {
+      "word": "freshman",
+      "start": 20.1,
+      "end": 20.6625
+    },
+    {
+      "word": "friar",
+      "start": 21.0625,
+      "end": 21.5625
+    },
+    {
+      "word": "fridge",
+      "start": 21.9375,
+      "end": 22.4875
+    },
+    {
+      "word": "friendly",
+      "start": 22.875,
+      "end": 23.375
+    },
+    {
+      "word": "friendship",
+      "start": 23.8,
+      "end": 24.4875
+    },
+    {
+      "word": "fright",
+      "start": 24.8625,
+      "end": 25.325
+    },
+    {
+      "word": "frighten",
+      "start": 25.7625,
+      "end": 26.15
+    },
+    {
+      "word": "fringe",
+      "start": 26.5625,
+      "end": 27.1125
+    },
+    {
+      "word": "fritter",
+      "start": 27.5625,
+      "end": 27.9125
+    },
+    {
+      "word": "from",
+      "start": 28.3,
+      "end": 28.775
+    },
+    {
+      "word": "front",
+      "start": 29.1625,
+      "end": 29.675
+    },
+    {
+      "word": "frost",
+      "start": 30.075,
+      "end": 30.675
+    },
+    {
+      "word": "frosting",
+      "start": 31.125,
+      "end": 31.7375
+    },
+    {
+      "word": "frozen",
+      "start": 32.175,
+      "end": 32.7375
+    },
+    {
+      "word": "fruit",
+      "start": 33.1375,
+      "end": 33.625
+    },
+    {
+      "word": "fry",
+      "start": 33.9625,
+      "end": 34.4625
+    },
+    {
+      "word": "fuel",
+      "start": 34.8875,
+      "end": 35.45
+    },
+    {
+      "word": "full",
+      "start": 35.7875,
+      "end": 36.2625
+    },
+    {
+      "word": "fumble",
+      "start": 36.725,
+      "end": 37.1625
+    },
+    {
+      "word": "fun",
+      "start": 37.5375,
+      "end": 38.05
+    },
+    {
+      "word": "fund",
+      "start": 38.425,
+      "end": 38.9625
+    },
+    {
+      "word": "funeral",
+      "start": 39.375,
+      "end": 39.8875
+    },
+    {
+      "word": "funny",
+      "start": 40.3,
+      "end": 40.775
+    },
+    {
+      "word": "fur",
+      "start": 41.15,
+      "end": 41.6
+    },
+    {
+      "word": "furious",
+      "start": 42.0625,
+      "end": 42.75
+    },
+    {
+      "word": "furniture",
+      "start": 43.175,
+      "end": 43.75
+    },
+    {
+      "word": "furrow",
+      "start": 44.1375,
+      "end": 44.6125
+    },
+    {
+      "word": "further",
+      "start": 45.0625,
+      "end": 45.5125
+    },
+    {
+      "word": "fury",
+      "start": 45.9375,
+      "end": 46.3875
+    },
+    {
+      "word": "future",
+      "start": 46.8125,
+      "end": 47.275
+    },
+    {
+      "word": "fuzz",
+      "start": 47.65,
+      "end": 48.2375
+    },
+    {
+      "word": "gadget",
+      "start": 48.6375,
+      "end": 49.1375
+    },
+    {
+      "word": "gallery",
+      "start": 49.4875,
+      "end": 50
+    },
+    {
+      "word": "gamble",
+      "start": 50.375,
+      "end": 50.8625
+    },
+    {
+      "word": "game",
+      "start": 51.2375,
+      "end": 51.6875
+    },
+    {
+      "word": "gang",
+      "start": 52.1,
+      "end": 52.4625
+    },
+    {
+      "word": "garage",
+      "start": 52.8125,
+      "end": 53.4375
+    },
+    {
+      "word": "garbage",
+      "start": 53.825,
+      "end": 54.45
+    },
+    {
+      "word": "garden",
+      "start": 54.825,
+      "end": 55.225
+    },
+    {
+      "word": "garlic",
+      "start": 55.5875,
+      "end": 56.075
+    },
+    {
+      "word": "garment",
+      "start": 56.4375,
+      "end": 56.925
+    },
+    {
+      "word": "gas",
+      "start": 57.3125,
+      "end": 57.8375
+    },
+    {
+      "word": "gasp",
+      "start": 58.2,
+      "end": 58.7
+    },
+    {
+      "word": "gate",
+      "start": 59.0625,
+      "end": 59.5875
+    },
+    {
+      "word": "gather",
+      "start": 59.9625,
+      "end": 60.4125
+    },
+    {
+      "word": "gear",
+      "start": 60.7875,
+      "end": 61.2
+    },
+    {
+      "word": "gecko",
+      "start": 61.5625,
+      "end": 62.0375
+    },
+    {
+      "word": "gel",
+      "start": 62.4125,
+      "end": 62.8625
+    },
+    {
+      "word": "gem",
+      "start": 63.2375,
+      "end": 63.7125
+    },
+    {
+      "word": "general",
+      "start": 64.125,
+      "end": 64.6625
+    },
+    {
+      "word": "gentle",
+      "start": 65.0375,
+      "end": 65.6
+    },
+    {
+      "word": "gentleman",
+      "start": 65.9875,
+      "end": 66.6125
+    },
+    {
+      "word": "geography",
+      "start": 67,
+      "end": 67.6625
+    },
+    {
+      "word": "germ",
+      "start": 68.05,
+      "end": 68.5125
+    },
+    {
+      "word": "gesture",
+      "start": 68.9125,
+      "end": 69.4875
+    },
+    {
+      "word": "ghost",
+      "start": 69.85,
+      "end": 70.3875
+    },
+    {
+      "word": "giant",
+      "start": 70.7875,
+      "end": 71.325
+    },
+    {
+      "word": "gift",
+      "start": 71.6875,
+      "end": 72.125
+    },
+    {
+      "word": "giggle",
+      "start": 72.5,
+      "end": 72.9125
+    },
+    {
+      "word": "ginger",
+      "start": 73.3,
+      "end": 73.8
+    },
+    {
+      "word": "giraffe",
+      "start": 74.175,
+      "end": 74.725
+    },
+    {
+      "word": "girl",
+      "start": 75.1,
+      "end": 75.5125
+    },
+    {
+      "word": "girlfriend",
+      "start": 75.9,
+      "end": 76.5625
+    },
+    {
+      "word": "glacier",
+      "start": 76.9375,
+      "end": 77.5
+    },
+    {
+      "word": "glad",
+      "start": 77.8625,
+      "end": 78.2125
+    },
+    {
+      "word": "glade",
+      "start": 78.5875,
+      "end": 79.0875
+    },
+    {
+      "word": "glare",
+      "start": 79.4625,
+      "end": 79.9375
+    },
+    {
+      "word": "glass",
+      "start": 80.325,
+      "end": 80.9125
+    },
+    {
+      "word": "glasses",
+      "start": 81.275,
+      "end": 82.0125
+    },
+    {
+      "word": "gleam",
+      "start": 82.4,
+      "end": 82.875
+    },
+    {
+      "word": "glide",
+      "start": 83.25,
+      "end": 83.7625
+    },
+    {
+      "word": "glimmer",
+      "start": 84.1625,
+      "end": 84.55
+    },
+    {
+      "word": "glimpse",
+      "start": 84.9375,
+      "end": 85.5
+    },
+    {
+      "word": "glitter",
+      "start": 85.875,
+      "end": 86.3875
+    },
+    {
+      "word": "globe",
+      "start": 86.7625,
+      "end": 87.15
+    },
+    {
+      "word": "gloss",
+      "start": 87.525,
+      "end": 88.0875
+    },
+    {
+      "word": "glove",
+      "start": 88.45,
+      "end": 88.975
+    },
+    {
+      "word": "glue",
+      "start": 89.3625,
+      "end": 89.7625
+    },
+    {
+      "word": "gnarled",
+      "start": 90.15,
+      "end": 90.7375
+    }
+  ]
+}

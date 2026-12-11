@@ -1,0 +1,507 @@
+{
+  "audio": "basic-016.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "necessary",
+      "start": 0.075,
+      "end": 0.825
+    },
+    {
+      "word": "necklace",
+      "start": 1.2,
+      "end": 1.875
+    },
+    {
+      "word": "needle",
+      "start": 2.2375,
+      "end": 2.7375
+    },
+    {
+      "word": "negative",
+      "start": 3.1375,
+      "end": 3.7875
+    },
+    {
+      "word": "neighborhood",
+      "start": 4.175,
+      "end": 4.7875
+    },
+    {
+      "word": "nephew",
+      "start": 5.1875,
+      "end": 5.7625
+    },
+    {
+      "word": "nervous",
+      "start": 6.125,
+      "end": 6.8375
+    },
+    {
+      "word": "net",
+      "start": 7.2,
+      "end": 7.775
+    },
+    {
+      "word": "network",
+      "start": 8.1375,
+      "end": 8.7
+    },
+    {
+      "word": "new",
+      "start": 9.1,
+      "end": 9.575
+    },
+    {
+      "word": "newspaper",
+      "start": 9.9625,
+      "end": 10.7875
+    },
+    {
+      "word": "nice",
+      "start": 11.175,
+      "end": 11.825
+    },
+    {
+      "word": "niece",
+      "start": 12.2125,
+      "end": 12.825
+    },
+    {
+      "word": "nightmare",
+      "start": 13.175,
+      "end": 13.75
+    },
+    {
+      "word": "nineteen",
+      "start": 14.0875,
+      "end": 14.7125
+    },
+    {
+      "word": "no",
+      "start": 15.075,
+      "end": 15.225
+    },
+    {
+      "word": "nobody",
+      "start": 15.2375,
+      "end": 15.7125
+    },
+    {
+      "word": "noise",
+      "start": 16.1,
+      "end": 16.7875
+    },
+    {
+      "word": "none",
+      "start": 17.1875,
+      "end": 17.7375
+    },
+    {
+      "word": "noon",
+      "start": 18.125,
+      "end": 18.675
+    },
+    {
+      "word": "nor",
+      "start": 19.0625,
+      "end": 19.5625
+    },
+    {
+      "word": "north",
+      "start": 19.925,
+      "end": 20.4875
+    },
+    {
+      "word": "nose",
+      "start": 20.8875,
+      "end": 21.5625
+    },
+    {
+      "word": "note",
+      "start": 21.95,
+      "end": 22.5375
+    },
+    {
+      "word": "notebook",
+      "start": 22.9125,
+      "end": 23.5625
+    },
+    {
+      "word": "notice",
+      "start": 23.9375,
+      "end": 24.6625
+    },
+    {
+      "word": "now",
+      "start": 25.05,
+      "end": 25.4875
+    },
+    {
+      "word": "number",
+      "start": 25.8875,
+      "end": 26.425
+    },
+    {
+      "word": "nurse",
+      "start": 26.7875,
+      "end": 27.45
+    },
+    {
+      "word": "oak",
+      "start": 27.8375,
+      "end": 28.225
+    },
+    {
+      "word": "oat",
+      "start": 28.6125,
+      "end": 29
+    },
+    {
+      "word": "object",
+      "start": 29.375,
+      "end": 29.9375
+    },
+    {
+      "word": "obtain",
+      "start": 30.2875,
+      "end": 30.9375
+    },
+    {
+      "word": "obvious",
+      "start": 31.3125,
+      "end": 31.9375
+    },
+    {
+      "word": "ocean",
+      "start": 32.3125,
+      "end": 32.8
+    },
+    {
+      "word": "of",
+      "start": 33.1875,
+      "end": 33.6
+    },
+    {
+      "word": "offer",
+      "start": 33.975,
+      "end": 34.4875
+    },
+    {
+      "word": "office",
+      "start": 34.8625,
+      "end": 35.475
+    },
+    {
+      "word": "official",
+      "start": 35.8375,
+      "end": 36.525
+    },
+    {
+      "word": "oil",
+      "start": 36.875,
+      "end": 37.3625
+    },
+    {
+      "word": "old",
+      "start": 37.75,
+      "end": 38.2375
+    },
+    {
+      "word": "olive",
+      "start": 38.625,
+      "end": 39.15
+    },
+    {
+      "word": "on",
+      "start": 39.525,
+      "end": 39.925
+    },
+    {
+      "word": "one",
+      "start": 40.2875,
+      "end": 40.6875
+    },
+    {
+      "word": "online",
+      "start": 41.0625,
+      "end": 41.6625
+    },
+    {
+      "word": "only",
+      "start": 42.05,
+      "end": 42.55
+    },
+    {
+      "word": "open",
+      "start": 42.9375,
+      "end": 43.35
+    },
+    {
+      "word": "operate",
+      "start": 43.7125,
+      "end": 44.3
+    },
+    {
+      "word": "opponent",
+      "start": 44.675,
+      "end": 45.3625
+    },
+    {
+      "word": "opportunity",
+      "start": 45.75,
+      "end": 46.5125
+    },
+    {
+      "word": "opposite",
+      "start": 46.875,
+      "end": 47.45
+    },
+    {
+      "word": "or",
+      "start": 47.825,
+      "end": 48.2875
+    },
+    {
+      "word": "orange",
+      "start": 48.6625,
+      "end": 49.2
+    },
+    {
+      "word": "orbit",
+      "start": 49.575,
+      "end": 50.1125
+    },
+    {
+      "word": "order",
+      "start": 50.5125,
+      "end": 50.975
+    },
+    {
+      "word": "organ",
+      "start": 51.3625,
+      "end": 51.975
+    },
+    {
+      "word": "origin",
+      "start": 52.35,
+      "end": 52.9375
+    },
+    {
+      "word": "original",
+      "start": 53.325,
+      "end": 54
+    },
+    {
+      "word": "otherwise",
+      "start": 54.3625,
+      "end": 55.125
+    },
+    {
+      "word": "our",
+      "start": 55.525,
+      "end": 55.95
+    },
+    {
+      "word": "ourselves",
+      "start": 56.3125,
+      "end": 57.0625
+    },
+    {
+      "word": "outdoor",
+      "start": 57.425,
+      "end": 57.9875
+    },
+    {
+      "word": "outer",
+      "start": 58.3875,
+      "end": 58.8
+    },
+    {
+      "word": "outline",
+      "start": 59.175,
+      "end": 59.675
+    },
+    {
+      "word": "outside",
+      "start": 60.0625,
+      "end": 60.6625
+    },
+    {
+      "word": "oven",
+      "start": 61.05,
+      "end": 61.4625
+    },
+    {
+      "word": "over",
+      "start": 61.85,
+      "end": 62.3
+    },
+    {
+      "word": "overcome",
+      "start": 62.675,
+      "end": 63.3
+    },
+    {
+      "word": "overseas",
+      "start": 63.6875,
+      "end": 64.525
+    },
+    {
+      "word": "owl",
+      "start": 64.925,
+      "end": 65.3625
+    },
+    {
+      "word": "own",
+      "start": 65.75,
+      "end": 66.2375
+    },
+    {
+      "word": "ox",
+      "start": 66.6125,
+      "end": 67.1875
+    },
+    {
+      "word": "oyster",
+      "start": 67.575,
+      "end": 68.0875
+    },
+    {
+      "word": "pack",
+      "start": 68.475,
+      "end": 68.9125
+    },
+    {
+      "word": "package",
+      "start": 69.275,
+      "end": 69.8875
+    },
+    {
+      "word": "pad",
+      "start": 70.2875,
+      "end": 70.75
+    },
+    {
+      "word": "pain",
+      "start": 71.1125,
+      "end": 71.625
+    },
+    {
+      "word": "paint",
+      "start": 72,
+      "end": 72.5375
+    },
+    {
+      "word": "painter",
+      "start": 72.925,
+      "end": 73.4625
+    },
+    {
+      "word": "pair",
+      "start": 73.8375,
+      "end": 74.2375
+    },
+    {
+      "word": "pale",
+      "start": 74.625,
+      "end": 75.1
+    },
+    {
+      "word": "pan",
+      "start": 75.4875,
+      "end": 75.925
+    },
+    {
+      "word": "pancake",
+      "start": 76.3,
+      "end": 76.925
+    },
+    {
+      "word": "panel",
+      "start": 77.3,
+      "end": 77.8
+    },
+    {
+      "word": "pants",
+      "start": 78.1875,
+      "end": 78.85
+    },
+    {
+      "word": "parade",
+      "start": 79.2125,
+      "end": 79.75
+    },
+    {
+      "word": "pardon",
+      "start": 80.1375,
+      "end": 80.5375
+    },
+    {
+      "word": "parent",
+      "start": 80.925,
+      "end": 81.375
+    },
+    {
+      "word": "parking",
+      "start": 81.7375,
+      "end": 82.2875
+    },
+    {
+      "word": "part",
+      "start": 82.675,
+      "end": 83.1
+    },
+    {
+      "word": "party",
+      "start": 83.5,
+      "end": 83.9125
+    },
+    {
+      "word": "pass",
+      "start": 84.2875,
+      "end": 84.825
+    },
+    {
+      "word": "passenger",
+      "start": 85.2,
+      "end": 85.875
+    },
+    {
+      "word": "password",
+      "start": 86.2625,
+      "end": 86.9
+    },
+    {
+      "word": "pasta",
+      "start": 87.2875,
+      "end": 87.6875
+    },
+    {
+      "word": "paste",
+      "start": 88.275,
+      "end": 88.825
+    },
+    {
+      "word": "pat",
+      "start": 89.175,
+      "end": 89.4625
+    },
+    {
+      "word": "path",
+      "start": 89.85,
+      "end": 90.35
+    },
+    {
+      "word": "patient",
+      "start": 90.725,
+      "end": 91.3125
+    },
+    {
+      "word": "patio",
+      "start": 91.7125,
+      "end": 92.3
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-014.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "finite",
+      "start": 0.1375,
+      "end": 0.65
+    },
+    {
+      "word": "firework",
+      "start": 1.1625,
+      "end": 1.7875
+    },
+    {
+      "word": "fishery",
+      "start": 2.1875,
+      "end": 2.725
+    },
+    {
+      "word": "fitting",
+      "start": 3.1125,
+      "end": 3.525
+    },
+    {
+      "word": "flake",
+      "start": 3.9,
+      "end": 4.4
+    },
+    {
+      "word": "flap",
+      "start": 4.775,
+      "end": 5.2375
+    },
+    {
+      "word": "flatter",
+      "start": 5.6375,
+      "end": 6.15
+    },
+    {
+      "word": "flawed",
+      "start": 6.5375,
+      "end": 7.0625
+    },
+    {
+      "word": "flee",
+      "start": 7.4375,
+      "end": 7.875
+    },
+    {
+      "word": "flex",
+      "start": 8.2625,
+      "end": 8.9125
+    },
+    {
+      "word": "fling",
+      "start": 9.3125,
+      "end": 9.825
+    },
+    {
+      "word": "flirt",
+      "start": 10.225,
+      "end": 10.7375
+    },
+    {
+      "word": "floral",
+      "start": 11.0875,
+      "end": 11.625
+    },
+    {
+      "word": "flout",
+      "start": 12,
+      "end": 12.5
+    },
+    {
+      "word": "fluffy",
+      "start": 12.9125,
+      "end": 13.45
+    },
+    {
+      "word": "flush",
+      "start": 13.825,
+      "end": 14.4375
+    },
+    {
+      "word": "flux",
+      "start": 14.825,
+      "end": 15.2375
+    },
+    {
+      "word": "focus",
+      "start": 15.65,
+      "end": 16.3125
+    },
+    {
+      "word": "foil",
+      "start": 16.65,
+      "end": 17.2
+    },
+    {
+      "word": "folklore",
+      "start": 17.6375,
+      "end": 18.15
+    },
+    {
+      "word": "foment",
+      "start": 18.5375,
+      "end": 19.1375
+    },
+    {
+      "word": "foothill",
+      "start": 19.6125,
+      "end": 20.15
+    },
+    {
+      "word": "footprint",
+      "start": 20.55,
+      "end": 21.1125
+    },
+    {
+      "word": "forbidden",
+      "start": 21.55,
+      "end": 22.1125
+    },
+    {
+      "word": "foreigner",
+      "start": 22.5625,
+      "end": 23.0625
+    },
+    {
+      "word": "forensic",
+      "start": 23.45,
+      "end": 24.0875
+    },
+    {
+      "word": "foresight",
+      "start": 24.5125,
+      "end": 25.1125
+    },
+    {
+      "word": "forgery",
+      "start": 25.525,
+      "end": 26.15
+    },
+    {
+      "word": "forlorn",
+      "start": 26.5125,
+      "end": 27.075
+    },
+    {
+      "word": "formidable",
+      "start": 27.575,
+      "end": 28.225
+    },
+    {
+      "word": "forsake",
+      "start": 28.625,
+      "end": 29.175
+    },
+    {
+      "word": "fortify",
+      "start": 29.6,
+      "end": 30.25
+    },
+    {
+      "word": "fortunate",
+      "start": 30.7,
+      "end": 31.35
+    },
+    {
+      "word": "fossil",
+      "start": 31.8375,
+      "end": 32.35
+    },
+    {
+      "word": "foundation",
+      "start": 32.7875,
+      "end": 33.5625
+    },
+    {
+      "word": "foyer",
+      "start": 33.9125,
+      "end": 34.425
+    },
+    {
+      "word": "fragile",
+      "start": 34.875,
+      "end": 35.3875
+    },
+    {
+      "word": "frail",
+      "start": 35.75,
+      "end": 36.2875
+    },
+    {
+      "word": "frantic",
+      "start": 36.7,
+      "end": 37.3625
+    },
+    {
+      "word": "freak",
+      "start": 37.775,
+      "end": 38.2625
+    },
+    {
+      "word": "freight",
+      "start": 38.6375,
+      "end": 39.1125
+    },
+    {
+      "word": "frequent",
+      "start": 39.5625,
+      "end": 40.125
+    },
+    {
+      "word": "fret",
+      "start": 40.55,
+      "end": 40.975
+    },
+    {
+      "word": "frigid",
+      "start": 41.4375,
+      "end": 41.8875
+    },
+    {
+      "word": "frisk",
+      "start": 42.2625,
+      "end": 42.7875
+    },
+    {
+      "word": "frolic",
+      "start": 43.2375,
+      "end": 43.7375
+    },
+    {
+      "word": "froth",
+      "start": 44.1375,
+      "end": 44.6375
+    },
+    {
+      "word": "frugal",
+      "start": 45.0625,
+      "end": 45.5125
+    },
+    {
+      "word": "frustration",
+      "start": 45.9625,
+      "end": 46.7
+    },
+    {
+      "word": "fulfillment",
+      "start": 47.075,
+      "end": 47.6875
+    },
+    {
+      "word": "fume",
+      "start": 48.0875,
+      "end": 48.575
+    },
+    {
+      "word": "fundamental",
+      "start": 48.9625,
+      "end": 49.725
+    },
+    {
+      "word": "funnel",
+      "start": 50.15,
+      "end": 50.6
+    },
+    {
+      "word": "furnish",
+      "start": 51.0125,
+      "end": 51.625
+    },
+    {
+      "word": "fuse",
+      "start": 52.05,
+      "end": 52.675
+    },
+    {
+      "word": "fussy",
+      "start": 53.125,
+      "end": 53.6
+    },
+    {
+      "word": "fuzzy",
+      "start": 54.075,
+      "end": 54.525
+    },
+    {
+      "word": "gale",
+      "start": 54.9125,
+      "end": 55.3625
+    },
+    {
+      "word": "gallop",
+      "start": 55.7375,
+      "end": 56.1625
+    },
+    {
+      "word": "gape",
+      "start": 56.5375,
+      "end": 56.9
+    },
+    {
+      "word": "gash",
+      "start": 57.275,
+      "end": 57.8
+    },
+    {
+      "word": "gathering",
+      "start": 58.175,
+      "end": 58.7875
+    },
+    {
+      "word": "gaze",
+      "start": 59.175,
+      "end": 59.7625
+    },
+    {
+      "word": "gender",
+      "start": 60.1375,
+      "end": 60.675
+    },
+    {
+      "word": "generation",
+      "start": 61.0375,
+      "end": 61.8375
+    },
+    {
+      "word": "generous",
+      "start": 62.2125,
+      "end": 62.85
+    },
+    {
+      "word": "genius",
+      "start": 63.2375,
+      "end": 63.8875
+    },
+    {
+      "word": "geometry",
+      "start": 64.2375,
+      "end": 64.9625
+    },
+    {
+      "word": "ghastly",
+      "start": 65.3375,
+      "end": 65.9625
+    },
+    {
+      "word": "gild",
+      "start": 66.35,
+      "end": 66.75
+    },
+    {
+      "word": "girder",
+      "start": 67.125,
+      "end": 67.5125
+    },
+    {
+      "word": "glance",
+      "start": 67.9,
+      "end": 68.5125
+    },
+    {
+      "word": "glassware",
+      "start": 68.875,
+      "end": 69.6
+    },
+    {
+      "word": "glee",
+      "start": 69.9875,
+      "end": 70.4125
+    },
+    {
+      "word": "glint",
+      "start": 70.7875,
+      "end": 71.3
+    },
+    {
+      "word": "gloat",
+      "start": 71.6875,
+      "end": 72.1
+    },
+    {
+      "word": "gloomy",
+      "start": 72.4875,
+      "end": 72.9375
+    },
+    {
+      "word": "glory",
+      "start": 73.325,
+      "end": 73.9
+    },
+    {
+      "word": "glow",
+      "start": 74.2625,
+      "end": 74.7625
+    },
+    {
+      "word": "goad",
+      "start": 75.15,
+      "end": 75.55
+    },
+    {
+      "word": "goblin",
+      "start": 75.925,
+      "end": 76.45
+    },
+    {
+      "word": "gorgeous",
+      "start": 76.825,
+      "end": 77.5375
+    },
+    {
+      "word": "gouge",
+      "start": 77.9,
+      "end": 78.4375
+    },
+    {
+      "word": "gown",
+      "start": 78.8,
+      "end": 79.2125
+    },
+    {
+      "word": "gradient",
+      "start": 79.575,
+      "end": 80.25
+    },
+    {
+      "word": "graffiti",
+      "start": 80.6375,
+      "end": 81.225
+    },
+    {
+      "word": "granite",
+      "start": 81.5875,
+      "end": 82.0875
+    },
+    {
+      "word": "graphic",
+      "start": 82.45,
+      "end": 83.0125
+    },
+    {
+      "word": "grasp",
+      "start": 83.3625,
+      "end": 83.875
+    },
+    {
+      "word": "gratitude",
+      "start": 84.225,
+      "end": 84.8375
+    },
+    {
+      "word": "gravitate",
+      "start": 85.2125,
+      "end": 85.8875
+    },
+    {
+      "word": "graze",
+      "start": 86.275,
+      "end": 86.8625
+    },
+    {
+      "word": "greed",
+      "start": 87.2375,
+      "end": 87.7125
+    },
+    {
+      "word": "grenade",
+      "start": 88.1,
+      "end": 88.6625
+    },
+    {
+      "word": "grievance",
+      "start": 89.05,
+      "end": 89.775
+    },
+    {
+      "word": "grime",
+      "start": 90.1625,
+      "end": 90.7
+    },
+    {
+      "word": "grisly",
+      "start": 91.0875,
+      "end": 91.625
+    },
+    {
+      "word": "grocer",
+      "start": 91.975,
+      "end": 92.4875
+    },
+    {
+      "word": "grope",
+      "start": 92.875,
+      "end": 93.275
+    },
+    {
+      "word": "grotto",
+      "start": 93.6625,
+      "end": 94.2
+    }
+  ]
+}

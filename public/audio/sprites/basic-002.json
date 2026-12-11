@@ -1,0 +1,507 @@
+{
+  "audio": "basic-002.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bear",
+      "start": 0.075,
+      "end": 0.4875
+    },
+    {
+      "word": "beast",
+      "start": 0.8625,
+      "end": 1.375
+    },
+    {
+      "word": "beat",
+      "start": 1.75,
+      "end": 2.1375
+    },
+    {
+      "word": "beautiful",
+      "start": 2.5375,
+      "end": 3.125
+    },
+    {
+      "word": "beaver",
+      "start": 3.5,
+      "end": 3.95
+    },
+    {
+      "word": "because",
+      "start": 4.325,
+      "end": 4.975
+    },
+    {
+      "word": "become",
+      "start": 5.35,
+      "end": 5.9125
+    },
+    {
+      "word": "bedroom",
+      "start": 6.3,
+      "end": 6.8
+    },
+    {
+      "word": "bedsheet",
+      "start": 7.175,
+      "end": 7.6875
+    },
+    {
+      "word": "bedtime",
+      "start": 8.075,
+      "end": 8.65
+    },
+    {
+      "word": "beef",
+      "start": 9.025,
+      "end": 9.4875
+    },
+    {
+      "word": "beer",
+      "start": 9.875,
+      "end": 10.3
+    },
+    {
+      "word": "beet",
+      "start": 10.6875,
+      "end": 11.075
+    },
+    {
+      "word": "beetle",
+      "start": 11.4375,
+      "end": 11.875
+    },
+    {
+      "word": "beg",
+      "start": 12.275,
+      "end": 12.625
+    },
+    {
+      "word": "beggar",
+      "start": 13,
+      "end": 13.4125
+    },
+    {
+      "word": "begin",
+      "start": 13.8,
+      "end": 14.3125
+    },
+    {
+      "word": "behind",
+      "start": 14.675,
+      "end": 15.3125
+    },
+    {
+      "word": "believe",
+      "start": 15.675,
+      "end": 16.225
+    },
+    {
+      "word": "bell",
+      "start": 16.6125,
+      "end": 17
+    },
+    {
+      "word": "belly",
+      "start": 17.375,
+      "end": 17.775
+    },
+    {
+      "word": "below",
+      "start": 18.1375,
+      "end": 18.625
+    },
+    {
+      "word": "belt",
+      "start": 19.025,
+      "end": 19.4125
+    },
+    {
+      "word": "bench",
+      "start": 19.8,
+      "end": 20.2875
+    },
+    {
+      "word": "bend",
+      "start": 20.65,
+      "end": 21.075
+    },
+    {
+      "word": "beside",
+      "start": 21.4625,
+      "end": 22.0375
+    },
+    {
+      "word": "best",
+      "start": 22.425,
+      "end": 22.8875
+    },
+    {
+      "word": "better",
+      "start": 23.275,
+      "end": 23.625
+    },
+    {
+      "word": "bib",
+      "start": 24.025,
+      "end": 24.2875
+    },
+    {
+      "word": "bible",
+      "start": 24.3,
+      "end": 24.8
+    },
+    {
+      "word": "bicycle",
+      "start": 25.175,
+      "end": 25.775
+    },
+    {
+      "word": "big",
+      "start": 26.1625,
+      "end": 26.5
+    },
+    {
+      "word": "bill",
+      "start": 26.9,
+      "end": 27.2875
+    },
+    {
+      "word": "bind",
+      "start": 27.6875,
+      "end": 28.1375
+    },
+    {
+      "word": "bird",
+      "start": 28.525,
+      "end": 28.9
+    },
+    {
+      "word": "birth",
+      "start": 29.3,
+      "end": 29.7
+    },
+    {
+      "word": "biscuit",
+      "start": 30.0875,
+      "end": 30.575
+    },
+    {
+      "word": "bit",
+      "start": 30.95,
+      "end": 31.2875
+    },
+    {
+      "word": "bite",
+      "start": 31.675,
+      "end": 32.025
+    },
+    {
+      "word": "bitter",
+      "start": 32.3625,
+      "end": 32.775
+    },
+    {
+      "word": "blackberry",
+      "start": 33.1375,
+      "end": 33.7625
+    },
+    {
+      "word": "blackboard",
+      "start": 34.1375,
+      "end": 34.7625
+    },
+    {
+      "word": "blame",
+      "start": 35.1625,
+      "end": 35.6375
+    },
+    {
+      "word": "blank",
+      "start": 36,
+      "end": 36.4375
+    },
+    {
+      "word": "blanket",
+      "start": 36.8375,
+      "end": 37.4125
+    },
+    {
+      "word": "blend",
+      "start": 37.7875,
+      "end": 38.2625
+    },
+    {
+      "word": "blind",
+      "start": 38.6625,
+      "end": 39.225
+    },
+    {
+      "word": "block",
+      "start": 39.6,
+      "end": 40.0375
+    },
+    {
+      "word": "blond",
+      "start": 40.4375,
+      "end": 41.025
+    },
+    {
+      "word": "blood",
+      "start": 41.425,
+      "end": 41.8
+    },
+    {
+      "word": "blouse",
+      "start": 42.175,
+      "end": 42.725
+    },
+    {
+      "word": "blow",
+      "start": 43.1125,
+      "end": 43.5375
+    },
+    {
+      "word": "blue",
+      "start": 43.9125,
+      "end": 44.3125
+    },
+    {
+      "word": "blueberry",
+      "start": 44.6625,
+      "end": 45.2375
+    },
+    {
+      "word": "board",
+      "start": 45.625,
+      "end": 46.025
+    },
+    {
+      "word": "boat",
+      "start": 46.4125,
+      "end": 46.8
+    },
+    {
+      "word": "body",
+      "start": 47.1875,
+      "end": 47.6
+    },
+    {
+      "word": "bolt",
+      "start": 47.95,
+      "end": 48.5375
+    },
+    {
+      "word": "bomb",
+      "start": 48.925,
+      "end": 49.3375
+    },
+    {
+      "word": "bone",
+      "start": 49.7125,
+      "end": 50.15
+    },
+    {
+      "word": "book",
+      "start": 50.5125,
+      "end": 50.825
+    },
+    {
+      "word": "bookcase",
+      "start": 51.2125,
+      "end": 51.875
+    },
+    {
+      "word": "bookmark",
+      "start": 52.2625,
+      "end": 52.7875
+    },
+    {
+      "word": "bookstore",
+      "start": 53.1625,
+      "end": 53.7625
+    },
+    {
+      "word": "boot",
+      "start": 54.1375,
+      "end": 54.525
+    },
+    {
+      "word": "booth",
+      "start": 54.9125,
+      "end": 55.325
+    },
+    {
+      "word": "bored",
+      "start": 55.7125,
+      "end": 56.0875
+    },
+    {
+      "word": "boring",
+      "start": 56.475,
+      "end": 56.875
+    },
+    {
+      "word": "born",
+      "start": 57.2625,
+      "end": 57.675
+    },
+    {
+      "word": "borrow",
+      "start": 58.0625,
+      "end": 58.525
+    },
+    {
+      "word": "boss",
+      "start": 58.9,
+      "end": 59.4125
+    },
+    {
+      "word": "both",
+      "start": 59.8,
+      "end": 60.225
+    },
+    {
+      "word": "bottom",
+      "start": 60.5875,
+      "end": 61.05
+    },
+    {
+      "word": "bounce",
+      "start": 61.425,
+      "end": 61.95
+    },
+    {
+      "word": "bound",
+      "start": 62.3375,
+      "end": 62.775
+    },
+    {
+      "word": "bowl",
+      "start": 63.1625,
+      "end": 63.525
+    },
+    {
+      "word": "box",
+      "start": 63.9125,
+      "end": 64.4375
+    },
+    {
+      "word": "boy",
+      "start": 64.825,
+      "end": 65.15
+    },
+    {
+      "word": "boyfriend",
+      "start": 65.5125,
+      "end": 66.1625
+    },
+    {
+      "word": "braid",
+      "start": 66.5625,
+      "end": 67
+    },
+    {
+      "word": "brain",
+      "start": 67.375,
+      "end": 67.825
+    },
+    {
+      "word": "branch",
+      "start": 68.2125,
+      "end": 68.75
+    },
+    {
+      "word": "brass",
+      "start": 69.1375,
+      "end": 69.7
+    },
+    {
+      "word": "brave",
+      "start": 70.0875,
+      "end": 70.575
+    },
+    {
+      "word": "bread",
+      "start": 70.975,
+      "end": 71.35
+    },
+    {
+      "word": "break",
+      "start": 71.7375,
+      "end": 72.1625
+    },
+    {
+      "word": "breath",
+      "start": 72.5375,
+      "end": 73.0125
+    },
+    {
+      "word": "breathe",
+      "start": 73.3875,
+      "end": 73.85
+    },
+    {
+      "word": "breeze",
+      "start": 74.2375,
+      "end": 74.825
+    },
+    {
+      "word": "brick",
+      "start": 75.2125,
+      "end": 75.6
+    },
+    {
+      "word": "bridge",
+      "start": 75.975,
+      "end": 76.4375
+    },
+    {
+      "word": "bright",
+      "start": 76.8125,
+      "end": 77.1875
+    },
+    {
+      "word": "bring",
+      "start": 77.5625,
+      "end": 77.9875
+    },
+    {
+      "word": "broccoli",
+      "start": 78.35,
+      "end": 78.925
+    },
+    {
+      "word": "broken",
+      "start": 79.3125,
+      "end": 79.825
+    },
+    {
+      "word": "brook",
+      "start": 80.2,
+      "end": 80.5375
+    },
+    {
+      "word": "brother",
+      "start": 80.9125,
+      "end": 81.3
+    },
+    {
+      "word": "brow",
+      "start": 81.7,
+      "end": 82.1375
+    },
+    {
+      "word": "brown",
+      "start": 82.5375,
+      "end": 83.0375
+    },
+    {
+      "word": "brush",
+      "start": 83.425,
+      "end": 83.8875
+    }
+  ]
+}

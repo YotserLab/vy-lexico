@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-003.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "alms",
+      "start": 0.075,
+      "end": 0.6875
+    },
+    {
+      "word": "aloe",
+      "start": 1.05,
+      "end": 1.55
+    },
+    {
+      "word": "aloof",
+      "start": 1.9125,
+      "end": 2.5125
+    },
+    {
+      "word": "alpaca",
+      "start": 2.875,
+      "end": 3.5125
+    },
+    {
+      "word": "alpha",
+      "start": 3.875,
+      "end": 4.2625
+    },
+    {
+      "word": "alpine",
+      "start": 4.6625,
+      "end": 5.1625
+    },
+    {
+      "word": "alteration",
+      "start": 5.5625,
+      "end": 6.3
+    },
+    {
+      "word": "altercation",
+      "start": 6.7125,
+      "end": 7.5625
+    },
+    {
+      "word": "alternative",
+      "start": 7.95,
+      "end": 8.75
+    },
+    {
+      "word": "altruism",
+      "start": 9.15,
+      "end": 9.9
+    },
+    {
+      "word": "altruistic",
+      "start": 10.2625,
+      "end": 11.075
+    },
+    {
+      "word": "alum",
+      "start": 11.4625,
+      "end": 11.925
+    },
+    {
+      "word": "amalgam",
+      "start": 12.2625,
+      "end": 12.925
+    },
+    {
+      "word": "amalgamate",
+      "start": 13.3125,
+      "end": 14.025
+    },
+    {
+      "word": "amaranth",
+      "start": 14.3875,
+      "end": 14.9875
+    },
+    {
+      "word": "amaryllis",
+      "start": 15.3625,
+      "end": 16.1625
+    },
+    {
+      "word": "amatory",
+      "start": 16.525,
+      "end": 17.2125
+    },
+    {
+      "word": "amazon",
+      "start": 17.575,
+      "end": 18.1125
+    },
+    {
+      "word": "ambiance",
+      "start": 18.4875,
+      "end": 19.125
+    },
+    {
+      "word": "ambidexterity",
+      "start": 19.5,
+      "end": 20.45
+    },
+    {
+      "word": "ambient",
+      "start": 20.8125,
+      "end": 21.325
+    },
+    {
+      "word": "ambivalent",
+      "start": 21.725,
+      "end": 22.5375
+    },
+    {
+      "word": "ambrosia",
+      "start": 22.9375,
+      "end": 23.6125
+    },
+    {
+      "word": "ambulatory",
+      "start": 23.975,
+      "end": 24.825
+    },
+    {
+      "word": "ameliorate",
+      "start": 25.2,
+      "end": 26
+    },
+    {
+      "word": "amenable",
+      "start": 26.3625,
+      "end": 27.0125
+    },
+    {
+      "word": "amendment",
+      "start": 27.4,
+      "end": 28.0875
+    },
+    {
+      "word": "amethyst",
+      "start": 28.4375,
+      "end": 29.1375
+    },
+    {
+      "word": "amiable",
+      "start": 29.4875,
+      "end": 30.1
+    },
+    {
+      "word": "amicable",
+      "start": 30.4625,
+      "end": 31.075
+    },
+    {
+      "word": "amino",
+      "start": 31.4375,
+      "end": 32.075
+    },
+    {
+      "word": "amiss",
+      "start": 32.425,
+      "end": 33.0875
+    },
+    {
+      "word": "amity",
+      "start": 33.45,
+      "end": 33.95
+    },
+    {
+      "word": "ammeter",
+      "start": 34.35,
+      "end": 34.95
+    },
+    {
+      "word": "ammo",
+      "start": 35.3125,
+      "end": 35.775
+    },
+    {
+      "word": "amnesia",
+      "start": 36.175,
+      "end": 36.8375
+    },
+    {
+      "word": "amoeba",
+      "start": 37.2,
+      "end": 37.7875
+    },
+    {
+      "word": "amoral",
+      "start": 38.1875,
+      "end": 38.75
+    },
+    {
+      "word": "amorous",
+      "start": 39.125,
+      "end": 39.7625
+    },
+    {
+      "word": "amorphous",
+      "start": 40.125,
+      "end": 40.8875
+    },
+    {
+      "word": "amortize",
+      "start": 41.25,
+      "end": 42.025
+    },
+    {
+      "word": "ampere",
+      "start": 42.4,
+      "end": 42.8875
+    },
+    {
+      "word": "amphibious",
+      "start": 43.25,
+      "end": 44.0625
+    },
+    {
+      "word": "amphitheater",
+      "start": 44.4625,
+      "end": 45.2375
+    },
+    {
+      "word": "amphora",
+      "start": 45.625,
+      "end": 46.075
+    },
+    {
+      "word": "ample",
+      "start": 46.4625,
+      "end": 46.9625
+    },
+    {
+      "word": "amplitude",
+      "start": 47.3375,
+      "end": 47.9875
+    },
+    {
+      "word": "ampule",
+      "start": 48.3875,
+      "end": 48.9
+    },
+    {
+      "word": "amuck",
+      "start": 49.25,
+      "end": 49.7875
+    },
+    {
+      "word": "amusement",
+      "start": 50.175,
+      "end": 50.9375
+    },
+    {
+      "word": "anachronism",
+      "start": 51.325,
+      "end": 52.1625
+    },
+    {
+      "word": "anaerobic",
+      "start": 52.5375,
+      "end": 53.25
+    },
+    {
+      "word": "anagram",
+      "start": 53.625,
+      "end": 54.3125
+    },
+    {
+      "word": "analgesic",
+      "start": 54.7125,
+      "end": 55.5625
+    },
+    {
+      "word": "analogous",
+      "start": 55.925,
+      "end": 56.725
+    },
+    {
+      "word": "analytic",
+      "start": 57.075,
+      "end": 57.6625
+    },
+    {
+      "word": "anarchist",
+      "start": 58.05,
+      "end": 58.7875
+    },
+    {
+      "word": "anarchy",
+      "start": 59.1375,
+      "end": 59.7375
+    },
+    {
+      "word": "anathema",
+      "start": 60.1125,
+      "end": 60.6875
+    },
+    {
+      "word": "ancestry",
+      "start": 61.05,
+      "end": 61.825
+    },
+    {
+      "word": "anchorage",
+      "start": 62.2,
+      "end": 62.85
+    },
+    {
+      "word": "anchoret",
+      "start": 63.2,
+      "end": 63.7375
+    },
+    {
+      "word": "anchovy",
+      "start": 64.1,
+      "end": 64.8
+    },
+    {
+      "word": "andante",
+      "start": 65.15,
+      "end": 65.825
+    },
+    {
+      "word": "andiron",
+      "start": 66.225,
+      "end": 66.8125
+    },
+    {
+      "word": "androgen",
+      "start": 67.2125,
+      "end": 67.8125
+    },
+    {
+      "word": "android",
+      "start": 68.2,
+      "end": 68.8
+    },
+    {
+      "word": "anecdote",
+      "start": 69.175,
+      "end": 69.8125
+    },
+    {
+      "word": "anemometer",
+      "start": 70.1875,
+      "end": 70.9
+    },
+    {
+      "word": "anemone",
+      "start": 71.2875,
+      "end": 71.9125
+    },
+    {
+      "word": "anesthetic",
+      "start": 72.3,
+      "end": 73.0875
+    },
+    {
+      "word": "anew",
+      "start": 73.4375,
+      "end": 73.95
+    },
+    {
+      "word": "angelic",
+      "start": 74.35,
+      "end": 74.9875
+    },
+    {
+      "word": "angina",
+      "start": 75.3625,
+      "end": 76.05
+    },
+    {
+      "word": "angler",
+      "start": 76.4125,
+      "end": 76.8875
+    },
+    {
+      "word": "angora",
+      "start": 77.2375,
+      "end": 77.7375
+    },
+    {
+      "word": "angst",
+      "start": 78.15,
+      "end": 78.6125
+    },
+    {
+      "word": "angular",
+      "start": 78.975,
+      "end": 79.55
+    },
+    {
+      "word": "aniline",
+      "start": 79.9125,
+      "end": 80.4625
+    },
+    {
+      "word": "animadversion",
+      "start": 80.8375,
+      "end": 81.7375
+    },
+    {
+      "word": "animalism",
+      "start": 82.125,
+      "end": 82.8625
+    },
+    {
+      "word": "animism",
+      "start": 83.2375,
+      "end": 83.85
+    },
+    {
+      "word": "animosity",
+      "start": 84.2,
+      "end": 84.975
+    },
+    {
+      "word": "animus",
+      "start": 85.35,
+      "end": 85.9375
+    },
+    {
+      "word": "anklet",
+      "start": 86.3125,
+      "end": 86.825
+    },
+    {
+      "word": "annals",
+      "start": 87.1875,
+      "end": 87.7625
+    },
+    {
+      "word": "anneal",
+      "start": 88.1125,
+      "end": 88.725
+    },
+    {
+      "word": "annex",
+      "start": 89.1125,
+      "end": 89.675
+    },
+    {
+      "word": "annihilation",
+      "start": 90.0625,
+      "end": 90.925
+    },
+    {
+      "word": "annotate",
+      "start": 91.3125,
+      "end": 91.975
+    },
+    {
+      "word": "annoyance",
+      "start": 92.3125,
+      "end": 93.1
+    },
+    {
+      "word": "annuity",
+      "start": 93.4625,
+      "end": 94.1375
+    },
+    {
+      "word": "annul",
+      "start": 94.5,
+      "end": 94.9875
+    },
+    {
+      "word": "anodyne",
+      "start": 95.35,
+      "end": 95.9625
+    },
+    {
+      "word": "anoint",
+      "start": 96.3125,
+      "end": 96.9375
+    },
+    {
+      "word": "anomalous",
+      "start": 97.3125,
+      "end": 98.1125
+    },
+    {
+      "word": "anomaly",
+      "start": 98.4625,
+      "end": 99.1
+    },
+    {
+      "word": "anorexia",
+      "start": 99.4875,
+      "end": 100.1875
+    },
+    {
+      "word": "antacid",
+      "start": 100.55,
+      "end": 101.1875
+    },
+    {
+      "word": "antagonism",
+      "start": 101.5625,
+      "end": 102.4875
+    }
+  ]
+}

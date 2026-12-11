@@ -1,0 +1,507 @@
+{
+  "audio": "basic-008.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "fear",
+      "start": 0.05,
+      "end": 0.5625
+    },
+    {
+      "word": "feast",
+      "start": 0.975,
+      "end": 1.575
+    },
+    {
+      "word": "feature",
+      "start": 1.9875,
+      "end": 2.4875
+    },
+    {
+      "word": "fee",
+      "start": 2.85,
+      "end": 3.3125
+    },
+    {
+      "word": "feed",
+      "start": 3.6875,
+      "end": 4.1875
+    },
+    {
+      "word": "feel",
+      "start": 4.55,
+      "end": 5.1
+    },
+    {
+      "word": "feeling",
+      "start": 5.575,
+      "end": 6.075
+    },
+    {
+      "word": "fell",
+      "start": 6.4125,
+      "end": 6.95
+    },
+    {
+      "word": "felt",
+      "start": 7.3375,
+      "end": 7.8125
+    },
+    {
+      "word": "fence",
+      "start": 8.2125,
+      "end": 8.825
+    },
+    {
+      "word": "fern",
+      "start": 9.2375,
+      "end": 9.6875
+    },
+    {
+      "word": "ferret",
+      "start": 10.1625,
+      "end": 10.6125
+    },
+    {
+      "word": "festival",
+      "start": 11.075,
+      "end": 11.675
+    },
+    {
+      "word": "fetch",
+      "start": 12.05,
+      "end": 12.625
+    },
+    {
+      "word": "fever",
+      "start": 13.0125,
+      "end": 13.5
+    },
+    {
+      "word": "few",
+      "start": 13.875,
+      "end": 14.3625
+    },
+    {
+      "word": "fiber",
+      "start": 14.725,
+      "end": 15.25
+    },
+    {
+      "word": "fiction",
+      "start": 15.7125,
+      "end": 16.2375
+    },
+    {
+      "word": "fierce",
+      "start": 16.6125,
+      "end": 17.2375
+    },
+    {
+      "word": "fifteen",
+      "start": 17.675,
+      "end": 18.2875
+    },
+    {
+      "word": "fifth",
+      "start": 18.6625,
+      "end": 19.2
+    },
+    {
+      "word": "fifty",
+      "start": 19.625,
+      "end": 20.1625
+    },
+    {
+      "word": "fight",
+      "start": 20.55,
+      "end": 21.0125
+    },
+    {
+      "word": "fighter",
+      "start": 21.4875,
+      "end": 21.925
+    },
+    {
+      "word": "figure",
+      "start": 22.275,
+      "end": 22.775
+    },
+    {
+      "word": "file",
+      "start": 23.1125,
+      "end": 23.65
+    },
+    {
+      "word": "film",
+      "start": 24.0375,
+      "end": 24.5875
+    },
+    {
+      "word": "filter",
+      "start": 25.0375,
+      "end": 25.5
+    },
+    {
+      "word": "fin",
+      "start": 25.8875,
+      "end": 26.2875
+    },
+    {
+      "word": "finally",
+      "start": 26.7375,
+      "end": 27.275
+    },
+    {
+      "word": "find",
+      "start": 27.6375,
+      "end": 28.2375
+    },
+    {
+      "word": "fine",
+      "start": 28.6,
+      "end": 29.1375
+    },
+    {
+      "word": "finger",
+      "start": 29.5875,
+      "end": 30
+    },
+    {
+      "word": "fingernail",
+      "start": 30.45,
+      "end": 31.0875
+    },
+    {
+      "word": "fir",
+      "start": 31.4375,
+      "end": 31.9
+    },
+    {
+      "word": "fire",
+      "start": 32.3125,
+      "end": 32.8125
+    },
+    {
+      "word": "firefly",
+      "start": 33.3125,
+      "end": 33.975
+    },
+    {
+      "word": "firewood",
+      "start": 34.45,
+      "end": 35
+    },
+    {
+      "word": "firm",
+      "start": 35.3875,
+      "end": 35.925
+    },
+    {
+      "word": "first",
+      "start": 36.325,
+      "end": 36.9125
+    },
+    {
+      "word": "fisherman",
+      "start": 37.325,
+      "end": 37.9375
+    },
+    {
+      "word": "fist",
+      "start": 38.3375,
+      "end": 38.9
+    },
+    {
+      "word": "fit",
+      "start": 39.2625,
+      "end": 39.7125
+    },
+    {
+      "word": "fix",
+      "start": 40.075,
+      "end": 40.575
+    },
+    {
+      "word": "fizz",
+      "start": 40.95,
+      "end": 41.525
+    },
+    {
+      "word": "flag",
+      "start": 41.9,
+      "end": 42.4125
+    },
+    {
+      "word": "flame",
+      "start": 42.775,
+      "end": 43.3
+    },
+    {
+      "word": "flannel",
+      "start": 43.675,
+      "end": 44.2
+    },
+    {
+      "word": "flare",
+      "start": 44.5875,
+      "end": 45.1375
+    },
+    {
+      "word": "flash",
+      "start": 45.5125,
+      "end": 46.1375
+    },
+    {
+      "word": "flask",
+      "start": 46.5,
+      "end": 47.0875
+    },
+    {
+      "word": "flat",
+      "start": 47.5125,
+      "end": 47.9625
+    },
+    {
+      "word": "flavor",
+      "start": 48.3875,
+      "end": 48.9125
+    },
+    {
+      "word": "flea",
+      "start": 49.2625,
+      "end": 49.725
+    },
+    {
+      "word": "fleece",
+      "start": 50.125,
+      "end": 50.75
+    },
+    {
+      "word": "flesh",
+      "start": 51.1,
+      "end": 51.7125
+    },
+    {
+      "word": "flick",
+      "start": 52.125,
+      "end": 52.5625
+    },
+    {
+      "word": "flight",
+      "start": 52.9375,
+      "end": 53.4375
+    },
+    {
+      "word": "flimsy",
+      "start": 53.7875,
+      "end": 54.4375
+    },
+    {
+      "word": "flip",
+      "start": 54.825,
+      "end": 55.2875
+    },
+    {
+      "word": "flipper",
+      "start": 55.7,
+      "end": 56.175
+    },
+    {
+      "word": "float",
+      "start": 56.575,
+      "end": 57.0875
+    },
+    {
+      "word": "flood",
+      "start": 57.4625,
+      "end": 57.95
+    },
+    {
+      "word": "floor",
+      "start": 58.2875,
+      "end": 58.8875
+    },
+    {
+      "word": "florist",
+      "start": 59.2375,
+      "end": 59.925
+    },
+    {
+      "word": "floss",
+      "start": 60.3,
+      "end": 60.9125
+    },
+    {
+      "word": "flour",
+      "start": 61.275,
+      "end": 61.8
+    },
+    {
+      "word": "flower",
+      "start": 62.1625,
+      "end": 62.7125
+    },
+    {
+      "word": "flu",
+      "start": 63.1375,
+      "end": 63.6
+    },
+    {
+      "word": "fluff",
+      "start": 63.95,
+      "end": 64.5
+    },
+    {
+      "word": "fluke",
+      "start": 64.9,
+      "end": 65.325
+    },
+    {
+      "word": "flunk",
+      "start": 65.7125,
+      "end": 66.225
+    },
+    {
+      "word": "flutter",
+      "start": 66.6,
+      "end": 67.0625
+    },
+    {
+      "word": "fly",
+      "start": 67.4125,
+      "end": 67.9375
+    },
+    {
+      "word": "foal",
+      "start": 68.3,
+      "end": 68.8125
+    },
+    {
+      "word": "fob",
+      "start": 69.175,
+      "end": 69.6375
+    },
+    {
+      "word": "fodder",
+      "start": 70.025,
+      "end": 70.5125
+    },
+    {
+      "word": "fog",
+      "start": 70.8875,
+      "end": 71.2875
+    },
+    {
+      "word": "foggy",
+      "start": 71.7,
+      "end": 72.225
+    },
+    {
+      "word": "fold",
+      "start": 72.6125,
+      "end": 73.1125
+    },
+    {
+      "word": "folk",
+      "start": 73.5125,
+      "end": 73.8625
+    },
+    {
+      "word": "follow",
+      "start": 74.2625,
+      "end": 74.7625
+    },
+    {
+      "word": "fond",
+      "start": 75.1625,
+      "end": 75.5125
+    },
+    {
+      "word": "font",
+      "start": 75.9125,
+      "end": 76.4875
+    },
+    {
+      "word": "fool",
+      "start": 76.8375,
+      "end": 77.4
+    },
+    {
+      "word": "foolish",
+      "start": 77.875,
+      "end": 78.45
+    },
+    {
+      "word": "foot",
+      "start": 78.8125,
+      "end": 79.3
+    },
+    {
+      "word": "football",
+      "start": 79.725,
+      "end": 80.325
+    },
+    {
+      "word": "footstep",
+      "start": 80.7125,
+      "end": 81.4
+    },
+    {
+      "word": "for",
+      "start": 81.7375,
+      "end": 82.225
+    },
+    {
+      "word": "forbid",
+      "start": 82.6125,
+      "end": 83.025
+    },
+    {
+      "word": "ford",
+      "start": 83.4,
+      "end": 83.8875
+    },
+    {
+      "word": "forecast",
+      "start": 84.3,
+      "end": 85.0875
+    },
+    {
+      "word": "forehead",
+      "start": 85.5375,
+      "end": 86.075
+    },
+    {
+      "word": "foreign",
+      "start": 86.475,
+      "end": 86.9625
+    },
+    {
+      "word": "forest",
+      "start": 87.35,
+      "end": 87.975
+    },
+    {
+      "word": "forget",
+      "start": 88.3625,
+      "end": 88.8625
+    },
+    {
+      "word": "forgive",
+      "start": 89.2,
+      "end": 89.8375
+    },
+    {
+      "word": "fork",
+      "start": 90.225,
+      "end": 90.675
+    },
+    {
+      "word": "form",
+      "start": 91.0625,
+      "end": 91.625
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-013.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "ego",
+      "start": 0.1,
+      "end": 0.55
+    },
+    {
+      "word": "elastic",
+      "start": 0.9125,
+      "end": 1.675
+    },
+    {
+      "word": "election",
+      "start": 2.0625,
+      "end": 2.6875
+    },
+    {
+      "word": "electricity",
+      "start": 3.0375,
+      "end": 3.825
+    },
+    {
+      "word": "elegant",
+      "start": 4.2125,
+      "end": 4.8375
+    },
+    {
+      "word": "elevation",
+      "start": 5.225,
+      "end": 5.95
+    },
+    {
+      "word": "eligible",
+      "start": 6.3375,
+      "end": 6.95
+    },
+    {
+      "word": "elk",
+      "start": 7.3625,
+      "end": 7.8125
+    },
+    {
+      "word": "elude",
+      "start": 8.1625,
+      "end": 8.65
+    },
+    {
+      "word": "embark",
+      "start": 9.025,
+      "end": 9.6125
+    },
+    {
+      "word": "embed",
+      "start": 9.9875,
+      "end": 10.4875
+    },
+    {
+      "word": "embrace",
+      "start": 10.875,
+      "end": 11.6125
+    },
+    {
+      "word": "emerald",
+      "start": 11.975,
+      "end": 12.475
+    },
+    {
+      "word": "emigrate",
+      "start": 12.8625,
+      "end": 13.4625
+    },
+    {
+      "word": "emit",
+      "start": 13.8125,
+      "end": 14.2375
+    },
+    {
+      "word": "emperor",
+      "start": 14.6125,
+      "end": 15.1375
+    },
+    {
+      "word": "empirical",
+      "start": 15.5,
+      "end": 16.3125
+    },
+    {
+      "word": "employer",
+      "start": 16.6875,
+      "end": 17.325
+    },
+    {
+      "word": "emulate",
+      "start": 17.7125,
+      "end": 18.2875
+    },
+    {
+      "word": "enchant",
+      "start": 18.675,
+      "end": 19.4
+    },
+    {
+      "word": "encode",
+      "start": 19.7875,
+      "end": 20.375
+    },
+    {
+      "word": "encourage",
+      "start": 20.75,
+      "end": 21.5125
+    },
+    {
+      "word": "endeavor",
+      "start": 21.8875,
+      "end": 22.5125
+    },
+    {
+      "word": "endorse",
+      "start": 22.9,
+      "end": 23.6125
+    },
+    {
+      "word": "endure",
+      "start": 24,
+      "end": 24.475
+    },
+    {
+      "word": "engage",
+      "start": 24.8625,
+      "end": 25.6
+    },
+    {
+      "word": "engrave",
+      "start": 25.975,
+      "end": 26.65
+    },
+    {
+      "word": "enjoyable",
+      "start": 27.025,
+      "end": 27.75
+    },
+    {
+      "word": "enlighten",
+      "start": 28.15,
+      "end": 28.7125
+    },
+    {
+      "word": "enrage",
+      "start": 29.1125,
+      "end": 29.85
+    },
+    {
+      "word": "ensemble",
+      "start": 30.225,
+      "end": 30.7625
+    },
+    {
+      "word": "entail",
+      "start": 31.1625,
+      "end": 31.8125
+    },
+    {
+      "word": "entertainment",
+      "start": 32.2,
+      "end": 33.025
+    },
+    {
+      "word": "entice",
+      "start": 33.425,
+      "end": 34.125
+    },
+    {
+      "word": "entitle",
+      "start": 34.5125,
+      "end": 35.2
+    },
+    {
+      "word": "envious",
+      "start": 35.5625,
+      "end": 36.2625
+    },
+    {
+      "word": "envy",
+      "start": 36.6375,
+      "end": 37.1125
+    },
+    {
+      "word": "epidemic",
+      "start": 37.475,
+      "end": 38.1625
+    },
+    {
+      "word": "equally",
+      "start": 38.5125,
+      "end": 39.0875
+    },
+    {
+      "word": "equator",
+      "start": 39.4625,
+      "end": 40.1125
+    },
+    {
+      "word": "equivalent",
+      "start": 40.5,
+      "end": 41.175
+    },
+    {
+      "word": "erect",
+      "start": 41.55,
+      "end": 42.05
+    },
+    {
+      "word": "err",
+      "start": 42.425,
+      "end": 42.8375
+    },
+    {
+      "word": "eruption",
+      "start": 43.225,
+      "end": 43.9
+    },
+    {
+      "word": "essence",
+      "start": 44.3,
+      "end": 44.9
+    },
+    {
+      "word": "establish",
+      "start": 45.275,
+      "end": 46.1625
+    },
+    {
+      "word": "estimate",
+      "start": 46.5375,
+      "end": 47.1
+    },
+    {
+      "word": "ethical",
+      "start": 47.4875,
+      "end": 48.025
+    },
+    {
+      "word": "euphoria",
+      "start": 48.3875,
+      "end": 49.1625
+    },
+    {
+      "word": "evaluation",
+      "start": 49.5375,
+      "end": 50.5125
+    },
+    {
+      "word": "evenly",
+      "start": 50.8625,
+      "end": 51.3875
+    },
+    {
+      "word": "everlasting",
+      "start": 51.75,
+      "end": 52.5625
+    },
+    {
+      "word": "evoke",
+      "start": 52.9125,
+      "end": 53.4625
+    },
+    {
+      "word": "exaggerate",
+      "start": 53.85,
+      "end": 54.6875
+    },
+    {
+      "word": "exasperate",
+      "start": 55.05,
+      "end": 55.95
+    },
+    {
+      "word": "excellence",
+      "start": 56.3375,
+      "end": 57.0375
+    },
+    {
+      "word": "excerpt",
+      "start": 57.3875,
+      "end": 57.9375
+    },
+    {
+      "word": "excitement",
+      "start": 58.3,
+      "end": 58.9875
+    },
+    {
+      "word": "exclusive",
+      "start": 59.35,
+      "end": 60.025
+    },
+    {
+      "word": "execution",
+      "start": 60.4125,
+      "end": 61.2
+    },
+    {
+      "word": "exhale",
+      "start": 61.6,
+      "end": 62.225
+    },
+    {
+      "word": "exhibit",
+      "start": 62.6,
+      "end": 63.2
+    },
+    {
+      "word": "existence",
+      "start": 63.575,
+      "end": 64.3625
+    },
+    {
+      "word": "expansion",
+      "start": 64.75,
+      "end": 65.5375
+    },
+    {
+      "word": "expel",
+      "start": 65.9125,
+      "end": 66.525
+    },
+    {
+      "word": "experiment",
+      "start": 66.875,
+      "end": 67.7375
+    },
+    {
+      "word": "expire",
+      "start": 68.1125,
+      "end": 68.8
+    },
+    {
+      "word": "explode",
+      "start": 69.15,
+      "end": 69.8625
+    },
+    {
+      "word": "explosive",
+      "start": 70.225,
+      "end": 71.0125
+    },
+    {
+      "word": "expression",
+      "start": 71.3625,
+      "end": 72.05
+    },
+    {
+      "word": "extend",
+      "start": 72.4125,
+      "end": 73.05
+    },
+    {
+      "word": "exterior",
+      "start": 73.4125,
+      "end": 74.075
+    },
+    {
+      "word": "extinction",
+      "start": 74.4375,
+      "end": 75.2375
+    },
+    {
+      "word": "extravagant",
+      "start": 75.5875,
+      "end": 76.3625
+    },
+    {
+      "word": "eyewitness",
+      "start": 76.75,
+      "end": 77.475
+    },
+    {
+      "word": "fabricate",
+      "start": 77.925,
+      "end": 78.6125
+    },
+    {
+      "word": "facilitate",
+      "start": 79,
+      "end": 79.7
+    },
+    {
+      "word": "faculty",
+      "start": 80.125,
+      "end": 80.7
+    },
+    {
+      "word": "failure",
+      "start": 81.0875,
+      "end": 81.675
+    },
+    {
+      "word": "faith",
+      "start": 82.025,
+      "end": 82.5625
+    },
+    {
+      "word": "fame",
+      "start": 82.925,
+      "end": 83.4625
+    },
+    {
+      "word": "fancy",
+      "start": 83.85,
+      "end": 84.4125
+    },
+    {
+      "word": "farming",
+      "start": 84.8125,
+      "end": 85.425
+    },
+    {
+      "word": "fasten",
+      "start": 85.9,
+      "end": 86.425
+    },
+    {
+      "word": "fatigue",
+      "start": 86.825,
+      "end": 87.3625
+    },
+    {
+      "word": "favorable",
+      "start": 87.7375,
+      "end": 88.3875
+    },
+    {
+      "word": "fearful",
+      "start": 88.8875,
+      "end": 89.45
+    },
+    {
+      "word": "feat",
+      "start": 89.9125,
+      "end": 90.15
+    },
+    {
+      "word": "feeble",
+      "start": 90.15,
+      "end": 90.625
+    },
+    {
+      "word": "fellow",
+      "start": 91.1,
+      "end": 91.525
+    },
+    {
+      "word": "feminine",
+      "start": 91.9125,
+      "end": 92.45
+    },
+    {
+      "word": "ferocious",
+      "start": 92.875,
+      "end": 93.675
+    },
+    {
+      "word": "fertilizer",
+      "start": 94.1375,
+      "end": 94.8125
+    },
+    {
+      "word": "feud",
+      "start": 95.2125,
+      "end": 95.7375
+    },
+    {
+      "word": "fickle",
+      "start": 96.1125,
+      "end": 96.575
+    },
+    {
+      "word": "fiddle",
+      "start": 96.9875,
+      "end": 97.3875
+    },
+    {
+      "word": "fiery",
+      "start": 97.8125,
+      "end": 98.35
+    },
+    {
+      "word": "figurative",
+      "start": 98.85,
+      "end": 99.4125
+    },
+    {
+      "word": "filthy",
+      "start": 99.85,
+      "end": 100.425
+    },
+    {
+      "word": "financial",
+      "start": 100.8,
+      "end": 101.55
+    }
+  ]
+}

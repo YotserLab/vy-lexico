@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-011.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "congress",
+      "start": 0.0625,
+      "end": 0.7375
+    },
+    {
+      "word": "conical",
+      "start": 1.1375,
+      "end": 1.7375
+    },
+    {
+      "word": "conjecture",
+      "start": 2.1,
+      "end": 2.775
+    },
+    {
+      "word": "conjugate",
+      "start": 3.15,
+      "end": 3.8
+    },
+    {
+      "word": "conjure",
+      "start": 4.15,
+      "end": 4.65
+    },
+    {
+      "word": "connoisseur",
+      "start": 5.0375,
+      "end": 5.75
+    },
+    {
+      "word": "connote",
+      "start": 6.1125,
+      "end": 6.675
+    },
+    {
+      "word": "conquer",
+      "start": 7.05,
+      "end": 7.5375
+    },
+    {
+      "word": "conscience",
+      "start": 7.925,
+      "end": 8.6875
+    },
+    {
+      "word": "consciousness",
+      "start": 9.0875,
+      "end": 9.95
+    },
+    {
+      "word": "consecrate",
+      "start": 10.35,
+      "end": 11.0875
+    },
+    {
+      "word": "consensus",
+      "start": 11.4875,
+      "end": 12.3375
+    },
+    {
+      "word": "consent",
+      "start": 12.7,
+      "end": 13.425
+    },
+    {
+      "word": "consequence",
+      "start": 13.825,
+      "end": 14.675
+    },
+    {
+      "word": "conservative",
+      "start": 15.0625,
+      "end": 15.9
+    },
+    {
+      "word": "consider",
+      "start": 16.275,
+      "end": 16.95
+    },
+    {
+      "word": "considerate",
+      "start": 17.325,
+      "end": 18.025
+    },
+    {
+      "word": "consideration",
+      "start": 18.4,
+      "end": 19.4
+    },
+    {
+      "word": "consist",
+      "start": 19.775,
+      "end": 20.5125
+    },
+    {
+      "word": "consistent",
+      "start": 20.9,
+      "end": 21.6375
+    },
+    {
+      "word": "consolidate",
+      "start": 22.025,
+      "end": 22.8
+    },
+    {
+      "word": "consonant",
+      "start": 23.175,
+      "end": 23.775
+    },
+    {
+      "word": "conspicuous",
+      "start": 24.15,
+      "end": 25.15
+    },
+    {
+      "word": "constant",
+      "start": 25.5,
+      "end": 26.1625
+    },
+    {
+      "word": "constantly",
+      "start": 26.55,
+      "end": 27.3
+    },
+    {
+      "word": "constipation",
+      "start": 27.675,
+      "end": 28.6125
+    },
+    {
+      "word": "constituent",
+      "start": 29.0125,
+      "end": 29.85
+    },
+    {
+      "word": "constitution",
+      "start": 30.25,
+      "end": 31.025
+    },
+    {
+      "word": "constraint",
+      "start": 31.4125,
+      "end": 32.1375
+    },
+    {
+      "word": "constrict",
+      "start": 32.5125,
+      "end": 33.1875
+    },
+    {
+      "word": "construe",
+      "start": 33.55,
+      "end": 34.175
+    },
+    {
+      "word": "consul",
+      "start": 34.575,
+      "end": 35.175
+    },
+    {
+      "word": "consultant",
+      "start": 35.5125,
+      "end": 36.3625
+    },
+    {
+      "word": "consume",
+      "start": 36.7375,
+      "end": 37.2625
+    },
+    {
+      "word": "consumer",
+      "start": 37.65,
+      "end": 38.3
+    },
+    {
+      "word": "contact",
+      "start": 38.7,
+      "end": 39.3625
+    },
+    {
+      "word": "contain",
+      "start": 39.725,
+      "end": 40.3875
+    },
+    {
+      "word": "container",
+      "start": 40.775,
+      "end": 41.425
+    },
+    {
+      "word": "contaminate",
+      "start": 41.7875,
+      "end": 42.65
+    },
+    {
+      "word": "contemporary",
+      "start": 43.0375,
+      "end": 43.85
+    },
+    {
+      "word": "contempt",
+      "start": 44.225,
+      "end": 44.8125
+    },
+    {
+      "word": "content",
+      "start": 45.1875,
+      "end": 45.8375
+    },
+    {
+      "word": "contest",
+      "start": 46.2125,
+      "end": 46.9625
+    },
+    {
+      "word": "context",
+      "start": 47.3625,
+      "end": 48.075
+    },
+    {
+      "word": "contiguous",
+      "start": 48.4625,
+      "end": 49.4125
+    },
+    {
+      "word": "contingent",
+      "start": 49.7875,
+      "end": 50.5875
+    },
+    {
+      "word": "continuation",
+      "start": 50.9625,
+      "end": 51.925
+    },
+    {
+      "word": "continuity",
+      "start": 52.3,
+      "end": 53.075
+    },
+    {
+      "word": "contour",
+      "start": 53.4875,
+      "end": 54.0125
+    },
+    {
+      "word": "contract",
+      "start": 54.3875,
+      "end": 55.075
+    },
+    {
+      "word": "contractor",
+      "start": 55.4625,
+      "end": 56.2375
+    },
+    {
+      "word": "contradict",
+      "start": 56.625,
+      "end": 57.2875
+    },
+    {
+      "word": "contrary",
+      "start": 57.6625,
+      "end": 58.25
+    },
+    {
+      "word": "contrast",
+      "start": 58.65,
+      "end": 59.475
+    },
+    {
+      "word": "contribute",
+      "start": 59.85,
+      "end": 60.55
+    },
+    {
+      "word": "controversy",
+      "start": 60.9375,
+      "end": 61.7625
+    },
+    {
+      "word": "convalesce",
+      "start": 62.15,
+      "end": 62.975
+    },
+    {
+      "word": "convection",
+      "start": 63.35,
+      "end": 64.1
+    },
+    {
+      "word": "convenient",
+      "start": 64.4875,
+      "end": 65.25
+    },
+    {
+      "word": "convention",
+      "start": 65.6375,
+      "end": 66.2875
+    },
+    {
+      "word": "converge",
+      "start": 66.6625,
+      "end": 67.375
+    },
+    {
+      "word": "conversion",
+      "start": 67.75,
+      "end": 68.4625
+    },
+    {
+      "word": "convert",
+      "start": 68.825,
+      "end": 69.4125
+    },
+    {
+      "word": "convex",
+      "start": 69.8,
+      "end": 70.4625
+    },
+    {
+      "word": "conveyor",
+      "start": 70.8375,
+      "end": 71.475
+    },
+    {
+      "word": "conviction",
+      "start": 71.8625,
+      "end": 72.525
+    },
+    {
+      "word": "convince",
+      "start": 72.9125,
+      "end": 73.6125
+    },
+    {
+      "word": "convoy",
+      "start": 73.9875,
+      "end": 74.5375
+    },
+    {
+      "word": "cooperative",
+      "start": 74.925,
+      "end": 75.7
+    },
+    {
+      "word": "cope",
+      "start": 76.1,
+      "end": 76.525
+    },
+    {
+      "word": "cord",
+      "start": 76.8875,
+      "end": 77.3125
+    },
+    {
+      "word": "corporate",
+      "start": 77.6625,
+      "end": 78.2125
+    },
+    {
+      "word": "correction",
+      "start": 78.5875,
+      "end": 79.2
+    },
+    {
+      "word": "corridor",
+      "start": 79.575,
+      "end": 80.125
+    },
+    {
+      "word": "cosmetic",
+      "start": 80.4875,
+      "end": 81.25
+    },
+    {
+      "word": "cottage",
+      "start": 81.6375,
+      "end": 82.1875
+    },
+    {
+      "word": "counselor",
+      "start": 82.575,
+      "end": 83.15
+    },
+    {
+      "word": "countryside",
+      "start": 83.5375,
+      "end": 84.3
+    },
+    {
+      "word": "courier",
+      "start": 84.6875,
+      "end": 85.1625
+    },
+    {
+      "word": "courtyard",
+      "start": 85.5375,
+      "end": 86.1625
+    },
+    {
+      "word": "cowboy",
+      "start": 86.55,
+      "end": 87.125
+    },
+    {
+      "word": "craft",
+      "start": 87.4875,
+      "end": 88.025
+    },
+    {
+      "word": "crane",
+      "start": 88.4125,
+      "end": 88.9125
+    },
+    {
+      "word": "crave",
+      "start": 89.2875,
+      "end": 89.875
+    },
+    {
+      "word": "crease",
+      "start": 90.2625,
+      "end": 90.85
+    },
+    {
+      "word": "creativity",
+      "start": 91.25,
+      "end": 92.075
+    },
+    {
+      "word": "credible",
+      "start": 92.4625,
+      "end": 93.025
+    },
+    {
+      "word": "crest",
+      "start": 93.425,
+      "end": 94.0375
+    },
+    {
+      "word": "crisp",
+      "start": 94.4,
+      "end": 94.8875
+    },
+    {
+      "word": "criticism",
+      "start": 95.2625,
+      "end": 95.9875
+    },
+    {
+      "word": "crooked",
+      "start": 96.3625,
+      "end": 96.875
+    },
+    {
+      "word": "crouch",
+      "start": 97.275,
+      "end": 97.825
+    },
+    {
+      "word": "cruel",
+      "start": 98.175,
+      "end": 98.6
+    },
+    {
+      "word": "crumb",
+      "start": 98.9875,
+      "end": 99.45
+    },
+    {
+      "word": "crust",
+      "start": 99.8375,
+      "end": 100.4125
+    },
+    {
+      "word": "cube",
+      "start": 100.775,
+      "end": 101.1625
+    },
+    {
+      "word": "cuff",
+      "start": 101.5125,
+      "end": 102.0125
+    },
+    {
+      "word": "cultural",
+      "start": 102.375,
+      "end": 102.9375
+    },
+    {
+      "word": "cure",
+      "start": 103.325,
+      "end": 103.7625
+    },
+    {
+      "word": "curl",
+      "start": 104.125,
+      "end": 104.5875
+    }
+  ]
+}

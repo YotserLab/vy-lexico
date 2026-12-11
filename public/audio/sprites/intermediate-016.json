@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-016.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "inappropriate",
+      "start": 0.0875,
+      "end": 0.875
+    },
+    {
+      "word": "incense",
+      "start": 1.25,
+      "end": 1.975
+    },
+    {
+      "word": "incessant",
+      "start": 2.3625,
+      "end": 3.125
+    },
+    {
+      "word": "incision",
+      "start": 3.5125,
+      "end": 4.2
+    },
+    {
+      "word": "incline",
+      "start": 4.575,
+      "end": 5.175
+    },
+    {
+      "word": "incompetent",
+      "start": 5.5375,
+      "end": 6.3375
+    },
+    {
+      "word": "incorporate",
+      "start": 6.725,
+      "end": 7.475
+    },
+    {
+      "word": "increment",
+      "start": 7.8625,
+      "end": 8.525
+    },
+    {
+      "word": "indecisive",
+      "start": 8.925,
+      "end": 9.775
+    },
+    {
+      "word": "indicate",
+      "start": 10.1625,
+      "end": 10.775
+    },
+    {
+      "word": "indict",
+      "start": 11.1625,
+      "end": 11.675
+    },
+    {
+      "word": "indirect",
+      "start": 12.0625,
+      "end": 12.675
+    },
+    {
+      "word": "induce",
+      "start": 13.075,
+      "end": 13.7625
+    },
+    {
+      "word": "industrious",
+      "start": 14.1625,
+      "end": 15.175
+    },
+    {
+      "word": "inert",
+      "start": 15.5375,
+      "end": 16.1125
+    },
+    {
+      "word": "inexpensive",
+      "start": 16.4875,
+      "end": 17.3375
+    },
+    {
+      "word": "infantry",
+      "start": 17.7125,
+      "end": 18.4125
+    },
+    {
+      "word": "infer",
+      "start": 18.7625,
+      "end": 19.3125
+    },
+    {
+      "word": "inferno",
+      "start": 19.7,
+      "end": 20.4
+    },
+    {
+      "word": "infinity",
+      "start": 20.8,
+      "end": 21.475
+    },
+    {
+      "word": "inflate",
+      "start": 21.8625,
+      "end": 22.525
+    },
+    {
+      "word": "influence",
+      "start": 22.9,
+      "end": 23.5875
+    },
+    {
+      "word": "informant",
+      "start": 23.9375,
+      "end": 24.625
+    },
+    {
+      "word": "infrequent",
+      "start": 24.9875,
+      "end": 25.8125
+    },
+    {
+      "word": "infuse",
+      "start": 26.1875,
+      "end": 27.0375
+    },
+    {
+      "word": "inhabitant",
+      "start": 27.4125,
+      "end": 28.2
+    },
+    {
+      "word": "inherit",
+      "start": 28.575,
+      "end": 29.2375
+    },
+    {
+      "word": "inhuman",
+      "start": 29.625,
+      "end": 30.25
+    },
+    {
+      "word": "injection",
+      "start": 30.6125,
+      "end": 31.3125
+    },
+    {
+      "word": "inlet",
+      "start": 31.7,
+      "end": 32.2
+    },
+    {
+      "word": "innovate",
+      "start": 32.5875,
+      "end": 33.125
+    },
+    {
+      "word": "inquire",
+      "start": 33.4875,
+      "end": 34.25
+    },
+    {
+      "word": "insane",
+      "start": 34.625,
+      "end": 35.2875
+    },
+    {
+      "word": "insert",
+      "start": 35.6875,
+      "end": 36.2125
+    },
+    {
+      "word": "insincere",
+      "start": 36.5875,
+      "end": 37.425
+    },
+    {
+      "word": "insolent",
+      "start": 37.7875,
+      "end": 38.45
+    },
+    {
+      "word": "inspector",
+      "start": 38.825,
+      "end": 39.575
+    },
+    {
+      "word": "install",
+      "start": 39.95,
+      "end": 40.6625
+    },
+    {
+      "word": "instant",
+      "start": 41.0625,
+      "end": 41.5
+    },
+    {
+      "word": "instinct",
+      "start": 41.8875,
+      "end": 42.475
+    },
+    {
+      "word": "instruct",
+      "start": 42.8625,
+      "end": 43.5
+    },
+    {
+      "word": "insulate",
+      "start": 43.9,
+      "end": 44.525
+    },
+    {
+      "word": "insure",
+      "start": 44.925,
+      "end": 45.5
+    },
+    {
+      "word": "intake",
+      "start": 45.9,
+      "end": 46.55
+    },
+    {
+      "word": "integrate",
+      "start": 46.95,
+      "end": 47.6125
+    },
+    {
+      "word": "intellectual",
+      "start": 48.0125,
+      "end": 48.8875
+    },
+    {
+      "word": "intense",
+      "start": 49.2625,
+      "end": 50.0125
+    },
+    {
+      "word": "intent",
+      "start": 50.3875,
+      "end": 51.025
+    },
+    {
+      "word": "interaction",
+      "start": 51.425,
+      "end": 52.1625
+    },
+    {
+      "word": "interchange",
+      "start": 52.55,
+      "end": 53.3375
+    },
+    {
+      "word": "interference",
+      "start": 53.7125,
+      "end": 54.5625
+    },
+    {
+      "word": "interlude",
+      "start": 54.95,
+      "end": 55.6375
+    },
+    {
+      "word": "internal",
+      "start": 55.9875,
+      "end": 56.6375
+    },
+    {
+      "word": "interpreter",
+      "start": 57.0125,
+      "end": 57.7375
+    },
+    {
+      "word": "interruption",
+      "start": 58.1375,
+      "end": 58.9
+    },
+    {
+      "word": "intervene",
+      "start": 59.2875,
+      "end": 59.9625
+    },
+    {
+      "word": "intolerable",
+      "start": 60.35,
+      "end": 61.225
+    },
+    {
+      "word": "intoxicate",
+      "start": 61.625,
+      "end": 62.4875
+    },
+    {
+      "word": "introduction",
+      "start": 62.875,
+      "end": 63.625
+    },
+    {
+      "word": "intuition",
+      "start": 64.0125,
+      "end": 64.75
+    },
+    {
+      "word": "invade",
+      "start": 65.125,
+      "end": 65.75
+    },
+    {
+      "word": "invariable",
+      "start": 66.1375,
+      "end": 67.0375
+    },
+    {
+      "word": "inventor",
+      "start": 67.4375,
+      "end": 68.0625
+    },
+    {
+      "word": "invest",
+      "start": 68.45,
+      "end": 69.125
+    },
+    {
+      "word": "investment",
+      "start": 69.5125,
+      "end": 70.25
+    },
+    {
+      "word": "invincible",
+      "start": 70.6375,
+      "end": 71.4125
+    },
+    {
+      "word": "involuntary",
+      "start": 71.8,
+      "end": 72.775
+    },
+    {
+      "word": "iodine",
+      "start": 73.175,
+      "end": 73.75
+    },
+    {
+      "word": "iris",
+      "start": 74.1375,
+      "end": 74.7375
+    },
+    {
+      "word": "irregular",
+      "start": 75.1125,
+      "end": 75.8
+    },
+    {
+      "word": "irresponsible",
+      "start": 76.175,
+      "end": 77.075
+    },
+    {
+      "word": "irritable",
+      "start": 77.4375,
+      "end": 78.025
+    },
+    {
+      "word": "isotope",
+      "start": 78.425,
+      "end": 79.0625
+    },
+    {
+      "word": "ivory",
+      "start": 79.45,
+      "end": 79.9375
+    },
+    {
+      "word": "jagged",
+      "start": 80.3125,
+      "end": 80.825
+    },
+    {
+      "word": "jaunt",
+      "start": 81.225,
+      "end": 81.7125
+    },
+    {
+      "word": "jeer",
+      "start": 82.0875,
+      "end": 82.5375
+    },
+    {
+      "word": "jest",
+      "start": 82.8875,
+      "end": 83.4
+    },
+    {
+      "word": "jockey",
+      "start": 83.7625,
+      "end": 84.3
+    },
+    {
+      "word": "journalist",
+      "start": 84.65,
+      "end": 85.3625
+    },
+    {
+      "word": "judgment",
+      "start": 85.75,
+      "end": 86.3375
+    },
+    {
+      "word": "junction",
+      "start": 86.7125,
+      "end": 87.2875
+    },
+    {
+      "word": "justice",
+      "start": 87.6625,
+      "end": 88.3125
+    },
+    {
+      "word": "keel",
+      "start": 88.7125,
+      "end": 89.125
+    },
+    {
+      "word": "kernel",
+      "start": 89.5,
+      "end": 89.975
+    },
+    {
+      "word": "kin",
+      "start": 90.3625,
+      "end": 90.7375
+    },
+    {
+      "word": "kinetic",
+      "start": 91.1125,
+      "end": 91.725
+    },
+    {
+      "word": "knead",
+      "start": 92.1125,
+      "end": 92.6375
+    },
+    {
+      "word": "knuckle",
+      "start": 93.0375,
+      "end": 93.575
+    },
+    {
+      "word": "lad",
+      "start": 93.9625,
+      "end": 94.4625
+    },
+    {
+      "word": "lag",
+      "start": 94.8625,
+      "end": 95.2875
+    },
+    {
+      "word": "lament",
+      "start": 95.625,
+      "end": 96.1625
+    },
+    {
+      "word": "landmark",
+      "start": 96.525,
+      "end": 97.2
+    },
+    {
+      "word": "lantern",
+      "start": 97.55,
+      "end": 98.15
+    },
+    {
+      "word": "laser",
+      "start": 98.5125,
+      "end": 99.05
+    },
+    {
+      "word": "lateral",
+      "start": 99.4125,
+      "end": 99.9625
+    },
+    {
+      "word": "lattice",
+      "start": 100.325,
+      "end": 100.9875
+    },
+    {
+      "word": "lavender",
+      "start": 101.35,
+      "end": 101.9625
+    },
+    {
+      "word": "lawsuit",
+      "start": 102.35,
+      "end": 103.0125
+    },
+    {
+      "word": "leach",
+      "start": 103.4,
+      "end": 103.9625
+    }
+  ]
+}

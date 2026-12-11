@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-001.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "abandon",
+      "start": 0.075,
+      "end": 0.7625
+    },
+    {
+      "word": "abbey",
+      "start": 1.15,
+      "end": 1.6
+    },
+    {
+      "word": "ability",
+      "start": 1.9625,
+      "end": 2.575
+    },
+    {
+      "word": "aboard",
+      "start": 2.95,
+      "end": 3.5
+    },
+    {
+      "word": "absence",
+      "start": 3.875,
+      "end": 4.5625
+    },
+    {
+      "word": "absolute",
+      "start": 4.9625,
+      "end": 5.6375
+    },
+    {
+      "word": "absorb",
+      "start": 5.9875,
+      "end": 6.5625
+    },
+    {
+      "word": "absurd",
+      "start": 6.9,
+      "end": 7.4875
+    },
+    {
+      "word": "abundant",
+      "start": 7.8625,
+      "end": 8.5
+    },
+    {
+      "word": "abuse",
+      "start": 8.875,
+      "end": 9.575
+    },
+    {
+      "word": "academy",
+      "start": 9.9375,
+      "end": 10.6
+    },
+    {
+      "word": "accelerate",
+      "start": 10.9625,
+      "end": 11.75
+    },
+    {
+      "word": "accept",
+      "start": 12.15,
+      "end": 12.7625
+    },
+    {
+      "word": "access",
+      "start": 13.1375,
+      "end": 13.8375
+    },
+    {
+      "word": "accidental",
+      "start": 14.2125,
+      "end": 15
+    },
+    {
+      "word": "accomplish",
+      "start": 15.375,
+      "end": 16.2375
+    },
+    {
+      "word": "account",
+      "start": 16.6,
+      "end": 17.2375
+    },
+    {
+      "word": "accumulate",
+      "start": 17.6125,
+      "end": 18.375
+    },
+    {
+      "word": "accurate",
+      "start": 18.7625,
+      "end": 19.325
+    },
+    {
+      "word": "accuse",
+      "start": 19.675,
+      "end": 20.3
+    },
+    {
+      "word": "accustomed",
+      "start": 20.6625,
+      "end": 21.3625
+    },
+    {
+      "word": "ache",
+      "start": 21.7375,
+      "end": 22.1125
+    },
+    {
+      "word": "acid",
+      "start": 22.5,
+      "end": 22.9875
+    },
+    {
+      "word": "acknowledge",
+      "start": 23.3375,
+      "end": 24.175
+    },
+    {
+      "word": "acquire",
+      "start": 24.525,
+      "end": 25.175
+    },
+    {
+      "word": "acquisition",
+      "start": 25.575,
+      "end": 26.35
+    },
+    {
+      "word": "acre",
+      "start": 26.725,
+      "end": 27.125
+    },
+    {
+      "word": "action",
+      "start": 27.4875,
+      "end": 28.025
+    },
+    {
+      "word": "activist",
+      "start": 28.3875,
+      "end": 29.125
+    },
+    {
+      "word": "actual",
+      "start": 29.4875,
+      "end": 30.0875
+    },
+    {
+      "word": "acute",
+      "start": 30.4625,
+      "end": 30.975
+    },
+    {
+      "word": "adapt",
+      "start": 31.3125,
+      "end": 31.9
+    },
+    {
+      "word": "addict",
+      "start": 32.275,
+      "end": 32.775
+    },
+    {
+      "word": "additional",
+      "start": 33.1375,
+      "end": 33.775
+    },
+    {
+      "word": "adequate",
+      "start": 34.1625,
+      "end": 34.775
+    },
+    {
+      "word": "administer",
+      "start": 35.15,
+      "end": 35.9
+    },
+    {
+      "word": "admiral",
+      "start": 36.2875,
+      "end": 36.8625
+    },
+    {
+      "word": "admission",
+      "start": 37.2125,
+      "end": 37.7875
+    },
+    {
+      "word": "admit",
+      "start": 38.1375,
+      "end": 38.6625
+    },
+    {
+      "word": "adopt",
+      "start": 39.0125,
+      "end": 39.6125
+    },
+    {
+      "word": "adore",
+      "start": 39.9875,
+      "end": 40.4875
+    },
+    {
+      "word": "advantage",
+      "start": 40.8375,
+      "end": 41.6
+    },
+    {
+      "word": "adventure",
+      "start": 41.95,
+      "end": 42.5875
+    },
+    {
+      "word": "adverse",
+      "start": 42.9375,
+      "end": 43.5875
+    },
+    {
+      "word": "advise",
+      "start": 43.9375,
+      "end": 44.6625
+    },
+    {
+      "word": "adviser",
+      "start": 45.0375,
+      "end": 45.7
+    },
+    {
+      "word": "advocate",
+      "start": 46.1,
+      "end": 46.725
+    },
+    {
+      "word": "affair",
+      "start": 47.1,
+      "end": 47.6875
+    },
+    {
+      "word": "affect",
+      "start": 48.05,
+      "end": 48.6375
+    },
+    {
+      "word": "affiliate",
+      "start": 49.025,
+      "end": 49.6625
+    },
+    {
+      "word": "afflict",
+      "start": 50.025,
+      "end": 50.625
+    },
+    {
+      "word": "afford",
+      "start": 51.0125,
+      "end": 51.6625
+    },
+    {
+      "word": "affordable",
+      "start": 52.0375,
+      "end": 52.8
+    },
+    {
+      "word": "aftermath",
+      "start": 53.1875,
+      "end": 53.95
+    },
+    {
+      "word": "agenda",
+      "start": 54.325,
+      "end": 54.8875
+    },
+    {
+      "word": "agent",
+      "start": 55.2625,
+      "end": 55.8375
+    },
+    {
+      "word": "aggression",
+      "start": 56.225,
+      "end": 56.8875
+    },
+    {
+      "word": "agony",
+      "start": 57.275,
+      "end": 57.8
+    },
+    {
+      "word": "agreement",
+      "start": 58.15,
+      "end": 58.8875
+    },
+    {
+      "word": "ahead",
+      "start": 59.2625,
+      "end": 59.8125
+    },
+    {
+      "word": "aircraft",
+      "start": 60.1875,
+      "end": 60.9
+    },
+    {
+      "word": "airline",
+      "start": 61.2625,
+      "end": 61.825
+    },
+    {
+      "word": "airtight",
+      "start": 62.175,
+      "end": 62.6375
+    },
+    {
+      "word": "alabaster",
+      "start": 62.9875,
+      "end": 63.7375
+    },
+    {
+      "word": "album",
+      "start": 64.1,
+      "end": 64.6125
+    },
+    {
+      "word": "alchemy",
+      "start": 65,
+      "end": 65.525
+    },
+    {
+      "word": "alert",
+      "start": 65.875,
+      "end": 66.3875
+    },
+    {
+      "word": "algorithm",
+      "start": 66.7875,
+      "end": 67.45
+    },
+    {
+      "word": "alien",
+      "start": 67.825,
+      "end": 68.3125
+    },
+    {
+      "word": "align",
+      "start": 68.7,
+      "end": 69.2625
+    },
+    {
+      "word": "aliment",
+      "start": 69.625,
+      "end": 70.1875
+    },
+    {
+      "word": "allergy",
+      "start": 70.55,
+      "end": 71.0875
+    },
+    {
+      "word": "alley",
+      "start": 71.45,
+      "end": 71.875
+    },
+    {
+      "word": "allocate",
+      "start": 72.2625,
+      "end": 72.875
+    },
+    {
+      "word": "allowance",
+      "start": 73.225,
+      "end": 73.9875
+    },
+    {
+      "word": "allude",
+      "start": 74.3625,
+      "end": 74.8625
+    },
+    {
+      "word": "allure",
+      "start": 75.2375,
+      "end": 75.7875
+    },
+    {
+      "word": "almanac",
+      "start": 76.1875,
+      "end": 76.85
+    },
+    {
+      "word": "aloft",
+      "start": 77.2375,
+      "end": 77.85
+    },
+    {
+      "word": "altar",
+      "start": 78.25,
+      "end": 78.7375
+    },
+    {
+      "word": "alternate",
+      "start": 79.125,
+      "end": 79.7125
+    },
+    {
+      "word": "although",
+      "start": 80.1,
+      "end": 80.575
+    },
+    {
+      "word": "altitude",
+      "start": 80.95,
+      "end": 81.6
+    },
+    {
+      "word": "altogether",
+      "start": 82,
+      "end": 82.7125
+    },
+    {
+      "word": "alumni",
+      "start": 83.1,
+      "end": 83.7125
+    },
+    {
+      "word": "amateur",
+      "start": 84.075,
+      "end": 84.625
+    },
+    {
+      "word": "amaze",
+      "start": 84.975,
+      "end": 85.65
+    },
+    {
+      "word": "ambassador",
+      "start": 86.025,
+      "end": 86.7375
+    },
+    {
+      "word": "ambiguous",
+      "start": 87.125,
+      "end": 88.025
+    },
+    {
+      "word": "ambitious",
+      "start": 88.425,
+      "end": 89.2375
+    },
+    {
+      "word": "amble",
+      "start": 89.6125,
+      "end": 90.1125
+    },
+    {
+      "word": "ambush",
+      "start": 90.4875,
+      "end": 91.1375
+    },
+    {
+      "word": "amend",
+      "start": 91.4875,
+      "end": 92.075
+    },
+    {
+      "word": "amid",
+      "start": 92.425,
+      "end": 92.8875
+    },
+    {
+      "word": "amnesty",
+      "start": 93.2625,
+      "end": 93.9375
+    },
+    {
+      "word": "amplify",
+      "start": 94.3375,
+      "end": 94.9875
+    },
+    {
+      "word": "amulet",
+      "start": 95.35,
+      "end": 95.9625
+    },
+    {
+      "word": "amuse",
+      "start": 96.3125,
+      "end": 97.0375
+    },
+    {
+      "word": "analogy",
+      "start": 97.4,
+      "end": 98.0625
+    },
+    {
+      "word": "analyst",
+      "start": 98.4375,
+      "end": 99.125
+    }
+  ]
+}

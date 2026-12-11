@@ -1,0 +1,507 @@
+{
+  "audio": "basic-023.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "vapor",
+      "start": 0.05,
+      "end": 0.6
+    },
+    {
+      "word": "various",
+      "start": 0.9625,
+      "end": 1.7125
+    },
+    {
+      "word": "vary",
+      "start": 2.0625,
+      "end": 2.525
+    },
+    {
+      "word": "vast",
+      "start": 2.95,
+      "end": 3.4625
+    },
+    {
+      "word": "vehicle",
+      "start": 3.8,
+      "end": 4.4375
+    },
+    {
+      "word": "velvet",
+      "start": 4.8,
+      "end": 5.4125
+    },
+    {
+      "word": "vendor",
+      "start": 5.775,
+      "end": 6.35
+    },
+    {
+      "word": "verb",
+      "start": 6.7,
+      "end": 7.1375
+    },
+    {
+      "word": "versus",
+      "start": 7.5,
+      "end": 8.1625
+    },
+    {
+      "word": "very",
+      "start": 8.5125,
+      "end": 9.025
+    },
+    {
+      "word": "vessel",
+      "start": 9.4,
+      "end": 9.95
+    },
+    {
+      "word": "vet",
+      "start": 10.3375,
+      "end": 10.8375
+    },
+    {
+      "word": "via",
+      "start": 11.225,
+      "end": 11.5875
+    },
+    {
+      "word": "vice",
+      "start": 11.6,
+      "end": 12.2
+    },
+    {
+      "word": "victim",
+      "start": 12.5375,
+      "end": 13.025
+    },
+    {
+      "word": "video",
+      "start": 13.3625,
+      "end": 13.825
+    },
+    {
+      "word": "viewer",
+      "start": 14.1875,
+      "end": 14.6875
+    },
+    {
+      "word": "villain",
+      "start": 15.0375,
+      "end": 15.4375
+    },
+    {
+      "word": "vine",
+      "start": 15.7875,
+      "end": 16.275
+    },
+    {
+      "word": "violate",
+      "start": 16.65,
+      "end": 17.2875
+    },
+    {
+      "word": "violent",
+      "start": 17.6625,
+      "end": 18.2625
+    },
+    {
+      "word": "violin",
+      "start": 18.65,
+      "end": 19.175
+    },
+    {
+      "word": "virtual",
+      "start": 19.5125,
+      "end": 20.1125
+    },
+    {
+      "word": "virus",
+      "start": 20.5,
+      "end": 21.1875
+    },
+    {
+      "word": "visible",
+      "start": 21.55,
+      "end": 22.1125
+    },
+    {
+      "word": "visit",
+      "start": 22.475,
+      "end": 23.0375
+    },
+    {
+      "word": "visitor",
+      "start": 23.4125,
+      "end": 23.9625
+    },
+    {
+      "word": "vital",
+      "start": 24.35,
+      "end": 24.8875
+    },
+    {
+      "word": "vivid",
+      "start": 25.2375,
+      "end": 25.7125
+    },
+    {
+      "word": "vocal",
+      "start": 25.9,
+      "end": 26.425
+    },
+    {
+      "word": "volcano",
+      "start": 26.8,
+      "end": 27.5875
+    },
+    {
+      "word": "volleyball",
+      "start": 27.9375,
+      "end": 28.625
+    },
+    {
+      "word": "volume",
+      "start": 28.975,
+      "end": 29.6
+    },
+    {
+      "word": "vote",
+      "start": 29.9375,
+      "end": 30.4125
+    },
+    {
+      "word": "vow",
+      "start": 30.7875,
+      "end": 31.1875
+    },
+    {
+      "word": "vowel",
+      "start": 31.55,
+      "end": 32.0625
+    },
+    {
+      "word": "wage",
+      "start": 32.45,
+      "end": 33.1
+    },
+    {
+      "word": "waist",
+      "start": 33.4875,
+      "end": 34.125
+    },
+    {
+      "word": "waiter",
+      "start": 34.5,
+      "end": 34.95
+    },
+    {
+      "word": "waitress",
+      "start": 35.3,
+      "end": 35.975
+    },
+    {
+      "word": "walk",
+      "start": 36.35,
+      "end": 36.875
+    },
+    {
+      "word": "wallet",
+      "start": 37.25,
+      "end": 37.725
+    },
+    {
+      "word": "wander",
+      "start": 38.075,
+      "end": 38.6125
+    },
+    {
+      "word": "want",
+      "start": 38.95,
+      "end": 39.4
+    },
+    {
+      "word": "wardrobe",
+      "start": 39.75,
+      "end": 40.3
+    },
+    {
+      "word": "warm",
+      "start": 40.65,
+      "end": 41.15
+    },
+    {
+      "word": "warn",
+      "start": 41.525,
+      "end": 41.9875
+    },
+    {
+      "word": "warning",
+      "start": 42.35,
+      "end": 42.8875
+    },
+    {
+      "word": "wasp",
+      "start": 43.25,
+      "end": 43.85
+    },
+    {
+      "word": "watch",
+      "start": 44.225,
+      "end": 44.8125
+    },
+    {
+      "word": "waterfall",
+      "start": 45.1875,
+      "end": 45.875
+    },
+    {
+      "word": "watermelon",
+      "start": 46.2375,
+      "end": 46.975
+    },
+    {
+      "word": "wax",
+      "start": 47.375,
+      "end": 48.0125
+    },
+    {
+      "word": "we",
+      "start": 48.3875,
+      "end": 48.8
+    },
+    {
+      "word": "weakness",
+      "start": 49.15,
+      "end": 49.8125
+    },
+    {
+      "word": "wealthy",
+      "start": 50.2125,
+      "end": 50.7875
+    },
+    {
+      "word": "weapon",
+      "start": 51.1875,
+      "end": 51.65
+    },
+    {
+      "word": "weather",
+      "start": 52.025,
+      "end": 52.45
+    },
+    {
+      "word": "web",
+      "start": 52.825,
+      "end": 53.2125
+    },
+    {
+      "word": "wedding",
+      "start": 53.575,
+      "end": 54.1375
+    },
+    {
+      "word": "weed",
+      "start": 54.5,
+      "end": 54.9625
+    },
+    {
+      "word": "weekday",
+      "start": 55.35,
+      "end": 55.825
+    },
+    {
+      "word": "weekly",
+      "start": 56.175,
+      "end": 56.7
+    },
+    {
+      "word": "weigh",
+      "start": 57.075,
+      "end": 57.55
+    },
+    {
+      "word": "weight",
+      "start": 57.9375,
+      "end": 58.425
+    },
+    {
+      "word": "welcome",
+      "start": 58.775,
+      "end": 59.375
+    },
+    {
+      "word": "well",
+      "start": 59.7625,
+      "end": 60.2125
+    },
+    {
+      "word": "western",
+      "start": 60.575,
+      "end": 61.1625
+    },
+    {
+      "word": "wet",
+      "start": 61.5375,
+      "end": 62
+    },
+    {
+      "word": "what",
+      "start": 62.3375,
+      "end": 62.725
+    },
+    {
+      "word": "wheat",
+      "start": 63.0625,
+      "end": 63.525
+    },
+    {
+      "word": "wheelchair",
+      "start": 63.8625,
+      "end": 64.5125
+    },
+    {
+      "word": "when",
+      "start": 64.8625,
+      "end": 65.25
+    },
+    {
+      "word": "where",
+      "start": 65.6,
+      "end": 66.1125
+    },
+    {
+      "word": "wherever",
+      "start": 66.4625,
+      "end": 67.05
+    },
+    {
+      "word": "which",
+      "start": 67.425,
+      "end": 67.875
+    },
+    {
+      "word": "while",
+      "start": 68.2125,
+      "end": 68.7625
+    },
+    {
+      "word": "whirl",
+      "start": 69.1125,
+      "end": 69.5875
+    },
+    {
+      "word": "whistle",
+      "start": 69.95,
+      "end": 70.4625
+    },
+    {
+      "word": "who",
+      "start": 70.875,
+      "end": 71.2
+    },
+    {
+      "word": "whoever",
+      "start": 71.625,
+      "end": 72.125
+    },
+    {
+      "word": "whom",
+      "start": 72.5125,
+      "end": 72.9375
+    },
+    {
+      "word": "why",
+      "start": 73.3125,
+      "end": 73.8125
+    },
+    {
+      "word": "wide",
+      "start": 74.175,
+      "end": 74.75
+    },
+    {
+      "word": "widen",
+      "start": 75.1125,
+      "end": 75.6
+    },
+    {
+      "word": "widow",
+      "start": 75.9875,
+      "end": 76.4375
+    },
+    {
+      "word": "wife",
+      "start": 76.825,
+      "end": 77.3875
+    },
+    {
+      "word": "wild",
+      "start": 77.775,
+      "end": 78.3
+    },
+    {
+      "word": "will",
+      "start": 78.65,
+      "end": 79.125
+    },
+    {
+      "word": "willing",
+      "start": 79.4875,
+      "end": 80.0375
+    },
+    {
+      "word": "wind",
+      "start": 80.4125,
+      "end": 80.9125
+    },
+    {
+      "word": "windy",
+      "start": 81.2875,
+      "end": 81.8375
+    },
+    {
+      "word": "wing",
+      "start": 82.2,
+      "end": 82.7
+    },
+    {
+      "word": "wink",
+      "start": 83.075,
+      "end": 83.55
+    },
+    {
+      "word": "winter",
+      "start": 83.9125,
+      "end": 84.4
+    },
+    {
+      "word": "wire",
+      "start": 84.775,
+      "end": 85.275
+    },
+    {
+      "word": "wise",
+      "start": 85.6625,
+      "end": 86.35
+    },
+    {
+      "word": "wish",
+      "start": 86.7125,
+      "end": 87.2625
+    },
+    {
+      "word": "witch",
+      "start": 87.625,
+      "end": 88.1125
+    },
+    {
+      "word": "withdraw",
+      "start": 88.4625,
+      "end": 89.075
+    }
+  ]
+}

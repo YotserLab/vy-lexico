@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-009.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "clam",
+      "start": 0.0625,
+      "end": 0.5875
+    },
+    {
+      "word": "clammy",
+      "start": 0.9625,
+      "end": 1.5625
+    },
+    {
+      "word": "clan",
+      "start": 1.95,
+      "end": 2.4375
+    },
+    {
+      "word": "clank",
+      "start": 2.8125,
+      "end": 3.2875
+    },
+    {
+      "word": "clannish",
+      "start": 3.675,
+      "end": 4.3375
+    },
+    {
+      "word": "claret",
+      "start": 4.7,
+      "end": 5.1875
+    },
+    {
+      "word": "clarify",
+      "start": 5.575,
+      "end": 6.25
+    },
+    {
+      "word": "clarity",
+      "start": 6.625,
+      "end": 7.175
+    },
+    {
+      "word": "clasp",
+      "start": 7.5625,
+      "end": 8.1375
+    },
+    {
+      "word": "classic",
+      "start": 8.5,
+      "end": 9.1
+    },
+    {
+      "word": "classical",
+      "start": 9.4625,
+      "end": 10.1875
+    },
+    {
+      "word": "classy",
+      "start": 10.5625,
+      "end": 11.125
+    },
+    {
+      "word": "clause",
+      "start": 11.525,
+      "end": 12.1375
+    },
+    {
+      "word": "claustrophobia",
+      "start": 12.5125,
+      "end": 13.45
+    },
+    {
+      "word": "cleanse",
+      "start": 13.8125,
+      "end": 14.5
+    },
+    {
+      "word": "clearance",
+      "start": 14.875,
+      "end": 15.5125
+    },
+    {
+      "word": "clearing",
+      "start": 15.8625,
+      "end": 16.3375
+    },
+    {
+      "word": "cleavage",
+      "start": 16.7,
+      "end": 17.325
+    },
+    {
+      "word": "clef",
+      "start": 17.6875,
+      "end": 18.2375
+    },
+    {
+      "word": "clement",
+      "start": 18.625,
+      "end": 19.125
+    },
+    {
+      "word": "clench",
+      "start": 19.5,
+      "end": 20.05
+    },
+    {
+      "word": "clergy",
+      "start": 20.4125,
+      "end": 21
+    },
+    {
+      "word": "clerical",
+      "start": 21.375,
+      "end": 22.0125
+    },
+    {
+      "word": "clientele",
+      "start": 22.3875,
+      "end": 23.175
+    },
+    {
+      "word": "climate",
+      "start": 23.5375,
+      "end": 24.0875
+    },
+    {
+      "word": "climber",
+      "start": 24.4625,
+      "end": 24.975
+    },
+    {
+      "word": "clinch",
+      "start": 25.375,
+      "end": 25.9125
+    },
+    {
+      "word": "clinic",
+      "start": 26.275,
+      "end": 26.75
+    },
+    {
+      "word": "clinical",
+      "start": 27.1125,
+      "end": 27.725
+    },
+    {
+      "word": "clipboard",
+      "start": 28.1125,
+      "end": 28.7125
+    },
+    {
+      "word": "clique",
+      "start": 29.0875,
+      "end": 29.5125
+    },
+    {
+      "word": "clobber",
+      "start": 29.9,
+      "end": 30.375
+    },
+    {
+      "word": "clockwise",
+      "start": 30.75,
+      "end": 31.5375
+    },
+    {
+      "word": "clod",
+      "start": 31.925,
+      "end": 32.3875
+    },
+    {
+      "word": "clop",
+      "start": 32.7375,
+      "end": 33.2
+    },
+    {
+      "word": "closeup",
+      "start": 33.575,
+      "end": 34.2
+    },
+    {
+      "word": "closure",
+      "start": 34.5625,
+      "end": 35.1375
+    },
+    {
+      "word": "clothe",
+      "start": 35.5,
+      "end": 36.025
+    },
+    {
+      "word": "clothespin",
+      "start": 36.4,
+      "end": 37.05
+    },
+    {
+      "word": "cloudburst",
+      "start": 37.4375,
+      "end": 38.2375
+    },
+    {
+      "word": "cloven",
+      "start": 38.6,
+      "end": 39.175
+    },
+    {
+      "word": "cloy",
+      "start": 39.55,
+      "end": 40
+    },
+    {
+      "word": "clubhouse",
+      "start": 40.3625,
+      "end": 41.0875
+    },
+    {
+      "word": "clue",
+      "start": 41.475,
+      "end": 41.875
+    },
+    {
+      "word": "clueless",
+      "start": 42.25,
+      "end": 42.8875
+    },
+    {
+      "word": "clunky",
+      "start": 43.275,
+      "end": 43.8375
+    },
+    {
+      "word": "clutch",
+      "start": 44.2125,
+      "end": 44.75
+    },
+    {
+      "word": "clutter",
+      "start": 45.125,
+      "end": 45.5875
+    },
+    {
+      "word": "coalesce",
+      "start": 45.9625,
+      "end": 46.6375
+    },
+    {
+      "word": "coarse",
+      "start": 47,
+      "end": 47.5375
+    },
+    {
+      "word": "coarsen",
+      "start": 47.925,
+      "end": 48.475
+    },
+    {
+      "word": "coaster",
+      "start": 48.8625,
+      "end": 49.4125
+    },
+    {
+      "word": "coax",
+      "start": 49.8,
+      "end": 50.3125
+    },
+    {
+      "word": "cobalt",
+      "start": 50.7,
+      "end": 51.3
+    },
+    {
+      "word": "cobble",
+      "start": 51.6625,
+      "end": 52.125
+    },
+    {
+      "word": "cobra",
+      "start": 52.525,
+      "end": 53.05
+    },
+    {
+      "word": "cockerel",
+      "start": 53.45,
+      "end": 54.025
+    },
+    {
+      "word": "cockpit",
+      "start": 54.4,
+      "end": 55.025
+    },
+    {
+      "word": "cocktail",
+      "start": 55.4125,
+      "end": 56.0625
+    },
+    {
+      "word": "coconut",
+      "start": 56.4625,
+      "end": 57.075
+    },
+    {
+      "word": "cocoon",
+      "start": 57.45,
+      "end": 57.9375
+    },
+    {
+      "word": "coddle",
+      "start": 58.3375,
+      "end": 58.8125
+    },
+    {
+      "word": "codex",
+      "start": 59.2125,
+      "end": 59.8375
+    },
+    {
+      "word": "codify",
+      "start": 60.2,
+      "end": 60.775
+    },
+    {
+      "word": "coefficient",
+      "start": 61.1625,
+      "end": 61.9375
+    },
+    {
+      "word": "coercion",
+      "start": 62.325,
+      "end": 62.975
+    },
+    {
+      "word": "coffer",
+      "start": 63.35,
+      "end": 63.875
+    },
+    {
+      "word": "cogent",
+      "start": 64.25,
+      "end": 64.8625
+    },
+    {
+      "word": "cognate",
+      "start": 65.225,
+      "end": 65.825
+    },
+    {
+      "word": "cognition",
+      "start": 66.1875,
+      "end": 66.8625
+    },
+    {
+      "word": "cognitive",
+      "start": 67.225,
+      "end": 67.9375
+    },
+    {
+      "word": "coherent",
+      "start": 68.3,
+      "end": 68.875
+    },
+    {
+      "word": "cohort",
+      "start": 69.275,
+      "end": 69.875
+    },
+    {
+      "word": "coincide",
+      "start": 70.25,
+      "end": 71.025
+    },
+    {
+      "word": "coincidence",
+      "start": 71.4125,
+      "end": 72.2125
+    },
+    {
+      "word": "colander",
+      "start": 72.5875,
+      "end": 73.1
+    },
+    {
+      "word": "coleslaw",
+      "start": 73.4875,
+      "end": 74.125
+    },
+    {
+      "word": "coliseum",
+      "start": 74.5,
+      "end": 75.1875
+    },
+    {
+      "word": "collage",
+      "start": 75.5625,
+      "end": 76.1875
+    },
+    {
+      "word": "collarbone",
+      "start": 76.575,
+      "end": 77.2
+    },
+    {
+      "word": "collate",
+      "start": 77.575,
+      "end": 78.1125
+    },
+    {
+      "word": "colleague",
+      "start": 78.5,
+      "end": 79.0125
+    },
+    {
+      "word": "collectible",
+      "start": 79.375,
+      "end": 80.0875
+    },
+    {
+      "word": "collective",
+      "start": 80.45,
+      "end": 81.1
+    },
+    {
+      "word": "collegial",
+      "start": 81.4625,
+      "end": 82.1125
+    },
+    {
+      "word": "collide",
+      "start": 82.4875,
+      "end": 83.0625
+    },
+    {
+      "word": "collie",
+      "start": 83.4375,
+      "end": 83.8625
+    },
+    {
+      "word": "collision",
+      "start": 84.225,
+      "end": 84.8625
+    },
+    {
+      "word": "collude",
+      "start": 85.225,
+      "end": 85.775
+    },
+    {
+      "word": "cologne",
+      "start": 86.15,
+      "end": 86.7375
+    },
+    {
+      "word": "colon",
+      "start": 87.125,
+      "end": 87.625
+    },
+    {
+      "word": "colonel",
+      "start": 88.025,
+      "end": 88.6
+    },
+    {
+      "word": "colonist",
+      "start": 88.9875,
+      "end": 89.7125
+    },
+    {
+      "word": "colonnade",
+      "start": 90.1125,
+      "end": 90.7875
+    },
+    {
+      "word": "colorblind",
+      "start": 91.15,
+      "end": 91.85
+    },
+    {
+      "word": "colossus",
+      "start": 92.2125,
+      "end": 93.0125
+    },
+    {
+      "word": "columbine",
+      "start": 93.4125,
+      "end": 94.1625
+    },
+    {
+      "word": "column",
+      "start": 94.5625,
+      "end": 95.0125
+    },
+    {
+      "word": "coma",
+      "start": 95.3875,
+      "end": 95.8375
+    },
+    {
+      "word": "combatant",
+      "start": 96.2125,
+      "end": 96.9375
+    }
+  ]
+}

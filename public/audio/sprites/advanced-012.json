@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-012.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "chafe",
+      "start": 0.075,
+      "end": 0.6125
+    },
+    {
+      "word": "chagrin",
+      "start": 1,
+      "end": 1.575
+    },
+    {
+      "word": "chameleon",
+      "start": 1.95,
+      "end": 2.7
+    },
+    {
+      "word": "chanteuse",
+      "start": 3.0875,
+      "end": 4
+    },
+    {
+      "word": "charade",
+      "start": 4.4,
+      "end": 4.9625
+    },
+    {
+      "word": "charismatic",
+      "start": 5.3375,
+      "end": 6.1125
+    },
+    {
+      "word": "chasm",
+      "start": 6.475,
+      "end": 7
+    },
+    {
+      "word": "chaste",
+      "start": 7.3875,
+      "end": 7.95
+    },
+    {
+      "word": "chattel",
+      "start": 8.3375,
+      "end": 8.8375
+    },
+    {
+      "word": "checkered",
+      "start": 9.225,
+      "end": 9.7
+    },
+    {
+      "word": "chicanery",
+      "start": 10.0625,
+      "end": 10.85
+    },
+    {
+      "word": "chivalry",
+      "start": 11.2625,
+      "end": 11.8875
+    },
+    {
+      "word": "choreography",
+      "start": 12.275,
+      "end": 13.1125
+    },
+    {
+      "word": "chronicle",
+      "start": 13.4875,
+      "end": 14.15
+    },
+    {
+      "word": "churlish",
+      "start": 14.5375,
+      "end": 15.1625
+    },
+    {
+      "word": "circuitous",
+      "start": 15.55,
+      "end": 16.45
+    },
+    {
+      "word": "circumscribe",
+      "start": 16.825,
+      "end": 17.7
+    },
+    {
+      "word": "circumvent",
+      "start": 18.1,
+      "end": 18.8625
+    },
+    {
+      "word": "citadel",
+      "start": 19.25,
+      "end": 19.9125
+    },
+    {
+      "word": "clamber",
+      "start": 20.3,
+      "end": 20.8625
+    },
+    {
+      "word": "clandestine",
+      "start": 21.2375,
+      "end": 22.025
+    },
+    {
+      "word": "claque",
+      "start": 22.4125,
+      "end": 22.925
+    },
+    {
+      "word": "cleave",
+      "start": 23.3,
+      "end": 23.825
+    },
+    {
+      "word": "clemency",
+      "start": 24.2,
+      "end": 24.8
+    },
+    {
+      "word": "cliche",
+      "start": 25.1875,
+      "end": 25.7875
+    },
+    {
+      "word": "climactic",
+      "start": 26.175,
+      "end": 26.95
+    },
+    {
+      "word": "cloister",
+      "start": 27.35,
+      "end": 27.9625
+    },
+    {
+      "word": "cloying",
+      "start": 28.325,
+      "end": 28.9125
+    },
+    {
+      "word": "coerce",
+      "start": 29.3,
+      "end": 29.975
+    },
+    {
+      "word": "coeval",
+      "start": 30.3375,
+      "end": 30.9375
+    },
+    {
+      "word": "cogitate",
+      "start": 31.325,
+      "end": 32.0125
+    },
+    {
+      "word": "cognizant",
+      "start": 32.3875,
+      "end": 33.1
+    },
+    {
+      "word": "cohere",
+      "start": 33.4875,
+      "end": 34.0625
+    },
+    {
+      "word": "coiffure",
+      "start": 34.45,
+      "end": 35.0875
+    },
+    {
+      "word": "collagen",
+      "start": 35.4625,
+      "end": 36.0625
+    },
+    {
+      "word": "collation",
+      "start": 36.4375,
+      "end": 37.125
+    },
+    {
+      "word": "colloquium",
+      "start": 37.5125,
+      "end": 38.2875
+    },
+    {
+      "word": "colossal",
+      "start": 38.6625,
+      "end": 39.4
+    },
+    {
+      "word": "comatose",
+      "start": 39.8,
+      "end": 40.6375
+    },
+    {
+      "word": "comely",
+      "start": 41.0375,
+      "end": 41.5125
+    },
+    {
+      "word": "commemorate",
+      "start": 41.9,
+      "end": 42.6125
+    },
+    {
+      "word": "commiserate",
+      "start": 42.9875,
+      "end": 43.7875
+    },
+    {
+      "word": "communal",
+      "start": 44.15,
+      "end": 44.825
+    },
+    {
+      "word": "compendium",
+      "start": 45.2125,
+      "end": 46.0375
+    },
+    {
+      "word": "complaisant",
+      "start": 46.4375,
+      "end": 47.2
+    },
+    {
+      "word": "complicity",
+      "start": 47.5625,
+      "end": 48.2375
+    },
+    {
+      "word": "composure",
+      "start": 48.625,
+      "end": 49.3
+    },
+    {
+      "word": "concatenate",
+      "start": 49.6875,
+      "end": 50.55
+    },
+    {
+      "word": "concentric",
+      "start": 50.9125,
+      "end": 51.6875
+    },
+    {
+      "word": "conciliate",
+      "start": 52.0625,
+      "end": 52.875
+    },
+    {
+      "word": "conclave",
+      "start": 53.25,
+      "end": 53.9875
+    },
+    {
+      "word": "concoct",
+      "start": 54.3875,
+      "end": 55
+    },
+    {
+      "word": "concourse",
+      "start": 55.4,
+      "end": 56.125
+    },
+    {
+      "word": "concussion",
+      "start": 56.525,
+      "end": 57.2125
+    },
+    {
+      "word": "condiment",
+      "start": 57.5625,
+      "end": 58.1
+    },
+    {
+      "word": "condone",
+      "start": 58.475,
+      "end": 59.0625
+    },
+    {
+      "word": "confabulate",
+      "start": 59.425,
+      "end": 60.35
+    },
+    {
+      "word": "confederate",
+      "start": 60.7375,
+      "end": 61.5125
+    },
+    {
+      "word": "configuration",
+      "start": 61.9125,
+      "end": 62.95
+    },
+    {
+      "word": "confluence",
+      "start": 63.35,
+      "end": 64.125
+    },
+    {
+      "word": "congeal",
+      "start": 64.5,
+      "end": 65.1125
+    },
+    {
+      "word": "congenital",
+      "start": 65.4875,
+      "end": 66.2
+    },
+    {
+      "word": "conglomerate",
+      "start": 66.6,
+      "end": 67.3875
+    },
+    {
+      "word": "conifer",
+      "start": 67.775,
+      "end": 68.375
+    },
+    {
+      "word": "conjugal",
+      "start": 68.7875,
+      "end": 69.4875
+    },
+    {
+      "word": "connive",
+      "start": 69.8625,
+      "end": 70.45
+    },
+    {
+      "word": "connotation",
+      "start": 70.8125,
+      "end": 71.6625
+    },
+    {
+      "word": "conscript",
+      "start": 72.025,
+      "end": 72.725
+    },
+    {
+      "word": "conservatory",
+      "start": 73.1125,
+      "end": 74.0625
+    },
+    {
+      "word": "consignment",
+      "start": 74.4375,
+      "end": 75.2
+    },
+    {
+      "word": "consonance",
+      "start": 75.6,
+      "end": 76.3625
+    },
+    {
+      "word": "conspiracy",
+      "start": 76.75,
+      "end": 77.6125
+    },
+    {
+      "word": "constable",
+      "start": 78.0125,
+      "end": 78.6375
+    },
+    {
+      "word": "consternation",
+      "start": 79.025,
+      "end": 79.95
+    },
+    {
+      "word": "consummate",
+      "start": 80.3,
+      "end": 80.875
+    },
+    {
+      "word": "contagious",
+      "start": 81.2625,
+      "end": 82.1375
+    },
+    {
+      "word": "contentious",
+      "start": 82.5,
+      "end": 83.3625
+    },
+    {
+      "word": "continence",
+      "start": 83.7625,
+      "end": 84.4375
+    },
+    {
+      "word": "contort",
+      "start": 84.8125,
+      "end": 85.3125
+    },
+    {
+      "word": "contraceptive",
+      "start": 85.7125,
+      "end": 86.6125
+    },
+    {
+      "word": "contrite",
+      "start": 87.0125,
+      "end": 87.6125
+    },
+    {
+      "word": "contrived",
+      "start": 87.9875,
+      "end": 88.7125
+    },
+    {
+      "word": "conundrum",
+      "start": 89.0875,
+      "end": 89.7875
+    },
+    {
+      "word": "convene",
+      "start": 90.175,
+      "end": 90.775
+    },
+    {
+      "word": "conversant",
+      "start": 91.1375,
+      "end": 91.85
+    },
+    {
+      "word": "convivial",
+      "start": 92.2375,
+      "end": 92.9375
+    },
+    {
+      "word": "convoluted",
+      "start": 93.325,
+      "end": 94.0875
+    },
+    {
+      "word": "convulsion",
+      "start": 94.4625,
+      "end": 95.125
+    },
+    {
+      "word": "coquette",
+      "start": 95.5125,
+      "end": 95.9875
+    },
+    {
+      "word": "cornucopia",
+      "start": 96.375,
+      "end": 97.25
+    },
+    {
+      "word": "coronation",
+      "start": 97.6375,
+      "end": 98.4125
+    },
+    {
+      "word": "corporeal",
+      "start": 98.7625,
+      "end": 99.475
+    },
+    {
+      "word": "corpus",
+      "start": 99.8375,
+      "end": 100.4625
+    },
+    {
+      "word": "corrode",
+      "start": 100.8375,
+      "end": 101.4125
+    },
+    {
+      "word": "corsair",
+      "start": 101.775,
+      "end": 102.425
+    },
+    {
+      "word": "cosset",
+      "start": 102.8,
+      "end": 103.3625
+    },
+    {
+      "word": "countenance",
+      "start": 103.7375,
+      "end": 104.45
+    },
+    {
+      "word": "counterfeit",
+      "start": 104.825,
+      "end": 105.475
+    },
+    {
+      "word": "countervail",
+      "start": 105.85,
+      "end": 106.5875
+    },
+    {
+      "word": "covenant",
+      "start": 106.9625,
+      "end": 107.55
+    }
+  ]
+}

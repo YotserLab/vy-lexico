@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-009.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bestseller",
+      "start": 0.0875,
+      "end": 0.7875
+    },
+    {
+      "word": "betake",
+      "start": 1.15,
+      "end": 1.65
+    },
+    {
+      "word": "betel",
+      "start": 2.0125,
+      "end": 2.475
+    },
+    {
+      "word": "bethel",
+      "start": 2.8625,
+      "end": 3.3
+    },
+    {
+      "word": "betide",
+      "start": 3.6875,
+      "end": 4.275
+    },
+    {
+      "word": "betimes",
+      "start": 4.6375,
+      "end": 5.425
+    },
+    {
+      "word": "betoken",
+      "start": 5.825,
+      "end": 6.475
+    },
+    {
+      "word": "betrothal",
+      "start": 6.8375,
+      "end": 7.5125
+    },
+    {
+      "word": "betterment",
+      "start": 7.9,
+      "end": 8.4375
+    },
+    {
+      "word": "bevel",
+      "start": 8.8375,
+      "end": 9.275
+    },
+    {
+      "word": "bevy",
+      "start": 9.675,
+      "end": 10.05
+    },
+    {
+      "word": "bewilderment",
+      "start": 10.4375,
+      "end": 11.225
+    },
+    {
+      "word": "bewitch",
+      "start": 11.6,
+      "end": 12.1625
+    },
+    {
+      "word": "bezant",
+      "start": 12.5375,
+      "end": 13
+    },
+    {
+      "word": "bezel",
+      "start": 13.3875,
+      "end": 13.8375
+    },
+    {
+      "word": "bicameral",
+      "start": 14.225,
+      "end": 14.9375
+    },
+    {
+      "word": "bicarbonate",
+      "start": 15.3125,
+      "end": 16.125
+    },
+    {
+      "word": "biceps",
+      "start": 16.525,
+      "end": 17.1875
+    },
+    {
+      "word": "bickering",
+      "start": 17.575,
+      "end": 18.1125
+    },
+    {
+      "word": "bicuspid",
+      "start": 18.5125,
+      "end": 19.2125
+    },
+    {
+      "word": "biddy",
+      "start": 19.6,
+      "end": 19.9375
+    },
+    {
+      "word": "bidet",
+      "start": 20.325,
+      "end": 20.7875
+    },
+    {
+      "word": "biennial",
+      "start": 21.1625,
+      "end": 21.85
+    },
+    {
+      "word": "bier",
+      "start": 22.2375,
+      "end": 22.6625
+    },
+    {
+      "word": "bigamist",
+      "start": 23.0375,
+      "end": 23.725
+    },
+    {
+      "word": "bigamy",
+      "start": 24.1125,
+      "end": 24.5875
+    },
+    {
+      "word": "bight",
+      "start": 24.975,
+      "end": 25.3
+    },
+    {
+      "word": "bigot",
+      "start": 25.65,
+      "end": 26.1375
+    },
+    {
+      "word": "bigoted",
+      "start": 26.5125,
+      "end": 26.9625
+    },
+    {
+      "word": "bijou",
+      "start": 27.3625,
+      "end": 27.8375
+    },
+    {
+      "word": "bilateral",
+      "start": 28.225,
+      "end": 28.95
+    },
+    {
+      "word": "bilge",
+      "start": 29.35,
+      "end": 29.8625
+    },
+    {
+      "word": "bilingual",
+      "start": 30.25,
+      "end": 30.9
+    },
+    {
+      "word": "billfold",
+      "start": 31.2875,
+      "end": 31.9125
+    },
+    {
+      "word": "billing",
+      "start": 32.2875,
+      "end": 32.725
+    },
+    {
+      "word": "billingsgate",
+      "start": 33.0875,
+      "end": 33.825
+    },
+    {
+      "word": "bimonthly",
+      "start": 34.2,
+      "end": 35
+    },
+    {
+      "word": "binary",
+      "start": 35.3875,
+      "end": 35.9125
+    },
+    {
+      "word": "binaural",
+      "start": 36.3,
+      "end": 36.9875
+    },
+    {
+      "word": "bindery",
+      "start": 37.3875,
+      "end": 37.95
+    },
+    {
+      "word": "binocular",
+      "start": 38.35,
+      "end": 39.1125
+    },
+    {
+      "word": "binomial",
+      "start": 39.4875,
+      "end": 40.225
+    },
+    {
+      "word": "biochemical",
+      "start": 40.6125,
+      "end": 41.4625
+    },
+    {
+      "word": "biochemistry",
+      "start": 41.8375,
+      "end": 42.7375
+    },
+    {
+      "word": "biodiversity",
+      "start": 43.125,
+      "end": 43.9375
+    },
+    {
+      "word": "bioethics",
+      "start": 44.3,
+      "end": 45.1375
+    },
+    {
+      "word": "biofuel",
+      "start": 45.525,
+      "end": 46.3
+    },
+    {
+      "word": "biographer",
+      "start": 46.6875,
+      "end": 47.3625
+    },
+    {
+      "word": "biological",
+      "start": 47.7625,
+      "end": 48.6125
+    },
+    {
+      "word": "biologist",
+      "start": 49,
+      "end": 49.8625
+    },
+    {
+      "word": "biomass",
+      "start": 50.25,
+      "end": 50.9625
+    },
+    {
+      "word": "biomedical",
+      "start": 51.3375,
+      "end": 52.1
+    },
+    {
+      "word": "biometric",
+      "start": 52.4875,
+      "end": 53.2625
+    },
+    {
+      "word": "bionic",
+      "start": 53.65,
+      "end": 54.275
+    },
+    {
+      "word": "biosphere",
+      "start": 54.6625,
+      "end": 55.375
+    },
+    {
+      "word": "biotech",
+      "start": 55.7625,
+      "end": 56.375
+    },
+    {
+      "word": "bipartisan",
+      "start": 56.75,
+      "end": 57.55
+    },
+    {
+      "word": "biped",
+      "start": 57.95,
+      "end": 58.425
+    },
+    {
+      "word": "birchbark",
+      "start": 58.8125,
+      "end": 59.4625
+    },
+    {
+      "word": "birdbath",
+      "start": 59.85,
+      "end": 60.45
+    },
+    {
+      "word": "birdbrain",
+      "start": 60.8375,
+      "end": 61.475
+    },
+    {
+      "word": "birdie",
+      "start": 61.875,
+      "end": 62.2875
+    },
+    {
+      "word": "birdseed",
+      "start": 62.6625,
+      "end": 63.2375
+    },
+    {
+      "word": "birdwatcher",
+      "start": 63.6125,
+      "end": 64.1
+    },
+    {
+      "word": "biro",
+      "start": 64.4875,
+      "end": 64.9875
+    },
+    {
+      "word": "birthright",
+      "start": 65.3625,
+      "end": 65.85
+    },
+    {
+      "word": "bisexual",
+      "start": 66.2375,
+      "end": 67
+    },
+    {
+      "word": "bismuth",
+      "start": 67.35,
+      "end": 67.9875
+    },
+    {
+      "word": "bisque",
+      "start": 68.375,
+      "end": 68.825
+    },
+    {
+      "word": "bitchy",
+      "start": 69.225,
+      "end": 69.6125
+    },
+    {
+      "word": "bitmap",
+      "start": 69.9875,
+      "end": 70.55
+    },
+    {
+      "word": "bitstock",
+      "start": 70.8875,
+      "end": 71.65
+    },
+    {
+      "word": "bitterly",
+      "start": 72.05,
+      "end": 72.525
+    },
+    {
+      "word": "bitterness",
+      "start": 72.875,
+      "end": 73.5375
+    },
+    {
+      "word": "bitumen",
+      "start": 73.9,
+      "end": 74.325
+    },
+    {
+      "word": "bituminous",
+      "start": 74.6875,
+      "end": 75.5125
+    },
+    {
+      "word": "bivouac",
+      "start": 75.9125,
+      "end": 76.4125
+    },
+    {
+      "word": "biweekly",
+      "start": 76.8125,
+      "end": 77.4625
+    },
+    {
+      "word": "blabber",
+      "start": 77.8375,
+      "end": 78.3
+    },
+    {
+      "word": "blackball",
+      "start": 78.675,
+      "end": 79.2375
+    },
+    {
+      "word": "blackbird",
+      "start": 79.625,
+      "end": 80.2125
+    },
+    {
+      "word": "blackface",
+      "start": 80.6,
+      "end": 81.3375
+    },
+    {
+      "word": "blackhead",
+      "start": 81.725,
+      "end": 82.2875
+    },
+    {
+      "word": "blackjack",
+      "start": 82.675,
+      "end": 83.3375
+    },
+    {
+      "word": "blacklist",
+      "start": 83.7375,
+      "end": 84.4625
+    },
+    {
+      "word": "bladdernut",
+      "start": 84.8375,
+      "end": 85.4625
+    },
+    {
+      "word": "bladed",
+      "start": 85.875,
+      "end": 86.3625
+    },
+    {
+      "word": "blameless",
+      "start": 86.75,
+      "end": 87.45
+    },
+    {
+      "word": "bland",
+      "start": 87.85,
+      "end": 88.375
+    },
+    {
+      "word": "blandish",
+      "start": 88.75,
+      "end": 89.45
+    },
+    {
+      "word": "blandishment",
+      "start": 89.8375,
+      "end": 90.6625
+    },
+    {
+      "word": "blandness",
+      "start": 91.0375,
+      "end": 91.8125
+    },
+    {
+      "word": "blare",
+      "start": 92.2125,
+      "end": 92.6625
+    },
+    {
+      "word": "blarney",
+      "start": 93.0625,
+      "end": 93.65
+    },
+    {
+      "word": "blase",
+      "start": 94.025,
+      "end": 94.55
+    },
+    {
+      "word": "blaspheme",
+      "start": 94.9375,
+      "end": 95.625
+    },
+    {
+      "word": "blasphemy",
+      "start": 96,
+      "end": 96.7
+    },
+    {
+      "word": "blastoff",
+      "start": 97.0875,
+      "end": 97.8375
+    },
+    {
+      "word": "blather",
+      "start": 98.2125,
+      "end": 98.7375
+    },
+    {
+      "word": "blazon",
+      "start": 99.125,
+      "end": 99.7125
+    }
+  ]
+}

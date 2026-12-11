@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-004.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "beech",
+      "start": 0.075,
+      "end": 0.5375
+    },
+    {
+      "word": "beehive",
+      "start": 0.9,
+      "end": 1.45
+    },
+    {
+      "word": "beep",
+      "start": 1.825,
+      "end": 2.1875
+    },
+    {
+      "word": "befall",
+      "start": 2.575,
+      "end": 3.15
+    },
+    {
+      "word": "beginner",
+      "start": 3.5375,
+      "end": 4.0875
+    },
+    {
+      "word": "begrudge",
+      "start": 4.4625,
+      "end": 5.125
+    },
+    {
+      "word": "behalf",
+      "start": 5.5,
+      "end": 6.075
+    },
+    {
+      "word": "behavior",
+      "start": 6.475,
+      "end": 7.2
+    },
+    {
+      "word": "behest",
+      "start": 7.5625,
+      "end": 8.1875
+    },
+    {
+      "word": "belabor",
+      "start": 8.5625,
+      "end": 9.1375
+    },
+    {
+      "word": "belch",
+      "start": 9.525,
+      "end": 10.025
+    },
+    {
+      "word": "belfry",
+      "start": 10.4125,
+      "end": 10.9625
+    },
+    {
+      "word": "belief",
+      "start": 11.325,
+      "end": 11.9
+    },
+    {
+      "word": "believer",
+      "start": 12.2625,
+      "end": 12.85
+    },
+    {
+      "word": "bellow",
+      "start": 13.25,
+      "end": 13.675
+    },
+    {
+      "word": "bellows",
+      "start": 14.0625,
+      "end": 14.6625
+    },
+    {
+      "word": "beloved",
+      "start": 15.0375,
+      "end": 15.625
+    },
+    {
+      "word": "bemoan",
+      "start": 15.9875,
+      "end": 16.5125
+    },
+    {
+      "word": "bendable",
+      "start": 16.8625,
+      "end": 17.4
+    },
+    {
+      "word": "beneath",
+      "start": 17.775,
+      "end": 18.3
+    },
+    {
+      "word": "beneficial",
+      "start": 18.7,
+      "end": 19.375
+    },
+    {
+      "word": "benign",
+      "start": 19.775,
+      "end": 20.3375
+    },
+    {
+      "word": "bequest",
+      "start": 20.7,
+      "end": 21.4
+    },
+    {
+      "word": "beret",
+      "start": 21.7875,
+      "end": 22.25
+    },
+    {
+      "word": "beset",
+      "start": 22.6375,
+      "end": 23.0875
+    },
+    {
+      "word": "besides",
+      "start": 23.45,
+      "end": 24.1625
+    },
+    {
+      "word": "bestial",
+      "start": 24.5625,
+      "end": 25.0875
+    },
+    {
+      "word": "bet",
+      "start": 25.4625,
+      "end": 25.9125
+    },
+    {
+      "word": "betray",
+      "start": 26.2875,
+      "end": 26.775
+    },
+    {
+      "word": "betroth",
+      "start": 27.15,
+      "end": 27.775
+    },
+    {
+      "word": "beverage",
+      "start": 28.175,
+      "end": 28.775
+    },
+    {
+      "word": "beware",
+      "start": 29.15,
+      "end": 29.6875
+    },
+    {
+      "word": "beyond",
+      "start": 30.0625,
+      "end": 30.675
+    },
+    {
+      "word": "bias",
+      "start": 31.0625,
+      "end": 31.6
+    },
+    {
+      "word": "bicker",
+      "start": 31.975,
+      "end": 32.3625
+    },
+    {
+      "word": "bid",
+      "start": 32.75,
+      "end": 33.0625
+    },
+    {
+      "word": "bide",
+      "start": 33.4375,
+      "end": 33.8375
+    },
+    {
+      "word": "bigotry",
+      "start": 34.2,
+      "end": 34.775
+    },
+    {
+      "word": "bikini",
+      "start": 35.15,
+      "end": 35.85
+    },
+    {
+      "word": "bilk",
+      "start": 36.2375,
+      "end": 36.6375
+    },
+    {
+      "word": "billboard",
+      "start": 37.0375,
+      "end": 37.6
+    },
+    {
+      "word": "billiards",
+      "start": 37.9875,
+      "end": 38.6
+    },
+    {
+      "word": "billow",
+      "start": 38.9875,
+      "end": 39.4375
+    },
+    {
+      "word": "bin",
+      "start": 39.825,
+      "end": 40.1875
+    },
+    {
+      "word": "binding",
+      "start": 40.5875,
+      "end": 41.1375
+    },
+    {
+      "word": "binge",
+      "start": 41.5125,
+      "end": 42.0125
+    },
+    {
+      "word": "binoculars",
+      "start": 42.3875,
+      "end": 43.2625
+    },
+    {
+      "word": "biology",
+      "start": 43.65,
+      "end": 44.3625
+    },
+    {
+      "word": "biplane",
+      "start": 44.75,
+      "end": 45.3625
+    },
+    {
+      "word": "biracial",
+      "start": 45.7375,
+      "end": 46.425
+    },
+    {
+      "word": "birch",
+      "start": 46.825,
+      "end": 47.275
+    },
+    {
+      "word": "birthmark",
+      "start": 47.675,
+      "end": 48.2625
+    },
+    {
+      "word": "birthrate",
+      "start": 48.65,
+      "end": 49.2375
+    },
+    {
+      "word": "bishop",
+      "start": 49.5875,
+      "end": 50.0375
+    },
+    {
+      "word": "bison",
+      "start": 50.4375,
+      "end": 50.9
+    },
+    {
+      "word": "biting",
+      "start": 51.275,
+      "end": 51.7375
+    },
+    {
+      "word": "bizarre",
+      "start": 52.0875,
+      "end": 52.7
+    },
+    {
+      "word": "blab",
+      "start": 53.0625,
+      "end": 53.4125
+    },
+    {
+      "word": "blackmail",
+      "start": 53.8,
+      "end": 54.4375
+    },
+    {
+      "word": "blacksmith",
+      "start": 54.825,
+      "end": 55.5125
+    },
+    {
+      "word": "bladder",
+      "start": 55.925,
+      "end": 56.3875
+    },
+    {
+      "word": "blast",
+      "start": 56.75,
+      "end": 57.35
+    },
+    {
+      "word": "blatant",
+      "start": 57.725,
+      "end": 58.275
+    },
+    {
+      "word": "blazer",
+      "start": 58.65,
+      "end": 59.2125
+    },
+    {
+      "word": "bleary",
+      "start": 59.6,
+      "end": 60.0625
+    },
+    {
+      "word": "bleat",
+      "start": 60.4375,
+      "end": 60.875
+    },
+    {
+      "word": "blench",
+      "start": 61.2375,
+      "end": 61.8
+    },
+    {
+      "word": "bless",
+      "start": 62.175,
+      "end": 62.7125
+    },
+    {
+      "word": "blessing",
+      "start": 63.0875,
+      "end": 63.6875
+    },
+    {
+      "word": "blimp",
+      "start": 64.0875,
+      "end": 64.5
+    },
+    {
+      "word": "blindfold",
+      "start": 64.8875,
+      "end": 65.6375
+    },
+    {
+      "word": "blister",
+      "start": 66.0125,
+      "end": 66.55
+    },
+    {
+      "word": "blitz",
+      "start": 66.9125,
+      "end": 67.4875
+    },
+    {
+      "word": "bloat",
+      "start": 67.875,
+      "end": 68.2875
+    },
+    {
+      "word": "blockage",
+      "start": 68.6375,
+      "end": 69.3625
+    },
+    {
+      "word": "blog",
+      "start": 69.7625,
+      "end": 70.1875
+    },
+    {
+      "word": "bloodshed",
+      "start": 70.575,
+      "end": 71.1375
+    },
+    {
+      "word": "bloody",
+      "start": 71.525,
+      "end": 71.9375
+    },
+    {
+      "word": "bloom",
+      "start": 72.3125,
+      "end": 72.7375
+    },
+    {
+      "word": "blot",
+      "start": 73.1125,
+      "end": 73.4875
+    },
+    {
+      "word": "blowout",
+      "start": 73.8875,
+      "end": 74.475
+    },
+    {
+      "word": "blubber",
+      "start": 74.8625,
+      "end": 75.325
+    },
+    {
+      "word": "blueprint",
+      "start": 75.7125,
+      "end": 76.3375
+    },
+    {
+      "word": "blunder",
+      "start": 76.7,
+      "end": 77.2125
+    },
+    {
+      "word": "blur",
+      "start": 77.5875,
+      "end": 77.9875
+    },
+    {
+      "word": "blurb",
+      "start": 78.3625,
+      "end": 78.75
+    },
+    {
+      "word": "blurry",
+      "start": 79.125,
+      "end": 79.5875
+    },
+    {
+      "word": "boar",
+      "start": 79.9375,
+      "end": 80.3
+    },
+    {
+      "word": "boardroom",
+      "start": 80.675,
+      "end": 81.2375
+    },
+    {
+      "word": "boast",
+      "start": 81.6375,
+      "end": 82.15
+    },
+    {
+      "word": "boater",
+      "start": 82.5375,
+      "end": 82.95
+    },
+    {
+      "word": "bobbin",
+      "start": 83.325,
+      "end": 83.7375
+    },
+    {
+      "word": "bobsled",
+      "start": 84.1125,
+      "end": 84.7
+    },
+    {
+      "word": "bodily",
+      "start": 85.1,
+      "end": 85.6125
+    },
+    {
+      "word": "bog",
+      "start": 85.9875,
+      "end": 86.45
+    },
+    {
+      "word": "boggle",
+      "start": 86.825,
+      "end": 87.3
+    },
+    {
+      "word": "boiler",
+      "start": 87.6625,
+      "end": 88.1125
+    },
+    {
+      "word": "bold",
+      "start": 88.4875,
+      "end": 88.9
+    },
+    {
+      "word": "bombard",
+      "start": 89.2625,
+      "end": 89.85
+    },
+    {
+      "word": "bonanza",
+      "start": 90.25,
+      "end": 90.9625
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-005.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "archdiocese",
+      "start": 0.0875,
+      "end": 1.0625
+    },
+    {
+      "word": "archduke",
+      "start": 1.4375,
+      "end": 2.175
+    },
+    {
+      "word": "archenemy",
+      "start": 2.55,
+      "end": 3.1875
+    },
+    {
+      "word": "archipelago",
+      "start": 3.575,
+      "end": 4.4
+    },
+    {
+      "word": "architecture",
+      "start": 4.7625,
+      "end": 5.5625
+    },
+    {
+      "word": "architrave",
+      "start": 5.9375,
+      "end": 6.625
+    },
+    {
+      "word": "archivist",
+      "start": 7.0125,
+      "end": 7.7375
+    },
+    {
+      "word": "archway",
+      "start": 8.1375,
+      "end": 8.7125
+    },
+    {
+      "word": "ardent",
+      "start": 9.075,
+      "end": 9.525
+    },
+    {
+      "word": "arduous",
+      "start": 9.8875,
+      "end": 10.6125
+    },
+    {
+      "word": "argosy",
+      "start": 10.9875,
+      "end": 11.5125
+    },
+    {
+      "word": "arguable",
+      "start": 11.9,
+      "end": 12.55
+    },
+    {
+      "word": "argumentative",
+      "start": 12.9375,
+      "end": 13.7625
+    },
+    {
+      "word": "aria",
+      "start": 14.1375,
+      "end": 14.65
+    },
+    {
+      "word": "arid",
+      "start": 15.0125,
+      "end": 15.4125
+    },
+    {
+      "word": "aristocracy",
+      "start": 15.8125,
+      "end": 16.7
+    },
+    {
+      "word": "armature",
+      "start": 17.0875,
+      "end": 17.65
+    },
+    {
+      "word": "armful",
+      "start": 18.025,
+      "end": 18.5875
+    },
+    {
+      "word": "armistice",
+      "start": 18.9875,
+      "end": 19.825
+    },
+    {
+      "word": "armlet",
+      "start": 20.2,
+      "end": 20.725
+    },
+    {
+      "word": "armoire",
+      "start": 21.0875,
+      "end": 21.7125
+    },
+    {
+      "word": "armored",
+      "start": 22.1,
+      "end": 22.55
+    },
+    {
+      "word": "arousal",
+      "start": 22.9375,
+      "end": 23.625
+    },
+    {
+      "word": "arouse",
+      "start": 23.9875,
+      "end": 24.7
+    },
+    {
+      "word": "arpeggio",
+      "start": 25.075,
+      "end": 25.8
+    },
+    {
+      "word": "arrangement",
+      "start": 26.15,
+      "end": 26.9375
+    },
+    {
+      "word": "arrant",
+      "start": 27.3,
+      "end": 27.7625
+    },
+    {
+      "word": "arrogance",
+      "start": 28.15,
+      "end": 28.8125
+    },
+    {
+      "word": "arrogate",
+      "start": 29.2,
+      "end": 29.8125
+    },
+    {
+      "word": "arrowhead",
+      "start": 30.1875,
+      "end": 30.775
+    },
+    {
+      "word": "arrowroot",
+      "start": 31.1125,
+      "end": 31.7
+    },
+    {
+      "word": "arsenal",
+      "start": 32.0875,
+      "end": 32.6375
+    },
+    {
+      "word": "arsenic",
+      "start": 33,
+      "end": 33.6375
+    },
+    {
+      "word": "arsonist",
+      "start": 34.025,
+      "end": 34.75
+    },
+    {
+      "word": "artefact",
+      "start": 35.1,
+      "end": 35.8
+    },
+    {
+      "word": "artesian",
+      "start": 36.175,
+      "end": 36.8875
+    },
+    {
+      "word": "artful",
+      "start": 37.25,
+      "end": 37.8
+    },
+    {
+      "word": "arthropod",
+      "start": 38.1875,
+      "end": 38.875
+    },
+    {
+      "word": "artichoke",
+      "start": 39.2625,
+      "end": 39.8875
+    },
+    {
+      "word": "articulation",
+      "start": 40.2875,
+      "end": 41.1625
+    },
+    {
+      "word": "artifact",
+      "start": 41.55,
+      "end": 42.2
+    },
+    {
+      "word": "artifice",
+      "start": 42.5375,
+      "end": 43.25
+    },
+    {
+      "word": "artificer",
+      "start": 43.65,
+      "end": 44.4
+    },
+    {
+      "word": "artisan",
+      "start": 44.7625,
+      "end": 45.325
+    },
+    {
+      "word": "artless",
+      "start": 45.7,
+      "end": 46.3
+    },
+    {
+      "word": "arugula",
+      "start": 46.6625,
+      "end": 47.1875
+    },
+    {
+      "word": "asbestos",
+      "start": 47.55,
+      "end": 48.4
+    },
+    {
+      "word": "ascendancy",
+      "start": 48.7625,
+      "end": 49.5625
+    },
+    {
+      "word": "ascension",
+      "start": 49.9375,
+      "end": 50.625
+    },
+    {
+      "word": "ascertain",
+      "start": 50.9875,
+      "end": 51.725
+    },
+    {
+      "word": "asceticism",
+      "start": 52.1,
+      "end": 52.9625
+    },
+    {
+      "word": "ascorbic",
+      "start": 53.3125,
+      "end": 54.075
+    },
+    {
+      "word": "ascribe",
+      "start": 54.475,
+      "end": 55.05
+    },
+    {
+      "word": "asexual",
+      "start": 55.4375,
+      "end": 56.1875
+    },
+    {
+      "word": "ashen",
+      "start": 56.55,
+      "end": 57.075
+    },
+    {
+      "word": "ashtray",
+      "start": 57.45,
+      "end": 58.075
+    },
+    {
+      "word": "asinine",
+      "start": 58.45,
+      "end": 59.05
+    },
+    {
+      "word": "askew",
+      "start": 59.4375,
+      "end": 60.0125
+    },
+    {
+      "word": "aslant",
+      "start": 60.35,
+      "end": 61
+    },
+    {
+      "word": "asp",
+      "start": 61.375,
+      "end": 61.9875
+    },
+    {
+      "word": "asparagus",
+      "start": 62.3875,
+      "end": 63.3
+    },
+    {
+      "word": "aspen",
+      "start": 63.6875,
+      "end": 64.2375
+    },
+    {
+      "word": "asperity",
+      "start": 64.6125,
+      "end": 65.2875
+    },
+    {
+      "word": "aspersion",
+      "start": 65.675,
+      "end": 66.4125
+    },
+    {
+      "word": "asphyxia",
+      "start": 66.7875,
+      "end": 67.475
+    },
+    {
+      "word": "aspic",
+      "start": 67.8625,
+      "end": 68.4375
+    },
+    {
+      "word": "aspirant",
+      "start": 68.825,
+      "end": 69.4125
+    },
+    {
+      "word": "aspirate",
+      "start": 69.8125,
+      "end": 70.4625
+    },
+    {
+      "word": "aspiration",
+      "start": 70.8375,
+      "end": 71.6375
+    },
+    {
+      "word": "assailant",
+      "start": 71.9875,
+      "end": 72.7
+    },
+    {
+      "word": "assassinate",
+      "start": 73.1,
+      "end": 73.875
+    },
+    {
+      "word": "assemblage",
+      "start": 74.2375,
+      "end": 75.025
+    },
+    {
+      "word": "assent",
+      "start": 75.375,
+      "end": 76.025
+    },
+    {
+      "word": "assertion",
+      "start": 76.3875,
+      "end": 77.0625
+    },
+    {
+      "word": "assessment",
+      "start": 77.4125,
+      "end": 78.1375
+    },
+    {
+      "word": "assessor",
+      "start": 78.5125,
+      "end": 79.15
+    },
+    {
+      "word": "asseverate",
+      "start": 79.5125,
+      "end": 80.2875
+    },
+    {
+      "word": "assiduous",
+      "start": 80.6375,
+      "end": 81.45
+    },
+    {
+      "word": "assimilation",
+      "start": 81.8375,
+      "end": 82.7625
+    },
+    {
+      "word": "association",
+      "start": 83.125,
+      "end": 84.1125
+    },
+    {
+      "word": "assonance",
+      "start": 84.5,
+      "end": 85.2125
+    },
+    {
+      "word": "assortment",
+      "start": 85.6,
+      "end": 86.2375
+    },
+    {
+      "word": "assuage",
+      "start": 86.625,
+      "end": 87.4125
+    },
+    {
+      "word": "aster",
+      "start": 87.7875,
+      "end": 88.3125
+    },
+    {
+      "word": "asterisk",
+      "start": 88.7,
+      "end": 89.4
+    },
+    {
+      "word": "astern",
+      "start": 89.7625,
+      "end": 90.5
+    },
+    {
+      "word": "astir",
+      "start": 90.8625,
+      "end": 91.45
+    },
+    {
+      "word": "astonishment",
+      "start": 91.8,
+      "end": 92.675
+    },
+    {
+      "word": "astral",
+      "start": 93.05,
+      "end": 93.6375
+    },
+    {
+      "word": "astrolabe",
+      "start": 94,
+      "end": 94.675
+    },
+    {
+      "word": "astrologer",
+      "start": 95.0625,
+      "end": 95.8625
+    },
+    {
+      "word": "astronomical",
+      "start": 96.2625,
+      "end": 97.125
+    },
+    {
+      "word": "astute",
+      "start": 97.475,
+      "end": 98.05
+    },
+    {
+      "word": "asunder",
+      "start": 98.4375,
+      "end": 99.025
+    },
+    {
+      "word": "asylum",
+      "start": 99.3625,
+      "end": 100.0125
+    },
+    {
+      "word": "asymptote",
+      "start": 100.4,
+      "end": 101.125
+    },
+    {
+      "word": "asynchronous",
+      "start": 101.5125,
+      "end": 102.4125
+    },
+    {
+      "word": "atavism",
+      "start": 102.8,
+      "end": 103.4375
+    },
+    {
+      "word": "atheism",
+      "start": 103.8,
+      "end": 104.5375
+    },
+    {
+      "word": "atheist",
+      "start": 104.9125,
+      "end": 105.6375
+    }
+  ]
+}

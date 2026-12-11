@@ -1,0 +1,507 @@
+{
+  "audio": "basic-011.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "guy",
+      "start": 0.075,
+      "end": 0.4
+    },
+    {
+      "word": "gym",
+      "start": 0.7875,
+      "end": 1.225
+    },
+    {
+      "word": "gymnast",
+      "start": 1.625,
+      "end": 2.2875
+    },
+    {
+      "word": "habit",
+      "start": 2.6875,
+      "end": 3.225
+    },
+    {
+      "word": "hack",
+      "start": 3.625,
+      "end": 3.8625
+    },
+    {
+      "word": "hacksaw",
+      "start": 4.25,
+      "end": 4.8
+    },
+    {
+      "word": "haddock",
+      "start": 5.15,
+      "end": 5.625
+    },
+    {
+      "word": "haggle",
+      "start": 5.975,
+      "end": 6.45
+    },
+    {
+      "word": "hail",
+      "start": 6.825,
+      "end": 7.2375
+    },
+    {
+      "word": "hair",
+      "start": 7.625,
+      "end": 8.025
+    },
+    {
+      "word": "haircut",
+      "start": 8.4375,
+      "end": 8.9
+    },
+    {
+      "word": "hairline",
+      "start": 9.3125,
+      "end": 9.85
+    },
+    {
+      "word": "hairpin",
+      "start": 10.2625,
+      "end": 10.8125
+    },
+    {
+      "word": "halcyon",
+      "start": 11.15,
+      "end": 11.7375
+    },
+    {
+      "word": "half",
+      "start": 12.15,
+      "end": 12.6375
+    },
+    {
+      "word": "halfway",
+      "start": 13.025,
+      "end": 13.6125
+    },
+    {
+      "word": "hall",
+      "start": 14,
+      "end": 14.425
+    },
+    {
+      "word": "hallmark",
+      "start": 14.825,
+      "end": 15.425
+    },
+    {
+      "word": "halt",
+      "start": 15.8125,
+      "end": 16.4125
+    },
+    {
+      "word": "halter",
+      "start": 16.775,
+      "end": 17.2875
+    },
+    {
+      "word": "ham",
+      "start": 17.675,
+      "end": 18.0375
+    },
+    {
+      "word": "hamburger",
+      "start": 18.4125,
+      "end": 19.0375
+    },
+    {
+      "word": "hamlet",
+      "start": 19.375,
+      "end": 19.8875
+    },
+    {
+      "word": "hammer",
+      "start": 20.25,
+      "end": 20.6875
+    },
+    {
+      "word": "hamster",
+      "start": 21.05,
+      "end": 21.6375
+    },
+    {
+      "word": "hand",
+      "start": 22.05,
+      "end": 22.5625
+    },
+    {
+      "word": "handbag",
+      "start": 22.9625,
+      "end": 23.525
+    },
+    {
+      "word": "handful",
+      "start": 23.925,
+      "end": 24.5625
+    },
+    {
+      "word": "handicap",
+      "start": 24.9125,
+      "end": 25.7125
+    },
+    {
+      "word": "handle",
+      "start": 26.075,
+      "end": 26.6375
+    },
+    {
+      "word": "handlebar",
+      "start": 27.025,
+      "end": 27.675
+    },
+    {
+      "word": "handler",
+      "start": 28.05,
+      "end": 28.5875
+    },
+    {
+      "word": "handout",
+      "start": 28.95,
+      "end": 29.5125
+    },
+    {
+      "word": "handshake",
+      "start": 29.925,
+      "end": 30.6125
+    },
+    {
+      "word": "handsome",
+      "start": 30.9875,
+      "end": 31.45
+    },
+    {
+      "word": "handwriting",
+      "start": 31.7875,
+      "end": 32.525
+    },
+    {
+      "word": "handy",
+      "start": 32.9375,
+      "end": 33.3875
+    },
+    {
+      "word": "hang",
+      "start": 33.7875,
+      "end": 34.2625
+    },
+    {
+      "word": "hanger",
+      "start": 34.6125,
+      "end": 35.1125
+    },
+    {
+      "word": "hangnail",
+      "start": 35.5,
+      "end": 36.1125
+    },
+    {
+      "word": "hangover",
+      "start": 36.475,
+      "end": 37.0375
+    },
+    {
+      "word": "hanker",
+      "start": 37.4,
+      "end": 37.8875
+    },
+    {
+      "word": "happen",
+      "start": 38.2375,
+      "end": 38.675
+    },
+    {
+      "word": "happiness",
+      "start": 39.0375,
+      "end": 39.875
+    },
+    {
+      "word": "happy",
+      "start": 40.2375,
+      "end": 40.775
+    },
+    {
+      "word": "harbor",
+      "start": 41.175,
+      "end": 41.625
+    },
+    {
+      "word": "hard",
+      "start": 42.025,
+      "end": 42.5
+    },
+    {
+      "word": "harden",
+      "start": 42.8875,
+      "end": 43.2
+    },
+    {
+      "word": "hardly",
+      "start": 43.5875,
+      "end": 44.075
+    },
+    {
+      "word": "hardware",
+      "start": 44.4375,
+      "end": 45.075
+    },
+    {
+      "word": "hardwood",
+      "start": 45.4625,
+      "end": 45.9875
+    },
+    {
+      "word": "harm",
+      "start": 46.3875,
+      "end": 46.875
+    },
+    {
+      "word": "harmful",
+      "start": 47.275,
+      "end": 47.875
+    },
+    {
+      "word": "harmonica",
+      "start": 48.2375,
+      "end": 48.9125
+    },
+    {
+      "word": "harness",
+      "start": 49.3125,
+      "end": 49.9375
+    },
+    {
+      "word": "harpoon",
+      "start": 50.3,
+      "end": 51
+    },
+    {
+      "word": "harvest",
+      "start": 51.4,
+      "end": 52.0875
+    },
+    {
+      "word": "hash",
+      "start": 52.5,
+      "end": 53.0375
+    },
+    {
+      "word": "haste",
+      "start": 53.4375,
+      "end": 54
+    },
+    {
+      "word": "hasty",
+      "start": 54.4125,
+      "end": 54.9875
+    },
+    {
+      "word": "hat",
+      "start": 55.4,
+      "end": 55.7375
+    },
+    {
+      "word": "hatchback",
+      "start": 56.1,
+      "end": 56.8125
+    },
+    {
+      "word": "hate",
+      "start": 57.2,
+      "end": 57.6375
+    },
+    {
+      "word": "hateful",
+      "start": 58.0375,
+      "end": 58.55
+    },
+    {
+      "word": "haughty",
+      "start": 58.9,
+      "end": 59.375
+    },
+    {
+      "word": "haul",
+      "start": 59.75,
+      "end": 60.1375
+    },
+    {
+      "word": "haven",
+      "start": 60.5125,
+      "end": 61.0125
+    },
+    {
+      "word": "havoc",
+      "start": 61.3625,
+      "end": 61.875
+    },
+    {
+      "word": "haystack",
+      "start": 62.2625,
+      "end": 62.9
+    },
+    {
+      "word": "hazard",
+      "start": 63.2625,
+      "end": 63.7875
+    },
+    {
+      "word": "hazelnut",
+      "start": 64.175,
+      "end": 64.9125
+    },
+    {
+      "word": "hazy",
+      "start": 65.3125,
+      "end": 65.925
+    },
+    {
+      "word": "he",
+      "start": 66.3375,
+      "end": 66.6875
+    },
+    {
+      "word": "headache",
+      "start": 67.1,
+      "end": 67.6
+    },
+    {
+      "word": "headdress",
+      "start": 67.9875,
+      "end": 68.6625
+    },
+    {
+      "word": "header",
+      "start": 69.0125,
+      "end": 69.4125
+    },
+    {
+      "word": "headgear",
+      "start": 69.7875,
+      "end": 70.3625
+    },
+    {
+      "word": "headland",
+      "start": 70.725,
+      "end": 71.25
+    },
+    {
+      "word": "headlight",
+      "start": 71.65,
+      "end": 72.125
+    },
+    {
+      "word": "headphone",
+      "start": 72.525,
+      "end": 73.075
+    },
+    {
+      "word": "headquarters",
+      "start": 73.5,
+      "end": 74.2875
+    },
+    {
+      "word": "headset",
+      "start": 74.7125,
+      "end": 75.2625
+    },
+    {
+      "word": "headstone",
+      "start": 75.65,
+      "end": 76.225
+    },
+    {
+      "word": "headwind",
+      "start": 76.625,
+      "end": 77.175
+    },
+    {
+      "word": "heal",
+      "start": 77.575,
+      "end": 78.075
+    },
+    {
+      "word": "health",
+      "start": 78.475,
+      "end": 78.925
+    },
+    {
+      "word": "healthy",
+      "start": 79.325,
+      "end": 79.8625
+    },
+    {
+      "word": "heap",
+      "start": 80.275,
+      "end": 80.6875
+    },
+    {
+      "word": "hear",
+      "start": 81.0625,
+      "end": 81.5125
+    },
+    {
+      "word": "hearse",
+      "start": 81.925,
+      "end": 82.45
+    },
+    {
+      "word": "heart",
+      "start": 82.8875,
+      "end": 83.35
+    },
+    {
+      "word": "heartbeat",
+      "start": 83.6875,
+      "end": 84.2625
+    },
+    {
+      "word": "heartbreak",
+      "start": 84.6625,
+      "end": 85.2625
+    },
+    {
+      "word": "hearten",
+      "start": 85.6625,
+      "end": 85.925
+    },
+    {
+      "word": "hearth",
+      "start": 86.35,
+      "end": 86.8625
+    },
+    {
+      "word": "heartless",
+      "start": 87.275,
+      "end": 87.95
+    },
+    {
+      "word": "heat",
+      "start": 88.35,
+      "end": 88.8
+    },
+    {
+      "word": "heath",
+      "start": 89.175,
+      "end": 89.625
+    },
+    {
+      "word": "heave",
+      "start": 90.025,
+      "end": 90.5125
+    },
+    {
+      "word": "heaven",
+      "start": 90.8625,
+      "end": 91.3375
+    }
+  ]
+}

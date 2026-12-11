@@ -1,0 +1,507 @@
+{
+  "audio": "intermediate-005.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bond",
+      "start": 0.075,
+      "end": 0.55
+    },
+    {
+      "word": "bonus",
+      "start": 0.9375,
+      "end": 1.5625
+    },
+    {
+      "word": "bony",
+      "start": 1.95,
+      "end": 2.3625
+    },
+    {
+      "word": "bookie",
+      "start": 2.7375,
+      "end": 3.175
+    },
+    {
+      "word": "bookkeeping",
+      "start": 3.5625,
+      "end": 4.2
+    },
+    {
+      "word": "booklet",
+      "start": 4.575,
+      "end": 5.0375
+    },
+    {
+      "word": "boom",
+      "start": 5.4375,
+      "end": 5.8125
+    },
+    {
+      "word": "boomerang",
+      "start": 6.2,
+      "end": 6.7625
+    },
+    {
+      "word": "boost",
+      "start": 7.1375,
+      "end": 7.65
+    },
+    {
+      "word": "bootleg",
+      "start": 8.0125,
+      "end": 8.45
+    },
+    {
+      "word": "booze",
+      "start": 8.8125,
+      "end": 9.325
+    },
+    {
+      "word": "borax",
+      "start": 9.7125,
+      "end": 10.2375
+    },
+    {
+      "word": "borderline",
+      "start": 10.6,
+      "end": 11.1875
+    },
+    {
+      "word": "bore",
+      "start": 11.575,
+      "end": 11.975
+    },
+    {
+      "word": "borough",
+      "start": 12.3375,
+      "end": 12.75
+    },
+    {
+      "word": "bossy",
+      "start": 13.1375,
+      "end": 13.6625
+    },
+    {
+      "word": "botanical",
+      "start": 14.0625,
+      "end": 14.775
+    },
+    {
+      "word": "botch",
+      "start": 15.1625,
+      "end": 15.6375
+    },
+    {
+      "word": "bother",
+      "start": 16.025,
+      "end": 16.4875
+    },
+    {
+      "word": "boudoir",
+      "start": 16.875,
+      "end": 17.425
+    },
+    {
+      "word": "boulder",
+      "start": 17.8,
+      "end": 18.2625
+    },
+    {
+      "word": "boulevard",
+      "start": 18.6625,
+      "end": 19.275
+    },
+    {
+      "word": "bouncing",
+      "start": 19.6625,
+      "end": 20.2625
+    },
+    {
+      "word": "boundary",
+      "start": 20.625,
+      "end": 21.1125
+    },
+    {
+      "word": "bounty",
+      "start": 21.5,
+      "end": 22.0375
+    },
+    {
+      "word": "bourbon",
+      "start": 22.4,
+      "end": 22.8125
+    },
+    {
+      "word": "bourgeois",
+      "start": 23.2,
+      "end": 23.7625
+    },
+    {
+      "word": "bovine",
+      "start": 24.15,
+      "end": 24.725
+    },
+    {
+      "word": "bower",
+      "start": 25.0875,
+      "end": 25.4875
+    },
+    {
+      "word": "boxcar",
+      "start": 25.875,
+      "end": 26.5
+    },
+    {
+      "word": "boxer",
+      "start": 26.8875,
+      "end": 27.4
+    },
+    {
+      "word": "boycott",
+      "start": 27.7875,
+      "end": 28.2375
+    },
+    {
+      "word": "brace",
+      "start": 28.625,
+      "end": 29.15
+    },
+    {
+      "word": "bracket",
+      "start": 29.525,
+      "end": 30.025
+    },
+    {
+      "word": "brag",
+      "start": 30.3875,
+      "end": 30.85
+    },
+    {
+      "word": "brainstorm",
+      "start": 31.2125,
+      "end": 31.925
+    },
+    {
+      "word": "braise",
+      "start": 32.3125,
+      "end": 32.925
+    },
+    {
+      "word": "brake",
+      "start": 33.2875,
+      "end": 33.6875
+    },
+    {
+      "word": "bramble",
+      "start": 34.075,
+      "end": 34.625
+    },
+    {
+      "word": "brandy",
+      "start": 35.025,
+      "end": 35.5625
+    },
+    {
+      "word": "brassy",
+      "start": 35.925,
+      "end": 36.4875
+    },
+    {
+      "word": "bravado",
+      "start": 36.875,
+      "end": 37.55
+    },
+    {
+      "word": "bravery",
+      "start": 37.95,
+      "end": 38.5
+    },
+    {
+      "word": "bray",
+      "start": 38.8625,
+      "end": 39.2875
+    },
+    {
+      "word": "breach",
+      "start": 39.675,
+      "end": 40.175
+    },
+    {
+      "word": "breadth",
+      "start": 40.5625,
+      "end": 41
+    },
+    {
+      "word": "breakdown",
+      "start": 41.3875,
+      "end": 41.975
+    },
+    {
+      "word": "breaker",
+      "start": 42.3375,
+      "end": 42.8125
+    },
+    {
+      "word": "breakthrough",
+      "start": 43.175,
+      "end": 43.7875
+    },
+    {
+      "word": "breast",
+      "start": 44.175,
+      "end": 44.7
+    },
+    {
+      "word": "breathless",
+      "start": 45.0875,
+      "end": 45.7625
+    },
+    {
+      "word": "breech",
+      "start": 46.1375,
+      "end": 46.6
+    },
+    {
+      "word": "breeder",
+      "start": 47,
+      "end": 47.425
+    },
+    {
+      "word": "breezy",
+      "start": 47.825,
+      "end": 48.4
+    },
+    {
+      "word": "brew",
+      "start": 48.8,
+      "end": 49.1875
+    },
+    {
+      "word": "brewery",
+      "start": 49.575,
+      "end": 50.0625
+    },
+    {
+      "word": "bribe",
+      "start": 50.4375,
+      "end": 50.85
+    },
+    {
+      "word": "bribery",
+      "start": 51.225,
+      "end": 51.75
+    },
+    {
+      "word": "bricklayer",
+      "start": 52.15,
+      "end": 52.7625
+    },
+    {
+      "word": "bridegroom",
+      "start": 53.1375,
+      "end": 53.825
+    },
+    {
+      "word": "bridle",
+      "start": 54.2,
+      "end": 54.6875
+    },
+    {
+      "word": "briefcase",
+      "start": 55.05,
+      "end": 55.775
+    },
+    {
+      "word": "brigade",
+      "start": 56.1625,
+      "end": 56.7125
+    },
+    {
+      "word": "brigand",
+      "start": 57.1,
+      "end": 57.5625
+    },
+    {
+      "word": "brilliant",
+      "start": 57.9625,
+      "end": 58.575
+    },
+    {
+      "word": "brim",
+      "start": 58.9625,
+      "end": 59.3625
+    },
+    {
+      "word": "brisk",
+      "start": 59.7375,
+      "end": 60.2125
+    },
+    {
+      "word": "bristle",
+      "start": 60.6,
+      "end": 61.1375
+    },
+    {
+      "word": "brittle",
+      "start": 61.525,
+      "end": 61.9125
+    },
+    {
+      "word": "broad",
+      "start": 62.3,
+      "end": 62.6875
+    },
+    {
+      "word": "broadcast",
+      "start": 63.075,
+      "end": 63.9
+    },
+    {
+      "word": "broadside",
+      "start": 64.3125,
+      "end": 64.9625
+    },
+    {
+      "word": "brogue",
+      "start": 65.3375,
+      "end": 65.775
+    },
+    {
+      "word": "broke",
+      "start": 66.1625,
+      "end": 66.5625
+    },
+    {
+      "word": "broker",
+      "start": 66.9375,
+      "end": 67.425
+    },
+    {
+      "word": "brokerage",
+      "start": 67.8,
+      "end": 68.4875
+    },
+    {
+      "word": "bronco",
+      "start": 68.8375,
+      "end": 69.375
+    },
+    {
+      "word": "bronze",
+      "start": 69.7625,
+      "end": 70.4
+    },
+    {
+      "word": "brooklet",
+      "start": 70.8,
+      "end": 71.3125
+    },
+    {
+      "word": "broth",
+      "start": 71.7,
+      "end": 72.175
+    },
+    {
+      "word": "brothel",
+      "start": 72.5625,
+      "end": 73.1125
+    },
+    {
+      "word": "brotherhood",
+      "start": 73.4875,
+      "end": 74.025
+    },
+    {
+      "word": "browbeat",
+      "start": 74.4125,
+      "end": 75.0375
+    },
+    {
+      "word": "browser",
+      "start": 75.4125,
+      "end": 75.9625
+    },
+    {
+      "word": "bruise",
+      "start": 76.35,
+      "end": 76.9375
+    },
+    {
+      "word": "brunette",
+      "start": 77.3125,
+      "end": 77.75
+    },
+    {
+      "word": "brushoff",
+      "start": 78.1375,
+      "end": 78.775
+    },
+    {
+      "word": "brutal",
+      "start": 79.15,
+      "end": 79.6
+    },
+    {
+      "word": "bubbly",
+      "start": 79.9875,
+      "end": 80.425
+    },
+    {
+      "word": "buck",
+      "start": 80.8125,
+      "end": 81.1375
+    },
+    {
+      "word": "buckeye",
+      "start": 81.525,
+      "end": 81.9375
+    },
+    {
+      "word": "buckler",
+      "start": 82.325,
+      "end": 82.775
+    },
+    {
+      "word": "buckwheat",
+      "start": 83.175,
+      "end": 83.725
+    },
+    {
+      "word": "budding",
+      "start": 84.1125,
+      "end": 84.525
+    },
+    {
+      "word": "budget",
+      "start": 84.9125,
+      "end": 85.3625
+    },
+    {
+      "word": "buff",
+      "start": 85.7375,
+      "end": 86.1875
+    },
+    {
+      "word": "buffer",
+      "start": 86.575,
+      "end": 86.9875
+    },
+    {
+      "word": "buffet",
+      "start": 87.375,
+      "end": 87.875
+    },
+    {
+      "word": "buggy",
+      "start": 88.2625,
+      "end": 88.6875
+    },
+    {
+      "word": "buildup",
+      "start": 89.05,
+      "end": 89.6125
+    }
+  ]
+}

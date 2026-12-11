@@ -1,0 +1,507 @@
+{
+  "audio": "advanced-010.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "bleak",
+      "start": 0.0625,
+      "end": 0.5
+    },
+    {
+      "word": "bleakness",
+      "start": 0.875,
+      "end": 1.5625
+    },
+    {
+      "word": "bleeder",
+      "start": 1.9375,
+      "end": 2.4375
+    },
+    {
+      "word": "blenny",
+      "start": 2.8,
+      "end": 3.275
+    },
+    {
+      "word": "blimpish",
+      "start": 3.6625,
+      "end": 4.375
+    },
+    {
+      "word": "blindness",
+      "start": 4.7375,
+      "end": 5.525
+    },
+    {
+      "word": "blindside",
+      "start": 5.925,
+      "end": 6.6875
+    },
+    {
+      "word": "bliss",
+      "start": 7.075,
+      "end": 7.575
+    },
+    {
+      "word": "blissful",
+      "start": 7.9625,
+      "end": 8.5375
+    },
+    {
+      "word": "blistering",
+      "start": 8.9125,
+      "end": 9.5125
+    },
+    {
+      "word": "blithe",
+      "start": 9.8875,
+      "end": 10.35
+    },
+    {
+      "word": "blithering",
+      "start": 10.725,
+      "end": 11.3375
+    },
+    {
+      "word": "blitzkrieg",
+      "start": 11.7,
+      "end": 12.325
+    },
+    {
+      "word": "blockade",
+      "start": 12.7125,
+      "end": 13.3
+    },
+    {
+      "word": "blockbuster",
+      "start": 13.6875,
+      "end": 14.4125
+    },
+    {
+      "word": "blockhead",
+      "start": 14.8,
+      "end": 15.375
+    },
+    {
+      "word": "blockhouse",
+      "start": 15.7125,
+      "end": 16.475
+    },
+    {
+      "word": "bloodless",
+      "start": 16.85,
+      "end": 17.55
+    },
+    {
+      "word": "bloodline",
+      "start": 17.9375,
+      "end": 18.45
+    },
+    {
+      "word": "bloodlust",
+      "start": 18.8375,
+      "end": 19.5375
+    },
+    {
+      "word": "bloodstain",
+      "start": 19.9125,
+      "end": 20.5625
+    },
+    {
+      "word": "bloodsucker",
+      "start": 20.9375,
+      "end": 21.6
+    },
+    {
+      "word": "bloodthirsty",
+      "start": 21.9875,
+      "end": 22.775
+    },
+    {
+      "word": "blooming",
+      "start": 23.1375,
+      "end": 23.625
+    },
+    {
+      "word": "blotter",
+      "start": 24.0125,
+      "end": 24.525
+    },
+    {
+      "word": "blouson",
+      "start": 24.875,
+      "end": 25.45
+    },
+    {
+      "word": "blowdry",
+      "start": 25.8375,
+      "end": 26.5125
+    },
+    {
+      "word": "blowfish",
+      "start": 26.9,
+      "end": 27.6625
+    },
+    {
+      "word": "blowgun",
+      "start": 28.05,
+      "end": 28.5875
+    },
+    {
+      "word": "blowhole",
+      "start": 28.975,
+      "end": 29.5125
+    },
+    {
+      "word": "blowpipe",
+      "start": 29.9,
+      "end": 30.4125
+    },
+    {
+      "word": "blowsy",
+      "start": 30.7875,
+      "end": 31.3875
+    },
+    {
+      "word": "blowup",
+      "start": 31.8,
+      "end": 32.3
+    },
+    {
+      "word": "bludgeoning",
+      "start": 32.6875,
+      "end": 33.4
+    },
+    {
+      "word": "bluebell",
+      "start": 33.775,
+      "end": 34.3125
+    },
+    {
+      "word": "blueblood",
+      "start": 34.7,
+      "end": 35.3125
+    },
+    {
+      "word": "bluebonnet",
+      "start": 35.6875,
+      "end": 36.3375
+    },
+    {
+      "word": "bluefish",
+      "start": 36.7125,
+      "end": 37.425
+    },
+    {
+      "word": "bluejay",
+      "start": 37.8125,
+      "end": 38.3625
+    },
+    {
+      "word": "bluestocking",
+      "start": 38.725,
+      "end": 39.55
+    },
+    {
+      "word": "bluet",
+      "start": 39.975,
+      "end": 40.4125
+    },
+    {
+      "word": "bluff",
+      "start": 40.8,
+      "end": 41.2875
+    },
+    {
+      "word": "bluish",
+      "start": 41.675,
+      "end": 42.2375
+    },
+    {
+      "word": "blunderbuss",
+      "start": 42.625,
+      "end": 43.45
+    },
+    {
+      "word": "bluntly",
+      "start": 43.825,
+      "end": 44.3875
+    },
+    {
+      "word": "blurt",
+      "start": 44.775,
+      "end": 45.1625
+    },
+    {
+      "word": "blusterer",
+      "start": 45.55,
+      "end": 46.0625
+    },
+    {
+      "word": "blustery",
+      "start": 46.4625,
+      "end": 47.0875
+    },
+    {
+      "word": "boa",
+      "start": 47.475,
+      "end": 47.9
+    },
+    {
+      "word": "boastful",
+      "start": 48.3,
+      "end": 48.9
+    },
+    {
+      "word": "boatel",
+      "start": 49.275,
+      "end": 49.8875
+    },
+    {
+      "word": "boathouse",
+      "start": 50.275,
+      "end": 50.9125
+    },
+    {
+      "word": "boatman",
+      "start": 51.275,
+      "end": 51.7
+    },
+    {
+      "word": "boatswain",
+      "start": 52.0875,
+      "end": 52.5625
+    },
+    {
+      "word": "bobble",
+      "start": 52.9375,
+      "end": 53.375
+    },
+    {
+      "word": "bobtail",
+      "start": 53.75,
+      "end": 54.35
+    },
+    {
+      "word": "bobwhite",
+      "start": 54.7125,
+      "end": 55.2125
+    },
+    {
+      "word": "bock",
+      "start": 55.5875,
+      "end": 56
+    },
+    {
+      "word": "bode",
+      "start": 56.375,
+      "end": 56.75
+    },
+    {
+      "word": "bodkin",
+      "start": 57.125,
+      "end": 57.6375
+    },
+    {
+      "word": "bodybuilding",
+      "start": 58.025,
+      "end": 58.775
+    },
+    {
+      "word": "bodywork",
+      "start": 59.175,
+      "end": 59.7625
+    },
+    {
+      "word": "bogey",
+      "start": 60.1375,
+      "end": 60.6
+    },
+    {
+      "word": "bogeyman",
+      "start": 60.9875,
+      "end": 61.625
+    },
+    {
+      "word": "boggy",
+      "start": 62.025,
+      "end": 62.475
+    },
+    {
+      "word": "bogle",
+      "start": 62.8625,
+      "end": 63.3
+    },
+    {
+      "word": "bohemian",
+      "start": 63.675,
+      "end": 64.4125
+    },
+    {
+      "word": "boilermaker",
+      "start": 64.775,
+      "end": 65.5125
+    },
+    {
+      "word": "boilerplate",
+      "start": 65.9125,
+      "end": 66.575
+    },
+    {
+      "word": "boldface",
+      "start": 66.9625,
+      "end": 67.7
+    },
+    {
+      "word": "bole",
+      "start": 68.0625,
+      "end": 68.4125
+    },
+    {
+      "word": "bolero",
+      "start": 68.775,
+      "end": 69.4
+    },
+    {
+      "word": "boll",
+      "start": 69.7875,
+      "end": 70.15
+    },
+    {
+      "word": "bologna",
+      "start": 70.5125,
+      "end": 71.175
+    },
+    {
+      "word": "bolshevik",
+      "start": 71.5625,
+      "end": 72.275
+    },
+    {
+      "word": "bolster",
+      "start": 72.625,
+      "end": 73.2375
+    },
+    {
+      "word": "bolus",
+      "start": 73.625,
+      "end": 74.1875
+    },
+    {
+      "word": "bombardier",
+      "start": 74.55,
+      "end": 75.15
+    },
+    {
+      "word": "bombast",
+      "start": 75.5125,
+      "end": 76.225
+    },
+    {
+      "word": "bombastic",
+      "start": 76.6,
+      "end": 77.3875
+    },
+    {
+      "word": "bombshell",
+      "start": 77.7875,
+      "end": 78.4375
+    },
+    {
+      "word": "bonbon",
+      "start": 78.825,
+      "end": 79.3375
+    },
+    {
+      "word": "bondage",
+      "start": 79.675,
+      "end": 80.325
+    },
+    {
+      "word": "bondman",
+      "start": 80.7,
+      "end": 81.2375
+    },
+    {
+      "word": "bondsman",
+      "start": 81.6125,
+      "end": 82.2125
+    },
+    {
+      "word": "bonehead",
+      "start": 82.6,
+      "end": 83.1625
+    },
+    {
+      "word": "boner",
+      "start": 83.55,
+      "end": 83.9625
+    },
+    {
+      "word": "boneyard",
+      "start": 84.35,
+      "end": 84.975
+    },
+    {
+      "word": "bongo",
+      "start": 85.3625,
+      "end": 85.9
+    },
+    {
+      "word": "bonito",
+      "start": 86.275,
+      "end": 86.85
+    },
+    {
+      "word": "bonkers",
+      "start": 87.25,
+      "end": 87.925
+    },
+    {
+      "word": "bonny",
+      "start": 88.3,
+      "end": 88.75
+    },
+    {
+      "word": "boob",
+      "start": 89.15,
+      "end": 89.5
+    },
+    {
+      "word": "booboo",
+      "start": 89.8875,
+      "end": 90.375
+    },
+    {
+      "word": "boodle",
+      "start": 90.7625,
+      "end": 91.1875
+    },
+    {
+      "word": "bookbinder",
+      "start": 91.5625,
+      "end": 92.2
+    },
+    {
+      "word": "bookend",
+      "start": 92.6,
+      "end": 93.1375
+    },
+    {
+      "word": "booking",
+      "start": 93.5125,
+      "end": 94
+    },
+    {
+      "word": "bookmaker",
+      "start": 94.3875,
+      "end": 95
+    },
+    {
+      "word": "bookmobile",
+      "start": 95.3625,
+      "end": 95.9875
+    }
+  ]
+}

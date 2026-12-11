@@ -1,0 +1,507 @@
+{
+  "audio": "basic-018.mp3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "clips": [
+    {
+      "word": "produce",
+      "start": 0.075,
+      "end": 0.725
+    },
+    {
+      "word": "production",
+      "start": 1.1125,
+      "end": 1.725
+    },
+    {
+      "word": "professor",
+      "start": 2.1,
+      "end": 2.7625
+    },
+    {
+      "word": "profile",
+      "start": 3.1625,
+      "end": 3.8125
+    },
+    {
+      "word": "program",
+      "start": 4.1875,
+      "end": 4.75
+    },
+    {
+      "word": "project",
+      "start": 5.1375,
+      "end": 5.75
+    },
+    {
+      "word": "promote",
+      "start": 6.1125,
+      "end": 6.625
+    },
+    {
+      "word": "pronounce",
+      "start": 7,
+      "end": 7.75
+    },
+    {
+      "word": "proper",
+      "start": 8.125,
+      "end": 8.5625
+    },
+    {
+      "word": "protect",
+      "start": 8.9375,
+      "end": 9.475
+    },
+    {
+      "word": "protein",
+      "start": 9.85,
+      "end": 10.4125
+    },
+    {
+      "word": "protest",
+      "start": 10.8,
+      "end": 11.5125
+    },
+    {
+      "word": "prove",
+      "start": 11.875,
+      "end": 12.3375
+    },
+    {
+      "word": "province",
+      "start": 12.7125,
+      "end": 13.4
+    },
+    {
+      "word": "publish",
+      "start": 13.7625,
+      "end": 14.35
+    },
+    {
+      "word": "pudding",
+      "start": 14.725,
+      "end": 15.1875
+    },
+    {
+      "word": "pull",
+      "start": 15.5625,
+      "end": 15.9125
+    },
+    {
+      "word": "pumpkin",
+      "start": 16.275,
+      "end": 16.875
+    },
+    {
+      "word": "punish",
+      "start": 17.2625,
+      "end": 17.8
+    },
+    {
+      "word": "puppet",
+      "start": 18.1875,
+      "end": 18.6875
+    },
+    {
+      "word": "puppy",
+      "start": 19.0875,
+      "end": 19.55
+    },
+    {
+      "word": "pure",
+      "start": 19.925,
+      "end": 20.3125
+    },
+    {
+      "word": "purpose",
+      "start": 20.7125,
+      "end": 21.2625
+    },
+    {
+      "word": "push",
+      "start": 21.6375,
+      "end": 22.0875
+    },
+    {
+      "word": "put",
+      "start": 22.4625,
+      "end": 22.8125
+    },
+    {
+      "word": "pyramid",
+      "start": 23.2125,
+      "end": 23.7625
+    },
+    {
+      "word": "queen",
+      "start": 24.1625,
+      "end": 24.5
+    },
+    {
+      "word": "quick",
+      "start": 24.9,
+      "end": 25.3
+    },
+    {
+      "word": "quickly",
+      "start": 25.675,
+      "end": 26.1625
+    },
+    {
+      "word": "quietly",
+      "start": 26.5625,
+      "end": 27.25
+    },
+    {
+      "word": "quite",
+      "start": 27.6375,
+      "end": 28.1125
+    },
+    {
+      "word": "rabbit",
+      "start": 28.4625,
+      "end": 29
+    },
+    {
+      "word": "race",
+      "start": 29.375,
+      "end": 29.975
+    },
+    {
+      "word": "rail",
+      "start": 30.325,
+      "end": 30.8125
+    },
+    {
+      "word": "railway",
+      "start": 31.175,
+      "end": 31.75
+    },
+    {
+      "word": "rainbow",
+      "start": 32.1125,
+      "end": 32.7125
+    },
+    {
+      "word": "raincoat",
+      "start": 33.075,
+      "end": 33.7375
+    },
+    {
+      "word": "raise",
+      "start": 34.125,
+      "end": 34.75
+    },
+    {
+      "word": "rank",
+      "start": 35.1125,
+      "end": 35.6
+    },
+    {
+      "word": "rare",
+      "start": 35.9625,
+      "end": 36.425
+    },
+    {
+      "word": "rarely",
+      "start": 36.7625,
+      "end": 37.35
+    },
+    {
+      "word": "rate",
+      "start": 37.725,
+      "end": 38.175
+    },
+    {
+      "word": "raw",
+      "start": 38.5375,
+      "end": 38.9875
+    },
+    {
+      "word": "reach",
+      "start": 39.3375,
+      "end": 39.875
+    },
+    {
+      "word": "react",
+      "start": 40.2625,
+      "end": 40.875
+    },
+    {
+      "word": "reader",
+      "start": 41.225,
+      "end": 41.7
+    },
+    {
+      "word": "ready",
+      "start": 42.05,
+      "end": 42.5125
+    },
+    {
+      "word": "realize",
+      "start": 42.85,
+      "end": 43.6
+    },
+    {
+      "word": "reason",
+      "start": 43.9375,
+      "end": 44.5125
+    },
+    {
+      "word": "receive",
+      "start": 44.8875,
+      "end": 45.5375
+    },
+    {
+      "word": "recently",
+      "start": 45.8875,
+      "end": 46.5125
+    },
+    {
+      "word": "recipe",
+      "start": 46.875,
+      "end": 47.425
+    },
+    {
+      "word": "recommend",
+      "start": 47.7875,
+      "end": 48.5125
+    },
+    {
+      "word": "record",
+      "start": 48.8625,
+      "end": 49.325
+    },
+    {
+      "word": "recycle",
+      "start": 49.6875,
+      "end": 50.425
+    },
+    {
+      "word": "reduce",
+      "start": 50.775,
+      "end": 51.45
+    },
+    {
+      "word": "reflect",
+      "start": 51.7875,
+      "end": 52.35
+    },
+    {
+      "word": "refresh",
+      "start": 52.6875,
+      "end": 53.375
+    },
+    {
+      "word": "refuse",
+      "start": 53.7375,
+      "end": 54.5375
+    },
+    {
+      "word": "register",
+      "start": 54.9,
+      "end": 55.525
+    },
+    {
+      "word": "regular",
+      "start": 55.875,
+      "end": 56.5375
+    },
+    {
+      "word": "relate",
+      "start": 56.8875,
+      "end": 57.3625
+    },
+    {
+      "word": "relative",
+      "start": 57.7125,
+      "end": 58.35
+    },
+    {
+      "word": "release",
+      "start": 58.7,
+      "end": 59.3625
+    },
+    {
+      "word": "religion",
+      "start": 59.7125,
+      "end": 60.3375
+    },
+    {
+      "word": "rely",
+      "start": 60.6875,
+      "end": 61.2125
+    },
+    {
+      "word": "remark",
+      "start": 61.5625,
+      "end": 62.125
+    },
+    {
+      "word": "remind",
+      "start": 62.4625,
+      "end": 63.0875
+    },
+    {
+      "word": "remove",
+      "start": 63.425,
+      "end": 64.075
+    },
+    {
+      "word": "rent",
+      "start": 64.4375,
+      "end": 64.9625
+    },
+    {
+      "word": "repeat",
+      "start": 65.3375,
+      "end": 65.8625
+    },
+    {
+      "word": "reply",
+      "start": 66.225,
+      "end": 66.725
+    },
+    {
+      "word": "reporter",
+      "start": 67.075,
+      "end": 67.6625
+    },
+    {
+      "word": "request",
+      "start": 68.0125,
+      "end": 68.7
+    },
+    {
+      "word": "require",
+      "start": 69.0375,
+      "end": 69.725
+    },
+    {
+      "word": "research",
+      "start": 70.1125,
+      "end": 70.8375
+    },
+    {
+      "word": "resident",
+      "start": 71.1875,
+      "end": 71.8125
+    },
+    {
+      "word": "resolve",
+      "start": 72.1875,
+      "end": 72.825
+    },
+    {
+      "word": "resort",
+      "start": 73.175,
+      "end": 73.75
+    },
+    {
+      "word": "respect",
+      "start": 74.0875,
+      "end": 74.675
+    },
+    {
+      "word": "response",
+      "start": 75.025,
+      "end": 75.7875
+    },
+    {
+      "word": "responsible",
+      "start": 76.125,
+      "end": 76.95
+    },
+    {
+      "word": "rest",
+      "start": 77.3125,
+      "end": 77.925
+    },
+    {
+      "word": "result",
+      "start": 78.275,
+      "end": 78.85
+    },
+    {
+      "word": "return",
+      "start": 79.2125,
+      "end": 79.7625
+    },
+    {
+      "word": "review",
+      "start": 80.1125,
+      "end": 80.7
+    },
+    {
+      "word": "reward",
+      "start": 81.05,
+      "end": 81.6125
+    },
+    {
+      "word": "ribbon",
+      "start": 81.9625,
+      "end": 82.45
+    },
+    {
+      "word": "rich",
+      "start": 82.8,
+      "end": 83.3375
+    },
+    {
+      "word": "ride",
+      "start": 83.7375,
+      "end": 84.2625
+    },
+    {
+      "word": "right",
+      "start": 84.6125,
+      "end": 85.0375
+    },
+    {
+      "word": "ripe",
+      "start": 85.4,
+      "end": 85.8375
+    },
+    {
+      "word": "risk",
+      "start": 86.1875,
+      "end": 86.7625
+    },
+    {
+      "word": "road",
+      "start": 87.125,
+      "end": 87.55
+    },
+    {
+      "word": "roar",
+      "start": 87.9,
+      "end": 88.3375
+    },
+    {
+      "word": "rob",
+      "start": 88.6875,
+      "end": 89.15
+    },
+    {
+      "word": "rock",
+      "start": 89.5125,
+      "end": 90.025
+    },
+    {
+      "word": "rod",
+      "start": 90.4125,
+      "end": 90.925
+    },
+    {
+      "word": "role",
+      "start": 91.275,
+      "end": 91.7375
+    },
+    {
+      "word": "roof",
+      "start": 92.0875,
+      "end": 92.6375
+    }
+  ]
+}
