@@ -1,20 +1,22 @@
 domain: lexicon
 prefix: LEX
-summary: Catálogo estático de 7.000 palavras EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+summary: Catálogo estático de 8.311 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
 entities:
   DictionaryEntry: [id, en, pt, pos, level]
 states: "na: conteudo estatico ou cache sem ciclo de vida de negocio"
 permissions:
   student: [browse, search, filter, view_pronunciation, queue_word_from_dictionary]
 rules:
-  LEX-R01: O catálogo contém exatamente 7.000 entradas únicas distribuídas em basic=2334, intermediate=2333 e advanced=2333, cada uma com en, pt, pos e level.
-  LEX-R02: O id e o campo en são a palavra inglesa em minúsculas; entradas duplicadas entre as fontes raw são descartadas mantendo a primeira ocorrência.
-  LEX-R03: Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int) é convertida para 'n'.
+  LEX-R01: O catálogo contém exatamente 8.311 entradas únicas distribuídas em basic=2975, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
+  LEX-R02: O id é a forma lexical normalizada em minúsculas; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
+  LEX-R03: Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) é convertida para 'n'.
   LEX-R04: Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
   LEX-R05: A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
   LEX-R06: A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
   LEX-R07: A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
   LEX-R08: A exibição da transcrição figurada na interface depende da preferência showPronunciation.
+  LEX-R09: A importação de vocabulário comum mapeia CEFR A1/A2 para basic, B1 para intermediate e B2 para advanced.
+  LEX-R10: Traduções PT-BR importadas devem usar forma lexical neutra e curta; exceções manuais corrigem traduções de referência imperativas, conjugadas ou claramente contextuais antes da importação.
 use_cases:
   LEX-UC01:
     priority: P1
@@ -29,6 +31,14 @@ use_cases:
     rules: [LEX-R01, LEX-R04, LEX-R05]
     acceptance:
       - "Given filtro nível basic, when a lista renderiza, then só aparecem entradas basic ordenadas alfabeticamente"
+  LEX-UC04:
+    priority: P1
+    story: Estudante encontra vocabulário comum previamente ausente no dicionário e no estudo
+    rules: [LEX-R01, LEX-R02, LEX-R09, LEX-R10]
+    acceptance:
+      - "Given catálogo expandido, when busca 'remember', then encontra verbete basic com tradução neutra 'lembrar, recordar'"
+      - "Given catálogo expandido, when busca 'ice cream', then encontra a expressão multiword basic"
+      - "Given catálogo expandido, when busca 'May', then o id é minúsculo e a exibição preserva a maiúscula do mês"
   LEX-UC03:
     priority: P2
     story: Estudante vê pronúncia figurada ao estudar quando a preferência está ativa

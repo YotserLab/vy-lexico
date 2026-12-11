@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 001-expand-common-vocabulary
+status: done
+summary: Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado.
+adds: [LEX-R09, LEX-R10]
+changes: [LEX-R01, LEX-R02, LEX-R03, AUD-R12]
+removes: []
+use_cases: [LEX-UC04]
+tasks: [T45, T46, T47]

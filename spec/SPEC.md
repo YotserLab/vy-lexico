@@ -1,10 +1,10 @@
 # Spec (generated; do not edit)
 
-**PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
+**PWA offline-first para um estudante brasileiro memorizar 8.311 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
 
 **Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 7.000 palavras EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.311 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
 
 **Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak
 
@@ -20,13 +20,13 @@
 - `STD-R04` Marcar como aprendida fixa stage 5, intervalo 60d e manualStatus 'learned'; palavras 'learned' nunca entram como vencidas nem como reforço aleatório.
 - `STD-R05` Marcar para revisar depois define manualStatus 'review_later' e adia nextReviewDate em deferDays (padrão 1, mínimo 0), preservando stage quando ≤3 senão volta a stage 1.
 - `STD-R06` Um registro está vencido quando manualStatus não é 'learned' e nextReviewDate ≤ hoje; classificação de fase: sem registro=new, learned=mastered, stage≤3=weekly, stage 4=monthly, stage 5=mastered.
-- `STD-R07` A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, tudo embaralhado com ordem estável por seed de data+nível+sessão.
+- `STD-R07` A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, com ordenação final por importância decrescente e desempate estável por seed de data+nível+sessão.
 - `STD-R08` Palavras de revisão ou reforço nunca consomem a cota de palavras novas do dia; somente itens sem registro anterior (ou com repetitions=0) e queueType novo/manual contam em newWordsStudied.
 - `STD-R09` Reforço aleatório (random_recall) respondido sem 'forgot' preserva stage, intervalo e nextReviewDate anteriores quando mais distantes, para não encurtar revisão mensal já conquistada.
-- `STD-R10` Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, e usa embaralhamento estável por hash FNV do seed.
+- `STD-R10` Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, prioriza maior importância e usa hash FNV do seed como desempate estável.
 - `STD-R11` O streak inicia em 1 no primeiro estudo, incrementa em dias consecutivos e reinicia em 1 após qualquer intervalo maior que 1 dia; estudar de novo no mesmo dia mantém o valor.
 - `STD-R12` A cota diária de palavras novas é dailyNewGoal (presets 3/5/7/10/15, padrão 5) somada ao extraNewAllowance da sessão em memória, descontando o que já foi estudado hoje.
-- `STD-R13` Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro) e exclui qualquer palavra já registrada ou incluída na fila.
+- `STD-R13` Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro), exclui qualquer palavra já registrada ou incluída na fila e prioriza maior importância na seleção.
 - `STD-R14` studyDirection alterna en-pt/pt-en e exerciseMode alterna flashcard/typing, ambos preferência do usuário sem alterar o agendamento.
 
 **Stories:**
@@ -45,16 +45,18 @@
 - `STD-UC05` [P2] Estudante pede palavras extras ou reembaralha a sessão atual (STD-R12)
   - Given sessão montada, when pede 5 extras, then a cota de novas do dia aumenta em 5 somente nesta sessão
 
-## lexicon (LEX) - Catálogo estático de 7.000 palavras EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+## lexicon (LEX) - Catálogo estático de 8.311 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
 - **DictionaryEntry**: id, en, pt, pos, level
-- `LEX-R01` O catálogo contém exatamente 7.000 entradas únicas distribuídas em basic=2334, intermediate=2333 e advanced=2333, cada uma com en, pt, pos e level.
-- `LEX-R02` O id e o campo en são a palavra inglesa em minúsculas; entradas duplicadas entre as fontes raw são descartadas mantendo a primeira ocorrência.
-- `LEX-R03` Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int) é convertida para 'n'.
+- `LEX-R01` O catálogo contém exatamente 8.311 entradas únicas distribuídas em basic=2975, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
+- `LEX-R02` O id é a forma lexical normalizada em minúsculas; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
+- `LEX-R03` Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) é convertida para 'n'.
 - `LEX-R04` Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
 - `LEX-R05` A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
 - `LEX-R06` A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
 - `LEX-R07` A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
 - `LEX-R08` A exibição da transcrição figurada na interface depende da preferência showPronunciation.
+- `LEX-R09` A importação de vocabulário comum mapeia CEFR A1/A2 para basic, B1 para intermediate e B2 para advanced.
+- `LEX-R10` Traduções PT-BR importadas devem usar forma lexical neutra e curta; exceções manuais corrigem traduções de referência imperativas, conjugadas ou claramente contextuais antes da importação.
 
 **Stories:**
 - `LEX-UC01` [P1] Estudante pesquisa palavra no dicionário por termo em inglês ou português (LEX-R05, LEX-R06)
@@ -62,6 +64,10 @@
   - Given 120 resultados, when a lista renderiza, then apenas 50 aparecem por página
 - `LEX-UC02` [P1] Estudante filtra o dicionário por nível e classe gramatical (LEX-R01, LEX-R04, LEX-R05)
   - Given filtro nível basic, when a lista renderiza, then só aparecem entradas basic ordenadas alfabeticamente
+- `LEX-UC04` [P1] Estudante encontra vocabulário comum previamente ausente no dicionário e no estudo (LEX-R01, LEX-R02, LEX-R09, LEX-R10)
+  - Given catálogo expandido, when busca 'remember', then encontra verbete basic com tradução neutra 'lembrar, recordar'
+  - Given catálogo expandido, when busca 'ice cream', then encontra a expressão multiword basic
+  - Given catálogo expandido, when busca 'May', then o id é minúsculo e a exibição preserva a maiúscula do mês
 - `LEX-UC03` [P2] Estudante vê pronúncia figurada ao estudar quando a preferência está ativa (LEX-R07, LEX-R08)
   - Given showPronunciation ativo, when a palavra é exibida, then a transcrição figurada aparece junto ao termo
 
@@ -79,7 +85,7 @@
 - `AUD-R09` Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
 - `AUD-R10` Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
 - `AUD-R11` A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
-- `AUD-R12` Existe área experimental em Ajustes que reproduz trechos de um sprite MP3 via Web Audio API, isolada do fluxo de estudo; os 72 sprites pré-gerados das 7.000 palavras ainda não integram a reprodução principal.
+- `AUD-R12` Não há UI experimental de sprites ativa; os 72 sprites pré-gerados permanecem apenas como infraestrutura isolada, cobrem somente o catálogo original de 7.000 palavras, não cobrem as 1.311 entradas comuns adicionadas e ainda não integram a reprodução principal.
 
 **Stories:**
 - `AUD-UC01` [P1] Estudante ouve a pronúncia neural de uma palavra durante o estudo (AUD-R01, AUD-R07, AUD-R10)
@@ -92,23 +98,25 @@
   - Given provider browser selecionado, when toca, then nenhuma chamada /api/tts acontece
 
 ## persistence (PER) - Persistência offline-first do progresso em SQLite WASM serializado em IndexedDB, com migração, backup e restauração.
-- **StudyStoreSnapshot**: version, records, dailyLogs, queuedWordIds, preferences, streakDays, lastStudyDate
+- **StudyStoreSnapshot**: version, records, dailyLogs, queuedWordIds, importanceByWordId, preferences, streakDays, lastStudyDate
 - **WordMemoryTable**: word_id, stage, interval_days, repetitions, lapses, manual_status, first_studied_date, last_reviewed_date, next_review_date
 - **DailyLogTable**: date, new_words_studied, reviews_completed, correct_count
 - **QueuedWordsTable**: word_id, position
+- **WordImportanceTable**: word_id, importance
 - **AppMetaTable**: key, value
-- `PER-R01` O progresso vive em SQLite WASM (schema versão 2) cujo binário exportado é persistido em IndexedDB após cada gravação; nada é enviado a servidor.
-- `PER-R02` O schema contém as tabelas word_memory, daily_logs, queued_words e app_meta, com índices em next_review_date e manual_status.
+- `PER-R01` O progresso vive em SQLite WASM (schema versão 3) cujo binário exportado é persistido em IndexedDB após cada gravação; nada é enviado a servidor.
+- `PER-R02` O schema contém as tabelas word_memory, daily_logs, queued_words, word_importance e app_meta, com índices em next_review_date e manual_status.
 - `PER-R03` Cada save reescreve o snapshot completo dentro de transação BEGIN/COMMIT com ROLLBACK em erro; escritas são serializadas por fila de promises para evitar concorrência.
 - `PER-R04` Na primeira inicialização, dados legados da chave localStorage 'lexico_en_pt_progress_v1' são migrados uma única vez e a chave é removida.
 - `PER-R05` Binário persistido corrompido ou ilegível é descartado e o banco é recriado vazio sem interromper a inicialização.
 - `PER-R06` Bancos antigos sem a coluna manual_status recebem ALTER TABLE defensivo com default 'auto' na abertura.
 - `PER-R07` Exportação JSON serializa o snapshot completo; importação valida estrutura obrigatória (records, dailyLogs, queuedWordIds) e rejeita arquivo incompatível com erro explícito.
-- `PER-R08` Na importação/normalização, stage é limitado a 0–5, contagens a valores não negativos, intervalDays a no mínimo 1 e manualStatus desconhecido vira 'auto'.
+- `PER-R08` Na importação/normalização, stage é limitado a 0–5, contagens a valores não negativos, intervalDays a no mínimo 1, manualStatus desconhecido vira 'auto' e importância fora de 1–5 é descartada.
 - `PER-R09` Exportação SQLite entrega o binário bruto do banco; importação de arquivo inválido é rejeitada com erro sem substituir o banco atual.
 - `PER-R10` Reset apaga todo o progresso e preferências com confirmação na interface e grava snapshot vazio; carregar dados demo substitui integralmente o snapshot atual.
 - `PER-R11` Preferências padrão: 5 palavras novas/dia, nível basic, direção en-pt, modo flashcard, autoSpeak e showPronunciation ativos, provider edge, voz Ava e rate 0,95.
 - `PER-R12` A fila de palavras manuais (queued_words) preserva a ordem de inserção pela coluna position.
+- `PER-R13` Importâncias personalizadas são persistidas em word_importance como inteiros de 1 a 5 independentes de word_memory; palavras sem linha usam o padrão 3.
 
 **Stories:**
 - `PER-UC01` [P1] Estudante fecha e reabre o app encontrando todo o progresso intacto (PER-R01, PER-R02, PER-R03)
@@ -120,6 +128,20 @@
   - Given chave legada presente e banco vazio, when o app inicializa, then o progresso aparece no SQLite e a chave some
 - `PER-UC04` [P2] Estudante zera o progresso após confirmar a ação destrutiva (PER-R10)
   - Given confirmação de reset, when executa, then registros, logs, fila e preferências voltam ao estado inicial
+
+## importance (IMP) - Prioridade pessoal 1–5 atribuída às palavras para influenciar seleção e ordem de revisão sem alterar o ciclo de memória.
+- **WordImportance**: wordId, importance
+- `IMP-R01` Importância da palavra é inteiro de 1 a 5 com padrão 3 quando não explicitada; ela é preferência do usuário independente do registro de memória.
+- `IMP-R02` Importância influencia seleção e ordenação da fila em ordem decrescente (5→1), com empates pela ordem estável da seed, sem alterar cotas, elegibilidade, stages, intervalos ou nextReviewDate.
+- `IMP-R03` Definir importância não cria registro de memória nem conta como estudo; alterar para o padrão 3 remove a personalização persistida.
+- `IMP-R04` O usuário pode alterar a importância no card de estudo, no dicionário e na agenda de progresso; todas as visões refletem o mesmo valor persistido.
+
+**Stories:**
+- `IMP-UC01` [P2] Estudante define importância de 1 a 5 para controlar a prioridade de relembrar palavras (IMP-R01, IMP-R02, IMP-R03, IMP-R04)
+  - Given palavra sem importância explícita, when a fila é montada, then ela é tratada como importância 3
+  - Given duas palavras elegíveis com importância 5 e 1, when a fila é montada, then a de importância 5 aparece antes da de importância 1
+  - Given palavra ainda não estudada, when define importância 4, then nenhum registro de memória é criado e a cota diária não muda
+  - Given importância alterada no dicionário, when abre estudo ou progresso, then o mesmo valor aparece nessas visões
 
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
@@ -133,6 +155,8 @@
 - `A03` O texto das palavras enviado ao Microsoft Edge TTS não é considerado dado pessoal sensível.
 - `A04` As transcrições PT-BR figuradas atuais são heurísticas aproximadas e sabidamente imperfeitas; a melhoria é trabalho futuro já registrado.
 - `A05` A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
+- `A06` A expansão usa o vocabulário de referência do vy-englishimmersion como fila editorial aprovada pelo usuário, incluindo expressões multiword e variantes de grafia.
+- `A07` Traduções importadas são normalizadas por regras e exceções manuais, mas ainda podem exigir revisão editorial fina posterior.
 
 ## Constraints
 - **team**: 1 desenvolvedor, sem equipe de operações
@@ -150,26 +174,30 @@
 - `D03` Cache de áudio em 3 camadas (IndexedDB cliente, edge cache imutável, R2 opcional) para reprodução instantânea e offline
 - `D04` Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno (7.000 palavras) torna o custo irrelevante e elimina divergência de estado
 - `D05` Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
-- `D06`  Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+- `D06` Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+- `D07` Expandir o catálogo para 8.311 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
+- `D08` Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 
 ## Data model
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
 - **DailyActivityLog**: date: date iso pk, newWordsStudied: int >=0, reviewsCompleted: int >=0, correctCount: int >=0
 - **StudySessionItem**: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum weekly_review|monthly_review|random_recall|new_today|queued
 - **StudyPreferences**: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
-- **DictionaryEntry**: id: string = en, en: string lowercase unique, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int, level: enum basic|intermediate|advanced
+- **DictionaryEntry**: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int|det|num, level: enum basic|intermediate|advanced
 - **WordMemoryTable**: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
+- **WordImportance**: wordId: string pk, importance: int 1-5, ausente significa padrão 3
+- **WordImportanceTable**: word_id: text pk, importance: integer 1-5
 - **DailyLogTable**: projeção SQL de DailyActivityLog: date pk
 - **QueuedWordsTable**: word_id: text pk, position: int ordem de inserção
 - **AppMetaTable**: key: text pk, value: text (preferences json, streak_days, last_study_date, schema_version)
 - **SpeechConfig**: provider: enum edge|browser, voice: enum 6 vozes Edge, rate: number
 - **AudioCacheEntry**: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int, lastUsedAt: timestamp LRU
-- **StudyStoreSnapshot**: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
+- **StudyStoreSnapshot**: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
 
 ## Contracts
 - Contract `get-tts-audio` [http] speech -> study (AUD-R03, AUD-R04, AUD-R06, AUD-R08)
-- Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13
-- Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06
+- Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
+- Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
 
 ## Tasks (dependency order; MVP = P1)
 - [x] `T01` Baseline: persistência SQLite WASM + IndexedDB com migração e backup (PER-UC01, P1) **MVP**
@@ -216,6 +244,17 @@
 - [x] `T42` Converge STD-R11: no test (STD-UC03, P1) **MVP**
 - [x] `T43` Converge STD-R12: no test (STD-UC01, P1) **MVP**
 - [x] `T44` Converge STD-R14: no test (setup, -)
+- [x] `T45` Support canonical display casing and extended POS tags (setup, -)
+- [x] `T46` Generate curated common vocabulary expansion data (LEX-UC04, P1) **MVP** after T45
+- [x] `T47` Document expanded sprite coverage gap (setup, -) after T46
+- [x] `T48` Persist custom word importance in local snapshot (IMP-UC01, P2) after T01
+- [x] `T49` Prioritize session queue selection and ordering by importance (IMP-UC01, P2) after T48
+- [x] `T50` Add study engine action for word importance (IMP-UC01, P2) after T48
+- [x] `T51` Surface importance controls in study, dictionary and progress (IMP-UC01, P2) after T49, T50
+
+## Changelog (features)
+- `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
+- `002-word-importance` [done] Adicionar importância pessoal 1–5 por palavra para priorizar seleção e ordenação da fila sem alterar o agendamento principal de repetição. (adds: IMP-R01, IMP-R02, IMP-R03, IMP-R04, PER-R13; changes: STD-R07, STD-R10, STD-R13, PER-R01, PER-R02, PER-R08)
 
 ---
 Gate status: OK

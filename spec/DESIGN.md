@@ -1,6 +1,6 @@
 # Design (generated; do not edit)
 
-> PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.  (size M)
+> PWA offline-first para um estudante brasileiro memorizar 8.311 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.  (size M)
 
 ## Architecture
 
@@ -54,7 +54,7 @@ graph TD
 - `src/hooks/useStudyEngine.ts: orquestração do motor de estudo`
 - `src/services/: estratégia de repetição, montagem de sessão, TTS, pronúncia figurada, datas`
 - `src/repositories/: persistência SQLite WASM, blob IndexedDB, cache de áudio, seed demo`
-- `src/data/lexicon/: 7.000 palavras raw em 6 arquivos por nível`
+- `src/data/lexicon/: 8.311 entradas raw em arquivos base/expansão por nível`
 - `src/components/: visões study/dictionary/retention/settings e UI compartilhada`
 - `functions/api/tts.ts: Pages Function de produção; server.ts: Express de dev`
 - `shared/edgeTtsCore.ts: protocolo Edge TTS compartilhado cliente/servidor`
@@ -71,7 +71,9 @@ graph TD
 - **D03**: Cache de áudio em 3 camadas (IndexedDB cliente, edge cache imutável, R2 opcional) para reprodução instantânea e offline
 - **D04**: Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno (7.000 palavras) torna o custo irrelevante e elimina divergência de estado
 - **D05**: Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
-- **D06**:  Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+- **D06**: Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+- **D07**: Expandir o catálogo para 8.311 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
+- **D08**: Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 
 ## Data Model
 
@@ -93,11 +95,19 @@ Fields: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|inte
 
 ### DictionaryEntry
 
-Fields: id: string = en, en: string lowercase unique, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int, level: enum basic|intermediate|advanced
+Fields: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int|det|num, level: enum basic|intermediate|advanced
 
 ### WordMemoryTable
 
 Fields: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
+
+### WordImportance
+
+Fields: wordId: string pk, importance: int 1-5, ausente significa padrão 3
+
+### WordImportanceTable
+
+Fields: word_id: text pk, importance: integer 1-5
 
 ### DailyLogTable
 
@@ -121,7 +131,7 @@ Fields: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int,
 
 ### StudyStoreSnapshot
 
-Fields: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
+Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
 
 
 ## Data Flows
@@ -129,6 +139,10 @@ Fields: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map da
 ### study-review
 
 **Happy path:** student -> StudyWorkspace -> useStudyEngine.submitReview [STD-R01] -> strategy.applyReview -> snapshot -> repository.save -> SQLite WASM -> IndexedDB blob
+
+### set-importance
+
+**Happy path:** student -> ImportanceSelector -> useStudyEngine.setWordImportance [IMP-R01] -> snapshot.importanceByWordId -> repository.save -> word_importance -> IndexedDB blob
 
 ### speak-word
 
@@ -143,8 +157,8 @@ Fields: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map da
 
 **Rules:** AUD-R03, AUD-R04, AUD-R06, AUD-R08
 
-- `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13
-- `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06
+- `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
+- `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
 
 ## Error Handling
 

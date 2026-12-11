@@ -17,13 +17,13 @@ rules:
   STD-R04: Marcar como aprendida fixa stage 5, intervalo 60d e manualStatus 'learned'; palavras 'learned' nunca entram como vencidas nem como reforço aleatório.
   STD-R05: Marcar para revisar depois define manualStatus 'review_later' e adia nextReviewDate em deferDays (padrão 1, mínimo 0), preservando stage quando ≤3 senão volta a stage 1.
   STD-R06: "Um registro está vencido quando manualStatus não é 'learned' e nextReviewDate ≤ hoje; classificação de fase: sem registro=new, learned=mastered, stage≤3=weekly, stage 4=monthly, stage 5=mastered."
-  STD-R07: A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, tudo embaralhado com ordem estável por seed de data+nível+sessão.
+  STD-R07: A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, com ordenação final por importância decrescente e desempate estável por seed de data+nível+sessão.
   STD-R08: Palavras de revisão ou reforço nunca consomem a cota de palavras novas do dia; somente itens sem registro anterior (ou com repetitions=0) e queueType novo/manual contam em newWordsStudied.
   STD-R09: Reforço aleatório (random_recall) respondido sem 'forgot' preserva stage, intervalo e nextReviewDate anteriores quando mais distantes, para não encurtar revisão mensal já conquistada.
-  STD-R10: Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, e usa embaralhamento estável por hash FNV do seed.
+  STD-R10: Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, prioriza maior importância e usa hash FNV do seed como desempate estável.
   STD-R11: O streak inicia em 1 no primeiro estudo, incrementa em dias consecutivos e reinicia em 1 após qualquer intervalo maior que 1 dia; estudar de novo no mesmo dia mantém o valor.
   STD-R12: A cota diária de palavras novas é dailyNewGoal (presets 3/5/7/10/15, padrão 5) somada ao extraNewAllowance da sessão em memória, descontando o que já foi estudado hoje.
-  STD-R13: Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro) e exclui qualquer palavra já registrada ou incluída na fila.
+  STD-R13: Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro), exclui qualquer palavra já registrada ou incluída na fila e prioriza maior importância na seleção.
   STD-R14: studyDirection alterna en-pt/pt-en e exerciseMode alterna flashcard/typing, ambos preferência do usuário sem alterar o agendamento.
 use_cases:
   STD-UC01:
@@ -65,3 +65,5 @@ edge_cases:
   - "Palavra enfileirada manualmente já presente como revisão não duplica na fila -> STD-R07"
   - "Catálogo do nível esgotado de palavras novas resulta em fila só de revisões -> STD-R13"
   - "Resposta 'forgot' em reforço aleatório agenda normalmente sem preservar data futura -> STD-R09"
+  - "Empate de importância precisa manter ordem estável para a mesma seed -> IMP-R02"
+  - "Importância em palavra aprendida não a reintroduz na fila -> IMP-R02"
