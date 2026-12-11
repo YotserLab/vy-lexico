@@ -126,6 +126,7 @@ class IndexedDbTtsAudioCacheStore implements ITtsAudioCacheStore {
     }
   }
 
+  // AUD-R02: cache LRU limitado a 3000 clipes por último acesso
   private async pruneIfNeeded(db: IDBDatabase): Promise<void> {
     try {
       const count = await new Promise<number>((resolve, reject) => {
@@ -159,6 +160,7 @@ class IndexedDbTtsAudioCacheStore implements ITtsAudioCacheStore {
     }
   }
 
+  // AUD-R11: limpeza esvazia IndexedDB e memória sem afetar progresso
   public async clear(): Promise<void> {
     this.memoryFallback.clear();
     if (!this.isIndexedDbAvailable) return;

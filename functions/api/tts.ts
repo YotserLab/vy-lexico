@@ -54,6 +54,7 @@ interface PagesFunctionContext {
   waitUntil(promise: Promise<unknown>): void;
 }
 
+// AUD-R06: resposta MP3 com cache imutável de 1 ano no edge
 const IMMUTABLE_AUDIO_CACHE_CONTROL = 'public, max-age=31536000, immutable';
 
 async function toUint8Array(data: unknown): Promise<Uint8Array | null> {

@@ -17,6 +17,7 @@ import { IBinaryBlobStore, sqliteBlobStore } from './indexedDbBlobStore';
 export const STORE_VERSION = 2;
 const LEGACY_LOCAL_STORAGE_KEY = 'lexico_en_pt_progress_v1';
 
+// PER-R11: preferências padrão (5/dia, basic, en-pt, flashcard, edge/Ava/0.95)
 export const DEFAULT_PREFERENCES: StudyPreferences = {
   dailyNewGoal: 5,
   activeLevelFilter: 'basic',
@@ -59,6 +60,7 @@ export interface IAsyncStudyProgressRepository {
   getEngineInfo(): SqliteEngineInfo;
 }
 
+// PER-R02: schema com word_memory, daily_logs, queued_words, app_meta e índices
 const SCHEMA_SQL = `
   CREATE TABLE IF NOT EXISTS word_memory (
     word_id TEXT PRIMARY KEY,
@@ -96,6 +98,7 @@ const SCHEMA_SQL = `
     ON word_memory (manual_status);
 `;
 
+// PER-R08: stage limitado a 0-5 na normalização
 function clampStage(raw: number): RetentionStage {
   if (raw <= 0) return 0;
   if (raw >= 5) return 5;
@@ -107,6 +110,7 @@ function normalizeManualStatus(raw: unknown): ManualWordStatus {
   return 'auto';
 }
 
+// PER-R07/PER-R08: importação valida estrutura obrigatória e normaliza/clampa valores
 function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
   if (!candidate || typeof candidate !== 'object') {
     throw new Error('Estrutura de backup inválida.');
@@ -119,7 +123,7 @@ function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
     obj.dailyLogs === null ||
     !Array.isArray(obj.queuedWordIds)
   ) {
-    throw new Error('Arquivo JSON incompatível com o esquema do Léxico.');
+    throw new Error('Arquivo JSON incompatível com o esquema do VY Lexico.');
   }
 
   const normalizedRecords: Record<string, WordMemoryRecord> = {};
@@ -200,6 +204,7 @@ export class SqliteWasmProgressRepository
     const colNames = new Set(
       (cols[0]?.values ?? []).map((row) => String(row[1])),
     );
+    // PER-R06: migração defensiva de bancos antigos sem manual_status
     if (!colNames.has('manual_status')) {
       database.run(
         "ALTER TABLE word_memory ADD COLUMN manual_status TEXT NOT NULL DEFAULT 'auto';",
@@ -207,6 +212,7 @@ export class SqliteWasmProgressRepository
     }
   }
 
+  // PER-R01: binário SQLite persistido em IndexedDB; PER-R05: corrompido recria vazio
   public async init(): Promise<StudyStoreSnapshot> {
     const SQL = await this.ensureSqlModule();
     const persistedBytes = await this.blobStore.read();
@@ -237,6 +243,7 @@ export class SqliteWasmProgressRepository
     return empty;
   }
 
+  // PER-R04: migração única do localStorage legado com remoção da chave
   private tryMigrateLegacyLocalStorage(): StudyStoreSnapshot | null {
     if (typeof window === 'undefined') return null;
     try {
@@ -338,6 +345,7 @@ export class SqliteWasmProgressRepository
     };
   }
 
+  // PER-R03: rewrite completo em transação com rollback; PER-R12: fila preserva ordem por position
   private writeSnapshotToDb(
     database: Database,
     snapshot: StudyStoreSnapshot,
@@ -406,6 +414,7 @@ export class SqliteWasmProgressRepository
     }
   }
 
+  // PER-R03: escritas serializadas por fila de promises
   public async save(snapshot: StudyStoreSnapshot): Promise<void> {
     this.writeQueue = this.writeQueue.then(async () => {
       if (!this.db) {
@@ -420,6 +429,7 @@ export class SqliteWasmProgressRepository
     return this.writeQueue;
   }
 
+  // PER-R10: reset apaga todo o progresso e grava snapshot vazio
   public async clear(): Promise<StudyStoreSnapshot> {
     const empty = createEmptySnapshot();
     const SQL = await this.ensureSqlModule();
@@ -452,6 +462,7 @@ export class SqliteWasmProgressRepository
     return this.db.export();
   }
 
+  // PER-R09: importação de SQLite inválido é rejeitada sem substituir o banco
   public async importSqliteBinary(
     bytes: Uint8Array,
   ): Promise<StudyStoreSnapshot> {

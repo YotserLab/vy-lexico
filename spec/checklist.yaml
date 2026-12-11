@@ -1,0 +1,90 @@
+# Answers: "yes ID[, ID]" (cite rule ORD-R01, NF01, A01 or D01) | "na: reason" | "?" (pending)
+
+# --- pack base: always (every app)
+base.01: "yes A01"   # Who are the actors/roles and what can each one do?
+base.02: "yes STD-R07, STD-UC01"   # What is the main end-to-end flow (happy path)?
+base.03: "yes STD-R06, STD-R01"   # Which entities have a lifecycle and which transitions are forbidden?
+base.04: "yes LEX-R02, LEX-R03, AUD-R06, PER-R08"   # Which data is required, unique or validated (format, limits)?
+base.05: "yes AUD-R05, AUD-R08, PER-R05, PER-R07"   # What happens on failures (validation, network, external service) and what does the user see?
+base.06: "yes PER-R10"   # Are there destructive operations? Soft or hard delete, and is there a confirmation?
+base.07: "yes STD-R02, STD-R11"   # Are there calculations or sensitive values (money, dates, rounding, currency)?
+base.08: "yes PER-R11, STD-UC01"   # How does the first access / empty state behave?
+base.09: "yes NF01, NF03"   # How is the app configured and deployed (variables, secrets, environments)?
+base.10: "yes STD-R07, STD-R02, AUD-R01"   # What is the MVP definition of done (what must work to ship)?
+
+# --- pack security: always (every app)
+security.01: "yes AUD-R06"   # Is every external input validated on the server (type, size, format)?
+security.02: "na: não há backend de usuário nem recursos protegidos; único endpoint público é o proxy TTS read-only"   # Is authorization checked per resource/action in the backend, not just hidden in the UI?
+security.03: "yes NF03"   # Are secrets and keys kept out of the code and the repository?
+security.04: "na: não há SQL dinâmico com input do usuário nem renderização de HTML bruto; queries usam prepared statements e o React escapa o conteúdo"   # Protection against injection (SQL/command) and XSS in rendered output?
+security.05: "na: não há sessão, cookies de auth nem CSRF; único cookie é o muid aleatório exigido pelo serviço Edge"   # CSRF/CORS/cookies (HttpOnly, Secure, SameSite) defined for the session mechanism used?
+security.06: "yes AUD-R06, AUD-R02"   # Rate limit or abuse protection on sensitive endpoints?
+security.07: "na: não há logs de servidor nem dados sensíveis trafegados"   # Is sensitive data masked in logs and error responses?
+security.08: "yes NF03"   # Are dependencies pinned and is there a plan to patch vulnerabilities?
+
+# --- pack data: app that persists data
+data.01: "yes PER-R03"   # Concurrent editing: how to avoid overwrites (version/optimistic lock)?
+data.02: "na: gravações são rewrite de snapshot único local; não há criação concorrente de entidades"   # Idempotent creation (double click, retry) and idempotency keys?
+data.03: "yes PER-R03"   # Are operations that change several entities atomic (transaction)? What if it fails halfway?
+data.04: "yes STD-R06"   # Dates stored in UTC and shown in the user's time zone? Date-only vs. instant?
+data.05: "na: não há soft delete; reset é hard delete com confirmação"   # Soft delete: effect on uniqueness, listings, relations and restore?
+data.06: "yes PER-R04, PER-R06"   # Migrations and backfill: order, rollback and existing data?
+data.07: "yes PER-R07, PER-R09"   # Retention, backup and restore?
+data.08: "yes LEX-R02"   # Identifiers (uuid/sequential) and what is exposed to the client?
+data.09: "yes PER-R02"   # Integrity: foreign keys, cascades and uniqueness constraints?
+
+# --- pack files: file upload, download or generation
+files.01: "yes PER-R07, PER-R09"   # Accepted types, extensions and maximum size?
+files.02: "na: arquivos ficam apenas no dispositivo do usuário; download é gerado localmente via Blob"   # Where are they stored and how is access protected (signed URL, permission)?
+files.03: "yes PER-R07, PER-R09"   # Validation of the real content (not just the extension) and malware scanning?
+files.04: "na: não há processamento assíncrono de arquivos"   # Asynchronous processing (thumbnails, OCR, conversion): states and failures?
+files.05: "na: app local single-user sem planos ou quotas além do armazenamento do navegador"   # Per-user/plan limits and what happens when they are exceeded?
+files.06: "na: arquivos de backup pertencem ao usuário fora do app; não há conceito de órfãos"   # Removal: orphaned files and when is the record deleted?
+files.07: "yes PER-R07"   # Names, collisions and special characters?
+
+# --- pack integrations: external APIs, webhooks or services
+integrations.01: "yes AUD-R01, AUD-R06"   # Which external systems and what is each one used for?
+integrations.02: "na: Edge TTS read-aloud é endpoint público sem credencial de usuário nem rotação"   # Authentication, usage limits and credential rotation?
+integrations.03: "na: cliente faz chamada única sem retry automático; falha degrada para voz do navegador em vez de re-tentar"   # Timeout, retry with backoff and idempotency in calls?
+integrations.04: "yes AUD-R05, AUD-R08"   # Behavior when the external service is down (fallback/degradation)?
+integrations.05: "na: não há webhooks de entrada"   # Incoming webhooks: signature, ordering and duplicate events?
+integrations.06: "na: não há webhooks de saída"   # Outgoing webhooks: retries, permanent failures and visibility to the user?
+integrations.07: "na: desenvolvimento usa o servidor Express local que fala com o mesmo serviço real; não há sandbox separado"   # Sandbox/mocks for development and testing?
+integrations.08: "na: contrato Edge TTS é não-oficial e versionado por engenharia reversa no próprio código (secMsGec)"   # Third-party versioning and contract changes?
+
+# --- pack listings: screens or endpoints that list, search or filter data
+listings.01: "yes LEX-R06"   # Pagination (cursor or page), default and maximum size?
+listings.02: "yes LEX-R04"   # Stable default sort order and which fields are sortable?
+listings.03: "yes LEX-R05"   # Available filters and how they combine?
+listings.04: "yes LEX-R05"   # Text search: fields, accents, case sensitivity, minimum characters?
+listings.05: "yes LEX-R05, LEX-UC01"   # Empty state and no-search-results state?
+listings.06: "na: não há exportação CSV/PDF de listagens; backup de dados é JSON/SQLite"   # Export (CSV/PDF): limits and permissions?
+listings.07: "yes LEX-R06"   # Performance with high volume (indexes, limits)?
+
+# --- pack ui: app with a user interface
+ui.01: "yes PER-R05, STD-UC01"   # Do all screens have loading, empty, error and success states?
+ui.02: "na: não há formulários de entrada livre além da busca; preferências são presets e selects sem validação de campo"   # Form validation: when does it happen and are there per-field messages?
+ui.03: "yes PER-R10"   # Do destructive actions ask for confirmation and allow undo when possible?
+ui.04: "yes AUD-R07, AUD-R10"   # Is double click/resubmission blocked during the request?
+ui.05: "na: SPA local sem rotas protegidas nem login; as 4 visões são tabs internas"   # Protected routes, post-login redirect and 404 page?
+ui.06: "na: responsividade mobile implementada com Tailwind; acessibilidade formal (ARIA/teclado) não está especificada no código atual"   # Responsiveness (mobile) and basic accessibility (keyboard, contrast, labels)?
+ui.07: "yes A02"   # Language and formats (locale, date, currency); is i18n planned?
+ui.08: "na: não há sessão expirável; dados ficam no dispositivo"   # Session expired in the middle of an action: what happens to what the user typed?
+
+# --- pack api: backend exposes an API (REST/GraphQL) to clients
+api.01: "na: endpoint interno único /api/tts consumido só pelo próprio PWA, sem versionamento"   # Versioning and policy for breaking changes?
+api.02: "yes AUD-R06"   # Standard error format (code, message, invalid fields) and HTTP status codes?
+api.03: "na: endpoint público read-only de síntese, sem autenticação"   # Authentication and scopes per endpoint?
+api.04: "na: não há endpoints de listagem"   # Standardized pagination, filters and maximum limits?
+api.05: "yes AUD-R06"   # Rate limit and informative headers?
+api.06: "yes AUD-R10"   # Idempotency-Key on create/payment operations?
+api.07: "na: API trivial de 1 endpoint documentada no código compartilhado"   # Documentation (OpenAPI) kept alongside the code?
+
+# --- pack operations: app going to production
+operations.01: "na: hosting estático Cloudflare Pages; Function sem logging estruturado implementado"   # Structured logs with request id and defined levels?
+operations.02: "na: sem métricas/alertas; health é a própria disponibilidade da Pages"   # Metrics, alerts and health check?
+operations.03: "na: não há jobs nem filas agendadas"   # Scheduled jobs/queues: retry, dead-letter, idempotency and concurrency?
+operations.04: "yes NF01"   # Deploy and rollback: how do migrations run and what is the strategy?
+operations.05: "yes PER-R10"   # Environments (dev/staging/prod) and test/seed data?
+operations.06: "yes AUD-R02, AUD-R06"   # Resource limits and behavior under load?
+operations.07: "na: sem error tracking remoto; erros de init aparecem na própria UI"   # Error tracking and who gets notified?

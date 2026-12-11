@@ -1,0 +1,54 @@
+domain: persistence
+prefix: PER
+summary: Persistência offline-first do progresso em SQLite WASM serializado em IndexedDB, com migração, backup e restauração.
+entities:
+  StudyStoreSnapshot: [version, records, dailyLogs, queuedWordIds, preferences, streakDays, lastStudyDate]
+  WordMemoryTable: [word_id, stage, interval_days, repetitions, lapses, manual_status, first_studied_date, last_reviewed_date, next_review_date]
+  DailyLogTable: [date, new_words_studied, reviews_completed, correct_count]
+  QueuedWordsTable: [word_id, position]
+  AppMetaTable: [key, value]
+states: "na: snapshot único reescrito atomicamente a cada alteração, sem transições de estado"
+permissions:
+  student: [export_json, import_json, export_sqlite, import_sqlite, reset_progress, load_demo_data]
+rules:
+  PER-R01: O progresso vive em SQLite WASM (schema versão 2) cujo binário exportado é persistido em IndexedDB após cada gravação; nada é enviado a servidor.
+  PER-R02: O schema contém as tabelas word_memory, daily_logs, queued_words e app_meta, com índices em next_review_date e manual_status.
+  PER-R03: Cada save reescreve o snapshot completo dentro de transação BEGIN/COMMIT com ROLLBACK em erro; escritas são serializadas por fila de promises para evitar concorrência.
+  PER-R04: Na primeira inicialização, dados legados da chave localStorage 'lexico_en_pt_progress_v1' são migrados uma única vez e a chave é removida.
+  PER-R05: Binário persistido corrompido ou ilegível é descartado e o banco é recriado vazio sem interromper a inicialização.
+  PER-R06: Bancos antigos sem a coluna manual_status recebem ALTER TABLE defensivo com default 'auto' na abertura.
+  PER-R07: Exportação JSON serializa o snapshot completo; importação valida estrutura obrigatória (records, dailyLogs, queuedWordIds) e rejeita arquivo incompatível com erro explícito.
+  PER-R08: Na importação/normalização, stage é limitado a 0–5, contagens a valores não negativos, intervalDays a no mínimo 1 e manualStatus desconhecido vira 'auto'.
+  PER-R09: Exportação SQLite entrega o binário bruto do banco; importação de arquivo inválido é rejeitada com erro sem substituir o banco atual.
+  PER-R10: Reset apaga todo o progresso e preferências com confirmação na interface e grava snapshot vazio; carregar dados demo substitui integralmente o snapshot atual.
+  PER-R11: "Preferências padrão: 5 palavras novas/dia, nível basic, direção en-pt, modo flashcard, autoSpeak e showPronunciation ativos, provider edge, voz Ava e rate 0,95."
+  PER-R12: A fila de palavras manuais (queued_words) preserva a ordem de inserção pela coluna position.
+use_cases:
+  PER-UC01:
+    priority: P1
+    story: Estudante fecha e reabre o app encontrando todo o progresso intacto
+    rules: [PER-R01, PER-R02, PER-R03]
+    acceptance:
+      - "Given estudo realizado, when o app reabre, then registros, logs, fila, preferências e streak são restaurados do IndexedDB"
+  PER-UC02:
+    priority: P1
+    story: Estudante exporta backup JSON e restaura em seguida
+    rules: [PER-R07, PER-R08]
+    acceptance:
+      - "Given backup exportado, when importado, then o snapshot normalizado substitui o estado atual"
+      - "Given JSON com estrutura inválida, when importado, then erro é exibido e nada muda"
+  PER-UC03:
+    priority: P2
+    story: Estudante migra progresso antigo do localStorage automaticamente
+    rules: [PER-R04]
+    acceptance:
+      - "Given chave legada presente e banco vazio, when o app inicializa, then o progresso aparece no SQLite e a chave some"
+  PER-UC04:
+    priority: P2
+    story: Estudante zera o progresso após confirmar a ação destrutiva
+    rules: [PER-R10]
+    acceptance:
+      - "Given confirmação de reset, when executa, then registros, logs, fila e preferências voltam ao estado inicial"
+edge_cases:
+  - "IndexedDB indisponível ou cheio mantém cache de áudio só em memória; progresso depende do blob store -> PER-R01"
+  - "Importar SQLite de schema incompatível falha sem perder dados atuais -> PER-R09"

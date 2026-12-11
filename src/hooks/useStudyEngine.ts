@@ -291,6 +291,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         todayIso,
       );
 
+      // STD-R09: reforço correto preserva stage/data mais distantes
       // Se foi um reforço aleatório antecipado e o usuário lembrou,
       // preserva a data mais distante para não encurtar uma revisão mensal já conquistada.
       if (
@@ -322,6 +323,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         correctCount: 0,
       };
 
+      // STD-R08: revisões nunca consomem a cota de palavras novas
       // Regra fundamental: palavras de revisão ("para lembrar") NUNCA contam
       // na cota das 5 palavras novas do dia.
       const countsAsNewWord =
@@ -337,6 +339,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
         correctCount: prevLog.correctCount + (isCorrect ? 1 : 0),
       };
 
+      // STD-R11: streak incrementa em dias consecutivos e reinicia após gap >1 dia
       let nextStreak = snapshot.streakDays;
       if (snapshot.lastStudyDate === null) {
         nextStreak = 1;
@@ -494,6 +497,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [persist, snapshot],
   );
 
+  // STD-R14: direction/mode/level são preferências que não alteram o agendamento
   const updatePreferences = useCallback(
     (patch: Partial<StudyPreferences>) => {
       persist({
@@ -507,6 +511,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [persist, snapshot],
   );
 
+  // STD-R12: extras aumentam a cota só na sessão em memória
   const requestExtraWords = useCallback((count = 5) => {
     setExtraNewAllowance((prev) => prev + count);
   }, []);

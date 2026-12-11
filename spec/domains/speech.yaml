@@ -1,0 +1,46 @@
+domain: speech
+prefix: AUD
+summary: Pronúncia neural Edge TTS em camadas com cache persistente, validação de parâmetros e fallback para a voz do navegador.
+entities:
+  AudioCacheEntry: [key, audio, byteLength, lastUsedAt]
+  SpeechConfig: [provider, voice, rate]
+states: "na: conteudo estatico ou cache sem ciclo de vida de negocio"
+permissions:
+  student: [listen_word, choose_voice, choose_rate, choose_provider, clear_audio_cache]
+rules:
+  AUD-R01: A reprodução segue a cadeia cache IndexedDB → GET /api/tts → fallback Web Speech API do navegador; hit de cache não faz nenhuma chamada de rede.
+  AUD-R02: A chave de cache é voz::rateLabel::texto-em-minúsculas; o IndexedDB mantém no máximo 3000 clipes com remoção LRU pelo último acesso.
+  AUD-R03: As vozes válidas são as 6 do catálogo Edge (Ava, Andrew, Jenny, Guy en-US e Sonia, Ryan en-GB); qualquer outra é rejeitada na validação.
+  AUD-R04: A velocidade é normalizada para percentual SSML estritamente entre -30% e +30%; vazio/inválido cai no padrão -5% (0,95x); multiplicadores 0,5–1,5 são convertidos.
+  AUD-R05: Offline (navigator.onLine false) sem hit de cache ou falha upstream/rede/autoplay cai silenciosamente no TTS do navegador com voz en-US e rate limitado entre 0,6 e 1,4.
+  AUD-R06: O endpoint /api/tts valida texto de no máximo 120 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
+  AUD-R07: Um novo speak() cancela o áudio e a síntese em andamento; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
+  AUD-R08: Áudio com byteLength 0 ou resposta não-audio do endpoint é tratado como erro e aciona o fallback do navegador.
+  AUD-R09: Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
+  AUD-R10: Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
+  AUD-R11: A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
+  AUD-R12: Existe área experimental em Ajustes que reproduz trechos de um sprite MP3 via Web Audio API, isolada do fluxo de estudo; os 72 sprites pré-gerados das 7.000 palavras ainda não integram a reprodução principal.
+use_cases:
+  AUD-UC01:
+    priority: P1
+    story: Estudante ouve a pronúncia neural de uma palavra durante o estudo
+    rules: [AUD-R01, AUD-R07, AUD-R10]
+    acceptance:
+      - "Given palavra nunca ouvida online, when toca, then o MP3 é buscado em /api/tts, cacheado e reproduzido"
+      - "Given a mesma palavra já cacheada, when toca de novo, then reproduz sem rede"
+  AUD-UC02:
+    priority: P1
+    story: Estudante offline continua ouvindo palavras já cacheadas e recebe voz do navegador nas demais
+    rules: [AUD-R01, AUD-R05]
+    acceptance:
+      - "Given palavra cacheada e navegador offline, when toca, then reproduz do IndexedDB"
+      - "Given palavra não cacheada e navegador offline, when toca, then fala via Web Speech API"
+  AUD-UC03:
+    priority: P2
+    story: Estudante personaliza voz, velocidade e provedor de TTS nas configurações
+    rules: [AUD-R03, AUD-R04, AUD-R09]
+    acceptance:
+      - "Given provider browser selecionado, when toca, then nenhuma chamada /api/tts acontece"
+edge_cases:
+  - "Resposta 200 sem content-type de áudio aciona fallback -> AUD-R08"
+  - "Quota do IndexedDB cheia mantém áudio ao menos em memória na sessão -> AUD-R02"

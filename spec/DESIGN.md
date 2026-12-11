@@ -1,0 +1,160 @@
+# Design (generated; do not edit)
+
+> PWA offline-first para um estudante brasileiro memorizar 7.000 palavras inglesas com repetição espaçada semanal/mensal e pronúncia neural.  (size M)
+
+## Architecture
+
+```mermaid
+graph TD
+  subgraph Browser
+    UI["React UI<br/>(App.tsx → screen components)"]
+    Engine["useStudyEngine<br/>(orchestrator hook)"]
+    SessionSvc["sessionBuilder.ts"]
+    SRSvc["spacedRepetitionStrategy.ts"]
+    SpeechSvc["speechService.ts"]
+    PronSvc["pronunciationService.ts"]
+    Repo["studyProgressRepository.ts<br/>(SQLite WASM)"]
+    AudioCache["ttsAudioCacheStore.ts<br/>(IndexedDB)"]
+    BlobStore["indexedDbBlobStore.ts<br/>(IndexedDB)"]
+    Catalog["dictionaryCatalog.ts<br/>(TS constants)"]
+    SW["Workbox Service Worker"]
+  end
+
+  subgraph Server
+    TtsAPI["/api/tts<br/>(CF Pages Function / Express)"]
+    EdgeTTS["Microsoft Edge TTS<br/>(WebSocket)"]
+  end
+
+  UI --> Engine
+  Engine --> SessionSvc
+  Engine --> SRSvc
+  Engine --> Repo
+  Engine --> SpeechSvc
+  Engine --> Catalog
+  SessionSvc --> Catalog
+  SessionSvc --> SRSvc
+  SpeechSvc --> AudioCache
+  SpeechSvc --> TtsAPI
+  TtsAPI --> EdgeTTS
+  Repo --> BlobStore
+  UI --> PronSvc
+  SW -.precaches.-> UI
+  AudioCache -. IndexedDB .-> BlobStore
+```
+
+**Stack:**
+
+- **frontend**: React 19 + TypeScript + Vite 8 + Tailwind CSS 4 (PWA via vite-plugin-pwa/Workbox)
+- **backend**: Cloudflare Pages Function /api/tts (produção) + Express local em server.ts (dev/serve)
+- **data**: SQLite WASM (sql.js) em memória persistido como blob no IndexedDB; cache de áudio em IndexedDB
+- **tooling**: pnpm 12, vitest, eslint, Go 1.x em tools/edge-tts, tsx para scripts
+
+**Structure:**
+
+- `src/hooks/useStudyEngine.ts: orquestração do motor de estudo`
+- `src/services/: estratégia de repetição, montagem de sessão, TTS, pronúncia figurada, datas`
+- `src/repositories/: persistência SQLite WASM, blob IndexedDB, cache de áudio, seed demo`
+- `src/data/lexicon/: 7.000 palavras raw em 6 arquivos por nível`
+- `src/components/: visões study/dictionary/retention/settings e UI compartilhada`
+- `functions/api/tts.ts: Pages Function de produção; server.ts: Express de dev`
+- `shared/edgeTtsCore.ts: protocolo Edge TTS compartilhado cliente/servidor`
+- `tools/edge-tts/: utilitário Go de geração batch de sprites; tools/pronunciation/: piloto CMUdict`
+
+**External systems:**
+
+- Microsoft Edge Read Aloud TTS: síntese neural das palavras via websocket (AUD-R01)
+
+## Decisions
+
+- **D01**: SQLite WASM + IndexedDB em vez de backend próprio: app single-user offline-first sem custo de servidor (NF01, NF04)
+- **D02**: Edge TTS read-aloud por engenharia reversa em vez de API paga de TTS: custo zero com voz neural de alta qualidade
+- **D03**: Cache de áudio em 3 camadas (IndexedDB cliente, edge cache imutável, R2 opcional) para reprodução instantânea e offline
+- **D04**: Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno (7.000 palavras) torna o custo irrelevante e elimina divergência de estado
+- **D05**: Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
+- **D06**:  Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
+
+## Data Model
+
+### WordMemoryRecord
+
+Fields: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
+
+### DailyActivityLog
+
+Fields: date: date iso pk, newWordsStudied: int >=0, reviewsCompleted: int >=0, correctCount: int >=0
+
+### StudySessionItem
+
+Fields: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum weekly_review|monthly_review|random_recall|new_today|queued
+
+### StudyPreferences
+
+Fields: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
+
+### DictionaryEntry
+
+Fields: id: string = en, en: string lowercase unique, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int, level: enum basic|intermediate|advanced
+
+### WordMemoryTable
+
+Fields: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
+
+### DailyLogTable
+
+Fields: projeção SQL de DailyActivityLog: date pk
+
+### QueuedWordsTable
+
+Fields: word_id: text pk, position: int ordem de inserção
+
+### AppMetaTable
+
+Fields: key: text pk, value: text (preferences json, streak_days, last_study_date, schema_version)
+
+### SpeechConfig
+
+Fields: provider: enum edge|browser, voice: enum 6 vozes Edge, rate: number
+
+### AudioCacheEntry
+
+Fields: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int, lastUsedAt: timestamp LRU
+
+### StudyStoreSnapshot
+
+Fields: version: int 2, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
+
+
+## Data Flows
+
+### study-review
+
+**Happy path:** student -> StudyWorkspace -> useStudyEngine.submitReview [STD-R01] -> strategy.applyReview -> snapshot -> repository.save -> SQLite WASM -> IndexedDB blob
+
+### speak-word
+
+**Happy path:** student -> speechService -> IndexedDB cache hit? -> /api/tts -> Edge TTS websocket -> MP3 -> cache IndexedDB + edge cache -> HTMLAudio
+
+
+## Interfaces
+
+### `get-tts-audio` [http]
+
+**Flow:** speech → study
+
+**Rules:** AUD-R03, AUD-R04, AUD-R06, AUD-R08
+
+- `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13
+- `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06
+
+## Error Handling
+
+**api:** parâmetros inválidos 400; falha upstream Edge TTS 502; cliente cai para voz do navegador
+
+**persistence:** binário corrompido recria banco vazio; import inválido rejeitado com mensagem sem alterar estado
+
+**external_services:** sem retry no cliente; fallback imediato para Web Speech API
+
+
+---
+*Generated by `CHECK report` from `plan.yaml` — edit the source, not this file.*
+

@@ -1,0 +1,67 @@
+domain: study
+prefix: STD
+summary: Motor de estudo diário com fila de sessão, agendamento de repetição espaçada e métricas de retenção.
+entities:
+  WordMemoryRecord: [wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate]
+  DailyActivityLog: [date, newWordsStudied, reviewsCompleted, correctCount]
+  StudySessionItem: [entry, record, queueType]
+  StudyPreferences: [dailyNewGoal, activeLevelFilter, studyDirection, exerciseMode, autoSpeak, showPronunciation, ttsProvider, ttsVoice, ttsRate]
+states:
+  WordMemoryRecord: "new -> weekly(stage 0-3) -> monthly(stage 4) -> mastered(stage 5) | review_later(manual)"
+permissions:
+  student: [study, review, mark_known, review_later, queue_word, configure_preferences, request_extra_words, reshuffle_session]
+rules:
+  STD-R01: Resposta 'forgot' retorna o registro ao stage 0 com intervalo de 1 dia e incrementa lapses; as demais qualidades incrementam apenas repetitions.
+  STD-R02: Resposta 'good' progride stage 0→1 (+1d), 1→2 (+2d), 2→3 (+4d), 3→4 (+30d), 4→5 (+30d) e 5→5 (+60d); palavra nova sem registro inicia em stage 1 com +1d.
+  STD-R03: Resposta 'hard' atrasa a progressão (0→1 +1d, 1→1 +2d, 2→2 +3d, 3→3 +7d, demais→4 +15d); resposta 'easy' acelera (novo→2 +3d, 1→3 +7d, 2/3→4 +30d, demais→5 +60d).
+  STD-R04: Marcar como aprendida fixa stage 5, intervalo 60d e manualStatus 'learned'; palavras 'learned' nunca entram como vencidas nem como reforço aleatório.
+  STD-R05: Marcar para revisar depois define manualStatus 'review_later' e adia nextReviewDate em deferDays (padrão 1, mínimo 0), preservando stage quando ≤3 senão volta a stage 1.
+  STD-R06: "Um registro está vencido quando manualStatus não é 'learned' e nextReviewDate ≤ hoje; classificação de fase: sem registro=new, learned=mastered, stage≤3=weekly, stage 4=monthly, stage 5=mastered."
+  STD-R07: A fila da sessão combina revisões semanais vencidas, revisões mensais vencidas, até 3 reforços aleatórios de palavras estudadas em dias anteriores, palavras enfileiradas manualmente e palavras novas até a meta diária, tudo embaralhado com ordem estável por seed de data+nível+sessão.
+  STD-R08: Palavras de revisão ou reforço nunca consomem a cota de palavras novas do dia; somente itens sem registro anterior (ou com repetitions=0) e queueType novo/manual contam em newWordsStudied.
+  STD-R09: Reforço aleatório (random_recall) respondido sem 'forgot' preserva stage, intervalo e nextReviewDate anteriores quando mais distantes, para não encurtar revisão mensal já conquistada.
+  STD-R10: Reforço aleatório sorteia no máximo até completar 3 itens contando os já concluídos hoje, exclui palavras aprendidas, revisadas hoje ou já sorteadas, e usa embaralhamento estável por hash FNV do seed.
+  STD-R11: O streak inicia em 1 no primeiro estudo, incrementa em dias consecutivos e reinicia em 1 após qualquer intervalo maior que 1 dia; estudar de novo no mesmo dia mantém o valor.
+  STD-R12: A cota diária de palavras novas é dailyNewGoal (presets 3/5/7/10/15, padrão 5) somada ao extraNewAllowance da sessão em memória, descontando o que já foi estudado hoje.
+  STD-R13: Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro) e exclui qualquer palavra já registrada ou incluída na fila.
+  STD-R14: studyDirection alterna en-pt/pt-en e exerciseMode alterna flashcard/typing, ambos preferência do usuário sem alterar o agendamento.
+use_cases:
+  STD-UC01:
+    priority: P1
+    story: Estudante abre a sessão do dia e estuda novas palavras intercaladas com revisões vencidas
+    rules: [STD-R07, STD-R08, STD-R10, STD-R12, STD-R13]
+    acceptance:
+      - "Given 5 palavras novas disponíveis e 2 revisões vencidas, when a sessão é montada, then a fila contém as 2 revisões intercaladas e até 5 novas"
+      - "Given meta de 5 novas já atingida hoje, when a sessão é montada, then nenhuma palavra nova entra na fila"
+  STD-UC02:
+    priority: P1
+    story: Estudante responde a qualidade da recordação e a próxima revisão é agendada conforme o ciclo
+    rules: [STD-R01, STD-R02, STD-R03, STD-R06]
+    acceptance:
+      - "Given palavra em stage 1, when responde 'good', then avança para stage 2 com revisão em 2 dias"
+      - "Given qualquer stage, when responde 'forgot', then volta ao stage 0 com revisão em 1 dia"
+  STD-UC03:
+    priority: P1
+    story: Estudante mantém sequência diária de estudo visível no painel
+    rules: [STD-R11]
+    acceptance:
+      - "Given streak de 4 dias ontem, when estuda hoje, then streak passa a 5"
+      - "Given último estudo há 3 dias, when estuda hoje, then streak reinicia em 1"
+  STD-UC04:
+    priority: P2
+    story: Estudante marca palavra como já conhecida ou para revisar depois
+    rules: [STD-R04, STD-R05]
+    acceptance:
+      - "Given palavra nova, when marca como conhecida, then vai para stage 5 sem consumir cota diária"
+      - "Given palavra marcada review_later, when marca de novo, then volta ao status auto ou sai do registro se nunca repetida"
+  STD-UC05:
+    priority: P2
+    story: Estudante pede palavras extras ou reembaralha a sessão atual
+    rules: [STD-R12]
+    acceptance:
+      - "Given sessão montada, when pede 5 extras, then a cota de novas do dia aumenta em 5 somente nesta sessão"
+edge_cases:
+  - "Reforço aleatório lembrado antes da hora não pode encurtar revisão mensal -> STD-R09"
+  - "Palavra enfileirada manualmente já presente como revisão não duplica na fila -> STD-R07"
+  - "Catálogo do nível esgotado de palavras novas resulta em fila só de revisões -> STD-R13"
+  - "Resposta 'forgot' em reforço aleatório agenda normalmente sem preservar data futura -> STD-R09"

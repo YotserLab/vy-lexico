@@ -444,6 +444,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                         ? currentItem.entry.en
                         : currentItem.entry.pt}
                     </h2>
+                    {/* LEX-R08: transcrição figurada só aparece com showPronunciation ativo */}
                     {preferences.studyDirection === 'en-pt' &&
                       preferences.showPronunciation && (
                         <p className="mt-2 font-mono text-sm text-[#0F4C81]/85">

@@ -79,6 +79,7 @@ export interface ValidatedTtsParams {
   readonly cacheKey: string;
 }
 
+// AUD-R03: apenas as 6 vozes do catálogo são aceitas
 export function isAllowedEdgeVoice(value: unknown): value is EdgeTtsVoiceId {
   return typeof value === 'string' && ALLOWED_VOICE_SET.has(value);
 }
@@ -87,6 +88,7 @@ export function isAllowedEdgeVoice(value: unknown): value is EdgeTtsVoiceId {
  * Converte fator de velocidade (ex.: 0.85, 0.95, 1.0, 1.1) para percentual SSML
  * estritamente limitado entre -30% e +30%.
  */
+// AUD-R04: rate normalizado entre -30% e +30%, padrão -5%
 export function normalizeRatePercent(rawRate: unknown): number {
   if (rawRate === undefined || rawRate === null || rawRate === '') {
     return -5; // equivalente a 0.95x
@@ -121,6 +123,7 @@ export function formatSsmlRate(ratePercent: number): string {
   return `${clamped >= 0 ? '+' : ''}${clamped}%`;
 }
 
+// AUD-R06: validação de entrada do endpoint — texto ≤120 chars, voz allowlist, rate
 export function validateTtsRequest(input: {
   text: unknown;
   voice?: unknown;
