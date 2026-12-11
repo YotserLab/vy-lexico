@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 003-importance-session-stability
+status: done
+summary: Manter a palavra atual estável ao alterar importância e exibir confirmação visual positiva curta, evitando avanço acidental da sessão.
+adds: [IMP-R05, IMP-R06]
+changes: []
+removes: []
+use_cases: [IMP-UC01]
+tasks: [T52]

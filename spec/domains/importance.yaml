@@ -11,17 +11,23 @@ rules:
   IMP-R02: Importância influencia seleção e ordenação da fila em ordem decrescente (5→1), com empates pela ordem estável da seed, sem alterar cotas, elegibilidade, stages, intervalos ou nextReviewDate.
   IMP-R03: Definir importância não cria registro de memória nem conta como estudo; alterar para o padrão 3 remove a personalização persistida.
   IMP-R04: O usuário pode alterar a importância no card de estudo, no dicionário e na agenda de progresso; todas as visões refletem o mesmo valor persistido.
+  IMP-R05: Alterar a importância da palavra atual não substitui nem interrompe o card ativo; a nova prioridade vale para o restante da fila e o card é liberado ao responder, remover ou reorganizar a sessão.
+  IMP-R06: Alterar a importância exibe uma confirmação visual positiva curta no próprio seletor, sem navegar, avançar a sessão ou registrar resposta de estudo.
 use_cases:
   IMP-UC01:
     priority: P2
     story: Estudante define importância de 1 a 5 para controlar a prioridade de relembrar palavras
-    rules: [IMP-R01, IMP-R02, IMP-R03, IMP-R04]
+    rules: [IMP-R01, IMP-R02, IMP-R03, IMP-R04, IMP-R05, IMP-R06]
     acceptance:
       - "Given palavra sem importância explícita, when a fila é montada, then ela é tratada como importância 3"
       - "Given duas palavras elegíveis com importância 5 e 1, when a fila é montada, then a de importância 5 aparece antes da de importância 1"
       - "Given palavra ainda não estudada, when define importância 4, then nenhum registro de memória é criado e a cota diária não muda"
       - "Given importância alterada no dicionário, when abre estudo ou progresso, then o mesmo valor aparece nessas visões"
+      - "Given card atual em estudo, when altera sua importância, then a mesma palavra permanece ativa e nenhuma resposta é registrada"
+      - "Given importância alterada em qualquer visão, when o controle confirma, then uma indicação visual positiva curta aparece no próprio seletor"
 edge_cases:
   - "Empate de importância mantém ordem estável para a mesma seed -> IMP-R02"
   - "Importância em palavra aprendida não a reintroduz na fila -> IMP-R02"
+  - "Importância reduzida no card atual não o remove da sessão antes da resposta -> IMP-R05"
+  - "Responder/remover/reorganizar o card libera a fila para a nova ordem calculada -> IMP-R05"
   - "Valor inválido importado é descartado e a palavra volta ao padrão 3 -> PER-R08"

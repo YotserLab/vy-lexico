@@ -187,3 +187,11 @@ T51:
   depends_on: [T49, T50]
   files: [src/components/ImportanceSelector.tsx, src/components/StudyWorkspace.tsx, src/components/DictionaryView.tsx, src/components/RetentionView.tsx, src/components/lexiconViews.test.tsx, src/App.tsx]
   status: done
+
+T52:
+  title: "Keep active card stable and confirm importance changes"
+  story: IMP-UC01
+  rules: [IMP-R05, IMP-R06]
+  depends_on: [T51]
+  files: [src/hooks/useStudyEngine.ts, src/hooks/useStudyEngine.test.tsx, src/components/ImportanceSelector.tsx, src/components/lexiconViews.test.tsx, src/index.css]
+  status: done
