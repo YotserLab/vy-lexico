@@ -21,8 +21,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'Léxico — Dicionário e Memória EN–PT',
-          short_name: 'Léxico',
+          name: 'VY Lexico — Dicionário e Memória EN–PT',
+          short_name: 'VY Lexico',
           description:
             'Dicionário inglês-português com 7.000 palavras em 3 níveis, repetição espaçada semanal e revisão mensal offline.',
           lang: 'pt-BR',
@@ -121,6 +121,19 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+        },
+      },
+      {
+        name: 'exclude-local-public-artifacts',
+        apply: 'build',
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          fs.rmSync(path.resolve(__dirname, 'dist/banco'), {
+            recursive: true,
+            force: true,
+          });
         },
       },
     ],

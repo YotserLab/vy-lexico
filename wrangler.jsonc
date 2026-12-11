@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "lexico-en-pt",
+  "name": "vy-lexico",
   "compatibility_date": "2026-04-10",
   "pages_build_output_dir": "dist"
   // Opcional: descomente para ativar cache global permanente de áudios MP3 em um bucket Cloudflare R2
