@@ -124,7 +124,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -302,7 +302,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
           </div>
         ) : (
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-left">
+            <table className="responsive-table w-full border-collapse text-left">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50/70 text-xs font-medium text-slate-500">
                   <th className="py-3 pr-3 pl-5">Inglês</th>
@@ -315,7 +315,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   <th className="py-3 pr-5 pl-3 text-right">Ações</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100 text-sm">
+              <tbody className="sm:divide-y sm:divide-slate-100 text-sm">
                 {visibleEntries.map((entry) => {
                   const record = records[entry.id] ?? null;
                   const phase = strategy.classifyPhase(record);
@@ -328,7 +328,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                       key={entry.id}
                       className="transition-colors duration-100 hover:bg-slate-50/70"
                     >
-                      <td className="py-3.5 pr-3 pl-5">
+                      <td data-label="Inglês" className="py-3.5 pr-3 pl-5">
                         <div className="flex items-center gap-2">
                           {speechService.isSupported && (
                             <button
@@ -357,9 +357,9 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         </div>
                       </td>
 
-                      <td className="px-3 py-3.5 text-slate-700">{entry.pt}</td>
+                      <td data-label="Português" className="px-3 py-3.5 text-slate-700">{entry.pt}</td>
 
-                      <td className="hidden px-3 py-3.5 text-xs text-slate-500 lg:table-cell whitespace-nowrap">
+                      <td data-label="Nível" className="hidden px-3 py-3.5 text-xs text-slate-500 lg:table-cell whitespace-nowrap">
                         <span
                           className={`font-medium ${
                             entry.level === 'basic'
@@ -378,7 +378,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         <span>{POS_LABELS[entry.pos]}</span>
                       </td>
 
-                      <td className="hidden px-3 py-3.5 text-xs sm:table-cell whitespace-nowrap">
+                      <td data-label="Status" className="hidden px-3 py-3.5 text-xs sm:table-cell whitespace-nowrap">
                         {isReviewLater ? (
                           <span className="font-medium text-amber-700">
                             Revisar depois
@@ -405,7 +405,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         )}
                       </td>
 
-                      <td className="px-3 py-3.5 whitespace-nowrap">
+                      <td data-label="Importância" className="px-3 py-3.5 whitespace-nowrap">
                         <ImportanceSelector
                           compact
                           value={importanceByWordId[entry.id] ?? DEFAULT_WORD_IMPORTANCE}
@@ -413,7 +413,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         />
                       </td>
 
-                      <td className="py-3.5 pr-5 pl-3 text-right whitespace-nowrap">
+                      <td data-label="Ações" className="py-3.5 pr-5 pl-3 text-right whitespace-nowrap">
                         <div className="inline-flex items-center justify-end gap-1.5">
                           <button
                             type="button"
@@ -423,7 +423,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                                 ? 'Remover marcação de aprendida'
                                 : 'Marcar como aprendida'
                             }
-                            className={`inline-flex h-8 cursor-pointer items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                            className={`inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
                               isLearned
                                 ? 'border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100/70'
                                 : 'border-slate-200 text-slate-600 hover:border-emerald-500 hover:text-emerald-700'
@@ -441,7 +441,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                                 ? 'Remover de revisar depois'
                                 : 'Marcar para revisar depois'
                             }
-                            className={`inline-flex h-8 cursor-pointer items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                            className={`inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
                               isReviewLater
                                 ? 'border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100/70'
                                 : 'border-slate-200 text-slate-600 hover:border-amber-500 hover:text-amber-700'
@@ -464,7 +464,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                                   ? 'Remover da sessão de hoje'
                                   : 'Adicionar à sessão de hoje'
                               }
-                              className={`inline-flex h-8 cursor-pointer items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                              className={`inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
                                 isQueued
                                   ? 'border-[#0F4C81]/30 bg-[#0F4C81]/5 text-[#0F4C81] hover:bg-[#0F4C81]/10'
                                   : 'border-slate-200 text-slate-600 hover:border-[#0F4C81] hover:text-[#0F4C81]'
@@ -503,7 +503,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                 type="button"
                 disabled={safePage <= 1}
                 onClick={() => setPage((p) => Math.max(1, p - 1))}
-                className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-md border border-slate-300 bg-white px-3 font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+                className="inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border border-slate-300 bg-white px-3 font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                 Anterior
@@ -515,7 +515,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                 type="button"
                 disabled={safePage >= totalPages}
                 onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-md border border-slate-300 bg-white px-3 font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+                className="inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border border-slate-300 bg-white px-3 font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 Próxima
                 <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />

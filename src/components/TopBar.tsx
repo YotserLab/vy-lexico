@@ -32,20 +32,38 @@ export const TopBar: React.FC<TopBarProps> = ({
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
-        {/* Zona 1: Wordmark limpa em elemento único */}
-        <button
-          type="button"
-          onClick={() => onNavigate('study')}
-          className="font-display shrink-0 cursor-pointer text-xl font-semibold tracking-tight text-slate-900 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81]"
-        >
-          VY Lexico
-        </button>
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:h-16 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-6 sm:py-0 lg:px-8">
+        <div className="flex items-center justify-between gap-3 sm:contents">
+          {/* Zona 1: Wordmark limpa em elemento único */}
+          <button
+            type="button"
+            onClick={() => onNavigate('study')}
+            className="font-display shrink-0 cursor-pointer text-xl font-semibold tracking-tight text-slate-900 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] sm:order-1"
+          >
+            VY Lexico
+          </button>
+
+          {/* Zona 3: Ação primária + instalação PWA quando disponível */}
+          <div className="flex shrink-0 items-center gap-2.5 sm:order-3">
+            <PWAInstallButton />
+            <button
+              type="button"
+              onClick={handlePrimaryAction}
+              className="hidden shrink-0 cursor-pointer rounded-lg bg-[#0F4C81] px-4 py-2 text-sm font-medium text-white whitespace-nowrap transition-colors duration-150 hover:bg-[#0B3B66] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] sm:inline-flex"
+            >
+              {activeView === 'study'
+                ? 'Explorar dicionário'
+                : pendingCount > 0
+                  ? `Estudar (${pendingCount})`
+                  : 'Sessão de hoje'}
+            </button>
+          </div>
+        </div>
 
         {/* Zona 2: Links de navegação limpos em uma única linha */}
         <nav
           aria-label="Navegação principal"
-          className="flex items-center gap-5 sm:gap-7 overflow-x-auto"
+          className="order-3 flex items-center gap-1 overflow-x-auto sm:order-2 sm:flex-1 sm:justify-center sm:gap-6"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeView === item.id;
@@ -54,7 +72,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`relative shrink-0 cursor-pointer py-2 text-sm font-medium whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] ${
+                className={`relative shrink-0 cursor-pointer px-3 py-2.5 text-sm font-medium whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] ${
                   isActive
                     ? 'text-[#0F4C81] after:absolute after:right-0 after:bottom-0 after:left-0 after:h-0.5 after:bg-[#0F4C81]'
                     : 'text-slate-600 hover:text-slate-900'
@@ -65,22 +83,6 @@ export const TopBar: React.FC<TopBarProps> = ({
             );
           })}
         </nav>
-
-        {/* Zona 3: Ação primária + instalação PWA quando disponível */}
-        <div className="flex shrink-0 items-center gap-2.5">
-          <PWAInstallButton />
-          <button
-            type="button"
-            onClick={handlePrimaryAction}
-            className="hidden shrink-0 cursor-pointer rounded-lg bg-[#0F4C81] px-4 py-2 text-sm font-medium text-white whitespace-nowrap transition-colors duration-150 hover:bg-[#0B3B66] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] sm:inline-flex"
-          >
-            {activeView === 'study'
-              ? 'Explorar dicionário'
-              : pendingCount > 0
-                ? `Estudar (${pendingCount})`
-                : 'Sessão de hoje'}
-          </button>
-        </div>
       </div>
     </header>
   );

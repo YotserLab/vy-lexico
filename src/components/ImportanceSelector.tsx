@@ -49,7 +49,7 @@ export const ImportanceSelector: React.FC<ImportanceSelectorProps> = ({
         role="radiogroup"
         aria-label={label ?? 'Importância da palavra'}
       >
-        {label && <span className="text-[11px] font-medium text-slate-500">{label}</span>}
+        {label && <span className="text-xs font-medium text-slate-500">{label}</span>}
         {LEVELS.map((level) => {
           const active = level <= value;
           return (
@@ -62,7 +62,7 @@ export const ImportanceSelector: React.FC<ImportanceSelectorProps> = ({
               title={`Importância ${level} de 5`}
               onClick={() => handleChange(level)}
               className={`inline-flex cursor-pointer items-center justify-center rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0F4C81] ${
-                compact ? 'h-5 w-4' : 'h-7 w-5'
+                compact ? 'h-6 w-5' : 'h-7 w-5'
               } ${active ? 'text-amber-500 hover:text-amber-600' : 'text-slate-300 hover:text-amber-400'}`}
             >
               <Star

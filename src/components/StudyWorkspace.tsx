@@ -294,7 +294,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
     : -1;
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
       <div className="mb-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl [text-wrap:balance]">
@@ -431,7 +431,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       type="button"
                       onClick={handleMarkAlreadyRemembered}
                       title="Marcar como já aprendida (não conta nas 5 novas de hoje)"
-                      className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-emerald-600 hover:text-emerald-700"
+                      className="inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-emerald-600 hover:text-emerald-700"
                     >
                       <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                       Já aprendi
@@ -439,7 +439,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={handleDeferReviewLater}
-                      className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-amber-600 hover:text-amber-700"
+                      className="inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1.5 rounded-md border border-slate-200 px-2.5 text-xs font-medium text-slate-700 whitespace-nowrap transition-colors hover:border-amber-600 hover:text-amber-700"
                     >
                       <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
                       Revisar depois
@@ -651,7 +651,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       <span className="text-sm font-semibold text-emerald-800 whitespace-nowrap">
                         4. Já sabia
                       </span>
-                      <span className="mt-0.5 text-[11px] leading-tight text-emerald-700/85">
+                      <span className="mt-0.5 text-xs leading-tight text-emerald-700/85">
                         Gravada na memória
                       </span>
                     </button>
@@ -724,7 +724,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       <span className="text-sm font-semibold text-slate-900 whitespace-nowrap">
                         5. Já sabia
                       </span>
-                      <span className="mt-0.5 text-[11px] leading-tight text-slate-600">
+                      <span className="mt-0.5 text-xs leading-tight text-slate-600">
                         Gravada na memória
                       </span>
                     </button>
@@ -807,7 +807,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 style={{ transform: `scaleX(${dailyProgressPct / 100})` }}
               />
             </div>
-            <p className="mt-1.5 text-[11px] text-slate-500">
+            <p className="mt-1.5 text-xs text-slate-500">
               Revisões feitas hoje:{' '}
               <span className="font-mono tabular-nums text-slate-700">
                 {metrics.reviewsToday}
