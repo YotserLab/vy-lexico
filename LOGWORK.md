@@ -109,3 +109,5 @@
 - Ajuste do menu mobile (2026-12-13): os 4 itens de navegação do TopBar estouravam a largura útil e caíam no `overflow-x-auto`. No mobile os botões agora usam `flex-1` + `text-center` + `px-1` (tab bar sem scroll); em `sm+` voltam a `flex-none`/`px-3.5`/`gap-6` centralizados. Lint e build OK; sem deploy.
 
 - Ajuste dos botões de nota do flashcard (2026-12-13): títulos e subtítulos usavam `whitespace-nowrap` e vazavam para o botão vizinho no grid 2-col mobile (ex.: `Ciclo 1d → 3d → 7d`). Removido nowrap dos 19 spans de título/subtítulo (variantes de novas e revisões), permitindo quebra de linha dentro do botão. Lint e build OK; sem deploy.
+
+- Release 0.2.2 mobile-first publicada (2026-12-13): versão única em `package.json` elevada para `0.2.2` agregando a rodada de UI mobile (tipografia maior, respiro, correção de scroll horizontal, menu tab bar e botões de nota com quebra de linha). Deploy e push após aprovação do usuário.
