@@ -69,3 +69,5 @@ pnpm run deploy
 - **Correção de scroll horizontal mobile (2026-12-13):** `min-w-0` em filhos de grid, `overflow-wrap:anywhere` em palavras longas e `overflow-x: clip` global em `html`/`body`. Lint, 105/105 testes e build OK; commit local, sem deploy.
 
 - **Menu mobile sem scroll horizontal (2026-12-13):** itens do TopBar distribuem a largura com `flex-1` no mobile; desktop inalterado. Lint/build OK; commit local, sem deploy.
+
+- **Botões de nota do flashcard corrigidos (2026-12-13):** textos internos agora quebram linha em vez de vazar para o botão vizinho no mobile. Lint/build OK; commit local, sem deploy.
