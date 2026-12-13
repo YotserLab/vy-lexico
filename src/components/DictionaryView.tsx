@@ -342,10 +342,10 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                           )}
                           <div>
                             <div className="flex flex-wrap items-baseline gap-x-2">
-                              <span className="font-display text-base font-medium text-slate-900">
+                              <span className="font-display text-base font-medium text-slate-900 [overflow-wrap:anywhere]">
                                 {entry.en}
                               </span>
-                              <span className="font-mono text-xs text-[#0F4C81]/80">
+                              <span className="font-mono text-xs text-[#0F4C81]/80 [overflow-wrap:anywhere]">
                                 /{getPortuguesePronunciation(entry.en)}/
                               </span>
                             </div>
@@ -357,7 +357,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         </div>
                       </td>
 
-                      <td data-label="Português" className="px-3 py-3.5 text-slate-700">{entry.pt}</td>
+                      <td data-label="Português" className="px-3 py-3.5 text-slate-700 [overflow-wrap:anywhere]">{entry.pt}</td>
 
                       <td data-label="Nível" className="hidden px-3 py-3.5 text-xs text-slate-500 lg:table-cell whitespace-nowrap">
                         <span

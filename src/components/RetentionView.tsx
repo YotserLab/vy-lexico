@@ -183,7 +183,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
 
       {/* Previsão de 30 dias + Progresso por nível */}
       <div className="mb-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
+        <div className="min-w-0 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h2 className="text-base font-semibold text-slate-900">
@@ -277,7 +277,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
           )}
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
+        <div className="min-w-0 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
           <h2 className="text-base font-semibold text-slate-900">
             Cobertura por dificuldade
           </h2>
@@ -415,7 +415,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
 
                   return (
                     <tr key={entry.id} className="hover:bg-slate-50/60">
-                      <td data-label="Palavra" className="py-3 pr-3 pl-6">
+                      <td data-label="Palavra" className="py-3 pr-3 pl-6 [overflow-wrap:anywhere]">
                         <span className="font-display font-medium text-slate-900">
                           {entry.en}
                         </span>
@@ -423,7 +423,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                           {DIFFICULTY_LABELS[entry.level]}
                         </span>
                       </td>
-                      <td data-label="Tradução" className="px-3 py-3 text-slate-600">{entry.pt}</td>
+                      <td data-label="Tradução" className="px-3 py-3 text-slate-600 [overflow-wrap:anywhere]">{entry.pt}</td>
                       <td data-label="Etapa" className="px-3 py-3 text-xs whitespace-nowrap">
                         {isReviewLater ? (
                           <span className="font-medium text-amber-700">
