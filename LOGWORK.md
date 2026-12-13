@@ -107,3 +107,5 @@
 - Correção de rolagem horizontal mobile (2026-12-13): causa provável era conteúdo não-quebrável (palavras longas no flashcard `text-4xl/5xl`, transcrição mono e células de tabela) estourando colunas de grid/flex com `min-width: auto`. Aplicado `min-w-0` nos filhos de grid, `[overflow-wrap:anywhere]` nos textos de palavra/tradução/pronúncia e trava global `overflow-x: hidden/clip` em `html`/`body` como segurança. Verificações: lint, 105/105 testes e build OK; sem deploy.
 
 - Ajuste do menu mobile (2026-12-13): os 4 itens de navegação do TopBar estouravam a largura útil e caíam no `overflow-x-auto`. No mobile os botões agora usam `flex-1` + `text-center` + `px-1` (tab bar sem scroll); em `sm+` voltam a `flex-none`/`px-3.5`/`gap-6` centralizados. Lint e build OK; sem deploy.
+
+- Ajuste dos botões de nota do flashcard (2026-12-13): títulos e subtítulos usavam `whitespace-nowrap` e vazavam para o botão vizinho no grid 2-col mobile (ex.: `Ciclo 1d → 3d → 7d`). Removido nowrap dos 19 spans de título/subtítulo (variantes de novas e revisões), permitindo quebra de linha dentro do botão. Lint e build OK; sem deploy.
