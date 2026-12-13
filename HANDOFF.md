@@ -73,3 +73,5 @@ pnpm run deploy
 - **Botões de nota do flashcard corrigidos (2026-12-13):** textos internos agora quebram linha em vez de vazar para o botão vizinho no mobile. Lint/build OK; commit local, sem deploy.
 
 - **Release 0.2.2 publicada (2026-12-13):** deploy `46c085e3` em produção e `main` sincronizada com `origin/main`. Validação: cinco slugs 200, bundle com versão 0.2.2 e correções mobile no CSS, `/api/tts` 400 para entrada vazia.
+
+- **Espelho GitHub na org (2026-12-13):** repositório privado `YotserLab/vy-lexico` criado e `main` publicada (remote `yotserlab`); `c4tom/app-memo-eng` segue como remote `origin`.
