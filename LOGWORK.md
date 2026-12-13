@@ -111,3 +111,4 @@
 - Ajuste dos botões de nota do flashcard (2026-12-13): títulos e subtítulos usavam `whitespace-nowrap` e vazavam para o botão vizinho no grid 2-col mobile (ex.: `Ciclo 1d → 3d → 7d`). Removido nowrap dos 19 spans de título/subtítulo (variantes de novas e revisões), permitindo quebra de linha dentro do botão. Lint e build OK; sem deploy.
 
 - Release 0.2.2 mobile-first publicada (2026-12-13): versão única em `package.json` elevada para `0.2.2` agregando a rodada de UI mobile (tipografia maior, respiro, correção de scroll horizontal, menu tab bar e botões de nota com quebra de linha). Deploy e push após aprovação do usuário.
+ Deploy `46c085e3.vy-lexico.pages.dev` e push de `main` concluídos. Validação em produção: HTTP 200 nos cinco slugs, HTML citando 8.311 palavras, bundle `App-Mr7tHMeE.js` com versão 0.2.2, CSS com `overflow-x:clip` e `/api/tts` retornando 400 para texto vazio.
