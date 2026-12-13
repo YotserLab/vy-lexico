@@ -67,3 +67,5 @@ pnpm run deploy
 - **Segunda rodada mobile-first (2026-12-13):** respiro visual em todas as views — seções com `py-8 sm:py-10`, cards `sm:p-8`, pills/botões de filtro maiores, selects `h-9`, busca `h-11`, notas do flashcard `min-h-[68px]`, cards de tabela mais espaçados e TopBar mobile mais alto. Verificações: lint, 105/105 testes e build OK; commits locais, sem deploy.
 
 - **Correção de scroll horizontal mobile (2026-12-13):** `min-w-0` em filhos de grid, `overflow-wrap:anywhere` em palavras longas e `overflow-x: clip` global em `html`/`body`. Lint, 105/105 testes e build OK; commit local, sem deploy.
+
+- **Menu mobile sem scroll horizontal (2026-12-13):** itens do TopBar distribuem a largura com `flex-1` no mobile; desktop inalterado. Lint/build OK; commit local, sem deploy.
