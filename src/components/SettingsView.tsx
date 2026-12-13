@@ -215,7 +215,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
+    <section className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
       <div className="mb-8">
         <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
           Ajustes de estudo e banco SQLite
@@ -229,7 +229,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       {statusMessage && (
         <div
           role="status"
-          className={`mb-6 rounded-lg border px-4 py-3 text-xs font-medium ${
+          className={`mb-8 rounded-lg border px-4 py-3 text-xs font-medium ${
             statusMessage.type === 'ok'
               ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
               : 'border-red-200 bg-red-50 text-red-800'
@@ -261,7 +261,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                   key={goal}
                   type="button"
                   onClick={() => onUpdatePreferences({ dailyNewGoal: goal })}
-                  className={`cursor-pointer rounded-md px-3 py-1.5 font-mono text-xs font-medium tabular-nums transition-colors ${
+                  className={`cursor-pointer rounded-md px-3.5 py-2 font-mono text-xs font-medium tabular-nums transition-colors ${
                     preferences.dailyNewGoal === goal
                       ? 'bg-white text-slate-900 shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
@@ -315,7 +315,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ studyDirection: 'en-pt' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                   preferences.studyDirection === 'en-pt'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -326,7 +326,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ studyDirection: 'pt-en' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                   preferences.studyDirection === 'pt-en'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -400,7 +400,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       </div>
 
       {/* Pronúncia Neural Edge TTS + Cache */}
-      <div className="mt-8 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
+      <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-base font-semibold text-slate-900">
             Voz e cache de pronúncia (Edge Neural TTS)
@@ -430,7 +430,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ ttsProvider: 'edge' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                   preferences.ttsProvider === 'edge'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -441,7 +441,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ ttsProvider: 'browser' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                   preferences.ttsProvider === 'browser'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -494,7 +494,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                   key={preset.value}
                   type="button"
                   onClick={() => onUpdatePreferences({ ttsRate: preset.value })}
-                  className={`cursor-pointer rounded-md px-3 py-1.5 font-mono text-xs font-medium tabular-nums transition-colors ${
+                  className={`cursor-pointer rounded-md px-3.5 py-2 font-mono text-xs font-medium tabular-nums transition-colors ${
                     preferences.ttsRate === preset.value
                       ? 'bg-white text-slate-900 shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
@@ -531,7 +531,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
 
       {/* Banco SQLite Wasm + Backup */}
-      <div className="mt-8 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
+      <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-base font-semibold text-slate-900">
             Banco de dados SQLite WebAssembly
@@ -600,7 +600,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           />
         </div>
 
-        <div className="mt-8 border-t border-slate-100 pt-6">
+        <div className="mt-10 border-t border-slate-100 pt-8">
           <h3 className="text-sm font-semibold text-slate-900">
             Dados de demonstração e reinício
           </h3>

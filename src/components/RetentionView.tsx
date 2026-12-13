@@ -94,13 +94,13 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+      <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Progresso e retenção
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1.5 text-sm text-slate-600">
             Meça sua evolução ao longo do tempo e acompanhe o calendário de reforço
             semanal (1d → 3d → 7d) e revisão mensal (30 dias).
           </p>
@@ -136,7 +136,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
       />
 
       {/* Faixa de 4 indicadores de retenção por etapa */}
-      <dl className="mb-8 grid grid-cols-2 gap-4 rounded-xl border border-slate-200 bg-white p-6 lg:grid-cols-4">
+      <dl className="mb-8 grid grid-cols-2 gap-5 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:grid-cols-4">
         <div>
           <dt className="text-xs text-slate-500">Ciclo semanal (1–7 dias)</dt>
           <dd className="mt-1.5 font-mono text-2xl font-semibold tabular-nums text-[#0F4C81]">
@@ -183,7 +183,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
 
       {/* Previsão de 30 dias + Progresso por nível */}
       <div className="mb-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="rounded-xl border border-slate-200 bg-white p-6 lg:col-span-7">
+        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h2 className="text-base font-semibold text-slate-900">
@@ -277,7 +277,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
           )}
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-6 lg:col-span-5">
+        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
           <h2 className="text-base font-semibold text-slate-900">
             Cobertura por dificuldade
           </h2>
@@ -342,7 +342,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
 
       {/* Lista de palavras registradas com filtro */}
       <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-        <div className="flex flex-col gap-3 border-b border-slate-200 px-6 py-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-3 border-b border-slate-200 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-4">
           <div>
             <h2 className="text-base font-semibold text-slate-900">
               Agenda de palavras registradas
@@ -367,7 +367,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                 key={tab.id}
                 type="button"
                 onClick={() => setAgendaFilter(tab.id)}
-                className={`cursor-pointer rounded-md px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                   agendaFilter === tab.id
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'

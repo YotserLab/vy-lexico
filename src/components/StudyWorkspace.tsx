@@ -294,13 +294,13 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
     : -1;
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <div className="mb-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+      <div className="mb-8 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl [text-wrap:balance]">
             Sessão diária de vocabulário
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1.5 text-sm text-slate-600">
             {metrics.dailyNewGoal} palavras novas sorteadas por dia intercaladas com
             termos para lembrar — palavras que você já sabia ou revisou não consomem
             suas {metrics.dailyNewGoal} novas.
@@ -319,7 +319,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 key={opt.id}
                 type="button"
                 onClick={() => onUpdatePreferences({ activeLevelFilter: opt.id })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
                   active
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -334,12 +334,12 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
       <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
         <div className="lg:col-span-8">
-          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
             <div className="inline-flex items-center gap-1 rounded-lg bg-slate-200/70 p-1">
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ exerciseMode: 'flashcard' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
                   preferences.exerciseMode === 'flashcard'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -350,7 +350,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ exerciseMode: 'typing' })}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors duration-150 ${
                   preferences.exerciseMode === 'typing'
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -360,7 +360,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               </button>
             </div>
 
-            <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600">
+            <div className="flex flex-wrap items-center gap-5 text-xs text-slate-600">
               <button
                 type="button"
                 onClick={() =>
@@ -396,7 +396,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
           {currentItem && previewSchedules ? (
             <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-10">
-              <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 text-xs text-slate-500">
                 <div className="flex flex-wrap items-center gap-2">
                   <span
                     className={`font-medium ${
@@ -448,7 +448,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 </div>
               </div>
 
-              <div className="mt-8 mb-8 border-b border-slate-100 pb-8">
+              <div className="mt-8 mb-8 border-b border-slate-100 pb-10">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-xs text-slate-500">
@@ -518,7 +518,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 )}
 
                 {revealed ? (
-                  <div className="mt-6 transition-opacity duration-150">
+                  <div className="mt-8 transition-opacity duration-150">
                     {typingVerdict && (
                       <div
                         className={`mb-4 flex items-center gap-2 text-sm font-medium ${
@@ -581,11 +581,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     </div>
                   </div>
                 ) : (
-                  <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <div className="mt-8 flex flex-wrap items-center gap-4">
                     <button
                       type="button"
                       onClick={handleRevealClick}
-                      className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 text-sm font-medium text-slate-800 whitespace-nowrap transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                      className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 text-sm font-medium text-slate-800 whitespace-nowrap transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
                     >
                       <Eye className="h-4 w-4" aria-hidden="true" />
                       Revelar tradução
@@ -599,14 +599,14 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
               {isNewWordCard ? (
                 <div>
-                  <p className="mb-3 text-xs font-medium text-slate-600">
+                  <p className="mb-4 text-xs font-medium text-slate-600">
                     Avalie esta palavra nova (atalhos 1 a 4):
                   </p>
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                  <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
                     <button
                       type="button"
                       onClick={() => handleGrade('forgot')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-red-200 bg-red-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-red-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-red-200 bg-red-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-red-600"
                     >
                       <span className="text-sm font-semibold text-red-800 whitespace-nowrap">
                         1. Não sabia
@@ -619,7 +619,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={() => handleGrade('hard')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-amber-200 bg-amber-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-amber-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-amber-200 bg-amber-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-amber-600"
                     >
                       <span className="text-sm font-semibold text-amber-900 whitespace-nowrap">
                         2. Difícil
@@ -632,7 +632,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={() => handleGrade('good')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-[#0F4C81]/30 bg-[#0F4C81]/5 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-[#0F4C81]/10 focus-visible:outline-2 focus-visible:outline-[#0F4C81]"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-[#0F4C81]/30 bg-[#0F4C81]/5 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-[#0F4C81]/10 focus-visible:outline-2 focus-visible:outline-[#0F4C81]"
                     >
                       <span className="text-sm font-semibold text-[#0F4C81] whitespace-nowrap">
                         3. Estudar agora
@@ -646,7 +646,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       type="button"
                       onClick={handleMarkAlreadyRemembered}
                       title="Já estava gravada na memória — não entra nas revisões nem conta nas 5 novas de hoje"
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-emerald-200 bg-emerald-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-emerald-200 bg-emerald-50/40 px-4 py-2.5 text-left transition-colors duration-150 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-emerald-600"
                     >
                       <span className="text-sm font-semibold text-emerald-800 whitespace-nowrap">
                         4. Já sabia
@@ -659,14 +659,14 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 </div>
               ) : (
                 <div>
-                  <p className="mb-3 text-xs font-medium text-slate-600">
+                  <p className="mb-4 text-xs font-medium text-slate-600">
                     Como foi sua memória agora? (não conta nas 5 novas · atalhos 1 a 5)
                   </p>
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+                  <div className="grid grid-cols-2 gap-4 sm:grid-cols-5">
                     <button
                       type="button"
                       onClick={() => handleGrade('forgot')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-red-200 bg-red-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-red-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-red-200 bg-red-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-red-600"
                     >
                       <span className="text-sm font-semibold text-red-800 whitespace-nowrap">
                         1. Esqueci
@@ -679,7 +679,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={() => handleGrade('hard')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-amber-200 bg-amber-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-amber-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-amber-200 bg-amber-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-amber-600"
                     >
                       <span className="text-sm font-semibold text-amber-900 whitespace-nowrap">
                         2. Difícil
@@ -692,7 +692,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={() => handleGrade('good')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-[#0F4C81]/30 bg-[#0F4C81]/5 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-[#0F4C81]/10 focus-visible:outline-2 focus-visible:outline-[#0F4C81]"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-[#0F4C81]/30 bg-[#0F4C81]/5 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-[#0F4C81]/10 focus-visible:outline-2 focus-visible:outline-[#0F4C81]"
                     >
                       <span className="text-sm font-semibold text-[#0F4C81] whitespace-nowrap">
                         3. Lembrei
@@ -705,7 +705,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     <button
                       type="button"
                       onClick={() => handleGrade('easy')}
-                      className="flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-emerald-200 bg-emerald-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      className="flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-emerald-200 bg-emerald-50/40 px-3 py-2.5 text-left transition-colors duration-150 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-emerald-600"
                     >
                       <span className="text-sm font-semibold text-emerald-800 whitespace-nowrap">
                         4. Fácil
@@ -719,7 +719,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       type="button"
                       onClick={handleMarkAlreadyRemembered}
                       title="Já estava gravada na memória — encerra as revisões desta palavra"
-                      className="col-span-2 flex min-h-[62px] cursor-pointer flex-col items-start justify-center rounded-lg border border-slate-300 bg-slate-50 px-3 py-2.5 text-left transition-colors duration-150 hover:border-emerald-600 hover:bg-emerald-50/50 focus-visible:outline-2 focus-visible:outline-emerald-600 sm:col-span-1"
+                      className="col-span-2 flex min-h-[68px] cursor-pointer flex-col items-start justify-center rounded-lg border border-slate-300 bg-slate-50 px-3 py-2.5 text-left transition-colors duration-150 hover:border-emerald-600 hover:bg-emerald-50/50 focus-visible:outline-2 focus-visible:outline-emerald-600 sm:col-span-1"
                     >
                       <span className="text-sm font-semibold text-slate-900 whitespace-nowrap">
                         5. Já sabia
@@ -785,16 +785,16 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
           )}
 
           {lastFeedback && (
-            <p className="mt-3 text-xs text-slate-500" role="status">
+            <p className="mt-4 text-xs text-slate-500" role="status">
               {lastFeedback}
             </p>
           )}
         </div>
 
-        <aside className="rounded-xl border border-slate-200 bg-white p-6 lg:col-span-4">
+        <aside className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-4">
           <h3 className="text-sm font-semibold text-slate-900">Resumo de hoje</h3>
 
-          <div className="mt-4">
+          <div className="mt-5">
             <div className="flex items-baseline justify-between text-xs">
               <span className="text-slate-600">Palavras novas hoje</span>
               <span className="font-mono font-medium tabular-nums text-slate-900">
@@ -816,7 +816,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
             </p>
           </div>
 
-          <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-4 border-t border-slate-100 pt-5 text-xs">
+          <dl className="mt-6 grid grid-cols-2 gap-x-4 gap-y-5 border-t border-slate-100 pt-6 text-xs">
             <div>
               <dt className="text-slate-500">Ciclo semanal (pendentes)</dt>
               <dd className="mt-1 font-mono text-lg font-medium tabular-nums text-slate-900">
@@ -854,11 +854,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
             </div>
           </dl>
 
-          <div className="mt-6 border-t border-slate-100 pt-5">
+          <div className="mt-8 border-t border-slate-100 pt-6">
             <h4 className="text-xs font-semibold text-slate-900">
               Método de retenção
             </h4>
-            <ol className="mt-3 space-y-2.5 text-xs">
+            <ol className="mt-4 space-y-3 text-xs">
               {[
                 {
                   idx: 0,
@@ -885,7 +885,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 return (
                   <li
                     key={step.idx}
-                    className={`rounded-lg px-2.5 py-2 transition-colors ${
+                    className={`rounded-lg px-3 py-2.5 transition-colors ${
                       isCurrent ? 'bg-[#0F4C81]/8 text-slate-900' : 'text-slate-600'
                     }`}
                   >
@@ -904,15 +904,15 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
           </div>
 
           {upcomingItems.length > 0 && (
-            <div className="mt-6 border-t border-slate-100 pt-5">
+            <div className="mt-8 border-t border-slate-100 pt-6">
               <h4 className="text-xs font-semibold text-slate-900">
                 Próximas na fila (embaralhada)
               </h4>
-              <ul className="mt-2.5 divide-y divide-slate-100 text-xs">
+              <ul className="mt-3 divide-y divide-slate-100 text-xs">
                 {upcomingItems.map((item) => (
                   <li
                     key={item.entry.id}
-                    className="flex items-center justify-between gap-2 py-2"
+                    className="flex items-center justify-between gap-2 py-2.5"
                   >
                     <span className="font-medium text-slate-800 truncate">
                       {preferences.studyDirection === 'en-pt'

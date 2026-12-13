@@ -124,13 +124,13 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+      <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Dicionário Inglês–Português
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1.5 text-sm text-slate-600">
             <span className="font-mono tabular-nums font-medium text-slate-900">
               {catalog.stats.total.toLocaleString('pt-BR')}
             </span>{' '}
@@ -163,8 +163,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
       </div>
 
       {/* Barra de busca e filtros */}
-      <div className="mb-6 flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
+      <div className="mb-8 flex flex-col gap-5 rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-center">
           <div className="relative flex-1">
             <Search
               className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400"
@@ -179,7 +179,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
               }}
               placeholder="Buscar palavra em inglês ou tradução em português..."
               aria-label="Buscar no dicionário"
-              className="h-10 w-full rounded-lg border border-slate-300 bg-white pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0F4C81] focus:outline-none"
+              className="h-11 w-full rounded-lg border border-slate-300 bg-white pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0F4C81] focus:outline-none"
             />
           </div>
 
@@ -209,7 +209,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   setLevelFilter(opt.id);
                   setPage(1);
                 }}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                   levelFilter === opt.id
                     ? 'bg-white text-slate-900 shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
@@ -221,8 +221,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3">
-          <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4">
+          <div className="flex flex-wrap items-center gap-4">
             <label className="flex items-center gap-2 text-xs text-slate-600">
               <span>Classe:</span>
               <select
@@ -231,7 +231,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   setPosFilter(e.target.value as PartOfSpeech | 'all');
                   setPage(1);
                 }}
-                className="h-8 rounded-md border border-slate-300 bg-white px-2.5 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+                className="h-9 rounded-md border border-slate-300 bg-white px-3 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
               >
                 <option value="all">Todas</option>
                 {(Object.keys(POS_LABELS) as PartOfSpeech[]).map((pos) => (
@@ -250,7 +250,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   setStatusFilter(e.target.value as DictionaryStatusFilter);
                   setPage(1);
                 }}
-                className="h-8 rounded-md border border-slate-300 bg-white px-2.5 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+                className="h-9 rounded-md border border-slate-300 bg-white px-3 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
               >
                 <option value="all">Todos os status</option>
                 <option value="new">Não estudadas</option>
@@ -491,14 +491,14 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
         )}
 
         {filteredEntries.length > PAGE_SIZE && (
-          <div className="flex items-center justify-between border-t border-slate-200 bg-slate-50/50 px-5 py-3 text-xs text-slate-600">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-slate-50/50 px-5 py-4 text-xs text-slate-600">
             <span className="font-mono tabular-nums">
               {pageStart + 1}–
               {Math.min(pageStart + PAGE_SIZE, filteredEntries.length)} de{' '}
               {filteredEntries.length.toLocaleString('pt-BR')}
             </span>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-3">
               <button
                 type="button"
                 disabled={safePage <= 1}
