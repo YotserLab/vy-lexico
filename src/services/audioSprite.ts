@@ -82,7 +82,9 @@ export function getSpriteClipSegment(
 }
 
 function spriteLog(step: string, detail: unknown): void {
-  console.info('[audioSprite]', step, detail);
+  if (import.meta.env.DEV) {
+    console.info('[audioSprite]', step, detail);
+  }
 }
 
 export class AudioSpritePlayer {

@@ -28,7 +28,9 @@ export interface ISpeechAdapter {
 }
 
 function speechLog(step: string, detail: unknown): void {
-  console.info('[speech]', step, detail);
+  if (import.meta.env.DEV) {
+    console.info('[speech]', step, detail);
+  }
 }
 
 /**
