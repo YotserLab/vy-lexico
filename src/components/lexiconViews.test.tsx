@@ -235,3 +235,47 @@ test('IMP-R04: agenda de progresso mostra controle de importância', () => {
 
   assert.equal(view.getByLabelText('Importância 5 de 5').getAttribute('aria-checked'), 'true');
 });
+
+test('UI mobile-first: tabelas de dicionário e agenda usam layout responsivo com rótulos', () => {
+  const entries = [entry('about')];
+  const dictionary = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog(entries),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+  assert.ok(dictionary.container.querySelector('table.responsive-table'));
+  assert.ok(dictionary.container.querySelector('td[data-label="Inglês"]'));
+  dictionary.unmount();
+
+  const retention = render(
+    createElement(RetentionView, {
+      catalog: makeCatalog(entries),
+      records: { about: memoryRecord('about') },
+      dailyLogs: {},
+      metrics: metrics(),
+      strategy,
+      todayIso: TODAY,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+  assert.ok(retention.container.querySelector('table.responsive-table'));
+  assert.ok(retention.container.querySelector('td[data-label="Palavra"]'));
+});

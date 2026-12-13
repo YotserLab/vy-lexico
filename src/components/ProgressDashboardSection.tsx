@@ -360,7 +360,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
               })}
             </div>
 
-            <div className="mt-1.5 flex items-center justify-between font-mono text-[11px] tabular-nums text-slate-400">
+            <div className="mt-1.5 flex items-center justify-between font-mono text-xs tabular-nums text-slate-400">
               <span>{formatShortDatePt(analytics.series[0].date)}</span>
               <span>
                 {formatShortDatePt(
@@ -396,7 +396,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
               <h3 className="text-sm font-semibold text-slate-900">
                 Constância (últimas 12 semanas)
               </h3>
-              <span className="font-mono text-[11px] tabular-nums text-slate-400">
+              <span className="font-mono text-xs tabular-nums text-slate-400">
                 84 dias
               </span>
             </div>
@@ -432,7 +432,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
               ))}
             </div>
 
-            <div className="mt-4 flex items-center justify-between text-[11px] text-slate-400">
+            <div className="mt-4 flex items-center justify-between text-xs text-slate-400">
               <span>12 semanas atrás</span>
               <div className="flex items-center gap-1">
                 <span className="mr-1">Menos</span>

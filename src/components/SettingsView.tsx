@@ -215,7 +215,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
+    <section className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
       <div className="mb-8">
         <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
           Ajustes de estudo e banco SQLite

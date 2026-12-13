@@ -94,7 +94,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
   };
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
       <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -253,7 +253,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
             })}
           </div>
 
-          <div className="mt-2 flex items-center justify-between font-mono text-[11px] tabular-nums text-slate-400">
+          <div className="mt-2 flex items-center justify-between font-mono text-xs tabular-nums text-slate-400">
             <span>Hoje</span>
             <span>+7 dias</span>
             <span>+15 dias</span>
@@ -397,7 +397,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
           </div>
         ) : (
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-left">
+            <table className="responsive-table w-full border-collapse text-left">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50/70 text-xs font-medium text-slate-500">
                   <th className="py-3 pr-3 pl-6">Palavra</th>
@@ -408,14 +408,14 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                   <th className="py-3 pr-6 pl-3 text-right">Ações</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100 text-sm">
+              <tbody className="sm:divide-y sm:divide-slate-100 text-sm">
                 {scheduledRecords.slice(0, 80).map(({ entry, record, phase }) => {
                   const isLearned = record.manualStatus === 'learned';
                   const isReviewLater = record.manualStatus === 'review_later';
 
                   return (
                     <tr key={entry.id} className="hover:bg-slate-50/60">
-                      <td className="py-3 pr-3 pl-6">
+                      <td data-label="Palavra" className="py-3 pr-3 pl-6">
                         <span className="font-display font-medium text-slate-900">
                           {entry.en}
                         </span>
@@ -423,8 +423,8 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                           {DIFFICULTY_LABELS[entry.level]}
                         </span>
                       </td>
-                      <td className="px-3 py-3 text-slate-600">{entry.pt}</td>
-                      <td className="px-3 py-3 text-xs whitespace-nowrap">
+                      <td data-label="Tradução" className="px-3 py-3 text-slate-600">{entry.pt}</td>
+                      <td data-label="Etapa" className="px-3 py-3 text-xs whitespace-nowrap">
                         {isReviewLater ? (
                           <span className="font-medium text-amber-700">
                             Revisar depois
@@ -447,14 +447,14 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                           </span>
                         )}
                       </td>
-                      <td className="px-3 py-3 whitespace-nowrap">
+                      <td data-label="Importância" className="px-3 py-3 whitespace-nowrap">
                         <ImportanceSelector
                           compact
                           value={importanceByWordId[entry.id] ?? DEFAULT_WORD_IMPORTANCE}
                           onChange={(importance) => onSetWordImportance(entry.id, importance)}
                         />
                       </td>
-                      <td className="px-3 py-3 text-xs whitespace-nowrap text-slate-700">
+                      <td data-label="Próxima revisão" className="px-3 py-3 text-xs whitespace-nowrap text-slate-700">
                         {isLearned ? (
                           <span className="text-slate-400">Concluída</span>
                         ) : (
@@ -468,12 +468,12 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                           </>
                         )}
                       </td>
-                      <td className="py-3 pr-6 pl-3 text-right whitespace-nowrap">
+                      <td data-label="Ações" className="py-3 pr-6 pl-3 text-right whitespace-nowrap">
                         <div className="inline-flex items-center gap-1.5">
                           <button
                             type="button"
                             onClick={() => onToggleLearned(entry.id)}
-                            className={`inline-flex h-7 cursor-pointer items-center gap-1 rounded-md border px-2 text-xs font-medium transition-colors ${
+                            className={`inline-flex h-10 cursor-pointer sm:h-7 items-center gap-1 rounded-md border px-2 text-xs font-medium transition-colors ${
                               isLearned
                                 ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
                                 : 'border-slate-200 text-slate-600 hover:border-emerald-500 hover:text-emerald-700'
@@ -485,7 +485,7 @@ export const RetentionView: React.FC<RetentionViewProps> = ({
                           <button
                             type="button"
                             onClick={() => onToggleReviewLater(entry.id, 1)}
-                            className={`inline-flex h-7 cursor-pointer items-center gap-1 rounded-md border px-2 text-xs font-medium transition-colors ${
+                            className={`inline-flex h-10 cursor-pointer sm:h-7 items-center gap-1 rounded-md border px-2 text-xs font-medium transition-colors ${
                               isReviewLater
                                 ? 'border-amber-300 bg-amber-50 text-amber-900'
                                 : 'border-slate-200 text-slate-600 hover:border-amber-500 hover:text-amber-700'
