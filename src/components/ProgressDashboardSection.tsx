@@ -127,7 +127,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
   };
 
   return (
-    <div className="mb-8 space-y-6">
+    <div className="mb-8 space-y-8">
       {/* Cabeçalho da seção de evolução + seletor de janela */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
@@ -150,7 +150,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
               key={opt.days}
               type="button"
               onClick={() => handleRangeChange(opt.days)}
-              className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+              className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
                 rangeDays === opt.days
                   ? 'bg-white text-slate-900 shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
@@ -163,7 +163,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
       </div>
 
       {/* Faixa de 4 KPIs de progresso temporal */}
-      <dl className="grid grid-cols-2 gap-4 rounded-xl border border-slate-200 bg-white p-6 lg:grid-cols-4">
+      <dl className="grid grid-cols-2 gap-5 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:grid-cols-4">
         <div>
           <dt className="text-xs text-slate-500">Vocabulário acumulado</dt>
           <dd className="mt-1.5 font-mono text-2xl font-semibold tabular-nums text-slate-900">
@@ -216,7 +216,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
       {/* Curva de crescimento + Mapa de constância 12 semanas */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Gráfico de evolução acumulada + atividade diária */}
-        <div className="rounded-xl border border-slate-200 bg-white p-6 lg:col-span-7">
+        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h3 className="text-sm font-semibold text-slate-900">
@@ -390,7 +390,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
         </div>
 
         {/* Mapa de constância das últimas 12 semanas */}
-        <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 lg:col-span-5">
+        <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
           <div>
             <div className="flex items-baseline justify-between gap-2">
               <h3 className="text-sm font-semibold text-slate-900">
