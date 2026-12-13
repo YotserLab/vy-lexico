@@ -216,7 +216,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
       {/* Curva de crescimento + Mapa de constância 12 semanas */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Gráfico de evolução acumulada + atividade diária */}
-        <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
+        <div className="min-w-0 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-7">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h3 className="text-sm font-semibold text-slate-900">
@@ -390,7 +390,7 @@ export const ProgressDashboardSection: React.FC<ProgressDashboardSectionProps> =
         </div>
 
         {/* Mapa de constância das últimas 12 semanas */}
-        <div className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
+        <div className="flex min-w-0 flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-5">
           <div>
             <div className="flex items-baseline justify-between gap-2">
               <h3 className="text-sm font-semibold text-slate-900">

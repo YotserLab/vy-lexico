@@ -333,7 +333,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
       </div>
 
       <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
             <div className="inline-flex items-center gap-1 rounded-lg bg-slate-200/70 p-1">
               <button
@@ -456,7 +456,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                         ? 'Inglês'
                         : 'Português'}
                     </p>
-                    <h2 className="font-display mt-2 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
+                    <h2 className="font-display mt-2 text-4xl font-semibold tracking-tight text-slate-900 [overflow-wrap:anywhere] sm:text-5xl">
                       {preferences.studyDirection === 'en-pt'
                         ? currentItem.entry.en
                         : currentItem.entry.pt}
@@ -464,7 +464,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     {/* LEX-R08: transcrição figurada só aparece com showPronunciation ativo */}
                     {preferences.studyDirection === 'en-pt' &&
                       preferences.showPronunciation && (
-                        <p className="mt-2 font-mono text-sm text-[#0F4C81]/85">
+                        <p className="mt-2 font-mono text-sm text-[#0F4C81]/85 [overflow-wrap:anywhere]">
                           <span className="font-sans text-xs text-slate-500">
                             Como falar:{' '}
                           </span>
@@ -551,14 +551,14 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                         ? 'Português'
                         : 'Inglês'}
                     </p>
-                    <p className="mt-1 text-2xl font-semibold text-slate-900 sm:text-3xl">
+                    <p className="mt-1 text-2xl font-semibold text-slate-900 [overflow-wrap:anywhere] sm:text-3xl">
                       {preferences.studyDirection === 'en-pt'
                         ? currentItem.entry.pt
                         : currentItem.entry.en}
                     </p>
                     {preferences.studyDirection === 'pt-en' &&
                       preferences.showPronunciation && (
-                        <p className="mt-1.5 font-mono text-sm text-[#0F4C81]/85">
+                        <p className="mt-1.5 font-mono text-sm text-[#0F4C81]/85 [overflow-wrap:anywhere]">
                           <span className="font-sans text-xs text-slate-500">
                             Como falar:{' '}
                           </span>
@@ -791,7 +791,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
           )}
         </div>
 
-        <aside className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-4">
+        <aside className="min-w-0 rounded-xl border border-slate-200 bg-white p-6 sm:p-8 lg:col-span-4">
           <h3 className="text-sm font-semibold text-slate-900">Resumo de hoje</h3>
 
           <div className="mt-5">
