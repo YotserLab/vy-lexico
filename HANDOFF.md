@@ -71,3 +71,5 @@ pnpm run deploy
 - **Menu mobile sem scroll horizontal (2026-12-13):** itens do TopBar distribuem a largura com `flex-1` no mobile; desktop inalterado. Lint/build OK; commit local, sem deploy.
 
 - **Botões de nota do flashcard corrigidos (2026-12-13):** textos internos agora quebram linha em vez de vazar para o botão vizinho no mobile. Lint/build OK; commit local, sem deploy.
+
+- **Release 0.2.2 publicada (2026-12-13):** deploy `46c085e3` em produção e `main` sincronizada com `origin/main`. Validação: cinco slugs 200, bundle com versão 0.2.2 e correções mobile no CSS, `/api/tts` 400 para entrada vazia.
