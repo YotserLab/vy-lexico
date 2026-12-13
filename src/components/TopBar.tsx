@@ -63,7 +63,7 @@ export const TopBar: React.FC<TopBarProps> = ({
         {/* Zona 2: Links de navegação limpos em uma única linha */}
         <nav
           aria-label="Navegação principal"
-          className="order-3 flex items-center gap-1.5 overflow-x-auto sm:order-2 sm:flex-1 sm:justify-center sm:gap-6"
+          className="order-3 flex items-center gap-0.5 overflow-x-auto sm:order-2 sm:flex-1 sm:justify-center sm:gap-6"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeView === item.id;
@@ -72,7 +72,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`relative shrink-0 cursor-pointer px-3.5 py-3 text-sm font-medium whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] ${
+                className={`relative flex-1 cursor-pointer px-1 py-3 text-center text-sm font-medium whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] sm:flex-none sm:px-3.5 ${
                   isActive
                     ? 'text-[#0F4C81] after:absolute after:right-0 after:bottom-0 after:left-0 after:h-0.5 after:bg-[#0F4C81]'
                     : 'text-slate-600 hover:text-slate-900'
