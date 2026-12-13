@@ -51,6 +51,8 @@
 
 - **Correção UX da importância pronta localmente (2026-12-11):** registrar importância não troca mais o card ativo; o item atual é preservado sem inflar a cota visível de novas e é liberado ao responder/remover/reorganizar. O seletor exibe um `👍` animado por ~1s com confirmação acessível. Patch `0.2.1` publicado em produção e validado no bundle; `main` sincronizada com `origin/main`.
 
+- **Rodada mobile-first de frontend implementada localmente (2026-12-13):** ajuste visual sem mudança de regras de negócio. `index.css` elevou os tokens base `text-xs/sm/base` (13/15/17px), adicionou `.responsive-table` que transforma as tabelas de Dicionário e Progresso em cards empilhados abaixo de `sm` com `data-label`, e removeu `divide-y` mobile via `sm:divide-y`. TopBar passou a empilhar wordmark/ações e navegação no mobile, mantendo linha única em `sm+`; paddings verticais das views e alvos de toque (`h-10` em ações principais no mobile) foram ajustados. Verificações: `pnpm run lint`, `pnpm test` 105/105 e `pnpm run build` passaram; preview local disponível em `vite preview` sem deploy.
+
 ## Comandos úteis
 
 ```sh
