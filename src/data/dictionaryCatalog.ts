@@ -1,4 +1,7 @@
-import { DictionaryEntry, DifficultyLevel, PartOfSpeech } from '../domain/types';
+import { DictionaryEntry, DifficultyLevel, PartOfSpeech, WordEnrichment } from '../domain/types';
+import { BASIC_ENRICHMENT_RAW } from './enrichment/basicEnrichment';
+import { INTERMEDIATE_ENRICHMENT_RAW } from './enrichment/intermediateEnrichment';
+import { ADVANCED_ENRICHMENT_RAW } from './enrichment/advancedEnrichment';
 import { BASIC_LEXICON_RAW } from './lexicon/basic';
 import { BASIC_LEXICON_EXPANSION_RAW } from './lexicon/basicExpansion';
 import { INTERMEDIATE_LEXICON_RAW } from './lexicon/intermediate';
@@ -22,8 +25,8 @@ const VALID_POS = new Set<PartOfSpeech>([
   'num',
 ]);
 
-// LEX-R02: id/en minúsculos únicos, duplicadas descartadas; LEX-R03: linhas inválidas ignoradas, pos inválida vira 'n'
-function parseRawLexicon(
+// LEX-R02: id = en minúsculo ou id explícito do 4º campo; duplicadas descartadas; LEX-R03: linhas inválidas ignoradas, pos é lista validada com fallback ['n']
+export function parseRawLexicon(
   raw: string,
   level: DifficultyLevel,
   seenWords: Set<string>,
@@ -39,10 +42,20 @@ function parseRawLexicon(
     if (parts.length < 3) continue;
 
     const en = parts[0].trim();
-    const id = en.toLowerCase();
+    const explicitId = parts[3]?.trim();
+    const id = (explicitId || en).toLowerCase();
     const pt = parts[1].trim();
-    const posCandidate = parts[2].trim() as PartOfSpeech;
-    const pos: PartOfSpeech = VALID_POS.has(posCandidate) ? posCandidate : 'n';
+    const parsedPos = [
+      ...new Set(
+        parts[2]
+          .split(',')
+          .map((token) => token.trim())
+          .filter((token): token is PartOfSpeech =>
+            VALID_POS.has(token as PartOfSpeech),
+          ),
+      ),
+    ];
+    const pos: readonly PartOfSpeech[] = parsedPos.length > 0 ? parsedPos : ['n'];
 
     if (!en || !pt || seenWords.has(id)) continue;
     seenWords.add(id);
@@ -59,6 +72,25 @@ function parseRawLexicon(
   return entries;
 }
 
+// ENR-R01: id|definição|ex1|ex2|ex3; linhas sem 5 campos são ignoradas
+export function parseRawEnrichment(raw: string): Map<string, WordEnrichment> {
+  const map = new Map<string, WordEnrichment>();
+  for (const rawLine of raw.split('\n')) {
+    const line = rawLine.trim();
+    if (!line) continue;
+
+    const parts = line.split('|');
+    if (parts.length < 5) continue;
+
+    const [wordId, definition, ex1, ex2, ex3] = parts.map((part) => part.trim());
+    if (!wordId || !definition || !ex1 || !ex2 || !ex3) continue;
+
+    const id = wordId.toLowerCase();
+    map.set(id, { wordId: id, definition, examples: [ex1, ex2, ex3] });
+  }
+  return map;
+}
+
 export interface DictionaryCatalogStats {
   readonly total: number;
   readonly byLevel: Record<DifficultyLevel, number>;
@@ -71,7 +103,7 @@ export interface IDictionaryCatalog {
   getByLevel(level: DifficultyLevel): readonly DictionaryEntry[];
 }
 
-// LEX-R01: catálogo de 8.311 entradas em 3 níveis; LEX-R04: ordenação alfabética por nível
+// LEX-R01: catálogo de 8.312 entradas em 3 níveis; LEX-R04: ordenação alfabética por nível
 class InMemoryDictionaryCatalog implements IDictionaryCatalog {
   public readonly all: readonly DictionaryEntry[];
   public readonly stats: DictionaryCatalogStats;
@@ -98,13 +130,22 @@ class InMemoryDictionaryCatalog implements IDictionaryCatalog {
       ...parseRawLexicon(ADVANCED_COMMON_VOCABULARY_RAW, 'advanced', seen),
     ].sort((a, b) => a.en.localeCompare(b.en));
 
-    this.groupedByLevel = {
-      basic,
-      intermediate,
-      advanced,
-    };
+    // ENR-R01: enriquecimento junta por id; ids desconhecidos são ignorados
+    const enrichmentById = new Map<string, WordEnrichment>([
+      ...parseRawEnrichment(BASIC_ENRICHMENT_RAW),
+      ...parseRawEnrichment(INTERMEDIATE_ENRICHMENT_RAW),
+      ...parseRawEnrichment(ADVANCED_ENRICHMENT_RAW),
+    ]);
 
-    this.all = [...basic, ...intermediate, ...advanced];
+    this.all = [...basic, ...intermediate, ...advanced].map((entry) => {
+      const enrichment = enrichmentById.get(entry.id);
+      return enrichment ? { ...entry, enrichment } : entry;
+    });
+    this.groupedByLevel = {
+      basic: this.all.filter((entry) => entry.level === 'basic'),
+      intermediate: this.all.filter((entry) => entry.level === 'intermediate'),
+      advanced: this.all.filter((entry) => entry.level === 'advanced'),
+    };
     this.indexById = new Map(this.all.map((entry) => [entry.id, entry]));
     this.stats = {
       total: this.all.length,

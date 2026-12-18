@@ -1,0 +1,8 @@
+feature: 005-word-enrichment
+status: done
+summary: Enriquecer cada entrada com definição curta em inglês e 3 frases de exemplo geradas em lotes por agentes, exibidas no card de estudo e no dicionário com pronúncia via TTS (sem MP3 pré-gerado).
+adds: [ENR-R01, ENR-R02, ENR-R03, ENR-R04]
+changes: []
+removes: []
+use_cases: [ENR-UC01]
+tasks: [T58, T59, T60, T61, T62, T63]

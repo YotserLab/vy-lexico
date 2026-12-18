@@ -1,6 +1,6 @@
 # Design (generated; do not edit)
 
-> PWA offline-first para um estudante brasileiro memorizar 8.311 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.  (size M)
+> PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.  (size M)
 
 ## Architecture
 
@@ -54,7 +54,7 @@ graph TD
 - `src/hooks/useStudyEngine.ts: orquestração do motor de estudo`
 - `src/services/: estratégia de repetição, montagem de sessão, TTS, pronúncia figurada, datas`
 - `src/repositories/: persistência SQLite WASM, blob IndexedDB, cache de áudio, seed demo`
-- `src/data/lexicon/: 8.311 entradas raw em arquivos base/expansão por nível`
+- `src/data/lexicon/: 8.312 entradas raw em arquivos base/expansão por nível`
 - `src/components/: visões study/dictionary/retention/settings e UI compartilhada`
 - `functions/api/tts.ts: Pages Function de produção; server.ts: Express de dev`
 - `shared/edgeTtsCore.ts: protocolo Edge TTS compartilhado cliente/servidor`
@@ -72,7 +72,7 @@ graph TD
 - **D04**: Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno do catálogo léxico torna o custo irrelevante e elimina divergência de estado
 - **D05**: Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
 - **D06**: Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
-- **D07**: Expandir o catálogo para 8.311 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
+- **D07**: Expandir o catálogo para 8.312 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
 - **D08**: Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 
 ## Data Model
@@ -95,7 +95,11 @@ Fields: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|inte
 
 ### DictionaryEntry
 
-Fields: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int|det|num, level: enum basic|intermediate|advanced
+Fields: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced
+
+### WordEnrichment
+
+Fields: wordId: string fk DictionaryEntry.id, definition: string inglês simples, examples: lista de 3 frases em inglês
 
 ### WordMemoryTable
 

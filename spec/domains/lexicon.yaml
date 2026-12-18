@@ -1,22 +1,25 @@
 domain: lexicon
 prefix: LEX
-summary: Catálogo estático de 8.311 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+summary: Catálogo estático de 8.312 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
 entities:
   DictionaryEntry: [id, en, pt, pos, level]
 states: "na: conteudo estatico ou cache sem ciclo de vida de negocio"
 permissions:
   student: [browse, search, filter, view_pronunciation, queue_word_from_dictionary]
 rules:
-  LEX-R01: O catálogo contém exatamente 8.311 entradas únicas distribuídas em basic=2975, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
-  LEX-R02: O id é a forma lexical normalizada em minúsculas; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
-  LEX-R03: Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) é convertida para 'n'.
+  LEX-R01: O catálogo contém exatamente 8.312 entradas únicas distribuídas em basic=2976, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
+  LEX-R02: O id é a forma lexical normalizada em minúsculas, salvo quando o 4º campo opcional do formato raw informa um id explícito (também normalizado em minúsculas), o que permite a coexistência de homógrafos; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
+  LEX-R03: Linhas raw sem os 3 campos obrigatórios são ignoradas; o campo pos aceita uma lista ordenada de classes separadas por vírgula, cada uma validada contra o conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) com tokens inválidos descartados; quando nenhum token válido resta a pos vira ['n']; a primeira classe da lista é a primária.
   LEX-R04: Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
-  LEX-R05: A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
+  LEX-R05: A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória; o filtro de classe retém a entrada quando qualquer classe da lista pos corresponde à selecionada.
   LEX-R06: A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
   LEX-R07: A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
   LEX-R08: A exibição da transcrição figurada na interface depende da preferência showPronunciation.
   LEX-R09: A importação de vocabulário comum mapeia CEFR A1/A2 para basic, B1 para intermediate e B2 para advanced.
   LEX-R10: Traduções PT-BR importadas devem usar forma lexical neutra e curta; exceções manuais corrigem traduções de referência imperativas, conjugadas ou claramente contextuais antes da importação.
+  LEX-R11: A interface exibe todas as classes gramaticais da entrada separadas por vírgula via POS_LABELS; a seleção de heterônimos para o piloto de pronúncia usa a pos primária.
+  LEX-R12: "A lista pos cobre todas as classes gramaticais do termo inglês que têm sentido presente na tradução; a revisão editorial percorre as entradas cuja tradução contém classe não marcada (ex.: infinitivo PT em verbete não verbal) e corrige o pos, como cost|custo, custar|n,v e export|exportar|v."
+  LEX-R13: Homógrafos que exigem entradas separadas usam o 4º campo raw como id explícito; o modal 'may' (poder, talvez) usa id 'may-modal' enquanto 'May' (mês) mantém o id 'may'.
 use_cases:
   LEX-UC01:
     priority: P1
@@ -39,6 +42,14 @@ use_cases:
       - "Given catálogo expandido, when busca 'remember', then encontra verbete basic com tradução neutra 'lembrar, recordar'"
       - "Given catálogo expandido, when busca 'ice cream', then encontra a expressão multiword basic"
       - "Given catálogo expandido, when busca 'May', then o id é minúsculo e a exibição preserva a maiúscula do mês"
+      - "Given catálogo expandido, when busca 'may', then encontra 'May' (mês, id may) e 'may' (modal, id may-modal) como entradas distintas"
+  LEX-UC05:
+    priority: P2
+    story: Estudante vê e filtra palavras com mais de uma classe gramatical
+    rules: [LEX-R03, LEX-R05, LEX-R11, LEX-R12]
+    acceptance:
+      - "Given entrada 'cost' com pos n,v, when o filtro Verbo está ativo, then 'cost' aparece na listagem com classes 'Substantivo, Verbo'"
+      - "Given linha raw 'export|exportar|v', when o catálogo carrega, then a pos da entrada é a lista ['v'] e ela aparece no filtro de verbos"
   LEX-UC03:
     priority: P2
     story: Estudante vê pronúncia figurada ao estudar quando a preferência está ativa

@@ -4,13 +4,13 @@ import { getPortuguesePronunciation } from './pronunciationService';
 
 export interface PilotLexiconEntry {
   readonly en: string;
-  readonly pos: PartOfSpeech;
+  readonly pos: readonly PartOfSpeech[];
   readonly level: DifficultyLevel;
 }
 
 export interface PronunciationPilotRow {
   readonly word: string;
-  readonly pos: PartOfSpeech;
+  readonly pos: readonly PartOfSpeech[];
   readonly level: DifficultyLevel;
   readonly current: string;
   readonly cmu: string | null;
@@ -103,7 +103,8 @@ export function buildPronunciationPilotRows(
   return entries.map((entry) => {
     const word = entry.en.trim().toLowerCase();
     const variants = cmuDict.get(word) ?? [];
-    const cmu = selectCmuVariant(word, entry.pos, variants);
+    // LEX-R11: seleção de heterônimos usa a pos primária
+    const cmu = selectCmuVariant(word, entry.pos[0], variants);
     let converted: string | null = null;
     let conversionError: string | null = null;
     if (cmu) {

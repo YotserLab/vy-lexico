@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  BookOpen,
   Bookmark,
   Check,
   CheckCircle2,
@@ -11,6 +12,7 @@ import {
 } from 'lucide-react';
 import { IDictionaryCatalog, normalizeText } from '../data/dictionaryCatalog';
 import { ImportanceSelector } from './ImportanceSelector';
+import { WordEnrichment } from './WordEnrichment';
 import {
   DIFFICULTY_CEFR,
   DIFFICULTY_LABELS,
@@ -77,6 +79,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   const [posFilter, setPosFilter] = useState<PartOfSpeech | 'all'>('all');
   const [statusFilter, setStatusFilter] = useState<DictionaryStatusFilter>('all');
   const [page, setPage] = useState(1);
+  const [expandedId, setExpandedId] = useState<string | null>(null);
 
   const queuedSet = useMemo(() => new Set(queuedWordIds), [queuedWordIds]);
 
@@ -87,7 +90,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
       levelFilter === 'all' ? catalog.all : catalog.getByLevel(levelFilter);
 
     return source.filter((entry) => {
-      if (posFilter !== 'all' && entry.pos !== posFilter) return false;
+      // LEX-R05: filtro de classe retém a entrada quando qualquer pos corresponde
+      if (posFilter !== 'all' && !entry.pos.includes(posFilter)) return false;
 
       if (statusFilter !== 'all') {
         const record = records[entry.id] ?? null;
@@ -324,8 +328,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   const isReviewLater = record?.manualStatus === 'review_later';
 
                   return (
+                    <React.Fragment key={entry.id}>
                     <tr
-                      key={entry.id}
                       className="transition-colors duration-100 hover:bg-slate-50/70"
                     >
                       <td data-label="Inglês" className="py-3.5 pr-3 pl-5">
@@ -351,7 +355,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                             </div>
                             <p className="text-xs text-slate-500 lg:hidden">
                               {DIFFICULTY_LABELS[entry.level]} ·{' '}
-                              {POS_LABELS[entry.pos]}
+                              {entry.pos.map((p) => POS_LABELS[p]).join(', ')}
                             </p>
                           </div>
                         </div>
@@ -375,7 +379,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         <span className="mx-1.5 text-slate-300" aria-hidden="true">
                           ·
                         </span>
-                        <span>{POS_LABELS[entry.pos]}</span>
+                        <span>{entry.pos.map((p) => POS_LABELS[p]).join(', ')}</span>
                       </td>
 
                       <td data-label="Status" className="hidden px-3 py-3.5 text-xs sm:table-cell whitespace-nowrap">
@@ -415,6 +419,28 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
 
                       <td data-label="Ações" className="py-3.5 pr-5 pl-3 text-right whitespace-nowrap">
                         <div className="inline-flex items-center justify-end gap-1.5">
+                          {entry.enrichment && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setExpandedId(expandedId === entry.id ? null : entry.id)
+                              }
+                              title={
+                                expandedId === entry.id
+                                  ? 'Ocultar definição e frases'
+                                  : 'Ver definição e frases de exemplo'
+                              }
+                              aria-expanded={expandedId === entry.id}
+                              aria-label={`Definição e frases de exemplo de ${entry.en}`}
+                              className={`inline-flex h-10 cursor-pointer sm:h-8 items-center gap-1 rounded-md border px-2.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                                expandedId === entry.id
+                                  ? 'border-[#0F4C81]/30 bg-[#0F4C81]/5 text-[#0F4C81] hover:bg-[#0F4C81]/10'
+                                  : 'border-slate-200 text-slate-600 hover:border-[#0F4C81] hover:text-[#0F4C81]'
+                              }`}
+                            >
+                              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                            </button>
+                          )}
                           <button
                             type="button"
                             onClick={() => onToggleLearned(entry.id)}
@@ -483,6 +509,15 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         </div>
                       </td>
                     </tr>
+                    {/* ENR-R03: seção de enriquecimento sob demanda na listagem */}
+                    {expandedId === entry.id && entry.enrichment && (
+                      <tr className="bg-slate-50/50">
+                        <td colSpan={6} className="px-5 pb-4 pt-1">
+                          <WordEnrichment enrichment={entry.enrichment} />
+                        </td>
+                      </tr>
+                    )}
+                    </React.Fragment>
                   );
                 })}
               </tbody>

@@ -1,3 +1,4 @@
+// LEX-R12: pos multi-classe revisada (clean, hope, order, plan)
 export const BASIC_LEXICON_RAW = `
 about|sobre, cerca de|prep
 above|acima de|prep
@@ -86,7 +87,7 @@ breath|respiração, fôlego|n
 breathe|respirar|v
 bright|brilhante, claro|adj
 brother|irmão|n
-brush|escova, escovar|n
+brush|escova, escovar|n,v
 bucket|balde|n
 building|prédio, edifício|n
 bus|ônibus|n
@@ -99,7 +100,7 @@ cafe|cafeteria|n
 cake|bolo|n
 call|chamar, ligar|v
 camera|câmera|n
-camp|acampamento, acampar|n
+camp|acampamento, acampar|n,v
 candle|vela|n
 cap|boné, tampa|n
 captain|capitão|n
@@ -133,7 +134,7 @@ church|igreja|n
 circle|círculo|n
 class|aula, turma|n
 classmate|colega de classe|n
-clean|limpo, limpar|adj
+clean|limpo, limpar|adj,v
 clearly|claramente|adv
 click|clicar|v
 clock|relógio de parede|n
@@ -150,7 +151,7 @@ color|cor|n
 come|vir|v
 common|comum|adj
 company|empresa, companhia|n
-complete|completo, completar|adj
+complete|completo, completar|adj,v
 concert|concerto, show|n
 connect|conectar|v
 continue|continuar|v
@@ -158,14 +159,14 @@ conversation|conversa|n
 cookie|biscoito|n
 copy|copiar, cópia|v
 corn|milho|n
-correct|correto, corrigir|adj
+correct|correto, corrigir|adj,v
 cotton|algodão|n
 cough|tossir, tosse|v
 count|contar|v
 country|país, campo|n
 course|curso, prato|n
 cover|cobrir, capa|v
-crack|rachadura, rachar|n
+crack|rachadura, rachar|n,v
 crash|bater, colisão|v
 cream|creme|n
 credit|crédito|n
@@ -177,7 +178,7 @@ cupboard|armário de cozinha|n
 curtain|cortina|n
 cushion|almofada|n
 cut|cortar, corte|v
-cycle|ciclo, pedalar|n
+cycle|ciclo, pedalar|n,v
 dad|papai|n
 dance|dançar, dança|v
 danger|perigo|n
@@ -193,7 +194,7 @@ delicious|delicioso|adj
 dentist|dentista|n
 department|departamento|n
 describe|descrever|v
-design|design, projetar|n
+design|design, projetar|n,v
 dessert|sobremesa|n
 detail|detalhe|n
 diary|diário|n
@@ -216,7 +217,7 @@ doll|boneca|n
 dolphin|golfinho|n
 door|porta|n
 double|duplo, dobro|adj
-doubt|dúvida, duvidar|n
+doubt|dúvida, duvidar|n,v
 downstairs|andar de baixo|adv
 dozen|dúzia|n
 drama|drama|n
@@ -226,7 +227,7 @@ dress|vestido, vestir-se|n
 drive|dirigir|v
 driver|motorista|n
 drug|remédio, droga|n
-dry|seco, secar|adj
+dry|seco, secar|adj,v
 due|devido, previsto|adj
 dull|monótono, sem brilho|adj
 dust|poeira|n
@@ -246,7 +247,7 @@ electric|elétrico|adj
 elevator|elevador|n
 else|outro, mais|adv
 email|e-mail|n
-end|fim, terminar|n
+end|fim, terminar|n,v
 energy|energia|n
 engineer|engenheiro|n
 enjoy|aproveitar, gostar|v
@@ -267,14 +268,14 @@ exam|prova, exame|n
 excellent|excelente|adj
 except|exceto|prep
 excited|animado, empolgado|adj
-excuse|desculpa, desculpar|n
+excuse|desculpa, desculpar|n,v
 exit|saída, sair|n
 expensive|caro|adj
 experience|experiência|n
 explore|explorar|v
 extra|extra, adicional|adj
 eyebrow|sobrancelha|n
-face|rosto, enfrentar|n
+face|rosto, enfrentar|n,v
 factory|fábrica|n
 fair|justo, feira|adj
 false|falso|adj
@@ -287,7 +288,7 @@ fashion|moda|n
 fat|gordo, gordura|adj
 fault|culpa, defeito|n
 favor|favor|n
-fear|medo, temer|n
+fear|medo, temer|n,v
 feature|característica, recurso|n
 feel|sentir|v
 feeling|sentimento|n
@@ -317,7 +318,7 @@ fly|voar, mosca|v
 fold|dobrar|v
 folk|povo, folclórico|n
 fond|afeiçoado, gostar|adj
-fool|tolo, enganar|n
+fool|tolo, enganar|n,v
 football|futebol|n
 for|para, por|prep
 forehead|testa|n
@@ -377,9 +378,9 @@ great|ótimo, grande|adj
 greet|cumprimentar|v
 grocery|mercearia, mantimentos|n
 group|grupo|n
-guard|guarda, proteger|n
+guard|guarda, proteger|n,v
 guess|adivinhar, supor|v
-guide|guia, guiar|n
+guide|guia, guiar|n,v
 gum|chiclete, gengiva|n
 guy|cara, rapaz|n
 gym|academia, ginásio|n
@@ -399,7 +400,7 @@ he|ele|pron
 headache|dor de cabeça|n
 healthy|saudável|adj
 hear|ouvir|v
-heat|calor, aquecer|n
+heat|calor, aquecer|n,v
 heaven|céu, paraíso|n
 heel|calcanhar, salto|n
 helicopter|helicóptero|n
@@ -424,7 +425,7 @@ home|casa, lar|n
 honest|honesto|adj
 honor|honra|n
 hood|capuz, capô|n
-hope|esperança, esperar|n
+hope|esperança, esperar|n,v
 horn|chifre, buzina|n
 horse|cavalo|n
 hospital|hospital|n
@@ -507,10 +508,10 @@ labor|trabalho, mão de obra|n
 ladder|escada (portátil)|n
 lake|lago|n
 lamb|cordeiro|n
-land|terra, pousar|n
+land|terra, pousar|n,v
 language|idioma, linguagem|n
 laptop|notebook|n
-last|último, durar|adj
+last|último, durar|adj,v
 late|atrasado, tarde|adj
 latest|mais recente|adj
 laundry|lavanderia, roupa suja|n
@@ -548,11 +549,11 @@ liter|litro|n
 little|pequeno, pouco|adj
 lively|animado, vivo|adj
 living|vivo, sustento|adj
-load|carga, carregar|n
+load|carga, carregar|n,v
 loan|empréstimo|n
 locate|localizar|v
 lock|trancar, fechadura|v
-lodge|chalé, hospedar|n
+lodge|chalé, hospedar|n,v
 lonely|solitário|adj
 look|olhar, parecer|v
 lord|senhor, lorde|n
@@ -562,7 +563,7 @@ loud|alto (som), barulhento|adj
 lounge|sala de estar, saguão|n
 love|amar, amor|v
 lover|amante, apaixonado|n
-lower|mais baixo, abaixar|adj
+lower|mais baixo, abaixar|adj,v
 luck|sorte|n
 luggage|bagagem|n
 lump|caroço, pedaço|n
@@ -590,7 +591,7 @@ mass|massa, missa|n
 mat|tapete pequeno, esteira|n
 mate|companheiro, colega|n
 math|matemática|n
-matter|assunto, importar|n
+matter|assunto, importar|n,v
 max|máximo|n
 maybe|talvez|adv
 me|me, mim|pron
@@ -633,7 +634,7 @@ mode|modo|n
 modern|moderno|adj
 modest|modesto|adj
 moment|momento|n
-monitor|monitor, acompanhar|n
+monitor|monitor, acompanhar|n,v
 monster|monstro|n
 month|mês|n
 mood|humor, estado de espírito|n
@@ -657,7 +658,7 @@ musician|músico|n
 mustard|mostarda|n
 myself|eu mesmo|pron
 mystery|mistério|n
-name|nome, nomear|n
+name|nome, nomear|n,v
 napkin|guardanapo|n
 nation|nação|n
 national|nacional|adj
@@ -719,7 +720,7 @@ opposite|oposto, em frente|adj
 or|ou|conj
 orange|laranja|n
 orbit|órbita|n
-order|pedido, ordem, pedir|n
+order|pedido, ordem, pedir|n,v
 organ|órgão|n
 origin|origem|n
 original|original|adj
@@ -735,7 +736,7 @@ over|sobre, acima, acabado|prep
 overcome|superar|v
 overseas|no exterior|adv
 owl|coruja|n
-own|próprio, possuir|adj
+own|próprio, possuir|adj,v
 ox|boi|n
 oyster|ostra|n
 pack|embalar, pacote|v
@@ -765,7 +766,7 @@ pat|dar tapinhas|v
 path|caminho, trilha|n
 patient|paciente|n
 patio|pátio|n
-pause|pausa, pausar|n
+pause|pausa, pausar|n,v
 paw|pata|n
 payment|pagamento|n
 pea|ervilha|n
@@ -773,7 +774,7 @@ peaceful|pacífico, tranquilo|adj
 peak|pico, cume|n
 pear|pera|n
 pearl|pérola|n
-pedal|pedal, pedalar|n
+pedal|pedal, pedalar|n,v
 peep|espiar|v
 pencil|lápis|n
 penny|centavo|n
@@ -803,19 +804,19 @@ pine|pinheiro|n
 pink|rosa|adj
 pint|caneca (medida)|n
 pirate|pirata|n
-pitch|tom, arremessar, campo|n
+pitch|tom, arremessar, campo|n,v
 pizza|pizza|n
 plain|simples, planície|adj
-plan|plano, planejar|n
+plan|plano, planejar|n,v
 planet|planeta|n
 plastic|plástico|n
 platform|plataforma|n
 play|jogar, brincar, tocar|v
 playground|parquinho|n
-please|por favor, agradar|int
+please|por favor, agradar|int,v
 pleasure|prazer|n
 plenty|bastante, fartura|pron
-plug|tomada, conectar|n
+plug|tomada, conectar|n,v
 plumber|encanador|n
 pocket|bolso|n
 poem|poema|n
@@ -842,14 +843,14 @@ postcard|cartão-postal|n
 poster|pôster, cartaz|n
 potato|batata|n
 pour|despejar, servir|v
-power|poder, energia|n
+power|poder, energia|n,v
 powerful|poderoso|adj
-practice|prática, praticar|n
+practice|prática, praticar|n,v
 pray|rezar, orar|v
 precious|precioso|adj
 predict|prever|v
 pregnant|grávida|adj
-present|presente, apresentar|n
+present|presente, apresentar|n,adj,v
 president|presidente|n
 press|pressionar, imprensa|v
 pretend|fingir|v
@@ -906,7 +907,7 @@ raise|levantar, criar, aumento|v
 rank|posição, classificação|n
 rare|raro|adj
 rarely|raramente|adv
-rate|taxa, ritmo, avaliar|n
+rate|taxa, ritmo, avaliar|n,v
 raw|cru|adj
 reach|alcançar, chegar|v
 react|reagir|v
@@ -918,7 +919,7 @@ receive|receber|v
 recently|recentemente|adv
 recipe|receita (culinária)|n
 recommend|recomendar|v
-record|registro, gravar, recorde|n
+record|registro, gravar, recorde|n,v
 recycle|reciclar|v
 reduce|reduzir|v
 reflect|refletir|v
@@ -931,26 +932,26 @@ relative|parente, relativo|n
 release|liberar, lançar|v
 religion|religião|n
 rely|confiar, depender|v
-remark|comentário, observar|n
+remark|comentário, observar|n,v
 remind|lembrar (alguém)|v
 remove|remover|v
-rent|aluguel, alugar|n
+rent|aluguel, alugar|n,v
 repeat|repetir|v
 reply|responder, resposta|v
 reporter|repórter|n
-request|pedido, solicitar|n
+request|pedido, solicitar|n,v
 require|exigir, requerer|v
-research|pesquisa, pesquisar|n
+research|pesquisa, pesquisar|n,v
 resident|morador, residente|n
 resolve|resolver|v
-resort|resort, recorrer|n
-respect|respeito, respeitar|n
+resort|resort, recorrer|n,v
+respect|respeito, respeitar|n,v
 response|resposta|n
 responsible|responsável|adj
 rest|descansar, resto|v
 result|resultado|n
 return|retornar, devolver|v
-review|revisão, revisar|n
+review|revisão, revisar|n,v
 reward|recompensa|n
 ribbon|fita|n
 rich|rico|adj
@@ -961,7 +962,7 @@ risk|risco|n
 road|estrada, rua|n
 roar|rugir, rugido|v
 rob|roubar, assaltar|v
-rock|pedra, rocha, balançar|n
+rock|pedra, rocha, balançar|n,v
 rod|vara, haste|n
 role|papel, função|n
 roof|telhado|n
@@ -969,7 +970,7 @@ root|raiz|n
 rose|rosa (flor)|n
 round|redondo, rodada|adj
 route|rota, trajeto|n
-row|fila, fileira, remar|n
+row|fila, fileira, remar|n,v
 rub|esfregar|v
 rubbish|lixo|n
 rude|grosseiro, mal-educado|adj
@@ -1033,7 +1034,7 @@ shampoo|xampu|n
 shape|forma, formato|n
 shark|tubarão|n
 shave|fazer a barba, raspar|v
-shed|galpão, derramar|n
+shed|galpão, derramar|n,v
 sheep|ovelha|n
 shelf|prateleira|n
 shelter|abrigo|n
@@ -1053,7 +1054,7 @@ shut|fechar|v
 sick|doente|adj
 side|lado|n
 sigh|suspirar, suspiro|v
-sign|placa, sinal, assinar|n
+sign|placa, sinal, assinar|n,v
 signature|assinatura|n
 silence|silêncio|n
 silk|seda|n
@@ -1062,7 +1063,7 @@ simple|simples|adj
 simply|simplesmente|adv
 sincere|sincero|adj
 singer|cantor, cantora|n
-sink|pia, afundar|n
+sink|pia, afundar|n,v
 sir|senhor|n
 sit|sentar-se|v
 situation|situação|n
@@ -1074,11 +1075,11 @@ skip|pular, saltar|v
 sky|céu|n
 slave|escravo|n
 sleepy|com sono|adj
-slice|fatia, fatiar|n
+slice|fatia, fatiar|n,v
 slight|leve, ligeiro|adj
 slim|esbelto, fino|adj
 slipper|chinelo, pantufa|n
-slow|lento, devagar|adj
+slow|lento, devagar|adj,v
 small|pequeno|adj
 smart|inteligente, elegante|adj
 smile|sorrir, sorriso|v
@@ -1086,7 +1087,7 @@ smooth|liso, suave|adj
 snail|caracol|n
 snake|cobra|n
 sneaker|tênis (calçado)|n
-snow|neve, nevar|n
+snow|neve, nevar|n,v
 so|então, tão|adv
 soak|ensopar, deixar de molho|v
 soccer|futebol|n
@@ -1104,7 +1105,7 @@ somewhat|um pouco, um tanto|adv
 somewhere|em algum lugar|adv
 song|canção, música|n
 sore|dolorido, inflamado|adj
-sort|tipo, ordenar|n
+sort|tipo, ordenar|n,v
 soul|alma|n
 soup|sopa|n
 source|fonte, origem|n
@@ -1125,11 +1126,11 @@ spit|cuspir|v
 split|dividir, rachar|v
 sponge|esponja|n
 sport|esporte|n
-spray|spray, borrifar|n
+spray|spray, borrifar|n,v
 spread|espalhar|v
 square|quadrado, praça|n
 squirrel|esquilo|n
-stack|pilha, empilhar|n
+stack|pilha, empilhar|n,v
 stadium|estádio|n
 stage|palco, estágio|n
 stair|degrau, escada|n
@@ -1138,7 +1139,7 @@ stamp|selo, carimbo|n
 standard|padrão, norma|n
 stare|encarar, olhar fixamente|v
 starve|passar fome|v
-state|estado, declarar|n
+state|estado, declarar|n,v
 station|estação|n
 stay|ficar, hospedar-se|v
 steak|bife|n
@@ -1146,14 +1147,14 @@ steal|roubar, furtar|v
 steel|aço|n
 steer|dirigir, guiar|v
 step|passo, degrau|n
-stick|graveto, colar|n
+stick|graveto, colar|n,v
 stiff|rígido, duro|adj
 sting|picar, ferroada|v
 stitch|ponto de costura|n
 stock|estoque, ação da bolsa|n
 stone|pedra|n
 stop|parar, parada|v
-store|loja, armazenar|n
+store|loja, armazenar|n,v
 story|história, andar de prédio|n
 stove|fogão|n
 strain|tensão, esforço, coar|n
@@ -1161,15 +1162,15 @@ stranger|desconhecido, estranho|n
 straw|canudo, palha|n
 strawberry|morango|n
 street|rua|n
-stress|estresse, enfatizar|n
+stress|estresse, enfatizar|n,v
 strict|rigoroso, estrito|adj
 strike|greve, golpear|v
-strip|tira, despir|n
-stroke|golpe, acariciar, AVC|n
+strip|tira, despir|n,v
+stroke|golpe, acariciar, AVC|n,v
 structure|estrutura|n
 struggle|lutar, dificuldade|v
 studio|estúdio|n
-stuff|coisas, rechear|n
+stuff|coisas, rechear|n,v
 style|estilo|n
 subject|assunto, matéria|n
 succeed|ter sucesso|v
@@ -1178,7 +1179,7 @@ suck|sugar, chupar|v
 sudden|repentino|adj
 suffer|sofrer|v
 suggest|sugerir|v
-suit|terno, combinar|n
+suit|terno, combinar|n,v
 suitcase|mala de viagem|n
 sum|soma, quantia|n
 summer|verão|n
@@ -1192,7 +1193,7 @@ suppose|supor|v
 surely|certamente|adv
 surface|superfície|n
 surgery|cirurgia|n
-surprise|surpresa, surpreender|n
+surprise|surpresa, surpreender|n,v
 surround|cercar, rodear|v
 survive|sobreviver|v
 swallow|engolir, andorinha|v
@@ -1210,11 +1211,11 @@ tail|cauda, rabo|n
 take|pegar, levar, tomar|v
 talent|talento|n
 talk|conversar, falar|v
-tame|manso, domar|adj
+tame|manso, domar|adj,v
 tank|tanque|n
 tape|fita adesiva|n
 target|alvo, meta|n
-taste|sabor, provar|n
+taste|sabor, provar|n,v
 tax|imposto|n
 tea|chá|n
 teach|ensinar|v
@@ -1291,7 +1292,7 @@ towel|toalha|n
 tower|torre|n
 toy|brinquedo|n
 track|trilha, faixa, pista|n
-trade|comércio, trocar|n
+trade|comércio, trocar|n,v
 tradition|tradição|n
 traffic|trânsito, tráfego|n
 trail|trilha, rastro|n
@@ -1299,8 +1300,8 @@ trainer|treinador|n
 training|treinamento|n
 transfer|transferir|v
 translate|traduzir|v
-transport|transporte, transportar|n
-trap|armadilha, prender|n
+transport|transporte, transportar|n,v
+trap|armadilha, prender|n,v
 travel|viajar, viagem|v
 tray|bandeja|n
 treat|tratar, agrado|v
@@ -1309,7 +1310,7 @@ tree|árvore|n
 trend|tendência|n
 triangle|triângulo|n
 tribe|tribo|n
-trip|viagem, tropeçar|n
+trip|viagem, tropeçar|n,v
 trolley|carrinho, bonde|n
 trophy|troféu|n
 trouble|problema, apuro|n
@@ -1322,7 +1323,7 @@ tub|banheira, pote|n
 tuck|dobrar para dentro, aconchegar|v
 tulip|tulipa|n
 tumble|tombar, cair|v
-tune|melodia, afinar|n
+tune|melodia, afinar|n,v
 turkey|peru (ave)|n
 turtle|tartaruga|n
 tutor|tutor, professor particular|n
@@ -1351,7 +1352,7 @@ until|até|prep
 up|para cima, acima|adv
 upgrade|melhorar, atualização|v
 upon|sobre, em cima de|prep
-upset|chateado, perturbar|adj
+upset|chateado, perturbar|adj,v
 urban|urbano|adj
 urgent|urgente|adj
 us|nós (objeto)|pron
@@ -1363,7 +1364,7 @@ vaccine|vacina|n
 vague|vago, impreciso|adj
 valid|válido|adj
 valley|vale|n
-value|valor, valorizar|n
+value|valor, valorizar|n,v
 vanilla|baunilha|n
 vapor|vapor|n
 various|vários, diversos|adj
@@ -1466,7 +1467,7 @@ wish|desejar, desejo|v
 witch|bruxa|n
 withdraw|retirar, sacar|v
 without|sem|prep
-witness|testemunha, testemunhar|n
+witness|testemunha, testemunhar|n,v
 woman|mulher|n
 wonderful|maravilhoso|adj
 wooden|de madeira|adj
@@ -1478,7 +1479,7 @@ worm|minhoca, verme|n
 worry|preocupar-se, preocupação|v
 worship|adorar, culto|v
 worth|valor, valer a pena|adj
-wound|ferida, ferir|n
+wound|ferida, ferir|n,v
 wrap|embrulhar, envolver|v
 wrist|pulso (mão)|n
 writer|escritor|n

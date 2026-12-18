@@ -19,7 +19,7 @@ function mutable<T>(o: T): { -readonly [K in keyof T]: T[K] } {
 }
 
 function entry(en: string, level: 'basic' | 'intermediate' | 'advanced' = 'basic'): DictionaryEntry {
-  return { id: en, en, pt: `pt-${en}`, pos: 'n', level };
+  return { id: en, en, pt: `pt-${en}`, pos: ['n'], level };
 }
 
 const entries = Array.from({ length: 12 }, (_, i) => entry(`w${i}`));
