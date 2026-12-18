@@ -195,3 +195,85 @@ T52:
   depends_on: [T51]
   files: [src/hooks/useStudyEngine.ts, src/hooks/useStudyEngine.test.tsx, src/components/ImportanceSelector.tsx, src/components/lexiconViews.test.tsx, src/index.css]
   status: done
+
+T53:
+  title: "Parse multi-pos list and optional explicit id in raw lexicon"
+  story: LEX-UC05
+  rules: [LEX-R02, LEX-R03]
+  depends_on: [T52]
+  files: [src/domain/types.ts, src/data/dictionaryCatalog.ts, src/data/dictionaryCatalog.test.ts, src/hooks/useStudyEngine.test.tsx, src/services/sessionBuilder.test.ts, src/components/lexiconViews.test.tsx, src/services/pronunciationPilot.test.ts]
+  status: done
+T54:
+  title: "Filter and display multiple part-of-speech labels"
+  story: LEX-UC05
+  rules: [LEX-R05, LEX-R11]
+  depends_on: [T53]
+  files: [src/components/DictionaryView.tsx, src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx]
+  status: done
+T55:
+  title: "Use primary pos for pronunciation heteronym selection"
+  story: LEX-UC05
+  rules: [LEX-R11]
+  depends_on: [T53]
+  files: [src/services/pronunciationPilot.ts, tools/pronunciation/generatePilot.ts]
+  status: done
+T56:
+  title: "Add may modal homograph and fix PDF verb pos entries"
+  story: LEX-UC05
+  rules: [LEX-R12, LEX-R13]
+  depends_on: [T53]
+  files: [src/data/lexicon/basicCommonVocabulary.ts, src/data/lexicon/basic.ts, src/data/dictionaryCatalog.test.ts]
+  status: done
+T57:
+  title: "Editorial pos review of remaining mixed-class entries"
+  story: LEX-UC05
+  rules: [LEX-R12]
+  depends_on: [T56]
+  files: [src/data/lexicon/basic.ts, src/data/lexicon/basicExpansion.ts, src/data/lexicon/basicCommonVocabulary.ts, src/data/lexicon/intermediate.ts, src/data/lexicon/intermediateExpansion.ts, src/data/lexicon/intermediateCommonVocabulary.ts, src/data/lexicon/advanced.ts, src/data/lexicon/advancedExpansion.ts, src/data/lexicon/advancedCommonVocabulary.ts]
+  status: done
+
+T58:
+  title: "Enrichment raw format, types and catalog join"
+  story: ENR-UC01
+  rules: [ENR-R01]
+  depends_on: [T53]
+  files: [src/domain/types.ts, src/data/dictionaryCatalog.ts, src/data/dictionaryCatalog.test.ts, src/data/enrichment/basicEnrichment.ts, src/data/enrichment/intermediateEnrichment.ts, src/data/enrichment/advancedEnrichment.ts]
+  status: done
+T59:
+  title: "Show definition and example sentences with TTS in study card"
+  story: ENR-UC01
+  rules: [ENR-R02]
+  depends_on: [T58]
+  files: [src/components/WordEnrichment.tsx, src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx, src/index.css]
+  status: done
+T60:
+  title: "Show enrichment section in dictionary rows"
+  story: ENR-UC01
+  rules: [ENR-R03]
+  depends_on: [T59]
+  files: [src/components/DictionaryView.tsx, src/components/WordEnrichment.tsx]
+  status: done
+T61:
+  title: "Generate basic-level enrichment content"
+  story: ENR-UC01
+  rules: [ENR-R01, ENR-R04]
+  depends_on: [T58]
+  parallel: true
+  files: [src/data/enrichment/basicEnrichment.ts]
+  status: done
+T62:
+  title: "Generate intermediate-level enrichment content"
+  story: ENR-UC01
+  rules: [ENR-R01, ENR-R04]
+  depends_on: [T58]
+  parallel: true
+  files: [src/data/enrichment/intermediateEnrichment.ts]
+  status: done
+T63:
+  title: "Generate advanced-level enrichment content"
+  story: ENR-UC01
+  rules: [ENR-R01, ENR-R04]
+  depends_on: [T58]
+  parallel: true
+  files: [src/data/enrichment/advancedEnrichment.ts]
+  status: done

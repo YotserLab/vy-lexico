@@ -1,9 +1,10 @@
+// LEX-R12: pos multi-classe cobre os sentidos da tradução (revisão editorial T57)
 export const BASIC_LEXICON_EXPANSION_RAW = `
 acorn|bolota (fruto do carvalho)|n
 add|adicionar, somar|v
 age|idade|n
 agree|concordar|v
-aim|objetivo, mirar|n
+aim|objetivo, mirar|n,v
 aisle|corredor (de avião ou loja)|n
 alike|parecido, semelhante|adj
 alive|vivo|adj
@@ -43,7 +44,7 @@ bandage|curativo, atadura|n
 banjo|banjo|n
 barbecue|churrasco|n
 bare|nu, descoberto|adj
-bargain|pechincha, negociar|n
+bargain|pechincha, negociar|n,v
 barn|celeiro|n
 base|base, fundamento|n
 basement|porão|n
@@ -54,7 +55,7 @@ bathtub|banheira|n
 bay|baía|n
 bead|conta, miçanga|n
 beak|bico (de ave)|n
-bear|urso, suportar|n
+bear|urso, suportar|n,v
 beast|fera, besta|n
 beaver|castor|n
 because|porque|conj
@@ -112,7 +113,7 @@ brook|riacho|n
 brow|sobrancelha, testa|n
 brown|marrom|adj
 bubble|bolha|n
-buckle|fivela, afivelar|n
+buckle|fivela, afivelar|n,v
 buddy|amigo, colega|n
 bug|inseto, erro de sistema|n
 builder|construtor|n
@@ -133,9 +134,9 @@ cabbage|repolho|n
 cactus|cacto|n
 cage|gaiola, jaula|n
 calf|bezerro, panturrilha|n
-calm|calmo, acalmar|adj
+calm|calmo, acalmar|adj,v
 camper|campista, trailer|n
-can|lata, poder|n
+can|lata, poder|n,v
 canary|canário|n
 cancel|cancelar|v
 cane|bengala, cana|n
@@ -154,7 +155,7 @@ cast|lançar, elenco, gesso|v
 caterpillar|lagarta|n
 catfish|bagre|n
 cauliflower|couve-flor|n
-cause|causa, causar|n
+cause|causa, causar|n,v
 cell|célula, cela, celular|n
 cement|cimento|n
 center|centro|n
@@ -173,8 +174,8 @@ chess|xadrez|n
 chick|pintinho|n
 chicken|frango, galinha|n
 childhood|infância|n
-chill|frio, calafrio, relaxar|n
-chime|carrilhão, badalar|n
+chill|frio, calafrio, relaxar|n,v
+chime|carrilhão, badalar|n,v
 chip|lasca, batata frita, chip|n
 chirp|piar, gorjear|v
 chive|cebolinha|n
@@ -189,11 +190,11 @@ city|cidade|n
 clamp|grampo, braçadeira|n
 classroom|sala de aula|n
 claw|garra|n
-clear|claro, limpo, limpar|adj
+clear|claro, limpo, limpar|adj,v
 clerk|balconista, escriturário|n
 cliff|penhasco, falésia|n
 cling|agarrar-se, grudar|v
-clip|clipe, prender, cortar|n
+clip|clipe, prender, cortar|n,v
 clog|entupir, tamanco|v
 cloth|pano, tecido|n
 cloud|nuvem|n
@@ -212,11 +213,11 @@ coil|bobina, espiral|n
 college|faculdade|n
 colt|potro|n
 comet|cometa|n
-comfort|conforto, consolar|n
+comfort|conforto, consolar|n,v
 compare|comparar|v
 compass|bússola, compasso|n
 cone|cone, casquinha|n
-control|controle, controlar|n
+control|controle, controlar|n,v
 cooker|fogão, panela elétrica|n
 cool|fresco, legal|adj
 copper|cobre|n
@@ -258,7 +259,7 @@ cub|filhote (de urso, leão)|n
 cuddle|abraçar, aconchegar|v
 cue|deixa, taco de bilhar|n
 cupcake|bolinho, cupcake|n
-curb|meio-fio, conter|n
+curb|meio-fio, conter|n,v
 curly|cacheado, encaracolado|adj
 current|atual, corrente elétrica|adj
 curry|curry, caril|n
@@ -275,11 +276,11 @@ dancer|dançarino|n
 dangerous|perigoso|adj
 dare|ousar, desafiar|v
 darn|remendar, droga|v
-dart|dardo, disparar|n
+dart|dardo, disparar|n,v
 daughter|filha|n
 daytime|período diurno|n
-daze|atordoar, espanto|n
-deal|acordo, lidar, distribuir|n
+daze|atordoar, espanto|n,v
+deal|acordo, lidar, distribuir|n,v
 decade|década|n
 decide|decidir|v
 deck|convés, baralho, deque|n
@@ -291,7 +292,7 @@ deliver|entregar|v
 den|toca, sala reservada|n
 deny|negar|v
 depend|depender|v
-desert|deserto, abandonar|n
+desert|deserto, abandonar|n,v
 deserve|merecer|v
 desk|escrivaninha, carteira escolar|n
 destroy|destruir|v
@@ -307,7 +308,7 @@ dimple|covinha|n
 diner|lanchonete, cliente|n
 ding|tocar campainha, amassado|v
 dip|mergulhar, molho|v
-direct|direto, dirigir|adj
+direct|direto, dirigir|adj,v
 disagree|discordar|v
 disappear|desaparecer|v
 discuss|discutir, conversar|v
@@ -332,14 +333,14 @@ downhill|ladeira abaixo|adv
 downtown|centro da cidade|n
 draft|rascunho, corrente de ar|n
 drag|arrastar|v
-drain|ralo, drenar, escoar|n
+drain|ralo, drenar, escoar|n,v
 drake|pato macho|n
 drawer|gaveta|n
-dream|sonho, sonhar|n
+dream|sonho, sonhar|n,v
 drift|derivar, flutuando|v
-drill|furadeira, treino, perfurar|n
+drill|furadeira, treino, perfurar|n,v
 driveway|entrada de garagem|n
-drizzle|garoa, chuviscar|n
+drizzle|garoa, chuviscar|n,v
 drool|babar|v
 drop|gota, deixar cair, queda|n
 drown|afogar-se|v
@@ -356,12 +357,12 @@ dunk|mergulhar, enterrar no basquete|v
 dustpan|pá de lixo|n
 dusty|empoeirado|adj
 dwell|habitar, morar|v
-dye|tinta, tingir|n
+dye|tinta, tingir|n,v
 earache|dor de ouvido|n
 early|cedo, adiantado|adv
 earth|terra, planeta Terra|n
 earthquake|terremoto|n
-ease|facilidade, aliviar|n
+ease|facilidade, aliviar|n,v
 eastern|oriental, do leste|adj
 eaves|beiral do telhado|n
 eclipse|eclipse|n
@@ -374,7 +375,7 @@ elect|eleger|v
 elephant|elefante|n
 elf|elfo, duende|n
 elm|olmo|n
-empty|vazio, esvaziar|adj
+empty|vazio, esvaziar|adj,v
 ending|final, desfecho|n
 enemy|inimigo|n
 engine|motor, locomotiva|n
@@ -400,13 +401,13 @@ fable|fábula|n
 fact|fato|n
 fade|desbotar, desaparecer|v
 faint|desmaiar, fraco|v
-fake|falso, fingir|adj
+fake|falso, fingir|adj,v
 falcon|falcão|n
 family|família|n
 fan|ventilador, fã, leque|n
 far|longe, distante|adv
 farmer|fazendeiro, agricultor|n
-fast|rápido, jejuar|adj
+fast|rápido, jejuar|adj,v
 fatal|fatal|adj
 father|pai|n
 faucet|torneira|n
@@ -416,7 +417,7 @@ fee|taxa, honorário|n
 feed|alimentar, ração|v
 fell|caiu (passado de fall)|v
 felt|feltro, sentiu|n
-fence|cerca, cercar|n
+fence|cerca, cercar|n,v
 fern|samambaia|n
 ferret|furão|n
 fetch|buscar, trazer|v
@@ -426,8 +427,8 @@ fiction|ficção|n
 fierce|feroz, intenso|adj
 fifth|quinto|adj
 fighter|lutador|n
-figure|figura, número, imaginar|n
-filter|filtro, filtrar|n
+figure|figura, número, imaginar|n,v
+filter|filtro, filtrar|n,v
 fin|barbatana|n
 fine|bom, fino, multa|adj
 fingernail|unha da mão|n
@@ -445,12 +446,12 @@ flat|plano, apartamento, furado|adj
 flea|pulga|n
 fleece|lã, velo|n
 flesh|carne (do corpo ou fruta)|n
-flick|peteleco, piscar|n
+flick|peteleco, piscar|n,v
 flight|voo|n
 flimsy|frágil, fino demais|adj
 flip|virar, jogar moeda|v
 flipper|nadadeira, pé de pato|n
-flood|enchente, inundar|n
+flood|enchente, inundar|n,v
 florist|florista|n
 floss|fio dental|n
 flu|gripe|n
@@ -484,7 +485,7 @@ fowl|ave doméstica|n
 fox|raposa|n
 frank|franco, sincero|adj
 fray|desfiar, briga|v
-free|livre, grátis, libertar|adj
+free|livre, grátis, libertar|adj,v
 freeway|rodovia expressa|n
 freezer|congelador, freezer|n
 freshman|calouro|n
@@ -492,14 +493,14 @@ friar|frade|n
 friendship|amizade|n
 fright|susto, medo|n
 fringe|franja, margem|n
-fritter|bolinho frito, desperdiçar|n
+fritter|bolinho frito, desperdiçar|n,v
 frost|geada, cobertura de bolo|n
 frosting|glacê, cobertura|n
 frozen|congelado|adj
 fry|fritar|v
 full|cheio, completo|adj
 fumble|tatear, atrapalhar-se|v
-fund|fundo, financiar|n
+fund|fundo, financiar|n,v
 funeral|funeral, enterro|n
 fur|pelo, pele de animal|n
 furious|furioso|adj
@@ -538,7 +539,7 @@ glimpse|relance, vislumbre|n
 glitter|brilho, purpurina|n
 globe|globo, esfera|n
 gloss|brilho, verniz|n
-glue|cola, colar|n
+glue|cola, colar|n,v
 gnarled|retorcido, nodoso|adj
 gnaw|roer|v
 gnome|gnomo|n
@@ -548,11 +549,11 @@ goblet|taça, cálice|n
 goggles|óculos de proteção|n
 gong|gongo|n
 goodness|bondade|n
-goof|bobeira, errar|n
+goof|bobeira, errar|n,v
 goofy|pateta, bobo|adj
 gorge|desfiladeiro, empanturrar-se|n
 gorilla|gorila|n
-gossip|fofoca, fofocar|n
+gossip|fofoca, fofocar|n,v
 gourd|cabaça|n
 gout|gota (doença)|n
 graceful|gracioso, elegante|adj
@@ -579,11 +580,11 @@ greeting|saudação, cumprimento|n
 grid|grade, rede elétrica|n
 griddle|chapa de cozinha|n
 grieve|lamentar, sofrer luto|v
-grill|grelha, churrasqueira, grelhar|n
+grill|grelha, churrasqueira, grelhar|n,v
 grimace|careta|n
-grin|sorriso largo, sorrir|n
+grin|sorriso largo, sorrir|n,v
 grinder|moedor|n
-grip|aperto, aderência, segurar|n
+grip|aperto, aderência, segurar|n,v
 grizzly|urso-pardo|n
 groan|gemer, gemido|v
 groom|noivo, escovar animal|n
@@ -623,7 +624,7 @@ hack|cortar toscamente, invadir sistema|v
 hacksaw|serra de metal|n
 haddock|hadoque (peixe)|n
 haggle|pechinchar, regatear|v
-hail|granizo, saudar, chamar táxi|n
+hail|granizo, saudar, chamar táxi|n,v
 haircut|corte de cabelo|n
 hairline|linha do cabelo, finíssimo|n
 hairpin|grampo de cabelo|n
@@ -634,7 +635,7 @@ hallmark|marca registrada, sinal típico|n
 halt|parar, parada|v
 halter|cabresto, frente-única|n
 hamlet|aldeia pequena|n
-hammer|martelo, martelar|n
+hammer|martelo, martelar|n,v
 hamster|hamster|n
 handbag|bolsa de mão|n
 handful|punhado|n
@@ -656,12 +657,12 @@ hard|duro, difícil|adj
 harden|endurecer|v
 hardware|ferragens, hardware|n
 hardwood|madeira de lei|n
-harm|dano, prejudicar|n
+harm|dano, prejudicar|n,v
 harmful|prejudicial, nocivo|adj
 harmonica|gaita de boca|n
-harness|arnês, arreio, aproveitar|n
+harness|arnês, arreio, aproveitar|n,v
 harpoon|arpão|n
-harvest|colheita, colher|n
+harvest|colheita, colher|n,v
 hash|picadinho, jogo da velha|n
 haste|pressa|n
 hasty|apressado, precipitado|adj
@@ -687,7 +688,7 @@ headstone|lápide|n
 headwind|vento contrário|n
 heal|curar, cicatrizar|v
 health|saúde|n
-heap|monte, pilha, amontoar|n
+heap|monte, pilha, amontoar|n,v
 hearse|carro funerário|n
 heart|coração|n
 heartbeat|batimento cardíaco|n
@@ -701,7 +702,7 @@ heavy|pesado|adj
 heavyweight|peso-pesado|n
 hedge|cerca viva, proteger-se|n
 hedgehog|ouriço|n
-heft|peso, erguer|n
+heft|peso, erguer|n,v
 heifer|novilha|n
 heighten|aumentar, intensificar|v
 heir|herdeiro|n
@@ -738,7 +739,7 @@ hillside|encosta de morro|n
 hind|traseiro, posterior|adj
 hinder|atrapalhar, impedir|v
 hindsight|visão retrospectiva|n
-hint|dica, sugestão, insinuar|n
+hint|dica, sugestão, insinuar|n,v
 hippo|hipopótamo|n
 hiss|chiar, assobiar cobra|v
 historic|histórico|adj
@@ -750,7 +751,7 @@ hoarse|rouco|adj
 hobby|passatempo, hobby|n
 hobnob|conviver intimamente|v
 hobo|andarilho|n
-hog|porco grande, monopolizar|n
+hog|porco grande, monopolizar|n,v
 hoist|içar, guincho|v
 holder|suporte, titular|n
 holdup|assalto, atraso|n
@@ -792,7 +793,7 @@ hotdog|cachorro-quente|n
 hotel|hotel|n
 hothouse|estufa aquecida|n
 hourglass|ampulheta|n
-house|casa, abrigar|n
+house|casa, abrigar|n,v
 houseboat|casa flutuante|n
 houseplant|planta de interior|n
 housewife|dona de casa|n

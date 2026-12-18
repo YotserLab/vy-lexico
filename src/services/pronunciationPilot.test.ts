@@ -22,7 +22,7 @@ test('parseCmuDict strips trailing metadata comments', () => {
 
 test('buildPronunciationPilotRows converts cmu pronunciation and keeps current output', () => {
   const rows = buildPronunciationPilotRows(
-    [{ en: 'beady', pos: 'adj', level: 'advanced' }],
+    [{ en: 'beady', pos: ['adj'], level: 'advanced' }],
     parseCmuDict('BEADY B IY1 D IY0\n'),
   );
   assert.equal(rows.length, 1);
@@ -36,9 +36,9 @@ test('buildPronunciationPilotRows converts cmu pronunciation and keeps current o
 test('selectPilotRows prioritizes benchmark words first', () => {
   const rows = buildPronunciationPilotRows(
     [
-      { en: 'beady', pos: 'adj', level: 'advanced' },
-      { en: 'read', pos: 'v', level: 'basic' },
-      { en: 'zzmissing', pos: 'n', level: 'advanced' },
+      { en: 'beady', pos: ['adj'], level: 'advanced' },
+      { en: 'read', pos: ['v'], level: 'basic' },
+      { en: 'zzmissing', pos: ['n'], level: 'advanced' },
     ],
     parseCmuDict('BEADY B IY1 D IY0\nREAD R EH1 D\nREAD(2) R IY1 D\n'),
   );
@@ -55,7 +55,7 @@ test('selectPilotRows creates a balanced 100-word pilot', () => {
     changed: boolean,
   ) => ({
     word,
-    pos: 'n' as const,
+    pos: ['n'] as const,
     level: 'advanced' as const,
     current: changed ? 'errado' : 'igual',
     cmu: coverage === 'cmu' ? 'B IY1 D IY0' : null,
@@ -87,11 +87,11 @@ test('selectPilotRows creates a balanced 100-word pilot', () => {
 test('selectPilotRows includes benchmark words when present', () => {
   const rows = buildPronunciationPilotRows(
     [
-      { en: 'beady', pos: 'adj', level: 'advanced' },
-      { en: 'sleepy', pos: 'adj', level: 'basic' },
+      { en: 'beady', pos: ['adj'], level: 'advanced' },
+      { en: 'sleepy', pos: ['adj'], level: 'basic' },
       ...Array.from({ length: 120 }, (_, i) => ({
         en: `filler${i}`,
-        pos: 'n' as const,
+        pos: ['n'] as const,
         level: 'advanced' as const,
       })),
     ],
@@ -148,4 +148,19 @@ test('selectCmuVariant chooses noun pronunciation for abuse', () => {
     selectCmuVariant('abuse', 'n', ['AH0 B Y UW1 S', 'AH0 B Y UW1 Z']),
     'AH0 B Y UW1 S',
   );
+});
+
+test('LEX-R11: buildPronunciationPilotRows usa a pos primária para heterônimos', () => {
+  const cmu = parseCmuDict('RECORD R AH0 K AO1 R D\nRECORD(2) R EH1 K ER0 D\n');
+  const [nounFirst] = buildPronunciationPilotRows(
+    [{ en: 'record', pos: ['n', 'v'], level: 'basic' }],
+    cmu,
+  );
+  assert.equal(nounFirst.cmu, 'R EH1 K ER0 D');
+
+  const [verbFirst] = buildPronunciationPilotRows(
+    [{ en: 'record', pos: ['v', 'n'], level: 'basic' }],
+    cmu,
+  );
+  assert.equal(verbFirst.cmu, 'R AH0 K AO1 R D');
 });

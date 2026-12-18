@@ -1,10 +1,11 @@
+// LEX-R12: pos multi-classe cobre os sentidos da tradução (revisão editorial T57)
 export const INTERMEDIATE_LEXICON_RAW = `
 abandon|abandonar|v
 aboard|a bordo|adv
 absolute|absoluto|adj
 abundant|abundante|adj
 accelerate|acelerar|v
-access|acesso, acessar|n
+access|acesso, acessar|n,v
 accidental|acidental|adj
 accomplish|realizar, conquistar|v
 account|conta, relato|n
@@ -66,7 +67,7 @@ audio|áudio|n
 authority|autoridade|n
 automation|automação|n
 avoid|evitar|v
-award|prêmio, premiar|n
+award|prêmio, premiar|n,v
 axe|machado|n
 background|fundo, formação, histórico|n
 backward|para trás|adv
@@ -102,26 +103,26 @@ bother|incomodar, preocupar-se|v
 boundary|fronteira, limite|n
 boxer|boxeador|n
 bracket|suporte, colchete|n
-brake|freio, frear|n
+brake|freio, frear|n,v
 breach|violação, brecha|n
 breast|peito, seio|n
-bribe|suborno, subornar|n
+bribe|suborno, subornar|n,v
 briefcase|pasta executiva|n
 brilliant|brilhante|adj
 broad|amplo, largo|adj
 broke|sem dinheiro, quebrado|adj
 bronze|bronze|n
 broth|caldo|n
-bruise|hematoma, machucar|n
+bruise|hematoma, machucar|n,v
 buck|dólar (gíria), cervo|n
 budget|orçamento|n
 buffet|bufê|n
 bull|touro|n
-bump|colisão, galo, bater|n
+bump|colisão, galo, bater|n,v
 bundle|pacote, feixe|n
 bureau|escritório, agência|n
 bury|enterrar|v
-buzz|zumbido, zumbir|n
+buzz|zumbido, zumbir|n,v
 cabin|cabine, cabana|n
 cafeteria|refeitório|n
 calculation|cálculo|n
@@ -146,7 +147,7 @@ celery|aipo, salsão|n
 cemetery|cemitério|n
 ceremony|cerimônia|n
 certify|certificar|v
-challenge|desafio, desafiar|n
+challenge|desafio, desafiar|n,v
 championship|campeonato|n
 characteristic|característica|n
 charm|charme, encanto|n
@@ -175,7 +176,7 @@ clinic|clínica|n
 clockwise|sentido horário|adv
 closure|fechamento, encerramento|n
 clue|pista, indício|n
-clutch|embreagem, agarrar|n
+clutch|embreagem, agarrar|n,v
 coarse|áspero, grosseiro|adj
 coax|persuadir com jeitinho|v
 cockpit|cabine de pilotagem|n
@@ -226,10 +227,10 @@ consultant|consultor|n
 consumer|consumidor|n
 container|recipiente, contêiner|n
 contempt|desprezo|n
-contest|concurso, contestar|n
+contest|concurso, contestar|n,v
 continuation|continuação|n
 contractor|empreiteiro, contratado|n
-contrast|contraste, contrastar|n
+contrast|contraste, contrastar|n,v
 controversy|polêmica, controvérsia|n
 convention|convenção|n
 convert|converter|v
@@ -264,10 +265,10 @@ crust|crosta, casca|n
 cube|cubo|n
 cuff|punho (camisa), algema|n
 cultural|cultural|adj
-cure|cura, curar|n
-curl|cacho, enrolar|n
+cure|cura, curar|n,v
+curl|cacho, enrolar|n,v
 currently|atualmente|adv
-curse|maldição, xingar|n
+curse|maldição, xingar|n,v
 customary|costumeiro, habitual|adj
 cylinder|cilindro|n
 dam|represa, barragem|n
@@ -327,13 +328,13 @@ disgust|nojo, repugnância|n
 dismay|consternação, desânimo|n
 dispatch|despachar, envio|v
 displace|deslocar|v
-dispute|disputa, contestar|n
+dispute|disputa, contestar|n,v
 disrupt|interromper, perturbar|v
 distant|distante|adj
 distinguish|distinguir|v
 distraction|distração|n
 district|distrito, bairro|n
-ditch|vala, abandonar|n
+ditch|vala, abandonar|n,v
 divert|desviar|v
 divorce|divórcio, divorciar-se|n
 doctrine|doutrina|n
@@ -360,7 +361,7 @@ dwindle|diminuir gradualmente|v
 earl|conde|n
 earphone|fone de ouvido|n
 easily|facilmente|adv
-echo|eco, ecoar|n
+echo|eco, ecoar|n,v
 economic|econômico|adj
 economy|economia|n
 edit|editar|v
@@ -402,7 +403,7 @@ entertainment|entretenimento|n
 entice|seduzir, atrair|v
 entitle|dar direito, intitular|v
 envious|invejoso|adj
-envy|inveja, invejar|n
+envy|inveja, invejar|n,v
 epidemic|epidemia|n
 equally|igualmente|adv
 equator|equador|n
@@ -431,7 +432,7 @@ exhibit|exibir, exposição|v
 existence|existência|n
 expansion|expansão|n
 expel|expulsar|v
-experiment|experimento, experimentar|n
+experiment|experimento, experimentar|n,v
 expire|expirar, vencer|v
 explode|explodir|v
 explosive|explosivo|adj
@@ -447,7 +448,7 @@ faculty|corpo docente, faculdade|n
 failure|fracasso, falha|n
 faith|fé|n
 fame|fama|n
-fancy|sofisticado, imaginar|adj
+fancy|sofisticado, imaginar|adj,v
 farming|agricultura|n
 fasten|prender, apertar cinto|v
 fatigue|fadiga, cansaço|n
@@ -461,7 +462,7 @@ ferocious|feroz|adj
 fertilizer|fertilizante|n
 feud|rixa, disputa antiga|n
 fickle|volúvel, inconstante|adj
-fiddle|rabeca, mexer|n
+fiddle|rabeca, mexer|n,v
 fiery|ardente, inflamado|adj
 figurative|figurado|adj
 filthy|imundo|adj
@@ -483,8 +484,8 @@ flout|desrespeitar abertamente|v
 fluffy|fofo, macio|adj
 flush|dar descarga, ruborizar|v
 flux|fluxo contínuo|n
-focus|foco, focar|n
-foil|papel-alumínio, frustrar|n
+focus|foco, focar|n,v
+foil|papel-alumínio, frustrar|n,v
 folklore|folclore|n
 foment|fomentar, instigar|v
 foothill|sopé de montanha|n
@@ -505,7 +506,7 @@ foyer|saguão, hall de entrada|n
 fragile|frágil|adj
 frail|frágil, franzino|adj
 frantic|frenético, desesperado|adj
-freak|aberração, surtar|n
+freak|aberração, surtar|n,v
 freight|frete, carga|n
 frequent|frequente|adj
 fret|preocupar-se, afligir-se|v
@@ -516,11 +517,11 @@ froth|espuma|n
 frugal|frugal, econômico|adj
 frustration|frustração|n
 fulfillment|realização, cumprimento|n
-fume|vapor, fumaça, enfurecer|n
+fume|vapor, fumaça, enfurecer|n,v
 fundamental|fundamental|adj
 funnel|funil|n
 furnish|mobiliar, fornecer|v
-fuse|fusível, fundir|n
+fuse|fusível, fundir|n,v
 fussy|exigente, chato|adj
 fuzzy|felpudo, difuso|adj
 gale|ventania|n
@@ -540,11 +541,11 @@ girder|viga metálica|n
 glance|olhada rápida|n
 glassware|vidraria|n
 glee|júbilo, grande alegria|n
-glint|lampejo, cintilar|n
+glint|lampejo, cintilar|n,v
 gloat|regozijar-se maliciosamente|v
 gloomy|sombrio, melancólico|adj
 glory|glória|n
-glow|brilho, brilhar|n
+glow|brilho, brilhar|n,v
 goad|instigar, aguilhoar|v
 goblin|duende, trasgo|n
 gorgeous|deslumbrante, lindo|adj
@@ -569,7 +570,7 @@ grotto|gruta|n
 grovel|rastejar-se, humilhar-se|v
 grudge|rancor|n
 gruff|rude, áspero|adj
-guarantee|garantia, garantir|n
+guarantee|garantia, garantir|n,v
 guideline|diretriz|n
 guilty|culpado|adj
 gullible|ingênuo, crédulo|adj
@@ -626,7 +627,7 @@ horrify|horrorizar|v
 horsepower|cavalo-vapor|n
 hospitable|hospitaleiro|adj
 hostess|anfitriã|n
-hound|cão de caça, perseguir|n
+hound|cão de caça, perseguir|n,v
 hubbub|bulício, algazarra|n
 hull|casco de navio|n
 humanitarian|humanitário|adj
@@ -667,7 +668,7 @@ improvement|melhoria, progresso|n
 impure|impuro|adj
 inaccurate|impreciso|adj
 inappropriate|inapropriado|adj
-incense|incenso, enfurecer|n
+incense|incenso, enfurecer|n,v
 incessant|incessante|adj
 incision|incisão|n
 incline|inclinar, rampa|v
@@ -687,7 +688,7 @@ infer|inferir, deduzir|v
 inferno|inferno, grande incêndio|n
 infinity|infinito|n
 inflate|inflar|v
-influence|influência, influenciar|n
+influence|influência, influenciar|n,v
 informant|informante|n
 infrequent|infrequente|adj
 infuse|infundir|v
@@ -830,7 +831,7 @@ mason|pedreiro, maçom|n
 mast|mastro|n
 maternal|materno|adj
 matrix|matriz|n
-mature|maduro, amadurecer|adj
+mature|maduro, amadurecer|adj,v
 maximum|máximo|n
 meager|escasso, minguado|adj
 meantime|enquanto isso|n
@@ -893,7 +894,7 @@ mulch|cobertura morta (jardim)|n
 multitude|multidão|n
 munch|mastigar ruidosamente|v
 mural|mural|n
-muse|musa, refletir|n
+muse|musa, refletir|n,v
 muster|reunir, mobilizar|v
 mutation|mutação|n
 mutter|resmungar baixinho|v
@@ -951,7 +952,7 @@ overwhelm|sobrecarregar, avassalar|v
 oxymoron|oxímoro|n
 pagan|pagão|n
 palatable|palatável, aceitável|adj
-pall|manto fúnebre, enfadar|n
+pall|manto fúnebre, enfadar|n,v
 palpable|palpável, evidente|adj
 panacea|panaceia, cura universal|n
 pandemonium|pandemônio, caos|n
@@ -1056,7 +1057,7 @@ prognosis|prognóstico|n
 prohibitive|proibitivo|adj
 proliferate|proliferar|v
 prominent|proeminente, notável|adj
-prompt|pronto, imediato, incitar|adj
+prompt|pronto, imediato, incitar|adj,v
 propagate|propagar, reproduzir|v
 prophetic|profético|adj
 propitious|propício, favorável|adj
@@ -1104,7 +1105,7 @@ rancid|rançoso|adj
 rant|esbravejar, discurso furioso|v
 rapt|absorto, encantado|adj
 rash|precipitado, erupção cutânea|adj
-ration|ração, racionar|n
+ration|ração, racionar|n,v
 rationalize|racionalizar|v
 rave|delirar, elogiar muito|v
 reactionary|reacionário|adj
@@ -1125,7 +1126,7 @@ refulgent|refulgente, brilhante|adj
 regale|deleitar, banquetear|v
 regent|regente|n
 rehearse|ensaiar|v
-rein|rédea, conter|n
+rein|rédea, conter|n,v
 reiterate|reiterar, repetir|v
 relegate|relegar|v
 relevant|relevante|adj
@@ -1141,7 +1142,7 @@ repertoire|repertório|n
 replica|réplica|n
 repository|repositório|n
 reprieve|adiamento de pena, alívio|n
-reproach|reprovação, censurar|n
+reproach|reprovação, censurar|n,v
 reputable|respeitável|adj
 requiem|réquiem|n
 rescind|rescindir, revogar|v
@@ -1223,7 +1224,7 @@ shear|tosquiar, cisalhar|v
 sheer|puro, íngreme, translúcido|adj
 shimmer|cintilar, tremeluzir|v
 shoal|cardume, banco de areia|n
-shroud|mortalha, envolver|n
+shroud|mortalha, envolver|n,v
 shudder|estremecer|v
 shunt|desviar, colocar de lado|v
 sibyl|sibila, profetisa|n
@@ -1249,7 +1250,7 @@ snatch|arrebatar, agarrar|v
 snub|esnobar, ignorar|v
 sobriquet|apelido, alcunha|n
 sodden|encharcado|adj
-solder|solda, soldar|n
+solder|solda, soldar|n,v
 solicit|solicitar, pedir|v
 solstice|solstício|n
 somatic|somático, corporal|adj
@@ -1310,7 +1311,7 @@ subjugate|subjugar|v
 subliminal|subliminar|adj
 submissive|submisso|adj
 subsequent|subsequente|adj
-subsidiary|subsidiária, auxiliar|n
+subsidiary|subsidiária, auxiliar|n,adj
 subsist|subsistir|v
 substantiate|comprovar, fundamentar|v
 subterfuge|subterfúgio, evasiva|n
@@ -1333,8 +1334,8 @@ surrender|render-se, entregar|v
 surveillance|vigilância|n
 suspense|suspense|n
 suture|sutura|n
-swamp|pântano, sobrecarregar|n
-swathe|faixa, envolver|n
+swamp|pântano, sobrecarregar|n,v
+swathe|faixa, envolver|n,v
 swerve|desviar bruscamente|v
 swindle|fraudar, vigarice|v
 sybarite|sibarita, hedonista|n
@@ -1366,7 +1367,7 @@ tepid|tépido, morno|adj
 terminology|terminologia|n
 terrestrial|terrestre|adj
 testify|testemunhar|v
-tether|corda de amarração, prender|n
+tether|corda de amarração, prender|n,v
 theorem|teorema|n
 therapy|terapia|n
 thesis|tese|n
@@ -1387,7 +1388,7 @@ torrid|tórrido, ardente|adj
 touchstone|pedra de toque, critério|n
 toxic|tóxico|adj
 tractable|tratável, dócil|adj
-trammel|entrave, limitar|n
+trammel|entrave, limitar|n,v
 tranquil|tranquilo|adj
 transcribe|transcrever|v
 transition|transição|n
@@ -1480,7 +1481,7 @@ ward|ala hospitalar, tutelado|n
 wastrel|esbanjador|n
 wayfarer|viajante a pé|n
 wean|desmamar, desacostumar|v
-wedge|cunha, encaixar|n
+wedge|cunha, encaixar|n,v
 wheedle|bajular para persuadir|v
 whimsical|caprichoso, fantasioso|adj
 whirlpool|redemoinho de água|n

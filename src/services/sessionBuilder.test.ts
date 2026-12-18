@@ -13,7 +13,7 @@ const TODAY = '2025-01-10';
 const strategy = new WeeklyMonthlyRetentionStrategy();
 
 function entry(en: string, level: 'basic' | 'intermediate' | 'advanced'): DictionaryEntry {
-  return { id: en, en, pt: `pt-${en}`, pos: 'n', level };
+  return { id: en, en, pt: `pt-${en}`, pos: ['n'], level };
 }
 
 function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {

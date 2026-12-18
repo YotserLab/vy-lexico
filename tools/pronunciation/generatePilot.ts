@@ -50,7 +50,7 @@ const lines = pilot.map((row, index) => {
   return [
     index + 1,
     row.word,
-    row.pos,
+    row.pos.join(','),
     row.level,
     row.current,
     row.converted ?? '',

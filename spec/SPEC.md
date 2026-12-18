@@ -1,10 +1,10 @@
 # Spec (generated; do not edit)
 
-**PWA offline-first para um estudante brasileiro memorizar 8.311 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
+**PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
 
 **Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.311 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
 
 **Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak
 
@@ -45,18 +45,21 @@
 - `STD-UC05` [P2] Estudante pede palavras extras ou reembaralha a sessão atual (STD-R12)
   - Given sessão montada, when pede 5 extras, then a cota de novas do dia aumenta em 5 somente nesta sessão
 
-## lexicon (LEX) - Catálogo estático de 8.311 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
+## lexicon (LEX) - Catálogo estático de 8.312 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
 - **DictionaryEntry**: id, en, pt, pos, level
-- `LEX-R01` O catálogo contém exatamente 8.311 entradas únicas distribuídas em basic=2975, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
-- `LEX-R02` O id é a forma lexical normalizada em minúsculas; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
-- `LEX-R03` Linhas raw sem os 3 campos obrigatórios são ignoradas; pos fora do conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) é convertida para 'n'.
+- `LEX-R01` O catálogo contém exatamente 8.312 entradas únicas distribuídas em basic=2976, intermediate=2676 e advanced=2660, cada uma com en, pt, pos e level.
+- `LEX-R02` O id é a forma lexical normalizada em minúsculas, salvo quando o 4º campo opcional do formato raw informa um id explícito (também normalizado em minúsculas), o que permite a coexistência de homógrafos; o campo en preserva a grafia canônica de exibição, incluindo maiúsculas de nomes próprios/siglas e espaços ou hífens de expressões lexicalizadas; duplicadas por id são descartadas mantendo a primeira ocorrência.
+- `LEX-R03` Linhas raw sem os 3 campos obrigatórios são ignoradas; o campo pos aceita uma lista ordenada de classes separadas por vírgula, cada uma validada contra o conjunto válido (n, v, adj, adv, prep, conj, pron, int, det, num) com tokens inválidos descartados; quando nenhum token válido resta a pos vira ['n']; a primeira classe da lista é a primária.
 - `LEX-R04` Dentro de cada nível as entradas são ordenadas alfabeticamente por en com localeCompare; o catálogo completo concatena basic, intermediate e advanced.
-- `LEX-R05` A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória.
+- `LEX-R05` A busca do dicionário normaliza texto para minúsculas sem acentos (NFD) e combina correspondência em en ou pt com filtros de nível, classe gramatical e status de memória; o filtro de classe retém a entrada quando qualquer classe da lista pos corresponde à selecionada.
 - `LEX-R06` A listagem do dicionário pagina de 50 em 50 entradas e exibe contagem total de resultados filtrados.
 - `LEX-R07` A transcrição de pronúncia PT-BR figurada consulta primeiro exceções curadas (~1.672 palavras) e depois regras heurísticas de ortografia; é aproximação didática, não IPA.
 - `LEX-R08` A exibição da transcrição figurada na interface depende da preferência showPronunciation.
 - `LEX-R09` A importação de vocabulário comum mapeia CEFR A1/A2 para basic, B1 para intermediate e B2 para advanced.
 - `LEX-R10` Traduções PT-BR importadas devem usar forma lexical neutra e curta; exceções manuais corrigem traduções de referência imperativas, conjugadas ou claramente contextuais antes da importação.
+- `LEX-R11` A interface exibe todas as classes gramaticais da entrada separadas por vírgula via POS_LABELS; a seleção de heterônimos para o piloto de pronúncia usa a pos primária.
+- `LEX-R12` A lista pos cobre todas as classes gramaticais do termo inglês que têm sentido presente na tradução; a revisão editorial percorre as entradas cuja tradução contém classe não marcada (ex.: infinitivo PT em verbete não verbal) e corrige o pos, como cost|custo, custar|n,v e export|exportar|v.
+- `LEX-R13` Homógrafos que exigem entradas separadas usam o 4º campo raw como id explícito; o modal 'may' (poder, talvez) usa id 'may-modal' enquanto 'May' (mês) mantém o id 'may'.
 
 **Stories:**
 - `LEX-UC01` [P1] Estudante pesquisa palavra no dicionário por termo em inglês ou português (LEX-R05, LEX-R06)
@@ -68,6 +71,10 @@
   - Given catálogo expandido, when busca 'remember', then encontra verbete basic com tradução neutra 'lembrar, recordar'
   - Given catálogo expandido, when busca 'ice cream', then encontra a expressão multiword basic
   - Given catálogo expandido, when busca 'May', then o id é minúsculo e a exibição preserva a maiúscula do mês
+  - Given catálogo expandido, when busca 'may', then encontra 'May' (mês, id may) e 'may' (modal, id may-modal) como entradas distintas
+- `LEX-UC05` [P2] Estudante vê e filtra palavras com mais de uma classe gramatical (LEX-R03, LEX-R05, LEX-R11, LEX-R12)
+  - Given entrada 'cost' com pos n,v, when o filtro Verbo está ativo, then 'cost' aparece na listagem com classes 'Substantivo, Verbo'
+  - Given linha raw 'export|exportar|v', when o catálogo carrega, then a pos da entrada é a lista ['v'] e ela aparece no filtro de verbos
 - `LEX-UC03` [P2] Estudante vê pronúncia figurada ao estudar quando a preferência está ativa (LEX-R07, LEX-R08)
   - Given showPronunciation ativo, when a palavra é exibida, then a transcrição figurada aparece junto ao termo
 
@@ -147,6 +154,19 @@
   - Given card atual em estudo, when altera sua importância, then a mesma palavra permanece ativa e nenhuma resposta é registrada
   - Given importância alterada em qualquer visão, when o controle confirma, then uma indicação visual positiva curta aparece no próprio seletor
 
+## enrichment (ENR) - Definição curta em inglês e 3 frases de exemplo por palavra, geradas em lotes e exibidas no estudo e no dicionário com pronúncia via TTS.
+- **WordEnrichment**: wordId, definition, examples
+- `ENR-R01` Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês (sem tradução PT), armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3; linhas sem os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção.
+- `ENR-R02` No card de estudo a seção de enriquecimento aparece logo após a palavra: primeiro a definição em inglês, depois as 3 frases; cada texto tem botão de pronúncia via TTS (/api/tts com fallback do navegador) e não há MP3 pré-gerado.
+- `ENR-R03` O dicionário exibe a mesma seção de enriquecimento da entrada (definição antes das frases, com os mesmos botões TTS) sob demanda na listagem.
+- `ENR-R04` A definição explica a palavra com outros termos em inglês simples adequados ao nível da entrada e as frases são curtas, cotidianas e fáceis de memorizar.
+
+**Stories:**
+- `ENR-UC01` [P2] Estudante lê definição em inglês e ouve frases de exemplo ao estudar (ENR-R01, ENR-R02, ENR-R03, ENR-R04)
+  - Given entrada com enriquecimento, when o card de estudo abre, then a definição em inglês aparece logo após a palavra, antes das 3 frases de exemplo
+  - Given entrada sem enriquecimento, when o card de estudo abre, then nenhuma seção extra é exibida
+  - Given frase de exemplo com botão TTS, when o botão é clicado, then a frase é falada em inglês via /api/tts ou fallback do navegador
+
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
 - `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
@@ -179,7 +199,7 @@
 - `D04` Reescrita de snapshot completo por transação em vez de updates incrementais: volume pequeno do catálogo léxico torna o custo irrelevante e elimina divergência de estado
 - `D05` Sprites MP3 pré-gerados por utilitário Go em batch recobrável, ainda não integrados ao fluxo de estudo (experimental)
 - `D06` Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
-- `D07` Expandir o catálogo para 8.311 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
+- `D07` Expandir o catálogo para 8.312 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
 - `D08` Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 
 ## Data model
@@ -187,7 +207,8 @@
 - **DailyActivityLog**: date: date iso pk, newWordsStudied: int >=0, reviewsCompleted: int >=0, correctCount: int >=0
 - **StudySessionItem**: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum weekly_review|monthly_review|random_recall|new_today|queued
 - **StudyPreferences**: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
-- **DictionaryEntry**: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: enum n|v|adj|adv|prep|conj|pron|int|det|num, level: enum basic|intermediate|advanced
+- **DictionaryEntry**: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced
+- **WordEnrichment**: wordId: string fk DictionaryEntry.id, definition: string inglês simples, examples: lista de 3 frases em inglês
 - **WordMemoryTable**: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
 - **WordImportance**: wordId: string pk, importance: int 1-5, ausente significa padrão 3
 - **WordImportanceTable**: word_id: text pk, importance: integer 1-5
@@ -256,11 +277,24 @@
 - [x] `T50` Add study engine action for word importance (IMP-UC01, P2) after T48
 - [x] `T51` Surface importance controls in study, dictionary and progress (IMP-UC01, P2) after T49, T50
 - [x] `T52` Keep active card stable and confirm importance changes (IMP-UC01, P2) after T51
+- [x] `T53` Parse multi-pos list and optional explicit id in raw lexicon (LEX-UC05, P2) after T52
+- [x] `T54` Filter and display multiple part-of-speech labels (LEX-UC05, P2) after T53
+- [x] `T55` Use primary pos for pronunciation heteronym selection (LEX-UC05, P2) after T53
+- [x] `T56` Add may modal homograph and fix PDF verb pos entries (LEX-UC05, P2) after T53
+- [x] `T57` Editorial pos review of remaining mixed-class entries (LEX-UC05, P2) after T56
+- [x] `T58` Enrichment raw format, types and catalog join (ENR-UC01, P2) after T53
+- [x] `T59` Show definition and example sentences with TTS in study card (ENR-UC01, P2) after T58
+- [x] `T60` Show enrichment section in dictionary rows (ENR-UC01, P2) after T59
+- [x] `T61` Generate basic-level enrichment content (ENR-UC01, P2) [parallel] after T58
+- [x] `T62` Generate intermediate-level enrichment content (ENR-UC01, P2) [parallel] after T58
+- [x] `T63` Generate advanced-level enrichment content (ENR-UC01, P2) [parallel] after T58
 
 ## Changelog (features)
 - `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
 - `002-word-importance` [done] Adicionar importância pessoal 1–5 por palavra para priorizar seleção e ordenação da fila sem alterar o agendamento principal de repetição. (adds: IMP-R01, IMP-R02, IMP-R03, IMP-R04, PER-R13; changes: STD-R07, STD-R10, STD-R13, PER-R01, PER-R02, PER-R08)
-- `003-importance-session-stability` [approved] Manter a palavra atual estável ao alterar importância e exibir confirmação visual positiva curta, evitando avanço acidental da sessão. (adds: IMP-R05, IMP-R06)
+- `003-importance-session-stability` [done] Manter a palavra atual estável ao alterar importância e exibir confirmação visual positiva curta, evitando avanço acidental da sessão. (adds: IMP-R05, IMP-R06)
+- `004-multi-pos` [done] Permitir múltiplas classes gramaticais por entrada (pos como lista ordenada, primária primeiro), id explícito opcional no 4º campo raw para homógrafos (may modal vs May mês) e revisão editorial completa das entradas com classe não marcada na tradução. (adds: LEX-R11, LEX-R12, LEX-R13; changes: LEX-R02, LEX-R03, LEX-R05)
+- `005-word-enrichment` [done] Enriquecer cada entrada com definição curta em inglês e 3 frases de exemplo geradas em lotes por agentes, exibidas no card de estudo e no dicionário com pronúncia via TTS (sem MP3 pré-gerado). (adds: ENR-R01, ENR-R02, ENR-R03, ENR-R04)
 
 ---
 Gate status: OK

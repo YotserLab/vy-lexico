@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { normalizeText } from '../data/dictionaryCatalog';
 import { ImportanceSelector } from './ImportanceSelector';
+import { WordEnrichment } from './WordEnrichment';
 import {
   DIFFICULTY_CEFR,
   DEFAULT_WORD_IMPORTANCE,
@@ -417,7 +418,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     {DIFFICULTY_CEFR[currentItem.entry.level]})
                   </span>
                   <span aria-hidden="true">·</span>
-                  <span>{POS_LABELS[currentItem.entry.pos]}</span>
+                  <span>{currentItem.entry.pos.map((p) => POS_LABELS[p]).join(', ')}</span>
                 </div>
 
                 <div className="flex flex-col items-end gap-2">
@@ -485,6 +486,12 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                       </button>
                     )}
                 </div>
+
+                {/* ENR-R02: definição + 3 frases logo após a palavra; oculto em pt-en não revelado para não expor a resposta */}
+                {currentItem.entry.enrichment &&
+                  (preferences.studyDirection === 'en-pt' || revealed) && (
+                    <WordEnrichment enrichment={currentItem.entry.enrichment} />
+                  )}
 
                 {preferences.exerciseMode === 'typing' && !revealed && (
                   <form onSubmit={handleTypingSubmit} className="mt-6">

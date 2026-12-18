@@ -1,0 +1,8 @@
+feature: 004-multi-pos
+status: done
+summary: Permitir múltiplas classes gramaticais por entrada (pos como lista ordenada, primária primeiro), id explícito opcional no 4º campo raw para homógrafos (may modal vs May mês) e revisão editorial completa das entradas com classe não marcada na tradução.
+adds: [LEX-R11, LEX-R12, LEX-R13]
+changes: [LEX-R02, LEX-R03, LEX-R05]
+removes: []
+use_cases: [LEX-UC04, LEX-UC05]
+tasks: [T53, T54, T55, T56, T57]

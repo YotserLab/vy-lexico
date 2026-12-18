@@ -1,3 +1,4 @@
+// LEX-R12: pos multi-classe cobre os sentidos da tradução (revisão editorial T57)
 export const ADVANCED_LEXICON_EXPANSION_RAW = `
 abacus|ábaco|n
 abalone|abalone (molusco)|n
@@ -38,7 +39,7 @@ acclimate|aclimatar|v
 acclivity|aclíve, subida|n
 accommodate|acomodar, adaptar|v
 accompany|acompanhar|v
-accord|acordo, conceder|n
+accord|acordo, conceder|n,v
 accost|abordar de forma incisiva|v
 accountable|responsável, prestador de contas|adj
 accountant|contador|n
@@ -591,7 +592,7 @@ belladonna|beladona|n
 bellhop|mensageiro de hotel|n
 bellicosity|belicosidade|n
 belligerence|beligerância|n
-bellyache|dor de barriga, reclamar|n
+bellyache|dor de barriga, reclamar|n,v
 bellybutton|umbigo|n
 bellyful|mais do que o suficiente|n
 beltline|linha da cintura|n
@@ -694,7 +695,7 @@ blackbird|melro|n
 blackface|maquiagem caricatural|n
 blackhead|cravo na pele|n
 blackjack|vinte-e-um (jogo)|n
-blacklist|lista negra, banir|n
+blacklist|lista negra, banir|n,v
 bladdernut|estafiléia|n
 bladed|com lâmina|adj
 blameless|inocente, irrepreensível|adj
@@ -706,7 +707,7 @@ blase|blasé, indiferente|adj
 blaspheme|blasfemar|v
 blastoff|lançamento de foguete|n
 blather|falar asneiras|v
-blazon|brasão, proclamar|n
+blazon|brasão, proclamar|n,v
 bleakness|desolação|n
 bleeder|hemofílico|n
 blenny|peixe-babosa|n

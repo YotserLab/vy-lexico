@@ -18,8 +18,16 @@ export interface DictionaryEntry {
   readonly id: string;
   readonly en: string;
   readonly pt: string;
-  readonly pos: PartOfSpeech;
+  // LEX-R03: lista ordenada de classes gramaticais; a primeira é a primária
+  readonly pos: readonly PartOfSpeech[];
   readonly level: DifficultyLevel;
+  readonly enrichment?: WordEnrichment;
+}
+
+export interface WordEnrichment {
+  readonly wordId: string;
+  readonly definition: string;
+  readonly examples: readonly [string, string, string];
 }
 
 /**

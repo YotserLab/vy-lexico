@@ -1,10 +1,11 @@
+// LEX-R12: pos multi-classe cobre os sentidos da tradução (revisão editorial T57)
 export const INTERMEDIATE_LEXICON_EXPANSION_RAW = `
 abbey|abadia|n
 ability|habilidade, capacidade|n
 absence|ausência|n
 absorb|absorver|v
 absurd|absurdo|adj
-abuse|abuso, abusar|n
+abuse|abuso, abusar|n,v
 academy|academia|n
 accept|aceitar|v
 accurate|preciso, exato|adj
@@ -39,14 +40,14 @@ aircraft|aeronave|n
 airtight|hermético|adj
 alabaster|alabastro|n
 alchemy|alquimia|n
-alert|alerta, alertar|adj
+alert|alerta, alertar|adj,n,v
 algorithm|algoritmo|n
 alien|estrangeiro, alienígena|n
 aliment|alimento|n
 allergy|alergia|n
 allocate|alocar, destinar|v
 allude|aludir, fazer referência|v
-allure|fascínio, atrair|n
+allure|fascínio, atrair|n,v
 almanac|almanaque|n
 aloft|no alto, no ar|adv
 altar|altar|n
@@ -58,7 +59,7 @@ amateur|amador|n
 ambassador|embaixador|n
 ambiguous|ambíguo|adj
 amble|caminhar devagar|v
-ambush|emboscada, emboscar|n
+ambush|emboscada, emboscar|n,v
 amend|emendar, corrigir|v
 amid|em meio a|prep
 amnesty|anistia|n
@@ -96,7 +97,7 @@ arbiter|árbitro|n
 arbor|caramanchão, pérgola|n
 arcane|arcano, misterioso|adj
 archetype|arquétipo|n
-archive|arquivo histórico, arquivar|n
+archive|arquivo histórico, arquivar|n,v
 ardor|ardor, entusiasmo|n
 argue|argumentar, discutir|v
 aristocrat|aristocrata|n
@@ -117,7 +118,7 @@ ashore|em terra, na praia|adv
 aspire|aspirar, almejar|v
 aspirin|aspirina|n
 assassin|assassino (político)|n
-assay|ensaio químico, testar|n
+assay|ensaio químico, testar|n,v
 assert|afirmar com firmeza|v
 asset|ativo, bem, recurso|n
 assimilate|assimilar|v
@@ -140,7 +141,7 @@ attendant|atendente|n
 attentive|atencioso, atento|adj
 attire|traje, vestimenta|n
 attract|atrair|v
-attribute|atributo, atribuir|n
+attribute|atributo, atribuir|n,v
 auburn|castanho-avermelhado|adj
 audacious|audacioso|adj
 audience|plateia, público|n
@@ -169,10 +170,10 @@ backer|apoiador, financiador|n
 backfire|sair pela culatra|v
 backstage|bastidores|n
 backyard|quintal|n
-badger|texugo, importunar|n
+badger|texugo, importunar|n,v
 baggage|bagagem|n
 bail|fiança, esvaziar água|n
-balance|equilíbrio, saldo, equilibrar|n
+balance|equilíbrio, saldo, equilibrar|n,v
 bale|fardo|n
 ballad|balada (poema/música)|n
 ballerina|bailarina|n
@@ -190,7 +191,7 @@ baptism|batismo|n
 baptize|batizar|v
 barbarian|bárbaro|n
 bard|bardo, poeta|n
-barge|barcaça, invadir|n
+barge|barcaça, invadir|n,v
 barley|cevada|n
 barmaid|garçonete de bar|n
 barnyard|terreiro do celeiro|n
@@ -219,7 +220,7 @@ bedridden|acamado|adj
 bedspread|colcha|n
 beech|faia (árvore)|n
 beehive|colmeia|n
-beep|bipe, apitar|n
+beep|bipe, apitar|n,v
 befall|acontecer a, sobrevir|v
 beginner|iniciante|n
 begrudge|invejar, dar de má vontade|v
@@ -247,7 +248,7 @@ beverage|bebida|n
 beware|ter cuidado, acautelar-se|v
 bias|viés, preconceito|n
 bicker|discutir por bobagens|v
-bid|lance, oferta, oferecer|n
+bid|lance, oferta, oferecer|n,v
 bide|aguardar pacientemente|v
 bigotry|intolerância, fanatismo|n
 bikini|biquíni|n
@@ -267,7 +268,7 @@ bishop|bispo|n
 bison|bisão|n
 biting|mordaz, cortante|adj
 blab|tagarelar, dar com a língua nos dentes|v
-blackmail|chantagem, chantagear|n
+blackmail|chantagem, chantagear|n,v
 blacksmith|ferreiro|n
 bladder|bexiga|n
 blatant|flagrante, descarado|adj
@@ -286,7 +287,7 @@ bloodshed|derramamento de sangue|n
 bloody|sangrento|adj
 blot|borrão, secar com mata-borrão|n
 blowout|estouro de pneu, vitória fácil|n
-blubber|gordura de baleia, choramingar|n
+blubber|gordura de baleia, choramingar|n,v
 blueprint|planta baixa, projeto detalhado|n
 blunder|gafe, erro grosseiro|n
 blurb|sinopse promocional|n
@@ -352,7 +353,7 @@ brewery|cervejaria|n
 bribery|suborno, propina|n
 bricklayer|pedreiro|n
 bridegroom|noivo|n
-bridle|rédea, frear|n
+bridle|rédea, frear|n,v
 brigade|brigada|n
 brigand|salteador, bandido|n
 brim|aba, borda|n
@@ -362,7 +363,7 @@ brittle|quebradiço, frágil|adj
 broadcast|transmitir, transmissão|v
 broadside|ataque frontal, panfleto|n
 brogue|sotaque irlandês|n
-broker|corretor, intermediar|n
+broker|corretor, intermediar|n,v
 brokerage|corretora, corretagem|n
 bronco|cavalo selvagem|n
 brooklet|pequeno riacho|n
@@ -443,7 +444,7 @@ callus|calo|n
 cam|came mecânico, câmera|n
 camber|curvatura de pista|n
 camisole|camisola, regata fina|n
-camouflage|camuflagem, camuflar|n
+camouflage|camuflagem, camuflar|n,v
 campaign|campanha|n
 camphor|cânfora|n
 cancan|cancã|n
@@ -506,7 +507,7 @@ caster|rodízio de móvel|n
 castoff|descartado|adj
 castor|óleo de rícino, rodízio|n
 casualty|vítima, baixa|n
-catalog|catálogo, catalogar|n
+catalog|catálogo, catalogar|n,v
 catamaran|catamarã|n
 catapult|catapulta|n
 catcall|vaia, assobio provocador|n
@@ -591,7 +592,7 @@ childbirth|parto|n
 childlike|puro como criança|adj
 chilliness|frieza, frio|n
 chimpanzee|chimpanzé|n
-chink|fresta, tilintar|n
+chink|fresta, tilintar|n,v
 chintz|chita|n
 chipmunk|esquilo-listrado|n
 chiropractor|quiroprático|n
@@ -669,12 +670,12 @@ cloy|enjoar por excesso de doçura|v
 clubhouse|sede de clube|n
 clueless|sem noção, desorientado|adj
 clunky|desajeitado, pesado|adj
-clutter|desordem, entulho, bagunçar|n
+clutter|desordem, entulho, bagunçar|n,v
 coalesce|fundir-se, unir-se|v
 coarsen|engrossar, tornar áspero|v
 coaster|porta-copos|n
 cobalt|cobalto|n
-cobble|paralelepípedo, remendar|n
+cobble|paralelepípedo, remendar|n,v
 cobra|naja, cobra|n
 cockerel|frango galo|n
 cocktail|coquetel|n
@@ -719,20 +720,20 @@ comedown|queda de nível, decepção|n
 comfortable|confortável|adj
 comforter|edredom|n
 comical|cômico, engraçado|adj
-command|comando, comandar|n
+command|comando, comandar|n,v
 commander|comandante|n
 commandment|mandamento|n
 commend|elogiar, recomendar|v
-comment|comentário, comentar|n
+comment|comentário, comentar|n,v
 commerce|comércio|n
 commissary|cantina militar|n
-commission|comissão, encomendar|n
+commission|comissão, encomendar|n,v
 committee|comitê|n
 commodious|espaçoso|adj
 commodore|comodoro|n
 commoner|plebeu|n
 commonwealth|comunidade de nações|n
-commune|comuna, comungar|n
+commune|comuna, comungar|n,v
 communique|comunicado oficial|n
 communism|comunismo|n
 commute|deslocar-se para o trabalho, comutar|v
@@ -747,7 +748,7 @@ compile|compilar|v
 complaint|reclamação, queixa|n
 complex|complexo|adj
 compliance|conformidade|n
-compliment|elogio, elogiar|n
+compliment|elogio, elogiar|n,v
 comport|comportar-se|v
 composer|compositor|n
 compost|adubo orgânico|n
@@ -773,7 +774,7 @@ condescend|condescender|v
 condo|condomínio, apartamento|n
 condom|preservativo|n
 conduce|conduzir, contribuir|v
-conduct|conduta, conduzir, reger|n
+conduct|conduta, conduzir, reger|n,v
 confection|confeito, doce|n
 confess|confessar|v
 confidant|confidente|n
@@ -809,7 +810,7 @@ constrict|comprimir, estreitar|v
 construe|interpretar|v
 consul|cônsul|n
 consume|consumir|v
-contact|contato, contatar|n
+contact|contato, contatar|n,v
 contain|conter|v
 contaminate|contaminar|v
 contemporary|contemporâneo|adj
@@ -819,7 +820,7 @@ contiguous|contíguo, adjacente|adj
 contingent|contingente, dependente|adj
 continuity|continuidade|n
 contour|contorno|n
-contract|contrato, contrair|n
+contract|contrato, contrair|n,v
 contradict|contradizer|v
 contrary|contrário|adj
 contribute|contribuir|v

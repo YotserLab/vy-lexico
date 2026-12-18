@@ -1,3 +1,4 @@
+// LEX-R12: pos multi-classe cobre os sentidos da tradução (revisão editorial T57)
 export const ADVANCED_LEXICON_RAW = `
 abate|diminuir, atenuar|v
 abhor|detestar, abominar|v
@@ -122,7 +123,7 @@ astute|astuto, perspicaz|adj
 asylum|asilo, refúgio|n
 atavism|atavismo|n
 atone|expiar, redimir-se|v
-atrophy|atrofia, atrofiar|n
+atrophy|atrofia, atrofiar|n,v
 attest|atestar, comprovar|v
 attune|sintonizar, harmonizar|v
 audacity|audácia|n
@@ -224,7 +225,7 @@ bungle|estragar, fazer trapalhada|v
 bureaucracy|burocracia|n
 burnish|polir, lustrar|v
 bursar|tesoureiro universitário|n
-buttress|contraforte, sustentar|n
+buttress|contraforte, sustentar|n,v
 bylaw|estatuto, regulamento|n
 bystander|espectador, transeunte|n
 cabal|conluio, facção secreta|n
@@ -279,7 +280,7 @@ checkered|xadrez, variado|adj
 chicanery|chicana, trapaça|n
 chivalry|cavalheirismo|n
 choreography|coreografia|n
-chronicle|crônica, registrar|n
+chronicle|crônica, registrar|n,v
 churlish|grosseiro, rude|adj
 circuitous|sinuoso, indireto|adj
 circumscribe|circunscrever, limitar|v
@@ -292,7 +293,7 @@ cleave|rachar, aderir|v
 clemency|clemência, misericórdia|n
 cliche|clichê|n
 climactic|culminante|adj
-cloister|claustro, isolar|n
+cloister|claustro, isolar|n,v
 cloying|enjoativo, meloso|adj
 coerce|coagir, forçar|v
 coeval|contemporâneo, coetâneo|adj
@@ -362,7 +363,7 @@ corpus|corpus, coletânea|n
 corrode|corroer|v
 corsair|corsário|n
 cosset|mimar excessivamente|v
-countenance|semblante, tolerar|n
+countenance|semblante, tolerar|n,v
 counterfeit|falsificado, contrafação|adj
 countervail|contrabalançar|v
 covenant|pacto, aliança|n
@@ -442,7 +443,7 @@ diadem|diadema|n
 dialectic|dialética|n
 dichotomy|dicotomia|n
 didactic|didático|adj
-diffuse|difuso, espalhar|adj
+diffuse|difuso, espalhar|adj,v
 dilapidated|em ruínas, deteriorado|adj
 dilettante|diletante, amador|n
 diminutive|diminuto, pequeno|adj
@@ -827,7 +828,7 @@ obituary|obituário|n
 oblation|oblação, oferenda|n
 oblique|oblíquo, indireto|adj
 oblivious|alheio, desatento|adj
-obscure|obscuro, ocultar|adj
+obscure|obscuro, ocultar|adj,v
 obsession|obsessão|n
 obstinate|obstinado, teimoso|adj
 obtrude|intrometer-se, impor-se|v
@@ -853,7 +854,7 @@ ostensible|ostensivo, aparente|adj
 oust|expulsar, destituir|v
 outset|início, princípio|n
 outwit|superar em astúcia|v
-overhaul|reforma completa, revisar|n
+overhaul|reforma completa, revisar|n,v
 overture|abertura, proposta inicial|n
 overwrought|exaltado, nervoso demais|adj
 pacify|pacificar, acalmar|v
@@ -924,7 +925,7 @@ placid|plácido, sereno|adj
 plaintive|queixoso, melancólico|adj
 plasticity|plasticidade|n
 platonic|platônico|adj
-plebeian|plebeu, vulgar|adj
+plebeian|plebeu, vulgar|n,adj
 plenary|plenário, completo|adj
 pliable|flexível, maleável|adj
 plod|caminhar penosamente|v
@@ -960,7 +961,7 @@ prelate|prelado|n
 premature|prematuro|adj
 premiere|estreia|n
 preponderance|preponderância|n
-presage|presságio, pressagiar|n
+presage|presságio, pressagiar|n,v
 presentiment|pressentimento|n
 prestigious|prestigioso|adj
 presumptuous|presunçoso|adj
@@ -1019,7 +1020,7 @@ quagmire|atoleiro, situação embaraçosa|n
 qualify|qualificar|v
 quandary|dilema, perplexidade|n
 quantity|quantidade|n
-quarrel|briga, discutir|n
+quarrel|briga, discutir|n,v
 quasi|quase, semi-|adj
 queasy|enjoado, apreensivo|adj
 querulous|queixoso, rabugento|adj
@@ -1104,10 +1105,10 @@ reverie|devaneio|n
 revile|injuriar, insultar|v
 revive|reviver, reanimar|v
 revulsion|repulsa, aversão|n
-rib|costela, caçoar|n
+rib|costela, caçoar|n,v
 rife|abundante, generalizado|adj
 rile|irritar, enfurecer|v
-rival|rival, competir|n
+rival|rival, competir|n,v
 robust|robusto|adj
 romp|brincar agitadamente|v
 rote|memorização mecânica|n
@@ -1115,7 +1116,7 @@ rout|derrota total, debandada|n
 rudimentary|rudimentar|adj
 ruffian|rufião, arruaceiro|n
 ruse|ardil, estratagema|n
-sabotage|sabotagem, sabotar|n
+sabotage|sabotagem, sabotar|n,v
 sacrilege|sacrilégio|n
 safari|safári|n
 sagacity|sagacidade|n
@@ -1123,7 +1124,7 @@ salient|saliente, proeminente|adj
 sally|investida, saída espirituosa|n
 salutation|saudação|n
 salve|pomada, bálsamo|n
-sanction|sanção, aprovar|n
+sanction|sanção, aprovar|n,v
 sanguine|otimista, sanguíneo|adj
 sap|seiva, minar forças|n
 sarcastic|sarcástico|adj
@@ -1189,7 +1190,7 @@ sinister|sinistro, ameaçador|adj
 skeptic|cético|n
 skittish|assustadiço, arisco|adj
 slacken|afrouxar, diminuir|v
-slander|calúnia oral, difamar|n
+slander|calúnia oral, difamar|n,v
 slapdash|feito às pressas|adj
 sleazy|sórdido, ordinário|adj
 slender|esbelto, escasso|adj
@@ -1197,7 +1198,7 @@ slither|deslizar como cobra|v
 slogan|slogan, lema|n
 slough|descartar, lamaçal|v
 sluggish|lento, letárgico|adj
-slump|queda brusca, afundar|n
+slump|queda brusca, afundar|n,v
 smattering|noção superficial|n
 smite|ferir, golpear|v
 smudge|mancha, borrão|n
@@ -1217,7 +1218,7 @@ sophism|sofisma|n
 sophomoric|imaturo, pretensioso|adj
 sorcery|feitiçaria|n
 sovereignty|soberania|n
-span|vão, extensão, abranger|n
+span|vão, extensão, abranger|n,v
 sparse|esparso, escasso|adj
 spasmodic|espasmódico|adj
 spatial|espacial|adj
@@ -1235,7 +1236,7 @@ spooky|assustador, sinistro|adj
 sportive|brincalhão|adj
 sprint|corrida de velocidade|n
 spruce|abeto, arrumado|n
-spur|espora, estimular|n
+spur|espora, estimular|n,v
 squabble|bate-boca|n
 squalor|imundície, miséria|n
 squeamish|enjoado, melindroso|adj
@@ -1269,7 +1270,7 @@ strident|estridente, áspero|adj
 strive|esforçar-se, lutar|v
 stubborn|teimoso|adj
 studious|estudioso|adj
-stump|toco de árvore, intrigar|n
+stump|toco de árvore, intrigar|n,v
 stupefy|estupefar, pasmar|v
 sturdy|robusto, resistente|adj
 stymie|frustrar, bloquear|v
@@ -1295,10 +1296,10 @@ superimpose|sobrepor|v
 superlative|superlativo, excelente|adj
 superstition|superstição|n
 supine|supino, apático|adj
-supplement|suplemento, complementar|n
+supplement|suplemento, complementar|n,v
 supposition|suposição|n
 supreme|supremo|adj
-surge|onda repentina, surgir|n
+surge|onda repentina, surgir|n,v
 surmount|superar, vencer|v
 surreal|surreal|adj
 surrogate|substituto|n
@@ -1320,7 +1321,7 @@ synthesis|síntese|n
 systemic|sistêmico|adj
 tabular|tabular|adj
 tact|tato, diplomacia|n
-taint|mancha, contaminar|n
+taint|mancha, contaminar|n,v
 talon|garra de ave de rapina|n
 tandem|em conjunto, bicicleta dupla|n
 tangible|tangível, palpável|adj
@@ -1351,7 +1352,7 @@ thespian|ator dramático|n
 threadbare|puído, gasto, batido|adj
 thrifty|econômico, poupador|adj
 throb|latejar, pulsar|v
-throttle|acelerador, estrangular|n
+throttle|acelerador, estrangular|n,v
 tier|camada, nível|n
 timid|tímido|adj
 tinder|isca para fogo|n
@@ -1383,7 +1384,7 @@ trenchant|incisivo, cortante|adj
 trestle|cavalete|n
 tribunal|tribunal|n
 trickle|gotejar, filete|v
-trigger|gatilho, desencadear|n
+trigger|gatilho, desencadear|n,v
 trinity|trindade|n
 trite|batido, banal|adj
 trope|tropo, figura recorrente|n
@@ -1438,8 +1439,8 @@ vehement|veemente, intenso|adj
 venal|venal, corruptível|adj
 venerable|venerável|adj
 venial|venial, perdoável|adj
-vent|abertura, desabafar|n
-venture|empreendimento, arriscar|n
+vent|abertura, desabafar|n,v
+venture|empreendimento, arriscar|n,v
 veranda|varanda|n
 verbose|verboso, prolixo|adj
 verdigris|azinhavre|n
@@ -1448,7 +1449,7 @@ verity|verdade|n
 vernacular|vernáculo, língua local|n
 verse|verso|n
 verve|verve, vivacidade|n
-veto|veto, vetar|n
+veto|veto, vetar|n,v
 viaduct|viaduto|n
 vicar|vigário|n
 vicious|cruel, feroz|adj
@@ -1469,7 +1470,7 @@ voluptuous|voluptuoso|adj
 votary|devoto, adepto|n
 vulgar|vulgar|adj
 waffle|hesitar, waffle|v
-wager|aposta, apostar|n
+wager|aposta, apostar|n,v
 waive|abrir mão, dispensar|v
 wan|pálido, fraco|adj
 warble|gorjear, trinar|v

@@ -1,0 +1,26 @@
+domain: enrichment
+prefix: ENR
+summary: Definição curta em inglês e 3 frases de exemplo por palavra, geradas em lotes e exibidas no estudo e no dicionário com pronúncia via TTS.
+entities:
+  WordEnrichment: [wordId, definition, examples]
+states: "na: conteúdo estático sem ciclo de vida de negócio"
+permissions:
+  student: [view_enrichment, hear_examples]
+rules:
+  ENR-R01: "Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês (sem tradução PT), armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3; linhas sem os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção."
+  ENR-R02: "No card de estudo a seção de enriquecimento aparece logo após a palavra: primeiro a definição em inglês, depois as 3 frases; cada texto tem botão de pronúncia via TTS (/api/tts com fallback do navegador) e não há MP3 pré-gerado."
+  ENR-R03: "O dicionário exibe a mesma seção de enriquecimento da entrada (definição antes das frases, com os mesmos botões TTS) sob demanda na listagem."
+  ENR-R04: "A definição explica a palavra com outros termos em inglês simples adequados ao nível da entrada e as frases são curtas, cotidianas e fáceis de memorizar."
+use_cases:
+  ENR-UC01:
+    priority: P2
+    story: Estudante lê definição em inglês e ouve frases de exemplo ao estudar
+    rules: [ENR-R01, ENR-R02, ENR-R03, ENR-R04]
+    acceptance:
+      - "Given entrada com enriquecimento, when o card de estudo abre, then a definição em inglês aparece logo após a palavra, antes das 3 frases de exemplo"
+      - "Given entrada sem enriquecimento, when o card de estudo abre, then nenhuma seção extra é exibida"
+      - "Given frase de exemplo com botão TTS, when o botão é clicado, then a frase é falada em inglês via /api/tts ou fallback do navegador"
+edge_cases:
+  - "Entrada sem enriquecimento não mostra a seção -> ENR-R01"
+  - "Linha de enriquecimento com id desconhecido é ignorada sem quebrar o catálogo -> ENR-R01"
+  - "Falha do /api/tts cai no fallback de voz do navegador -> ENR-R02"

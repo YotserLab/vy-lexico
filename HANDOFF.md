@@ -75,3 +75,9 @@ pnpm run deploy
 - **Release 0.2.2 publicada (2026-12-13):** deploy `46c085e3` em produção e `main` sincronizada com `origin/main`. Validação: cinco slugs 200, bundle com versão 0.2.2 e correções mobile no CSS, `/api/tts` 400 para entrada vazia.
 
 - **Espelho GitHub na org (2026-12-13):** repositório público `YotserLab/vy-lexico` criado e `main` publicada (remote `yotserlab`); `c4tom/app-memo-eng` segue como remote `origin`.
+
+- **Multi-pos + revisão editorial concluídos (2026-12-18):** feature 004 (`004-multi-pos`) fechada — `DictionaryEntry.pos` é `PartOfSpeech[]` ordenado (1ª = primária), id explícito opcional no 4º campo (`may-modal` coexiste com `May|maio`), catálogo 8.312 entradas. Revisão T57: 306 entradas ganharam classe adicional/corrigida (ex.: `export`→v, `fish`/`water`→n,v); ~85 falsos positivos -ar/-er/-ir mantidos. UI de dicionário filtra/exibe multi-classe.
+
+- **Spec FINISHED — features 004 e 005 concluídas (2026-12-18):** 63 tasks/62 regras, `check.py finish` OK, SPEC.md/DESIGN.md regenerados, `vitest` 116/116, `tsc` limpo. Enriquecimento completo nos 3 níveis: basic 2.976 + intermediate 2.676 + advanced 2.660 = 8.312 linhas (`id|definição EN|3 exemplos`), exibidas no estudo e no dicionário com TTS por texto. Working tree com todas as mudanças não-commitadas; deploy/commit pendente de aprovação.
+
+- **Enriquecimento de dicionário em andamento (2026-12-18):** as tasks T61/T62/T63 geram `id|definição EN|3 exemplos` por entrada em `src/data/enrichment/`. Concluído: `basicEnrichment.ts` (T61, 2.976 linhas) e `intermediateEnrichment.ts` (T62, 2.676 linhas, ordem alfabética global, validado: 5 campos, sem acentos PT, sem duplicatas). Pendente: `advancedEnrichment.ts` (T63). O teste ENR-UC01 usa `abate` como entrada sem seção de enriquecimento — se o advanced for preenchido, o id do teste precisa mudar. Estado vy-spec: 57→59/63 tasks.

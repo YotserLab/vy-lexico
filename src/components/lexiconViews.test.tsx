@@ -22,7 +22,7 @@ const TODAY = '2025-01-10';
 afterEach(cleanup);
 
 function entry(en: string): DictionaryEntry {
-  return { id: en, en, pt: `pt-${en}`, pos: 'n', level: 'basic' };
+  return { id: en, en, pt: `pt-${en}`, pos: ['n'], level: 'basic' };
 }
 
 function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {
@@ -117,6 +117,53 @@ function renderWorkspace(showPronunciation: boolean) {
     }),
   );
 }
+
+test('ENR-R02/ENR-UC01: card de estudo mostra definição antes das 3 frases e omite seção sem enriquecimento', () => {
+  const enriched: DictionaryEntry = {
+    id: 'cat',
+    en: 'cat',
+    pt: 'gato',
+    pos: ['n'],
+    level: 'basic',
+    enrichment: {
+      wordId: 'cat',
+      definition: 'a small furry animal kept as a pet',
+      examples: ['The cat sleeps.', 'My cat likes fish.', 'A cat ran past me.'],
+    },
+  };
+  const item: StudySessionItem = { entry: enriched, record: null, queueType: 'new_today' };
+  const view = render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [item],
+      metrics: metrics(),
+      preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+  const text = view.container.textContent ?? '';
+  assert.ok(text.includes('a small furry animal kept as a pet'), 'definição visível');
+  assert.ok(text.includes('The cat sleeps.'), 'frase 1 visível');
+  assert.ok(text.includes('A cat ran past me.'), 'frase 3 visível');
+  assert.ok(
+    text.indexOf('a small furry animal') < text.indexOf('The cat sleeps.'),
+    'definição vem antes das frases',
+  );
+  view.unmount();
+
+  const plain = renderWorkspace(false);
+  assert.ok(!(plain.container.textContent ?? '').includes('Definição'), 'sem seção sem enriquecimento');
+});
 
 test('LEX-R08: transcrição figurada aparece só quando showPronunciation está ativo', () => {
   const shown = renderWorkspace(true);
@@ -234,6 +281,79 @@ test('IMP-R04: agenda de progresso mostra controle de importância', () => {
   );
 
   assert.equal(view.getByLabelText('Importância 5 de 5').getAttribute('aria-checked'), 'true');
+});
+
+test('LEX-R05/LEX-R11: entrada multi-pos aparece no filtro Verbo e exibe todas as classes', () => {
+  const cost: DictionaryEntry = { id: 'cost', en: 'cost', pt: 'custo, custar', pos: ['n', 'v'], level: 'basic' };
+  const view = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog([cost, entry('cat')]),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+  assert.ok((view.container.textContent ?? '').includes('Substantivo, Verbo'), 'classes exibidas');
+
+  fireEvent.change(view.getByRole('combobox', { name: /classe/i }), { target: { value: 'v' } });
+  const text = view.container.textContent ?? '';
+  assert.ok(text.includes('cost'), 'cost permanece no filtro Verbo');
+  assert.ok(!text.includes('cat'), 'cat (só substantivo) some do filtro Verbo');
+});
+
+test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demanda', () => {
+  const enriched: DictionaryEntry = {
+    id: 'cat',
+    en: 'cat',
+    pt: 'gato',
+    pos: ['n'],
+    level: 'basic',
+    enrichment: {
+      wordId: 'cat',
+      definition: 'a small furry animal kept as a pet',
+      examples: ['The cat sleeps.', 'My cat likes fish.', 'A cat ran past me.'],
+    },
+  };
+  const view = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog([enriched, entry('dog')]),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+  assert.ok(!(view.container.textContent ?? '').includes('a small furry animal'), 'fechado por padrão');
+
+  fireEvent.click(view.getByLabelText('Definição e frases de exemplo de cat'));
+  const text = view.container.textContent ?? '';
+  assert.ok(text.includes('a small furry animal kept as a pet'), 'definição visível');
+  assert.ok(text.includes('The cat sleeps.'), 'frase visível');
+  assert.ok(
+    text.indexOf('a small furry animal') < text.indexOf('The cat sleeps.'),
+    'definição antes das frases',
+  );
+
+  assert.equal(view.queryByLabelText('Definição e frases de exemplo de dog'), null, 'entrada sem enriquecimento não tem botão');
 });
 
 test('UI mobile-first: tabelas de dicionário e agenda usam layout responsivo com rótulos', () => {
