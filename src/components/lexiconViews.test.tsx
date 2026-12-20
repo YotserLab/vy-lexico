@@ -152,11 +152,17 @@ test('ENR-R02/ENR-UC01: card de estudo mostra definição antes das 3 frases e o
     }),
   );
   const text = view.container.textContent ?? '';
-  assert.ok(text.includes('a small furry animal kept as a pet'), 'definição visível');
+  // ENR-R05: definição começa mascarada; frases já visíveis
+  const reveal = view.getByLabelText('Revelar definição em inglês');
+  assert.ok(reveal.querySelector('.blur-sm'), 'definição mascarada com blur');
   assert.ok(text.includes('The cat sleeps.'), 'frase 1 visível');
   assert.ok(text.includes('A cat ran past me.'), 'frase 3 visível');
+  fireEvent.click(reveal);
+  const revealedText = view.container.textContent ?? '';
+  assert.ok(revealedText.includes('a small furry animal kept as a pet'), 'definição visível após toque');
+  assert.equal(view.queryByLabelText('Revelar definição em inglês'), null, 'botão some após revelar');
   assert.ok(
-    text.indexOf('a small furry animal') < text.indexOf('The cat sleeps.'),
+    revealedText.indexOf('a small furry animal') < revealedText.indexOf('The cat sleeps.'),
     'definição vem antes das frases',
   );
   view.unmount();
@@ -322,6 +328,7 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
       wordId: 'cat',
       definition: 'a small furry animal kept as a pet',
       examples: ['The cat sleeps.', 'My cat likes fish.', 'A cat ran past me.'],
+      examplesPt: ['O gato dorme.', 'Meu gato gosta de peixe.', 'Um gato passou correndo.'],
     },
   };
   const view = render(
@@ -346,12 +353,29 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
 
   fireEvent.click(view.getByLabelText('Definição e frases de exemplo de cat'));
   const text = view.container.textContent ?? '';
-  assert.ok(text.includes('a small furry animal kept as a pet'), 'definição visível');
+  // ENR-R05: definição mascarada mesmo após expandir a linha
+  const reveal = view.getByLabelText('Revelar definição em inglês');
+  assert.ok(reveal.querySelector('.blur-sm'), 'definição mascarada com blur');
   assert.ok(text.includes('The cat sleeps.'), 'frase visível');
+  fireEvent.click(reveal);
+  const revealedText = view.container.textContent ?? '';
+  assert.ok(revealedText.includes('a small furry animal kept as a pet'), 'definição visível após toque');
   assert.ok(
-    text.indexOf('a small furry animal') < text.indexOf('The cat sleeps.'),
+    revealedText.indexOf('a small furry animal') < revealedText.indexOf('The cat sleeps.'),
     'definição antes das frases',
   );
+
+  // ENR-R06: tradução PT mascarada por frase + link Google Translate
+  const revealPt = view.getByLabelText('Revelar tradução da frase 1');
+  assert.ok(revealPt.querySelector('.blur-sm'), 'tradução mascarada com blur');
+  const googleLink = view.getByLabelText('Traduzir frase 1 no Google Translate');
+  assert.ok(
+    googleLink.getAttribute('href')?.startsWith('https://translate.google.com/?sl=en&tl=pt&text='),
+    'link aponta pro Google Translate com a frase',
+  );
+  assert.ok(googleLink.getAttribute('href')?.includes('The%20cat%20sleeps.'), 'frase preenchida na URL');
+  fireEvent.click(revealPt);
+  assert.ok((view.container.textContent ?? '').includes('O gato dorme.'), 'tradução PT visível após toque');
 
   assert.equal(view.queryByLabelText('Definição e frases de exemplo de dog'), null, 'entrada sem enriquecimento não tem botão');
 });

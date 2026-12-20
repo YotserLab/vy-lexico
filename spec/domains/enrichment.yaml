@@ -2,15 +2,17 @@ domain: enrichment
 prefix: ENR
 summary: Definição curta em inglês e 3 frases de exemplo por palavra, geradas em lotes e exibidas no estudo e no dicionário com pronúncia via TTS.
 entities:
-  WordEnrichment: [wordId, definition, examples]
+  WordEnrichment: [wordId, definition, examples, examplesPt]
 states: "na: conteúdo estático sem ciclo de vida de negócio"
 permissions:
   student: [view_enrichment, hear_examples]
 rules:
-  ENR-R01: "Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês (sem tradução PT), armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3; linhas sem os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção."
+  ENR-R01: "Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês, armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3, com traduções PT opcionais nos campos 6-8 (id|definição|ex1|ex2|ex3|pt1|pt2|pt3); linhas sem pelo menos os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção."
   ENR-R02: "No card de estudo a seção de enriquecimento aparece logo após a palavra: primeiro a definição em inglês, depois as 3 frases; cada texto tem botão de pronúncia via TTS (/api/tts com fallback do navegador) e não há MP3 pré-gerado."
   ENR-R03: "O dicionário exibe a mesma seção de enriquecimento da entrada (definição antes das frases, com os mesmos botões TTS) sob demanda na listagem."
-  ENR-R04: "A definição explica a palavra com outros termos em inglês simples adequados ao nível da entrada e as frases são curtas, cotidianas e fáceis de memorizar."
+  ENR-R04: "A definição é uma frase explicativa completa em inglês simples no estilo de learner's dictionary (ex.: 'If you X, you…', 'A/An X is a thing/person that…'), adequada ao nível da entrada e com detalhe de uso suficiente para entender a palavra sem tradução; as frases de exemplo são curtas, cotidianas e fáceis de memorizar."
+  ENR-R05: "A definição começa oculta (mascarada) em todas as superfícies que a exibem e é revelada apenas por toque/clique explícito; as frases de exemplo permanecem visíveis. O estado de revelação não persiste entre navegações. Em modo pt-en não revelado a seção inteira segue oculta conforme ENR-R02."
+  ENR-R06: "Cada frase de exemplo tem tradução em português armazenada como campos 6-8 do raw, exibida oculta sob a frase e revelada por toque/clique explícito (mesmo padrão da definição); cada frase também tem um link que abre o Google Translate com o texto em inglês preenchido. Frase sem tradução armazenada omite apenas o controle de tradução."
 use_cases:
   ENR-UC01:
     priority: P2
@@ -20,6 +22,15 @@ use_cases:
       - "Given entrada com enriquecimento, when o card de estudo abre, then a definição em inglês aparece logo após a palavra, antes das 3 frases de exemplo"
       - "Given entrada sem enriquecimento, when o card de estudo abre, then nenhuma seção extra é exibida"
       - "Given frase de exemplo com botão TTS, when o botão é clicado, then a frase é falada em inglês via /api/tts ou fallback do navegador"
+  ENR-UC02:
+    priority: P2
+    story: Estudante toca na definição oculta para ler o significado em inglês
+    rules: [ENR-R05, ENR-R06, ENR-R02, ENR-R03]
+    acceptance:
+      - "Given entrada com enriquecimento, when a seção abre no estudo ou no dicionário, then a definição aparece mascarada e as frases visíveis"
+      - "Given definição mascarada, when o estudante toca nela, then o texto completo é revelado"
+      - "Given frase de exemplo com tradução, when o estudante toca no controle de tradução, then a tradução em português aparece sob a frase"
+      - "Given frase de exemplo, when o link de tradução é clicado, then o Google Translate abre em nova aba com a frase em inglês preenchida"
 edge_cases:
   - "Entrada sem enriquecimento não mostra a seção -> ENR-R01"
   - "Linha de enriquecimento com id desconhecido é ignorada sem quebrar o catálogo -> ENR-R01"

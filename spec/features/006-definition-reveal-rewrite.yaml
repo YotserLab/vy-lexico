@@ -1,0 +1,8 @@
+feature: 006-definition-reveal-rewrite
+status: done
+summary: Definição e traduções de exemplo começam ocultas (reveladas por toque), definições reescritas como frases explicativas completas estilo COBUILD, tradução PT gerada por frase nos campos 6-8 do raw e link Google Translate por frase.
+adds: [ENR-R05, ENR-R06]
+changes: [ENR-R01, ENR-R04]
+removes: []
+use_cases: [ENR-UC02]
+tasks: [T64, T65, T66, T67, T68, T69, T70, T71, T72, T73, T74]

@@ -140,7 +140,7 @@ test('ENR-R01: parser de enriquecimento exige 5 campos e ignora linhas inválida
 
 test('ENR-UC01: entrada enriquecida expõe definição e 3 frases', () => {
   const cat = dictionaryCatalog.getById('cat');
-  assert.equal(cat?.enrichment?.definition, 'a small furry animal that people keep as a pet');
+  assert.equal(cat?.enrichment?.definition, 'A cat is a small furry animal that people often keep as a pet in their homes.');
   assert.equal(cat?.enrichment?.examples.length, 3);
 });
 
@@ -167,6 +167,21 @@ test('ENR-R04: enriquecimento cobre o nível com definição e 3 frases em ingl�
       }
     }
   }
+});
+
+test('ENR-R01/ENR-R06: campos 6-8 do raw viram tradução PT opcional das frases', () => {
+  const map = parseRawEnrichment(
+    'cat|a pet animal|The cat sleeps.|My cat eats fish.|A cat ran.|O gato dorme.|Meu gato come peixe.|Um gato correu.\n' +
+      'dog|a loyal animal|The dog barks.|My dog runs.|A dog sits.\n' +
+      'cow|a farm animal|The cow moos.|A cow grazes.|The cow drinks.|só uma|só duas',
+  );
+  assert.deepEqual(map.get('cat')?.examplesPt, [
+    'O gato dorme.',
+    'Meu gato come peixe.',
+    'Um gato correu.',
+  ]);
+  assert.equal(map.get('dog')?.examplesPt, undefined, 'linha com 5 campos segue sem tradução');
+  assert.equal(map.get('cow')?.examplesPt, undefined, 'tradução parcial é descartada');
 });
 
 test('ENR-R01: getByLevel retorna entradas com enriquecimento anexado', () => {

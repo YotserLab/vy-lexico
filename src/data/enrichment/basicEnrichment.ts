@@ -1,2979 +1,2979 @@
 // ENR-R01: id|definição EN|ex1|ex2|ex3 — conteúdo gerado em lotes (T61)
 export const BASIC_ENRICHMENT_RAW = `
-cat|a small furry animal that people keep as a pet|The cat sleeps on the sofa.|My cat likes fish.|A cat ran past me.
-about|on the subject of something or near a number|We talked about the movie.|This book is about dogs.|It costs about ten dollars.
-above|higher than something else|The picture hangs above the sofa.|A plane flew above the clouds.|Keep your hands above the table.
-act|to do something or to play a role|Think before you act.|She acts in school plays.|He acted very strange today.
-active|always moving or doing things|My grandfather is still very active.|She stays active by swimming.|Active kids sleep better at night.
-actor|a man who plays roles in movies or plays|The actor played a doctor on TV.|That actor is very famous.|He wants to be an actor.
-actress|a woman who plays roles in movies or plays|The actress won a big prize.|She is my favorite actress.|The actress smiled for photos.
-address|the place where someone lives or works|Write your address on the form.|I forgot her home address.|Send the letter to this address.
-advice|ideas you give to help someone decide|My dad gives me good advice.|She asked for advice about school.|Thanks for the useful advice.
-after|later than a time or event|We eat dessert after dinner.|Call me after class.|She arrived after the movie started.
-afternoon|the time between noon and evening|We play soccer in the afternoon.|The shop closes this afternoon.|I study English every afternoon.
-against|touching or opposing something|Lean the bike against the wall.|Our team played against their school.|He voted against the plan.
-ago|in the past, before now|I moved here two years ago.|She called me an hour ago.|Long ago there were no cars.
-air|the gas we breathe around us|Open the window for fresh air.|Birds fly through the air.|The air feels cold today.
-airport|the place where airplanes arrive and leave|We drove to the airport early.|Her flight leaves from the airport.|I met him at the airport.
-allow|to let someone do something|Mom does not allow late nights.|They allow dogs in this park.|The teacher allowed questions.
-alone|without other people|She likes to walk alone.|He lives alone in the city.|Leave me alone, please.
-already|before now or sooner than expected|I already finished my homework.|The movie has already started.|She already knows the answer.
-also|in addition, too|I also like pizza.|She sings and also dances.|Bring your brother also.
-amazing|very surprising and wonderful|The view from the top is amazing.|She gave an amazing performance.|That magic trick was amazing.
-amount|how much there is of something|Add a small amount of salt.|The amount of rain was huge.|Check the amount on the bill.
-animal|a living thing that is not a plant|The dog is a friendly animal.|Wild animals live in the forest.|My favorite animal is the panda.
-another|one more or a different one|Can I have another cookie?|We moved to another city.|Try another way to solve it.
-any|some or one, no matter which|Do you have any questions?|I do not have any money.|Choose any color you like.
-anyone|any person at all|Can anyone help me carry this?|I did not see anyone outside.|Is anyone home right now?
-anywhere|in or to any place|You can sit anywhere you like.|I cannot find my keys anywhere.|We can go anywhere tonight.
-apartment|a set of rooms for living in a building|She lives in a small apartment.|Our apartment is on the third floor.|They rent an apartment downtown.
-area|a part of a place or region|This area has many schools.|The play area is for kids.|Rain covered the whole area.
-around|on every side or near a place|We walked around the lake.|She travels around the world.|Come around five o'clock.
-art|pictures and things people make to be beautiful|She studies art at school.|The museum shows modern art.|His art hangs on the wall.
-artist|a person who makes art|The artist painted my portrait.|A street artist drew with chalk.|She is a talented young artist.
-ask|to say a question or request something|Ask the teacher for help.|He asked me my name.|May I ask a question?
-at|shows a place or time|Meet me at the door.|Class starts at nine.|She is at work now.
-autumn|the season between summer and winter|Leaves fall in autumn.|Autumn days get shorter.|We go back to school in autumn.
-awesome|very good or impressive|The concert last night was awesome.|You did an awesome job.|That new game looks awesome.
-awful|very bad or unpleasant|The food tasted awful.|I feel awful today.|What awful weather we have.
-back|the rear part of the body|My back hurts after sitting.|She carried the bag on her back.|Lie on your back and rest.
-bag|a container you carry things in|Pack your bag for school.|She bought a new bag.|Put the groceries in the bag.
-ball|a round object used in games|Kick the ball to me.|The dog chased the ball.|He threw the ball high.
-banana|a long yellow fruit|I eat a banana for breakfast.|She peeled the banana slowly.|Monkeys love bananas.
-bank|a place that keeps money safe|I went to the bank today.|The bank opens at nine.|She keeps her savings in the bank.
-baseball|a game played with a bat and ball|We play baseball on Saturdays.|He caught the baseball easily.|Baseball is popular in America.
-basket|a container made of woven material|Put the eggs in the basket.|She carries a picnic basket.|The basket is full of fruit.
-basketball|a game played by throwing a ball into a hoop|They play basketball after school.|She shoots the basketball well.|Basketball is my favorite sport.
-bathroom|the room with a toilet or shower|The bathroom is down the hall.|I wash my hands in the bathroom.|Our house has two bathrooms.
-bean|a small seed eaten as food|Rice and beans are common here.|She cooked beans for dinner.|This plant grows green beans.
-beat|to hit again and again or to win|Our team beat the champions.|My heart beats fast when running.|Beat the eggs with a fork.
-beautiful|very pretty to look at or hear|The sunset is beautiful tonight.|She wore a beautiful dress.|What a beautiful garden you have.
-become|to start to be something|She wants to become a doctor.|The weather became cold fast.|He became famous online.
-bedroom|the room where you sleep|My bedroom is upstairs.|Clean your bedroom today.|She reads in her bedroom.
-beef|the meat from a cow|We had beef for dinner.|This beef is very tender.|She does not eat beef.
-beer|a drink with alcohol made from grain|He ordered a cold beer.|My dad drinks beer on weekends.|This bar sells local beer.
-begin|to start something|Classes begin in September.|Let us begin the lesson now.|The movie begins at eight.
-behind|at the back of something|Hide behind the door.|The garden is behind the house.|She stood behind me in line.
-bell|an object that rings to give a signal|The school bell rang loudly.|Press the door bell once.|I heard the church bell.
-below|lower than something else|The temperature fell below zero.|Read the notes below the text.|Her apartment is below ours.
-belt|a band you wear around your waist|Fasten your seat belt please.|He wore a black leather belt.|My pants need a belt.
-beside|next to something or someone|Sit beside me at lunch.|The phone is beside the bed.|She walked beside her friend.
-better|more good than something else|This book is better than that one.|I feel better today.|She sings better than me.
-bicycle|a vehicle with two wheels you pedal|She rides her bicycle to work.|I got a bicycle for my birthday.|The bicycle has a flat tire.
-big|large in size|They live in a big house.|A big dog ran past us.|She has a big family.
-bill|a paper asking you to pay money|Pay the bill before Friday.|The waiter brought the bill.|Our electric bill is high.
-birth|the moment when a baby is born|What is your date of birth?|She gave birth to twins.|The birth happened at dawn.
-bit|a small piece or amount|I want a bit of cake.|Wait a bit, please.|The glass broke into bits.
-bite|to cut something with your teeth|The dog might bite strangers.|Take a bite of this apple.|She bit her lip nervously.
-blanket|a warm cover for a bed|Pull the blanket over you.|We sat on a blanket outside.|This blanket is very soft.
-block|a solid piece or a street square|Kids build towers with blocks.|The bank is one block away.|Ice formed a solid block.
-blouse|a shirt for women or girls|She wore a white blouse.|This blouse has blue flowers.|Her blouse is made of silk.
-blow|to push air out of your mouth|Blow out the candles now.|The wind blows hard today.|She blows on her hot soup.
-board|a flat piece of wood or a surface|Write the answer on the board.|He nailed the board to the wall.|Check the notice board for news.
-body|all the physical parts of a person|Exercise keeps your body strong.|The human body needs water.|She has paint on her body.
-bone|the hard white parts inside the body|The dog buried a bone.|He broke a bone in his arm.|Fish have many small bones.
-book|pages with words bound together to read|I am reading a good book.|She borrowed a book from the library.|This book has three hundred pages.
-bookstore|a shop that sells books|We met at the bookstore.|The bookstore closes at nine.|She bought a novel at the bookstore.
-bored|feeling tired because nothing is interesting|The kids felt bored at home.|I get bored in long meetings.|She looked bored during class.
-born|coming into life as a baby|I was born in June.|The baby was born healthy.|She was born in Brazil.
-borrow|to take something and return it later|Can I borrow your pen?|He borrowed a book from me.|Never borrow money from strangers.
-both|the two together|Both my parents work.|She ate both cookies.|They both arrived late.
-bottom|the lowest part of something|The keys are at the bottom.|Look at the bottom of the page.|The ship sank to the bottom.
-box|a container with flat sides|Put the toys in the box.|She opened the box carefully.|The box is made of cardboard.
-boy|a male child|The boy kicked the ball.|He is a smart little boy.|The boys play outside daily.
-brain|the organ inside your head that thinks|The brain controls the body.|Use your brain to solve it.|Sleep helps your brain rest.
-brave|not afraid of danger|The brave girl saved the cat.|He was brave during the storm.|Be brave and try again.
-break|to split something into pieces|Do not break the glass.|We take a break at noon.|She broke her pencil tip.
-breath|the air that goes in and out|Take a deep breath now.|He held his breath underwater.|Her breath smelled like mint.
-breathe|to take air into your lungs|Open the window and breathe.|She could hardly breathe.|Breathe slowly when you feel nervous.
-bright|giving a lot of light|The sun is very bright today.|She has a bright smile.|Turn on the bright lamp.
-brother|a male who shares your parents|My brother lives in Spain.|She has two older brothers.|His brother plays the guitar.
-brush|a tool with bristles for cleaning|I brush my teeth twice daily.|She bought a new hair brush.|He paints with a small brush.
-bucket|a round open container with a handle|Fill the bucket with water.|She carried a bucket of sand.|The bucket has a small hole.
-building|a structure with walls and a roof|That building has thirty floors.|They built a new building downtown.|The old building is a museum.
-bus|a large vehicle that carries people|I take the bus to school.|The bus arrives at eight.|She waited for the bus.
-business|work of buying and selling things|She runs her own business.|The family business sells bread.|Business is slow this month.
-busy|having many things to do|I am too busy to talk.|The roads are busy at five.|She keeps busy with work.
-butter|a soft yellow spread made from cream|Spread butter on the bread.|This butter tastes very fresh.|She melted butter in the pan.
-buy|to get something by paying money|I want to buy a new phone.|She buys fruit every week.|We bought tickets online.
-cabinet|a piece of furniture with doors for storage|The cups are in the cabinet.|She opened the kitchen cabinet.|The cabinet holds our files.
-cafe|a small restaurant for coffee and snacks|We met at a cafe downtown.|The cafe serves great coffee.|She works at a cafe.
-cake|a sweet baked food for celebrations|We ate cake at the party.|She baked a chocolate cake.|Blow the candles on your cake.
-call|to phone someone or give a name|Call me when you arrive.|We call him Jimmy.|She called the doctor today.
-camera|a device for taking photos|She took photos with her camera.|My phone has a good camera.|He bought a new camera.
-camp|a place where people stay in tents|We slept at a camp by the lake.|The kids go to summer camp.|They set up camp before dark.
-candle|a stick of wax that burns to give light|She lit a candle for dinner.|The candle burned all night.|Blow out the candle, please.
-cap|a soft hat with a front part|He wears a red cap.|Put on your cap; it is sunny.|She lost her baseball cap.
-captain|the leader of a team or ship|The captain led the team well.|She is the captain of the ship.|The captain gave orders calmly.
-car|a vehicle with four wheels|He drives a red car.|Our car needs new tires.|She parked the car outside.
-care|attention and help given to someone|She takes care of her sister.|Handle the glass with care.|I do not care about sports.
-carefully|in a way that avoids mistakes|Drive carefully in the rain.|She listened carefully to the story.|Walk carefully on the ice.
-carrot|a long orange vegetable|Rabbits love to eat carrots.|She cut the carrot into sticks.|I add carrots to the soup.
-cart|a small vehicle you push for carrying|She pushed the shopping cart.|The cart was full of food.|Return the cart to the store.
-case|a container or an example situation|Keep your glasses in this case.|In that case, call me.|The police studied the case.
-castle|a large old stone building for kings|The castle stands on the hill.|We visited an old castle.|Knights lived in the castle.
-catch|to grab something moving|Catch the ball with two hands.|I catch the bus at seven.|She caught a cold last week.
-ceiling|the top inside surface of a room|A fan hangs from the ceiling.|The ceiling is painted white.|Water leaked from the ceiling.
-celebrate|to do something fun for a special day|We celebrate her birthday tonight.|They celebrated with a big dinner.|Let us celebrate the good news.
-cent|a coin worth one hundredth of a dollar|It costs ninety-nine cents.|I found a cent on the floor.|Save every cent you earn.
-century|a period of one hundred years|The church is a century old.|This century brought new technology.|The castle is five centuries old.
-certain|sure about something|I am certain she is right.|He felt certain about the plan.|Are you certain of the time?
-chair|a seat with a back for one person|Sit on the chair, please.|She pulled a chair to the table.|This chair is very comfortable.
-chance|a possibility to do something|Give me a chance to try.|There is a chance of rain.|He had one last chance.
-channel|a station on television|Change the channel, please.|Her favorite channel shows cartoons.|This channel has good movies.
-character|a person in a story or a quality of someone|The main character is a brave girl.|He is a funny character.|My favorite character dies early.
-charge|to ask money for something or give power|They charge ten dollars for entry.|I charge my phone at night.|The hotel charged us for parking.
-check|to look at something to be sure|Check the door is locked.|Let me check the price first.|I will check my email now.
-cheese|a solid food made from milk|I like cheese on my sandwich.|She bought cheese at the market.|Mice are said to love cheese.
-cherry|a small round red fruit|She put a cherry on the cake.|Cherries are sweet and red.|We picked cherries in June.
-chest|the front of the body above the stomach|He felt pain in his chest.|The treasure chest is heavy.|She keeps clothes in a chest.
-child|a young person, a son or daughter|The child plays in the yard.|She has one child at school.|Every child needs love.
-chin|the bottom part of the face|He rubbed his chin thinking.|Food fell on her chin.|The boxer has a strong chin.
-chocolate|a sweet brown food made from cocoa|She loves dark chocolate.|I bought chocolate for the kids.|Hot chocolate warms you up.
-choice|the act of picking between options|You made a good choice.|We had no choice but wait.|The menu offers many choices.
-church|a building where Christians pray|They go to church on Sunday.|The church bells ring at noon.|Our church is very old.
-circle|a round shape like a ring|Draw a circle on the paper.|We sat in a circle.|The kids ran in a circle.
-class|a group of students or a lesson|Our class has thirty students.|The math class starts at nine.|She missed class yesterday.
-classmate|a person in the same class as you|My classmate helped me study.|She sits beside her classmate.|I met an old classmate today.
-clean|not dirty or to remove dirt|Keep your room clean.|She cleans the kitchen daily.|I need to clean my shoes.
-clearly|in a way that is easy to see or understand|Speak clearly, please.|I clearly remember that day.|The sign is clearly visible.
-click|to press a button on a computer|Click the blue button to start.|She clicked the link in the email.|Click here to see more.
-clock|a device that shows the time|The clock on the wall stopped.|I look at the clock often.|The clock shows three thirty.
-close|to shut something or being near|Please close the window.|The store closes at ten.|We live close to the beach.
-closet|a small room or cabinet for clothes|My shirts hang in the closet.|She hid in the closet.|The closet is full of shoes.
-clothes|the things you wear on your body|She washed her clothes today.|I bought new clothes for school.|Hang the clothes outside.
-cloudy|with many clouds in the sky|The sky is cloudy this morning.|It stayed cloudy all day.|Cloudy weather is good for walking.
-club|a group of people with a shared interest|She joined a chess club.|The music club meets on Fridays.|Our club has fifty members.
-coat|a warm piece of clothing with sleeves|Wear a coat; it is cold.|She hung her coat by the door.|His coat has big pockets.
-coin|a flat round piece of metal money|She dropped a coin in the box.|I collect old coins.|He flipped a coin to decide.
-collar|the part of a shirt around the neck|His collar was white and clean.|The dog wears a red collar.|Button your collar up.
-collect|to gather things together over time|She collects stamps from many countries.|We collect shells at the beach.|He collects old coins.
-color|red, blue, green and similar things|My favorite color is blue.|What color is your car?|She colored the picture red.
-come|to move toward the speaker|Come here, please.|She came to my party.|Come with me to the store.
-common|usual or shared by many people|This name is very common.|We share a common hobby.|Colds are common in winter.
-company|a business or being with someone|She works for a big company.|I enjoy your company tonight.|The company sells phones.
-complete|having all parts or to finish|She completed the puzzle fast.|The form is now complete.|I completed my homework early.
-concert|a show where musicians play live|We went to a rock concert.|The concert starts at eight.|She sang at the concert.
-connect|to join two things together|Connect the cable to the TV.|The bridge connects two towns.|I connect my phone to wifi.
-continue|to keep going without stopping|Please continue reading the book.|The rain continued all night.|She continued walking home.
-conversation|talking between two or more people|We had a long conversation.|Their conversation was about music.|She joined our conversation.
-cookie|a small sweet flat baked food|I ate a cookie with milk.|She baked cookies for us.|The jar is full of cookies.
-copy|to make something the same as another|Copy the sentence into your notebook.|She copied the answer from me.|Make a copy of this key.
-corn|a yellow grain plant used as food|We ate corn on the grill.|Farmers grow corn in the field.|I like corn in my salad.
-correct|right or to fix a mistake|Your answer is correct.|The teacher corrected my test.|Check if the time is correct.
-cotton|a soft white plant fiber for cloth|This shirt is made of cotton.|Cotton grows in warm places.|The towel is pure cotton.
-cough|to push air out loudly from the throat|He has a bad cough.|Cover your mouth when you cough.|She coughed all night long.
-count|to say numbers in order|Count from one to ten.|She counted the money twice.|Can you count the stars?
-country|a nation or land with its own government|Brazil is a big country.|She visits a new country yearly.|Which country do you like?
-course|a set of lessons or a direction|I took an English course.|The course lasts six weeks.|She finished the course early.
-cover|to put something over another thing|Cover the pot with a lid.|She covered her face with hands.|Snow covered the whole field.
-crack|a line where something splits|The wall has a long crack.|I cracked an egg for breakfast.|Be careful, the ice may crack.
-crash|a violent hit between things|Two cars crashed on the road.|The plane crashed into the sea.|I heard a crash outside.
-cream|a soft thick part of milk or lotion|She put cream in her coffee.|Use cream on dry skin.|The cake has whipped cream.
-credit|money you can borrow or praise given|She bought it on credit.|Give him credit for trying.|His credit card is full.
-crime|an act that breaks the law|Stealing is a crime.|The city has little crime.|He reported the crime fast.
-cross|to go from one side to the other|Look both ways before you cross.|She crossed the street slowly.|We crossed the river by boat.
-crowded|with too many people in a place|The bus was crowded this morning.|The beach gets crowded on weekends.|The party was loud and crowded.
-cry|to let tears fall from your eyes|The baby cries at night.|Do not cry over small things.|She cried at the sad movie.
-cupboard|a cabinet in the kitchen for storing|The plates are in the cupboard.|Open the cupboard and look.|The cupboard is full of cups.
-curtain|cloth that hangs over a window|Close the curtains at night.|The curtains are light blue.|She opened the curtains for light.
-cushion|a soft pillow for sitting|She put a cushion on the chair.|The sofa has soft cushions.|He sat on the floor cushion.
-cut|to divide something with a sharp tool|Cut the bread into slices.|She cut her finger cooking.|He cuts the grass weekly.
-cycle|a series of events that repeat|Life has a natural cycle.|The seasons form a cycle.|He rides a cycle to work.
-dad|an informal word for father|My dad cooks on Sundays.|Her dad works at a bank.|Ask your dad for help.
-dance|to move your body to music|They dance at every party.|She learned to dance salsa.|We danced all night long.
-danger|something that can hurt you|Stay away from danger.|Fire is a real danger.|The sign warns of danger.
-dark|with little or no light|The room was dark at night.|She is afraid of the dark.|It gets dark at six.
-date|a day on the calendar or a meeting|What is the date today?|Save the date for the party.|They went on a date.
-day|the time when the sun is up|Have a nice day!|She works five days a week.|The day was hot and long.
-deaf|not able to hear|The deaf man uses sign language.|Her grandmother is nearly deaf.|Deaf people read lips well.
-dear|loved or valued a lot|She is a dear friend of mine.|Dear Sir, I write to you.|Her daughter is very dear.
-death|the end of life|The family cried after his death.|The news reported her death.|Death is part of life.
-deep|going far down from the top|The pool is very deep here.|Take a deep breath slowly.|The well is fifty meters deep.
-degree|a level of study or unit of measure|She has a degree in law.|The temperature dropped five degrees.|He earned his degree last year.
-delicious|with a very good taste|This soup is delicious.|She cooked a delicious dinner.|The cake smells delicious.
-dentist|a doctor who fixes teeth|I go to the dentist yearly.|The dentist checked her teeth.|My dentist is very gentle.
-department|a part of a company or school|She works in the sales department.|The shoe department is upstairs.|Each department has a manager.
-describe|to say what something is like|Describe your best friend to me.|She described the man to police.|Can you describe the picture?
-design|a plan or drawing for making something|The design of the car is modern.|She works in graphic design.|They showed a new design.
-dessert|sweet food eaten after a meal|We had ice cream for dessert.|What dessert did you order?|She baked dessert for guests.
-detail|a small part or fact about something|Tell me every detail.|The report has many details.|Check the details before signing.
-diary|a book where you write daily life|She writes in her diary nightly.|I keep a diary since January.|Her diary holds all secrets.
-die|to stop living|Plants die without water.|My grandfather died last year.|Many fish died in the lake.
-difference|the way two things are not the same|What is the difference between them?|I can see a big difference.|There is little difference in price.
-different|not the same|They have different ideas.|She wears different styles.|My taste is different from yours.
-dig|to make a hole in the ground|The dog digs in the yard.|They dug a hole for the tree.|Kids love to dig sand.
-dinner|the main evening meal|We have dinner at seven.|Mom cooks dinner every night.|Come over for dinner tomorrow.
-direction|the way something moves or points|He walked in the wrong direction.|Which direction is the beach?|Ask her for directions to town.
-director|the person who manages or leads|The director made a great film.|She is the school director.|The director gave new orders.
-dirty|not clean|Your shoes are very dirty.|Wash your dirty hands now.|The floor got dirty fast.
-discover|to find something for the first time|Scientists discover new species.|We discovered a hidden beach.|She discovered a talent for art.
-discussion|talking about a topic seriously|We had a discussion about money.|The class had a good discussion.|Their discussion became heated.
-disease|a sickness or illness|Doctors fight disease daily.|The disease spread quickly.|Clean water prevents disease.
-distance|how far two things are apart|The distance is about five miles.|We walked a long distance.|Keep a safe distance from cars.
-divide|to split into parts|Divide the cake into four pieces.|We divided the work between us.|Six divided by two is three.
-doctor|a person who treats sick people|Go see a doctor today.|The doctor gave me medicine.|She wants to be a doctor.
-document|a paper or file with information|Sign the document at the bottom.|She sent the document by email.|This document is very important.
-doll|a toy that looks like a baby|The girl plays with her doll.|She collects old dolls.|My doll has brown hair.
-dolphin|a smart sea animal that swims fast|Dolphins jump out of the water.|We saw dolphins on the boat.|The dolphin is very playful.
-door|the thing you open to enter a room|Close the door behind you.|Someone knocked on the door.|She locked the door at night.
-double|twice as much or two of something|I want a double burger.|The price doubled this year.|Fold the paper in double.
-doubt|a feeling of not being sure|I have doubts about the plan.|There is no doubt she won.|She doubted his story.
-downstairs|on a lower floor of a building|The kitchen is downstairs.|She ran downstairs for breakfast.|Come downstairs right now.
-dozen|a group of twelve things|I bought a dozen eggs.|She ordered two dozen roses.|A dozen people came.
-drama|a serious play or exciting event|She loves drama on TV.|The play is a family drama.|Too much drama at school.
-draw|to make pictures with a pen|She draws animals very well.|Draw a house on the paper.|I like to draw faces.
-drawing|a picture made with a pen or pencil|Her drawing won a prize.|The kid made a drawing of us.|I hung her drawing up.
-dress|a piece of clothing for women or girls|She wore a red dress.|The dress fits her perfectly.|I bought a dress for the party.
-drive|to control a car or vehicle|She drives to work daily.|He learned to drive last year.|Drive slowly in the rain.
-driver|a person who drives a vehicle|The bus driver waved at us.|She is a careful driver.|The taxi driver knows the city.
-drug|a medicine or an illegal substance|The doctor gave me a drug.|Never take illegal drugs.|This drug helps my headache.
-dry|not wet or to remove water|The clothes are dry now.|Dry your hands on the towel.|The desert is very dry.
-due|expected to happen or paid|The rent is due on Monday.|Her baby is due in March.|The report is due tomorrow.
-dull|not bright or not interesting|The movie was long and dull.|The knife is too dull to cut.|The sky looks dull today.
-dust|tiny bits of dry dirt in the air|The shelf is covered in dust.|She wiped dust off the table.|Dust floated in the sunlight.
-each|every one of a group|Each student has a book.|They each got a gift.|Each day brings new work.
-eagle|a large bird that hunts|The eagle flew over the mountain.|We saw an eagle near the lake.|The eagle has sharp eyes.
-ear|the part of the body you hear with|She whispered in my ear.|My ear hurts today.|He pulled the dog's ear.
-earn|to get money for your work|She earns good money teaching.|He earns a salary monthly.|Hard work earns respect.
-east|the direction where the sun rises|The sun rises in the east.|They live east of the city.|Wind blew from the east.
-eat|to put food in your mouth and swallow|We eat dinner at seven.|She eats fruit every morning.|The baby is eating well.
-edge|the outside line of something|Stand back from the edge.|The cup sits at the edge.|She lives on the edge of town.
-effect|a result of something|The medicine had a good effect.|The storm had a bad effect.|Music has a calming effect.
-egg|an oval object from birds you can eat|I eat an egg for breakfast.|She boiled an egg quickly.|The hen laid an egg.
-eighteen|the number after seventeen|She turned eighteen last week.|Eighteen students passed the exam.|The store opens at eighteen hundred hours.
-eighty|the number eight times ten|My grandpa is eighty years old.|She drove eighty miles today.|The book costs eighty dollars.
-elbow|the joint in the middle of your arm|He hurt his elbow playing ball.|Put your elbows off the table.|She touched her elbow gently.
-electric|working with electricity|We bought an electric car.|The electric bill is high.|She plays electric guitar.
-elevator|a machine that lifts people between floors|Take the elevator to the top.|The elevator is broken today.|We rode the elevator up.
-else|other or different from what was said|Do you want anything else?|Who else is coming tonight?|Eat your food or else.
-email|a message sent by computer|Send me an email tomorrow.|She checks email every morning.|I got your email last night.
-end|the last part of something|The movie has a sad end.|We waited until the end.|The road ends at the beach.
-energy|the power to move and do things|I have no energy today.|The sun gives us energy.|Kids have a lot of energy.
-engineer|a person who designs machines or structures|The engineer built a bridge.|She works as an engineer.|An engineer fixed the machine.
-enjoy|to like doing something very much|I enjoy swimming in the sea.|She enjoys cooking for friends.|We enjoyed the party a lot.
-enter|to go into a place|Enter the room quietly.|Press enter to submit.|He entered the building fast.
-envelope|a paper cover for a letter|Put the letter in the envelope.|She sealed the envelope tight.|The envelope arrived today.
-equal|the same in amount or value|Two plus two equals four.|All people deserve equal rights.|Cut the cake in equal parts.
-equipment|the tools needed for an activity|We bought camping equipment.|The gym has new equipment.|Check your equipment before starting.
-error|a mistake in something|There is an error in the report.|She found an error in the code.|Correct your errors, please.
-especially|more than usual or mainly|I love music, especially jazz.|It is especially hot today.|She cooks especially well.
-even|used to show surprise or make stronger|Even kids can do this.|He did not even say hello.|The number two is even.
-evening|the time between afternoon and night|We take walks in the evening.|Good evening, everyone.|The evening air feels cool.
-ever|at any time in your life|Have you ever been to Paris?|Nothing ever happens here.|That was the best party ever.
-everybody|every person in a group|Everybody loves pizza.|Is everybody ready to go?|She said hi to everybody.
-everyone|all people in a group|Everyone stood up for the song.|I want everyone to be happy.|Everyone knows her name.
-everything|all things in a group|Everything in the store is cheap.|She forgot everything we said.|Everything will be all right.
-exact|completely correct with no error|Tell me the exact time.|That is the exact same shirt.|What is the exact address?
-exam|a test of knowledge at school|The final exam is on Friday.|I studied hard for the exam.|She passed the exam easily.
-excellent|very good or the best|The food was excellent tonight.|She did an excellent job.|Your English is excellent.
-except|not including something|Everyone came except John.|I like all fruits except banana.|The shop is open except Sundays.
-excited|feeling very happy and eager|The kids are excited about the trip.|She felt excited for the concert.|He is excited to start work.
-excuse|a reason given for a mistake|She made an excuse for being late.|Excuse me, where is the bank?|That excuse is not good enough.
-exit|the way out of a place|Find the nearest exit now.|The exit is on the left.|She took the exit quickly.
-expensive|costing a lot of money|This watch is too expensive.|Dinner at that place is expensive.|She bought an expensive bag.
-experience|knowledge from doing things or an event|She has years of experience.|Traveling is a great experience.|I want more work experience.
-explore|to travel around to learn about a place|We explored the old castle.|Kids love to explore the forest.|She explored the city alone.
-extra|more than usual or needed|Take an extra jacket tonight.|She earns extra money tutoring.|There is extra food in the fridge.
-eyebrow|the line of hair above the eye|She raised one eyebrow slowly.|His eyebrows are thick and dark.|The makeup colors her eyebrows.
-face|the front part of your head|Wash your face with soap.|She has a kind face.|He turned his face away.
-factory|a building where things are made|Cars are made in a factory.|The factory employs many people.|She works at a food factory.
-fair|treating everyone the same way|The judge was fair to all.|It is not fair to cheat.|We went to the county fair.
-false|not true or not real|The answer is false.|He gave a false name.|False rumors spread fast.
-familiar|easy to recognize because known|Her voice sounds familiar.|This street looks familiar.|I am familiar with the area.
-famous|known by many people|She is a famous singer.|He became famous online.|That restaurant is famous for pizza.
-fantastic|extremely good or wonderful|We had a fantastic vacation.|The view is fantastic tonight.|You look fantastic in that dress.
-fare|the money you pay to travel|The bus fare is two dollars.|She paid the taxi fare.|Train fares went up.
-farm|land where food or animals grow|They live on a farm.|The farm has many cows.|We visited a farm in summer.
-fashion|popular styles of clothes|She works in the fashion industry.|This dress is out of fashion.|Fashion changes every year.
-fat|having a lot of body mass|The cat is fat and lazy.|She cooked the meat fat.|He got fat eating junk food.
-fault|responsibility for a mistake|It was my fault we lost.|The accident was her fault.|Sorry, that was my fault.
-favor|a kind act to help someone|Can you do me a favor?|She asked a favor of him.|He returned the favor later.
-fear|the feeling of being afraid|She has a fear of spiders.|He faced his fear bravely.|Fear kept me awake.
-feature|an important part or quality|The phone has a new feature.|Her best feature is her smile.|This app has many features.
-feel|to sense something with your body or heart|I feel tired today.|She feels happy at home.|He felt the cold wind.
-feeling|an emotion you have inside|I have a good feeling today.|She shared her feelings with me.|That is a strange feeling.
-festival|a public party or celebration|The music festival is in June.|We went to a food festival.|The festival lasts three days.
-few|a small number of things|Only a few people came.|She has few friends here.|A few days passed quietly.
-fifteen|the number after fourteen|She is fifteen years old.|The bus leaves in fifteen minutes.|Fifteen kids joined the class.
-fifty|the number five times ten|He is fifty years old.|It costs fifty dollars.|Fifty people attended the meeting.
-fight|to try to hurt or defeat someone|The boys fight over the ball.|She fought for her rights.|They had a big fight.
-file|a collection of information or papers|Save the file on your computer.|She opened the file folder.|The file has all records.
-film|a movie or thin layer|We watched a good film.|The film was two hours long.|She directed a short film.
-finally|at last, after a long time|The train finally arrived.|She finally finished her book.|Finally, we can eat dinner.
-find|to see something after looking|I cannot find my keys.|She found a great job.|We found the answer online.
-finger|one of the five parts of your hand|She wore a ring on her finger.|He cut his finger while cooking.|Point with your finger.
-fire|hot flames that burn things|The fire warmed the room.|There was a fire in the kitchen.|She lit a fire outside.
-firm|not soft or very strong|The bed is firm and comfortable.|She gave a firm answer.|Hold the rope firm and tight.
-first|coming before all others|She finished first in the race.|This is my first day here.|First, wash your hands.
-fit|to be the right size or be healthy|These shoes fit perfectly.|She works out to stay fit.|The jacket does not fit well.
-fix|to repair something broken|He fixed the broken chair.|Can you fix my phone?|She fixed the leaking tap.
-flame|the burning part of a fire|The candle flame flickered.|Flames rose from the fire.|The flame is hot and bright.
-flash|a sudden bright light|A flash of lightning lit the sky.|She took a photo with a flash.|The news flashed on the screen.
-flavor|the taste of a food or drink|This soup has a rich flavor.|What flavor is your favorite?|The flavor reminds me of home.
-float|to stay on the surface of water|Boats float on the lake.|She floats on her back.|The balloon floats in the air.
-floor|the flat surface you walk on|Sweep the floor every day.|She dropped her phone on the floor.|The floor is made of wood.
-flour|white powder used to make bread|Mix flour with water to make dough.|She bought a bag of flour.|The recipe needs two cups of flour.
-flower|a plant that has colored petals|She picked a flower for mom.|The garden has many flowers.|Roses are my favorite flower.
-fly|to move through the air or an insect|Birds fly in the sky.|She flies to London tomorrow.|The fly landed on the food.
-fold|to bend something flat|Fold the paper in half.|She folded the clothes neatly.|Fold the dough gently.
-folk|people or traditional style|Folk music is popular here.|The folk dance was beautiful.|Old folk tell great stories.
-fond|liking someone or something a lot|She is fond of her teacher.|He is fond of chocolate cake.|They are fond of each other.
-fool|a person who does silly things|Do not be a fool.|He acted like a fool.|She fooled him easily.
-football|a game played with a ball and feet|They play football every weekend.|He kicked the football high.|Football is popular worldwide.
-for|meant for someone or something|This gift is for you.|She works for a big company.|I waited for an hour.
-forehead|the part of the face above the eyes|She has a small forehead.|He wiped his forehead sweating.|The hat covered her forehead.
-forest|a large area with many trees|We walked through the forest.|The forest is dark and quiet.|Animals live in the forest.
-forget|to not remember something|I forgot my umbrella today.|Do not forget to call me.|She forgot her keys at work.
-fork|a tool with points for eating|Use a fork to eat the pasta.|The fork is on the left.|She held a fork and knife.
-form|a shape or a paper to fill|Fill in this form please.|The form asks your name and age.|Ice formed on the lake.
-former|before now or earlier|The former president visited us.|He is a former teacher here.|The former building was torn down.
-forward|in the direction in front|Look forward to your visit.|She leaned forward to listen.|Step forward, please.
-fourteen|the number after thirteen|She is fourteen years old.|Fourteen days passed slowly.|He counts to fourteen.
-fourth|the one after third|She came fourth in the race.|Today is the fourth of July.|He got a fourth helping.
-frame|the border around a picture|The photo is in a nice frame.|She bought a wooden frame.|He fixed the picture frame.
-freedom|the right to do what you want|They fought for freedom.|She values her freedom deeply.|Everyone deserves freedom.
-fresh|new or not old|Buy fresh bread in the morning.|The air is fresh after rain.|She picked fresh flowers.
-fridge|a cold box for keeping food|Put the milk in the fridge.|She opened the fridge for a snack.|The fridge is full of food.
-friendly|kind and nice to people|She is very friendly to everyone.|The dog is friendly and calm.|We had a friendly chat.
-frighten|to make someone feel scared|Loud noises frighten the baby.|The movie did not frighten her.|Do not frighten the cat.
-from|showing where something starts or comes|I am from Brazil.|She walked from home to school.|The gift is from my friend.
-front|the part that faces forward|Sit in the front seat.|The front door is locked.|She stood in front of me.
-fruit|the sweet part of plants you eat|She eats fruit for breakfast.|The fruit bowl is empty.|Fresh fruit is healthy.
-fuel|material burned to make energy|The car needs more fuel.|Wood is used as fuel.|Fuel prices went up.
-fun|enjoyment or pleasure|We had fun at the party.|It is fun to learn new things.|The game was a lot of fun.
-funny|making people laugh or strange|He told a funny joke.|That is a funny hat.|She made a funny face.
-furniture|things like chairs and tables|We bought new furniture.|The room has old furniture.|She moved the furniture around.
-future|the time that has not come yet|I plan for the future.|The future looks bright.|She dreams about the future.
-gallery|a place where art is shown|We visited the art gallery.|The gallery shows new paintings.|She works at a gallery.
-game|an activity you play for fun|We played a board game.|The game was very exciting.|She won the game easily.
-garbage|things you throw away|Take out the garbage tonight.|The garbage smells bad.|Put the garbage in the bin.
-garlic|a white strong-smelling plant for cooking|She added garlic to the sauce.|Garlic keeps vampires away.|I chopped some garlic cloves.
-gate|a door in a fence or wall|Open the gate and come in.|The garden gate is old.|She closed the gate behind her.
-general|about all or most things|In general, I agree with you.|The general idea is clear.|He gave a general answer.
-gentle|soft and kind|The dog is gentle with kids.|She has a gentle voice.|Be gentle with the baby.
-geography|the study of Earth and places|She studies geography at school.|Geography teaches about rivers.|I like learning geography.
-ghost|a dead person's spirit|Do you believe in ghosts?|The ghost story scared us.|She dressed as a ghost.
-gift|something you give to someone|She gave me a nice gift.|The gift is wrapped in paper.|He has a gift for music.
-giraffe|a tall animal with a long neck|Giraffes eat leaves from tall trees.|The giraffe has a long neck.|We saw giraffes at the zoo.
-girlfriend|a girl or woman you love romantically|He introduced his girlfriend to us.|She is my girlfriend now.|His girlfriend lives nearby.
-glad|happy about something|I am glad you came.|She is glad to help.|We were glad to see you.
-glasses|something worn to help you see|He wears glasses to read.|I lost my glasses today.|She cleaned her glasses carefully.
-glove|a cover for your hand|Put on your gloves; it is cold.|She wore leather gloves.|He lost a glove outside.
-go|to move from one place to another|We go to school by bus.|She goes to work early.|Let us go to the park.
-goat|a farm animal with horns that eats grass|The goat climbed the rocky hill.|We milk the goat every morning.|The goat ate my newspaper.
-golden|having the color of gold|The sunset was golden tonight.|She wore a golden necklace.|He has a golden retriever.
-golf|a game where you hit a ball into holes|He plays golf on weekends.|The golf course is nearby.|She hit the golf ball far.
-goodbye|a word you say when leaving|Say goodbye to your friends.|She waved goodbye at the door.|We said goodbye at the airport.
-goose|a large bird like a duck|The goose swam in the pond.|We saw a goose at the farm.|The goose chased the kids.
-government|the group that leads a country|The government built new schools.|She works for the government.|The government changed the law.
-grab|to take something quickly with your hand|Grab your bag and run.|He grabbed my arm firmly.|She grabbed the last cookie.
-grain|small seeds used for food like rice|Rice is a common grain.|The farmer grows grain.|Eat more whole grains.
-grammar|the rules of how language works|She studies English grammar.|Grammar helps you write well.|The teacher checks our grammar.
-grandchild|a son or daughter of your child|Their grandchild visits on Sundays.|She has five grandchildren.|He loves his grandchildren.
-grandfather|the father of your father or mother|My grandfather tells great stories.|Her grandfather is ninety.|He visits his grandfather weekly.
-grandparent|a father or mother of your parent|My grandparents live nearby.|She respects her grandparents.|Grandparents often spoil kids.
-grass|the green plants covering the ground|The grass needs cutting today.|She sat on the grass.|Grass grows fast in spring.
-gray|a color between black and white|The sky is gray today.|She has gray hair now.|He wore a gray suit.
-great|very good or very big|We had a great time.|She did a great job.|That is a great idea.
-greet|to say hello to someone|She greeted us at the door.|He greeted me with a smile.|We greeted the guests warmly.
-grocery|food and items you buy at a store|She bought groceries for the week.|I put the groceries away.|The grocery store is nearby.
-group|a number of people or things together|We worked in a group of five.|The group met at the park.|Join our study group.
-guard|a person who protects a place|The guard checked our tickets.|A guard stands at the gate.|The guard watched the door.
-guess|to give an answer without knowing|Take a guess at the answer.|I guessed the right number.|She guessed his age correctly.
-guide|a person or book that shows the way|The guide showed us the city.|She bought a travel guide.|A guide led us safely.
-gum|sweet rubber you chew|She chewed gum during class.|The gum lost its flavor.|He blew a bubble with gum.
-guy|an informal word for a man|He is a nice guy.|That guy works at the gym.|I met a guy at the party.
-gym|a place to exercise your body|She goes to the gym daily.|I lift weights at the gym.|The gym opens at six.
-hair|the things growing on your head|She brushed her hair carefully.|He has long black hair.|Cut your hair; it is too long.
-half|one of two equal parts|Cut the apple in half.|She ate half the cake.|It is half past three.
-ham|meat from a pig's leg|We ate ham for dinner.|She put ham on the sandwich.|The ham is salty and good.
-hamburger|a round flat meat in bread|He ordered a hamburger and fries.|The hamburger was juicy.|She made hamburgers for lunch.
-hand|the part at the end of your arm|Hold my hand tightly.|She washed her hands well.|He raised his hand in class.
-handle|to deal with something|She handles stress very well.|He handled the problem calmly.|I can handle it myself.
-hang|to put something on a hook|Hang your coat on the hook.|She hung the picture on the wall.|Hang the clothes outside.
-happen|to take place or occur|What happened last night?|It happened at the store.|Nothing happened today.
-harbor|a place where ships stay safe|The ship came into the harbor.|We watched boats in the harbor.|The harbor is calm today.
-hardly|almost not|I can hardly hear you.|She hardly sleeps at night.|We hardly ever eat out.
-hat|a covering for your head|Put on your hat; it is cold.|She wore a red hat.|He bought a baseball hat.
-hate|to dislike something very much|I hate washing dishes.|She hates cold weather.|He hates being late.
-he|the word for a male person|He is my brother.|He works at a bank.|He loves soccer.
-headache|a pain in your head|I have a bad headache.|She took medicine for her headache.|Bright lights give me headaches.
-healthy|good for your body|Eat healthy food every day.|She is very healthy and strong.|Exercise keeps you healthy.
-hear|to use your ears to sense sound|I hear music outside.|She heard the phone ring.|Did you hear that noise?
-heat|the feeling of being hot|The heat made me sweat.|She turned up the heat.|The heat was unbearable.
-heaven|the place where good people go after death|Some believe in heaven.|She prayed for heaven.|Heaven must be beautiful.
-heel|the back part of your foot|My heel hurts after walking.|She wore high heels.|The shoe rubbed her heel.
-helicopter|a flying machine with blades|The helicopter landed on the roof.|We saw a helicopter overhead.|She flew the helicopter safely.
-hello|a word you say to greet|Say hello to your aunt.|She said hello warmly.|Hello, how are you?
-help|to give aid or assistance|Can you help me carry this?|She helped me with homework.|I need help with math.
-hen|a female chicken|The hen laid three eggs.|She feeds the hens daily.|The hen clucked loudly.
-herb|a plant used for cooking or medicine|She added herbs to the soup.|Basil is a common herb.|I grow herbs on my windowsill.
-here|in this place|Come here right now.|She lives here alone.|Put the box here.
-hers|belonging to her|The book is hers.|That car is hers.|Is this coat hers?
-hey|a word you say to get attention|Hey, look at this!|Hey, how are you doing?|Hey, wait for me.
-hide|to put something where it cannot be seen|Hide the candy from the kids.|She hid the key under the mat.|Do not hide from me.
-high|far above the ground|The mountain is very high.|She jumped high in the air.|The price is too high.
-hill|a small mountain|We climbed the hill together.|The house sits on a hill.|She rolled down the hill.
-himself|the male person, himself|He did it all by himself.|He hurt himself playing ball.|He bought himself a gift.
-hire|to pay someone to work|We hired a new teacher.|She hired a driver for the trip.|They hired him for his skill.
-his|belonging to him|That book is his.|His car is red.|I met his brother today.
-hit|to strike something with force|He hit the ball hard.|She hit her head on the door.|The car hit the wall.
-hockey|a game played on ice with sticks|They play hockey in winter.|Hockey is popular in Canada.|She watched hockey on TV.
-hole|an opening in something|There is a hole in my sock.|The dog dug a hole.|I fell into a hole.
-holiday|a day off for celebration|Christmas is a big holiday.|We go on holiday in July.|The office is closed on holidays.
-home|the place where you live|She stays home on weekends.|Welcome home, honey.|Home is where the heart is.
-honest|telling the truth|Be honest with me.|She is an honest person.|Give me an honest answer.
-honor|respect given to someone|It was an honor to meet you.|They gave him honors for bravery.|She won honors at school.
-hood|a cover for your head or the car's front|Put up your hood; it is raining.|She wears a hood in winter.|Open the hood to check the engine.
-hope|to want something good to happen|I hope you feel better.|She hopes to visit Japan.|We hope for good weather.
-horn|a hard point on an animal's head|The bull has sharp horns.|The truck honked its horn.|She blew the horn loudly.
-horse|a large animal you can ride|She rides a horse on weekends.|The horse ran fast.|He fed the horse carrots.
-hospital|a place where sick people go|She was born in a hospital.|I visited her at the hospital.|The hospital is two blocks away.
-hot|very warm or with pepper|The soup is too hot to eat.|It is hot today.|Careful, the stove is hot.
-hour|sixty minutes|I waited an hour for her.|The movie lasts two hours.|She arrives in an hour.
-household|all the people living in one house|We are a household of five.|Each household has one vote.|The household chores are done.
-how|in what way|How are you today?|How do you make this dish?|How much is this?
-however|but or in spite of that|It is cold; however, we went out.|However, I disagree.|She tried hard; however, she failed.
-huge|very big|The elephant is huge.|We saw a huge wave.|She made a huge mistake.
-humor|the quality of being funny|He has a good sense of humor.|Her humor makes everyone laugh.|I appreciate dry humor.
-hungry|wanting to eat|I am hungry after work.|She was hungry for breakfast.|The kids are always hungry.
-hunt|to chase and kill animals or look for things|They hunt deer in the forest.|I hunt for my keys daily.|She hunts for a new job.
-hurt|to cause pain|Did I hurt your feelings?|She hurt her knee playing ball.|It hurts to walk.
-hut|a small simple house|They built a hut in the woods.|She lives in a beach hut.|The hut was made of wood.
-idea|a thought or plan in your mind|That is a great idea.|She had an idea for a game.|His idea changed everything.
-ideal|perfect or the best possible|This is the ideal place to live.|The weather was ideal for a walk.|She has an ideal job.
-if|used to talk about things that might happen|If it rains, we stay home.|If you are hungry, eat.|If I had money, I would travel.
-ill|not feeling well|She is ill today.|He stayed home because he was ill.|The child became ill.
-image|a picture or photo|Look at this image of my family.|She drew an image of a cat.|The image is blurry.
-imagine|to make a picture in your mind|Imagine a world without war.|I can imagine the story easily.|Just imagine the possibilities.
-immediately|right now without waiting|Come here immediately.|She answered immediately.|I went to bed immediately.
-impossible|not able to happen|It is impossible to fly.|Nothing is impossible.|That task seems impossible.
-in|inside something or during a time|She lives in a house.|Put the key in the pocket.|I read a book in bed.
-inch|a small unit of length|The table is twelve inches wide.|She grew an inch this year.|He moved an inch closer.
-income|the money you earn|Her income is high this year.|He has a steady income.|We live on a small income.
-indeed|really or in fact|She is indeed very smart.|Indeed, that is true.|It is indeed a great day.
-index|a list that helps you find information|Check the index for the page.|The index has all topics.|Use the index to find it.
-indoor|inside a building|We play indoor games on rainy days.|The indoor pool is warm.|She prefers indoor activities.
-infant|a very young baby|The infant slept peacefully.|She carried the infant gently.|An infant needs a lot of care.
-information|facts you learn or share|I need more information.|She gave me useful information.|The website has good information.
-initial|the first or beginning|Her initial reaction was surprise.|He wrote his initials on the paper.|The initial stage is hard.
-injury|damage to your body|She has a knee injury.|The injury healed quickly.|He got an injury at work.
-ink|liquid used for writing|The pen ran out of ink.|She wrote in blue ink.|Ink stained my shirt.
-inner|inside or inside part|The inner room is quiet.|He found inner peace.|The inner layer is soft.
-insect|a small creature with six legs|An ant is an insect.|She caught an insect in a jar.|Insects live everywhere.
-insist|to say something firmly|She insisted on helping.|He insisted we stay.|I insist you try it.
-instead|in place of something else|Let us walk instead of driving.|She stayed home instead.|Instead of tea, drink coffee.
-instrument|a tool used for music or work|She plays a musical instrument.|The piano is an instrument.|He tuned his instrument.
-intend|to plan to do something|I intend to go tomorrow.|She intends to call you.|What do you intend to do?
-interested|wanting to know more|She is interested in science.|I am interested in your story.|He seemed interested in the job.
-interesting|making you want to know more|This book is very interesting.|She told an interesting story.|The lecture was interesting.
-internet|the global network of computers|I searched the internet for answers.|She works on the internet.|The internet is fast here.
-into|to the inside of something|Jump into the pool.|She went into the room.|Pour the milk into the cup.
-invent|to make something new|He invented a new machine.|She invented a game for kids.|They invented a better mouse trap.
-invitation|a request to come to an event|She sent me an invitation.|I got an invitation to the party.|He declined the invitation.
-iron|a strong metal or a tool for clothes|Iron is used to make steel.|She irons her shirts.|The iron gate is old.
-issue|a problem or a topic to discuss|We discussed the issue at work.|There is an issue with the car.|She raised an important issue.
-item|one thing in a list|Each item costs ten dollars.|Add this item to the list.|The store sells many items.
-its|belonging to it|The dog wagged its tail.|The cat licked its paw.|Its color is green.
-jacket|a short coat|She wore a warm jacket.|I bought a new jacket.|His jacket has a hood.
-jar|a glass or clay container|She opened the jar of jam.|Put the coins in the jar.|The jar is made of glass.
-jazz|a style of music|She listens to jazz at night.|Jazz started in New Orleans.|He plays jazz on the piano.
-jealous|wanting what someone else has|She is jealous of her sister.|Do not be jealous.|He felt jealous of the new guy.
-jelly|a sweet soft food|She put jelly on her toast.|The kids love jelly.|Jelly is made from fruit.
-jewel|a valuable stone like a diamond|She wore a jewel on her neck.|The crown has many jewels.|He bought a jewel for her.
-job|work you do to earn money|She got a new job.|He loves his job.|I need a better job.
-jog|to run slowly for exercise|She jogs in the park daily.|I jog three miles each morning.|He jogged past the lake.
-joint|the place where two bones meet|My knee is a joint.|The joint hurts when I bend.|She has a hip joint problem.
-journal|a diary or a magazine|She writes in her journal daily.|I keep a travel journal.|The journal records my thoughts.
-joy|a feeling of great happiness|Her eyes filled with joy.|The news brought joy to all.|She danced with joy.
-juice|the liquid from fruit|She drinks orange juice daily.|I bought apple juice.|The juice is cold and sweet.
-jump|to push your body up into the air|Jump over the puddle.|She jumped with joy.|He jumped high for the ball.
-junior|younger or lower in rank|He is a junior at school.|She is my junior by two years.|He plays on the junior team.
-just|only or very recently|I just arrived home.|She just finished her meal.|Just a minute, please.
-kettle|a pot used to boil water|The kettle is boiling.|She put the kettle on.|Pour water from the kettle.
-key|a tool that opens a lock|She lost her house key.|Insert the key into the lock.|The key turned easily.
-kick|to hit with your foot|He kicked the ball hard.|She kicked off her shoes.|The horse kicked the fence.
-kill|to cause death|Smoking kills many people.|The hunter killed a deer.|They killed the insects.
-kilometer|a unit of distance equal to 1000 meters|We walked two kilometers.|The run is five kilometers.|It is one kilometer away.
-kind|nice and helpful or a type|She is a kind person.|What kind of music do you like?|He is kind to animals.
-kingdom|a country ruled by a king|The kingdom was peaceful.|She rules the kingdom.|The fairy tale had a kingdom.
-kitchen|the room where you cook|She cooks in the kitchen.|The kitchen is clean.|I help in the kitchen.
-kitten|a baby cat|The kitten is so cute.|She adopted a kitten.|The kitten played with yarn.
-knee|the joint in the middle of your leg|Bend your knee slowly.|She hurt her knee.|He fell on his knees.
-knit|to make cloth with needles|She knits a scarf in winter.|I learned to knit.|She knitted a sweater.
-knot|a tight twist in rope or hair|Tie a knot in the rope.|The knot is too tight.|He undid the knot.
-knowledge|what you know and understand|She has a lot of knowledge.|Knowledge is power.|He gained knowledge through study.
-lab|a place for science work|She works in a lab.|The lab has new equipment.|He tested the sample in the lab.
-labor|work or hard physical work|The labor is hard but good.|She went into labor.|Labor Day is in September.
-ladder|a tool for climbing up|Use the ladder to reach the top.|He climbed the ladder.|She bought a tall ladder.
-lake|a large area of water with land around it|We swam in the lake.|The lake is calm today.|She lives near a lake.
-lamb|a young sheep|The lamb followed its mother.|She held the lamb gently.|Lambs are born in spring.
-land|earth that is not water|The plane landed safely.|We bought land to build on.|The ship reached land.
-language|the words people use to speak|English is a global language.|She studies three languages.|Language changes over time.
-laptop|a small computer you carry|I work on my laptop.|She bought a new laptop.|The laptop battery is dead.
-last|after all others or to continue|She was the last to leave.|The battery lasts a day.|This is the last time.
-late|after the usual or expected time|I am late for work.|She arrived late to the party.|The train is running late.
-latest|the most recent|She bought the latest phone.|Check the latest news.|The latest model is faster.
-laundry|clothes that need washing|I did the laundry today.|She folded the laundry.|The laundry room is downstairs.
-lawn|the grass area around a house|He mowed the lawn.|The lawn is green and neat.|Kids play on the lawn.
-lawyer|a person who works with the law|She hired a lawyer.|He is a lawyer by profession.|The lawyer argued the case.
-layer|one level or sheet of something|Add a layer of paint.|The cake has three layers.|There is a layer of dust.
-lead|to show the way or be in front|She leads the team well.|The path leads to the beach.|He led the group to safety.
-leaf|a flat green part of a plant|A leaf fell on my head.|The tree has green leaves.|She picked up a leaf.
-league|a group of teams or countries|The team plays in a league.|She joined a bowling league.|The league has ten teams.
-lean|to bend your body or be thin|Lean against the wall.|He is tall and lean.|She leaned over the fence.
-learn|to get knowledge or a skill|She learns English at school.|I want to learn to swim.|He learns fast.
-leather|material made from animal skin|She bought a leather bag.|The leather jacket is soft.|He polished his leather shoes.
-leave|to go away from a place|Leave the house now.|She left early today.|Do not leave me alone.
-left|the side opposite to right|Turn left at the corner.|She writes with her left hand.|The door is on the left.
-legal|allowed by law|It is legal to vote at eighteen.|She asked for legal advice.|Drinking alcohol is legal.
-lemonade|a drink made from lemons|She made lemonade in summer.|I bought a glass of lemonade.|Lemonade is sour and sweet.
-lend|to let someone borrow something|Lend me your pen, please.|She lent her car to me.|He lent me some money.
-lens|a curved glass for seeing clearly|The camera lens is dirty.|She wore contact lenses.|The lens magnifies the image.
-lesson|a period of learning|The lesson lasted one hour.|She teaches piano lessons.|Today's lesson is about math.
-letter|a written message or a symbol|I wrote a letter to grandma.|She sent a letter by mail.|The letter arrived on Monday.
-lettuce|a green leafy vegetable|She added lettuce to the salad.|I bought lettuce at the market.|Lettuce is low in calories.
-library|a place where you borrow books|I go to the library to study.|The library has many books.|She works at the library.
-lick|to touch with the tongue|The dog licked my face.|She licked the ice cream.|He licked his lips.
-lie|to say something not true or to rest|He lied about his age.|She lies on the sofa.|Do not lie to me.
-lift|to raise something up|Lift the box carefully.|She lifted the baby up.|He lifted weights at the gym.
-light|the thing that lets you see or not heavy|Turn on the light.|This bag is light to carry.|She woke up to light.
-like|to enjoy something or similar to|I like pizza very much.|She likes swimming.|Do you like this song?
-limb|an arm, leg or branch|He lost a limb in the accident.|The tree limb broke off.|She broke a limb skiing.
-line|a long thin mark or a queue|Draw a straight line.|Wait in line for tickets.|She crossed the line.
-linen|cloth made from flax|The sheets are linen.|She bought linen for the table.|Linen feels soft.
-lion|a large wild cat|The lion roared loudly.|We saw a lion at the zoo.|The lion is the king of animals.
-liquid|a thing that flows like water|Water is a liquid.|Pour the liquid into a glass.|Oil is a liquid too.
-listen|to pay attention with your ears|Listen to the teacher.|She listened carefully.|I like to listen to music.
-liter|a unit for measuring liquid|The bottle holds one liter.|She drank a liter of water.|Buy a liter of milk.
-little|small in size or amount|She has a little dog.|There is a little milk left.|He has little patience.
-lively|full of energy and life|The party was lively.|She has a lively personality.|The market was lively.
-living|alive or the money you earn|She is still living at home.|He makes a living as a teacher.|Living costs are high.
-load|a heavy amount to carry|He carried a heavy load.|She loaded the truck.|The load was too heavy.
-loan|money you borrow and repay|She took a loan for a car.|He paid off the loan.|The bank gave a loan.
-locate|to find where something is|I cannot locate my phone.|She located the address.|He located the missing cat.
-lock|to secure with a key|Lock the door at night.|She locked the car.|He forgot to lock the gate.
-lodge|a small house for staying|We stayed at a lodge in the mountains.|The lodge was cozy.|She rented a lodge.
-lonely|feeling sad because alone|She felt lonely at night.|He was lonely without friends.|Loneliness is hard.
-look|to use your eyes to see|Look at that bird.|She looked at me.|Look out the window.
-lord|a man with power or God|The lord ruled the land.|She prayed to the Lord.|He became a lord.
-lose|to not keep something|Do not lose your keys.|She lost the game.|He lost his way.
-lost|not knowing where you are|We are lost in the woods.|She felt lost in the city.|The child got lost.
-loud|making a lot of sound|The music is too loud.|She spoke in a loud voice.|The party was loud.
-lounge|a room for relaxing|We sat in the lounge.|The lounge is comfortable.|She waited in the lounge.
-love|to have strong affection|I love my family.|She loves her dog.|They are in love.
-lover|a person you love romantically|He is her lover.|They are lovers.|She lost her lover.
-lower|to bring down or below|Lower the price, please.|She lowered her voice.|He lowered the box slowly.
-luck|chance or good fortune|Good luck on your test.|She had bad luck today.|Luck helped him win.
-luggage|bags you carry when traveling|She packed her luggage.|The luggage was heavy.|He lost his luggage.
-lump|a small solid piece|There is a lump on the floor.|She found a lump on her arm.|Sugar lumps are in the bowl.
-lung|the organ for breathing|Smoking hurts your lungs.|He has a lung problem.|Deep breaths fill the lungs.
-machine|a device that does work|The machine washes clothes.|She uses a sewing machine.|The machine is broken.
-magazine|a thin book with pictures|I read a magazine on the plane.|She bought a fashion magazine.|The magazine is monthly.
-magic|power that seems impossible|The magician did magic.|She believes in magic.|The show had real magic.
-maid|a woman who cleans houses|The maid cleans the room.|She works as a maid.|The maid came today.
-mailbox|a box where letters are put|Check the mailbox daily.|She opened the mailbox.|The mailbox is full.
-mainly|most of all|The movie is mainly for kids.|I mainly work from home.|She eats mainly vegetables.
-major|very important or large|This is a major problem.|She played a major role.|A major storm is coming.
-male|being a man or boy|The male bird is colorful.|He is a male teacher.|The male lion has a mane.
-mama|an informal word for mother|My mama cooks well.|She calls her mother mama.|Mama knows best.
-manage|to control or succeed|She manages the store.|I manage to finish on time.|He managed the team well.
-manager|a person who leads workers|The manager hired new staff.|She is the manager here.|He became manager last year.
-manner|a way of doing something|She has good manners.|The manner of speaking is polite.|He has a gentle manner.
-map|a drawing of a place|She checked the map.|I use a map to navigate.|The map shows the city.
-marathon|a long race of 42 kilometers|She ran a marathon.|The marathon was hard.|He trained for the marathon.
-marble|a hard stone or a small ball|The table is made of marble.|Kids play with marbles.|She has a marble counter.
-margin|the edge space on a page|Write in the margin.|The margin is two inches.|Leave a margin at the top.
-market|a place to buy and sell|We go to the market on Saturdays.|She sells fruit at the market.|The market is busy today.
-married|having a husband or wife|They are married for ten years.|She is married to him.|He got married last year.
-marry|to become husband and wife|She will marry him in June.|They married young.|He wants to marry her.
-mass|a large amount or a church service|The mass of the object is large.|She attended mass on Sunday.|The mass of people gathered.
-mat|a small rug or soft pad|Wipe your feet on the mat.|She bought a door mat.|The mat is by the door.
-mate|a friend or partner|He is my classmate.|She found a good mate.|They are roommates.
-math|the study of numbers|She is good at math.|I have math homework.|Math is my favorite subject.
-matter|something important or a subject|What is the matter with you?|It does not matter much.|This matter needs attention.
-max|the most possible|I reached the max level.|She pushed to the max.|The max speed is high.
-maybe|perhaps or possibly|Maybe we can go tomorrow.|She might come, maybe.|Maybe it will rain.
-me|the person speaking|Give it to me.|She called me yesterday.|It is for me.
-meadow|a field with grass and flowers|Cows graze in the meadow.|The meadow is green.|We walked through the meadow.
-mean|to show or not be nice|What does this word mean?|She is mean to her brother.|He did not mean to hurt you.
-means|methods or resources|By all means, go ahead.|They have the means to travel.|She has no means of transport.
-measure|to find the size or amount|Measure the table length.|She measured the flour.|He measured the temperature.
-meat|the flesh of animals used for food|We eat meat for dinner.|The meat is cooked well.|She does not eat meat.
-medal|a round prize for winning|She won a gold medal.|He has a medal for bravery.|The athlete got a medal.
-medical|related to doctors and health|She needs medical help.|The medical team arrived fast.|He has a medical degree.
-medium|in the middle between small and large|She wears a medium size.|Cook the steak medium.|He ordered a medium drink.
-meet|to see someone or know them|We meet at school daily.|She met her friend at the park.|Let us meet for coffee.
-melon|a large round sweet fruit|She cut the melon open.|I like watermelon and melon.|The melon is ripe and sweet.
-member|a person in a group|She is a member of the club.|Every member votes.|He became a member.
-mend|to fix something broken|She mended the torn shirt.|He mended the broken toy.|The tailor will mend it.
-mental|about the mind|She has mental strength.|He suffered a mental illness.|Mental health is important.
-menu|the list of food you can order|Check the menu for prices.|She asked for the menu.|The menu has many choices.
-mere|only or not more than|It is a mere five minutes.|She is a mere child.|He is a mere beginner.
-mess|a state of being dirty or disordered|Clean up this mess.|Her room is a mess.|He made a mess in the kitchen.
-message|information you send to someone|She sent me a message.|I got your message.|Leave a message after the tone.
-meter|a unit of length or a measuring device|The room is five meters wide.|She read the gas meter.|He jumped two meters high.
-mice|the plural of mouse|Mice eat cheese.|We saw mice in the barn.|The mice ran fast.
-microwave|a device that heats food fast|Heat the food in the microwave.|She bought a new microwave.|The microwave beeped.
-midday|the middle of the day around noon|We met at midday.|The sun is hot at midday.|Lunch is served at midday.
-midnight|the middle of the night|She arrived at midnight.|The party ended at midnight.|He woke up at midnight.
-mild|not strong or severe|The weather is mild today.|She has a mild fever.|This cheese is mild.
-military|related to soldiers or the army|He served in the military.|The military base is nearby.|She joined the military.
-mill|a building that grinds grain|The mill makes flour.|She worked in a mill.|The old mill still works.
-million|one thousand times one thousand|A million people live here.|He won a million dollars.|She has a million followers.
-mine|belonging to me or a hole for minerals|This book is mine.|The mine produces coal.|He works in a mine.
-minor|not important or small|It is a minor problem.|She had a minor accident.|He plays a minor role.
-minus|less or subtracted|Ten minus two is eight.|The temperature is minus five.|She got a minus on the test.
-minute|sixty seconds|Wait a minute, please.|She came in a minute.|It takes five minutes.
-mirror|a glass that shows your face|She looked in the mirror.|The mirror broke into pieces.|He checked his hair in the mirror.
-missing|not present or lost|My keys are missing.|She reported her dog missing.|The missing child was found.
-mist|a thin fog|The mist covered the valley.|We could not see in the mist.|Morning mist is common here.
-mistake|something you did wrong|She made a mistake.|It was a big mistake.|Learn from your mistakes.
-mixture|a combination of things|The cake needs a mixture.|She stirred the mixture well.|A mixture of oil and water.
-mode|a way of doing something|Set the phone to silent mode.|He is in work mode.|The app has a dark mode.
-modern|new and up to date|She lives in a modern house.|The city has modern buildings.|He likes modern art.
-modest|not showing off or small|She is modest about her win.|He is a modest man.|They live in a modest home.
-moment|a very short time|Wait a moment.|She remembered the moment.|That was a happy moment.
-monitor|a screen for a computer or to check|She watched the monitor.|He monitors the students.|The monitor is broken.
-monster|a big scary creature|The monster scared the kids.|She drew a monster.|Monsters are not real.
-month|one of twelve parts of the year|January is the first month.|She has a month off.|This month is busy.
-mood|how you feel inside|She is in a good mood.|The mood changed quickly.|He has a bad mood.
-mop|a tool to clean floors|She mopped the kitchen floor.|I bought a new mop.|He used a mop to clean.
-more|a greater amount|I want more food.|She has more time now.|Do you want more?
-morning|the time from sunrise to noon|I wake up early in the morning.|She walks every morning.|The morning is cool.
-most|the greatest number|Most people like coffee.|She has the most books.|Most days are sunny.
-mother|a female parent|My mother cooks well.|She is a kind mother.|He loves his mother.
-motor|a machine that makes things move|The car has a motor.|She started the motor.|The motor is noisy.
-mount|to climb up or fix on|She mounted the horse.|He mounted the picture on the wall.|They mounted the TV.
-mountain|a very high hill|We climbed the mountain.|The mountain is covered in snow.|She lives near a mountain.
-mouth|the opening in your face for eating|Open your mouth wide.|She shut her mouth.|Food goes in the mouth.
-movement|moving or change|The movement was slow.|She watched the movement.|He started a movement.
-much|a large amount|I do not have much time.|She eats too much.|Thank you very much.
-mud|wet soft earth|The shoes are covered in mud.|He stepped in the mud.|The kids played in the mud.
-multiply|to make a number bigger by another|Multiply two by three.|She multiplied the numbers.|Four multiplied by five is twenty.
-muscle|the part of your body that moves you|He has strong muscles.|She pulled a muscle.|Exercise builds muscle.
-mushroom|a small plant with a cap|She picked a mushroom.|Mushrooms grow in the forest.|I like mushroom soup.
-music|sounds arranged to be beautiful|She listens to music daily.|I play music on the piano.|Music makes me happy.
-musician|a person who makes music|She is a talented musician.|The musician played the guitar.|He is a street musician.
-mustard|a yellow sauce for food|She put mustard on the hot dog.|I like mustard on sandwiches.|Mustard is spicy.
-myself|the person speaking about themselves|I did it myself.|She cut herself cooking.|I bought myself a gift.
-mystery|something you cannot explain|The mystery was solved.|It is a mystery to me.|She likes mystery books.
-name|the word you call someone|What is your name?|She named the cat Fluffy.|He wrote his name.
-napkin|a paper or cloth for wiping|Use a napkin to wipe your mouth.|She folded the napkin.|I need a napkin.
-nation|a country|The nation is at peace.|She represents her nation.|The nation celebrated.
-national|belonging to a country|She is a national hero.|The national flag waved.|He won a national award.
-natural|from nature not man-made|This is a natural product.|She has natural talent.|Natural food is healthy.
-navy|a country's military at sea|He served in the navy.|The navy protects the coast.|She joined the navy.
-nearby|close to where you are|The store is nearby.|She lives nearby.|Is there a bank nearby?
-nearly|almost|She is nearly eighteen.|I nearly fell down.|It is nearly time.
-necessary|needed or required|It is necessary to sleep.|She packed the necessary items.|Only take what is necessary.
-necklace|a piece of jewelry around the neck|She wore a gold necklace.|He bought a necklace for her.|The necklace is expensive.
-needle|a thin pointed tool for sewing|Thread the needle carefully.|She used a needle to sew.|The needle is sharp.
-negative|not positive or bad|The answer was negative.|She has a negative attitude.|The test was negative.
-neighborhood|the area around your home|Our neighborhood is safe.|She knows the neighborhood well.|He grew up in this neighborhood.
-nephew|the son of your sibling|My nephew is five years old.|She loves her nephew.|He took his nephew to the park.
-nervous|feeling worried or scared|I am nervous about the test.|She felt nervous before the show.|He gets nervous speaking.
-net|a net made of rope or a profit|The fish got caught in the net.|She kicked the ball into the net.|He made a net profit.
-network|a group of connected things|She has a big network.|The network is down.|He works in network security.
-new|not old or recent|She bought a new phone.|The new student is nice.|This is a new book.
-newspaper|a paper with news|He reads the newspaper daily.|She bought a newspaper.|The newspaper arrived.
-nice|pleasant and kind|She is a nice person.|Have a nice day.|That is a nice dress.
-niece|the daughter of your sibling|My niece is three years old.|She loves her niece.|He visited his niece.
-nightmare|a scary dream|She had a nightmare last night.|The movie gave me nightmares.|It was a nightmare.
-nineteen|the number after eighteen|She is nineteen years old.|Nineteen people came.|He counted to nineteen.
-no|a word meaning not yes|No, I do not want it.|There is no milk left.|No smoking allowed.
-nobody|no person|Nobody came to the party.|Nobody knows the answer.|She saw nobody outside.
-noise|a sound that is not pleasant|The noise is too loud.|She heard a noise outside.|Stop making noise.
-none|not any|I have none left.|She ate none of it.|None of the students failed.
-noon|the middle of the day|We eat lunch at noon.|The sun is high at noon.|Meet me at noon.
-nor|and not|She does not like coffee nor tea.|He cannot read nor write.|Neither rain nor snow stopped us.
-north|the direction opposite to south|They live in the north.|The wind comes from the north.|North is up on the map.
-nose|the part of your face you smell with|She has a small nose.|He touched his nose.|My nose is stuffy.
-note|a short written message|She left a note on the table.|I took a note in class.|He wrote a note.
-notebook|a book for writing|I write in my notebook.|She bought a new notebook.|The notebook is full.
-notice|to see or become aware|I noticed a change.|She noticed the mistake.|He noticed me smiling.
-now|at this moment|Do it now.|She is busy now.|Now is the time.
-number|a symbol for counting|What is your phone number?|She knows my number.|The number is odd.
-nurse|a person who cares for sick people|She is a nurse at the hospital.|The nurse gave me medicine.|He works as a nurse.
-oak|a strong tree|The oak tree is old.|We sat under the oak.|The table is made of oak.
-oat|a grain used for food|She eats oats for breakfast.|Oats are healthy.|The field has oats.
-object|a thing or to disagree|What is that object?|I object to the idea.|She threw an object.
-obtain|to get something|She obtained a visa.|He obtained the information.|We obtained permission.
-obvious|easy to see or understand|It is obvious she is tired.|The answer is obvious.|He made it obvious.
-ocean|a large body of salt water|The ocean is deep.|We swam in the ocean.|The ship crossed the ocean.
-of|belonging to or made from|This is a cup of tea.|She is a friend of mine.|A piece of cake.
-offer|to give something or a proposal|She offered me help.|I accepted the offer.|The offer was too good.
-office|a place where people work|She works in an office.|The office is downtown.|I go to the office daily.
-official|approved by authority|She got an official letter.|The official meeting is today.|He is an official member.
-oil|a liquid fat or petroleum|She cooked with olive oil.|The car needs oil.|Oil is expensive.
-old|not new or having many years|He is an old man.|The house is very old.|I like old music.
-olive|a small green or black fruit|She ate an olive.|I like olives on pizza.|The olive is bitter.
-on|on top of or working|The book is on the table.|Turn the light on.|The show is on now.
-one|the number one or a single thing|I have one dog.|She gave me one.|One is enough.
-online|connected to the internet|She works online.|I bought it online.|The class is online.
-only|just or no more than|I only have one dollar.|She only eats vegetables.|There is only one left.
-open|to make something not closed|Open the door, please.|She opened the window.|The store is open.
-operate|to work a machine|She operates the machine.|He operated the computer.|I cannot operate this.
-opponent|the person you compete against|She beat her opponent.|He faced a strong opponent.|The opponent scored first.
-opportunity|a chance to do something|This is a great opportunity.|She got an opportunity to travel.|Take the opportunity.
-opposite|completely different|North is the opposite of south.|She has the opposite opinion.|They live on opposite sides.
-or|used to give a choice|Tea or coffee?|You can go or stay.|Is it red or blue?
-orange|a round sweet fruit or a color|She peeled an orange.|I like orange juice.|The orange is sweet.
-orbit|the path around a planet|The moon orbits the earth.|The satellite is in orbit.|They launched into orbit.
-order|a request for something or a sequence|She placed an order for pizza.|The order arrived on time.|Put the numbers in order.
-organ|a body part like the heart|The heart is an organ.|The organ pumps blood.|She played the organ in church.
-origin|where something comes from|What is the origin of the word?|The origin is unknown.|She traced her origin.
-original|the first or not a copy|This is the original painting.|The original idea was better.|Keep the original copy.
-otherwise|if not or differently|Hurry up, otherwise we will be late.|Study hard, otherwise you fail.|She thought otherwise.
-our|belonging to us|This is our house.|Our team won the game.|That is our car.
-ourselves|we ourselves|We did it ourselves.|We bought ourselves gifts.|We should take care of ourselves.
-outdoor|outside or in the open air|She loves outdoor activities.|We had an outdoor party.|Outdoor games are fun.
-outer|on the outside|The outer layer is hard.|She has an outer coat.|The outer door is locked.
-outline|the shape or summary|Draw the outline first.|She gave an outline of the plan.|The outline is clear.
-outside|not inside|Wait outside the door.|It is cold outside.|She stood outside.
-oven|a box for cooking food|Bake the cake in the oven.|The oven is hot.|She turned on the oven.
-over|above or finished|The plane flew over the sea.|The game is over.|She jumped over the fence.
-overcome|to beat a problem|She overcame her fear.|He overcame the challenge.|They overcame the difficulty.
-overseas|in another country across the sea|She lives overseas.|He works overseas.|They travel overseas often.
-owl|a bird that hunts at night|The owl hooted in the dark.|We saw an owl in the tree.|Owls have big eyes.
-own|belonging to yourself|She has her own car.|I own this house.|He cooks his own food.
-ox|a large animal like a cow|The ox pulled the cart.|Oxen are strong animals.|The ox is very strong.
-oyster|a sea animal in a shell|She ate an oyster.|Oysters are expensive.|He found a pearl in an oyster.
-pack|to put things in a box or bag|Pack your bags for the trip.|She packed a lunch box.|He packed the suitcase.
-package|a box with something inside|I received a package today.|She sent a package by mail.|The package was heavy.
-pad|a soft flat thing|Use a pad to write on.|She sat on a pad.|He has a mouse pad.
-pain|the feeling of being hurt|I feel pain in my back.|She cried from pain.|The pain went away.
-paint|to cover with color|She paints the wall blue.|He paints pictures.|The paint is wet.
-painter|a person who paints|The painter painted the house.|She is a famous painter.|He hired a painter.
-pair|two things that go together|I bought a pair of shoes.|They make a good pair.|The socks are a pair.
-pale|very light in color|She looks pale today.|The sky was pale blue.|He turned pale with fear.
-pan|a metal pot for cooking|She cooked eggs in the pan.|The pan is hot.|He washed the pan.
-pancake|a flat round cake|She made pancakes for breakfast.|I like pancakes with syrup.|He ate a stack of pancakes.
-panel|a flat board or group of people|The panel discussed the issue.|She sat on the panel.|The panel voted.
-pants|trousers or underwear|She bought new pants.|My pants are too long.|He wore blue pants.
-parade|a public procession|We watched the parade.|The parade was colorful.|She marched in the parade.
-pardon|to forgive or an excuse|I beg your pardon.|He asked for pardon.|Pardon me for being late.
-parent|a father or mother|She is a good parent.|Parents love their children.|I respect my parents.
-parking|a place to leave your car|There is parking nearby.|I found a parking spot.|Parking is free here.
-part|a piece of something|This is part of the book.|She played a part in the movie.|He broke a part.
-party|a celebration or a political group|We had a birthday party.|She joined a political party.|The party was fun.
-pass|to go by or succeed|She passed the test.|He passed me the salt.|I passed the exam.
-passenger|a person traveling in a vehicle|The passenger got off the bus.|She is a passenger.|He helped the passenger.
-password|a secret word to enter|Type your password.|She forgot her password.|The password is secret.
-pasta|food made from flour like spaghetti|I love pasta for dinner.|She cooked pasta.|He ate a bowl of pasta.
-paste|to stick something or a soft mixture|Paste the photo here.|She made a paste of flour.|The paste is sticky.
-pat|to touch lightly|She patted the dog.|He patted me on the back.|I gave him a pat.
-path|a small road or track|Follow the path to the lake.|The path is muddy.|She walked along the path.
-patient|able to wait or a sick person|Be patient with me.|The patient is recovering.|She is a patient teacher.
-patio|a place outside the house|We had coffee on the patio.|The patio has chairs.|She sat on the patio.
-pause|to stop for a short time|Pause the video.|She paused for a moment.|Take a pause.
-paw|the foot of an animal|The cat has soft paws.|She washed the dog's paws.|The lion has big paws.
-payment|the act of paying|Make the payment today.|She received payment.|The payment was late.
-pea|a small green seed|She ate peas with dinner.|I like green peas.|The peas are fresh.
-peaceful|calm and quiet|The park is peaceful.|She has a peaceful life.|The night was peaceful.
-peak|the top of a mountain|We reached the peak.|The peak is high.|She stood on the peak.
-pear|a sweet fruit like an apple|She ate a pear.|I bought pears at the market.|The pear is juicy.
-pearl|a white jewel from an oyster|She wore a pearl necklace.|The pearl is valuable.|He found a pearl.
-pedal|a foot lever|Push the pedal to go faster.|She pedals her bike.|The pedal is broken.
-peep|to look quickly|She peeped through the window.|He peeped at the paper.|I took a peep.
-pencil|a tool for writing with a point|She wrote with a pencil.|Sharpen the pencil.|The pencil is on the desk.
-penny|a small coin worth one cent|I found a penny on the floor.|She saved every penny.|It costs a penny.
-people|human beings|Many people came to the party.|People like to travel.|She met new people.
-per|for each|It costs five dollars per day.|She earns twenty per hour.|Per person, it is cheap.
-perfect|without any mistakes|The day was perfect.|She has perfect timing.|Practice makes perfect.
-perfume|a liquid that smells good|She wears perfume.|I bought perfume for her.|The perfume smells nice.
-perhaps|maybe|Perhaps we can go tomorrow.|She will come perhaps.|Perhaps it is true.
-permanent|lasting forever|The change is permanent.|She has a permanent job.|The stain is permanent.
-permit|to allow or a license|She has a permit to drive.|The permit is valid.|They permitted entry.
-personal|about you or private|This is personal information.|She keeps personal items safe.|It is a personal matter.
-personality|the way a person is|She has a strong personality.|His personality is friendly.|Personality matters.
-petrol|gasoline for cars|Put petrol in the car.|Petrol is expensive here.|We need more petrol.
-phase|a stage in time|She is in a new phase.|The project has phases.|This phase will pass.
-photo|a picture taken with a camera|She took a photo of me.|I have a photo album.|The photo is beautiful.
-photograph|a picture taken with a camera|She took a photograph.|I keep old photographs.|The photograph is old.
-physical|about the body|Exercise is physical.|She has a physical job.|The physical test is hard.
-pick|to choose or take|Pick a card.|She picked the best one.|I picked flowers.
-picture|a photo or drawing|Look at this picture.|She drew a picture.|The picture is on the wall.
-pie|a baked dish with a crust|She baked an apple pie.|I like cherry pie.|The pie is hot.
-pig|a farm animal|The pig ate the food.|She has a pet pig.|The pig is fat.
-pile|a heap of things|There is a pile of books.|She made a pile of clothes.|The pile is high.
-pillar|a tall support|The pillar holds the roof.|She leaned on the pillar.|The pillar is strong.
-pillow|a soft thing for your head|She slept on a soft pillow.|I bought a new pillow.|The pillow is comfortable.
-pin|a small pointed thing to hold things|She put a pin in the map.|I found a pin on the floor.|The pin is sharp.
-pine|a tree with needles|The pine tree is tall.|She planted a pine.|Pine smells nice.
-pink|a light red color|She likes pink clothes.|The flower is pink.|Her dress is pink.
-pint|a measure of liquid|She drank a pint of milk.|He bought a pint of beer.|The pint is half empty.
-pirate|a sailor who steals|The pirate has a ship.|Kids dress as pirates.|Pirates hid treasure.
-pitch|the level of a sound or to throw|The pitch was too high.|She pitched the ball.|He sang on pitch.
-pizza|a flat bread with toppings|We ordered pizza for dinner.|I love pizza.|She made homemade pizza.
-plain|simple or flat land|She wore a plain dress.|The plain is wide.|It is plain to see.
-plan|to think about what to do|We have a plan for the weekend.|She made a plan.|Plan your day.
-planet|a large body in space|Earth is a planet.|We live on a planet.|Mars is a planet.
-plastic|a material that is easy to shape|This bag is plastic.|She bought plastic cups.|Plastic is cheap.
-platform|a raised floor or a software|The train is at the platform.|She stood on the platform.|The platform is new.
-play|to do something fun|Kids play outside.|She plays soccer.|He plays the guitar.
-playground|a place for kids to play|The kids are at the playground.|She pushed the swing at the playground.|The playground is safe.
-please|a word to be polite|Pass the salt, please.|Please come in.|She said please.
-pleasure|a feeling of happiness|It was a pleasure to meet you.|She finds pleasure in reading.|The trip was a pleasure.
-plenty|a lot of something|We have plenty of food.|She has plenty of time.|There is plenty for everyone.
-plug|a device to connect to electricity|Plug in the charger.|The plug is in the wall.|She pulled out the plug.
-plumber|a person who fixes pipes|Call a plumber.|The plumber fixed the sink.|She is a plumber.
-pocket|a small bag in clothes|Put the key in your pocket.|She has a pocket knife.|My pocket is empty.
-poem|a piece of writing with rhythm|She wrote a poem.|I like this poem.|The poem is short.
-poetry|poems as an art|She studies poetry.|Poetry is beautiful.|He writes poetry.
-poison|a substance that kills|This is a poison.|She drank poison by accident.|Poison is dangerous.
-polar|about the North or South Pole|Polar bears live in cold places.|The polar region is icy.|It has polar climate.
-pole|a long stick or a point on earth|The flag is on a pole.|He climbed the pole.|The pole is tall.
-policy|a rule or plan|The company has a policy.|She follows the policy.|The policy changed.
-polite|nice and respectful|Be polite to others.|She is very polite.|He gave a polite answer.
-poll|a survey of opinions|The poll showed a tie.|She answered the poll.|The poll is closed.
-pollution|dirty air or water|Pollution is a problem.|She fights pollution.|The city has pollution.
-pony|a small horse|She rides a pony.|The pony is cute.|He bought a pony.
-poor|having little money|They are poor.|She helps poor people.|He is a poor student.
-popcorn|corn that pops when heated|We ate popcorn at the movies.|She made popcorn.|I like butter popcorn.
-population|the number of people|The population is growing.|She studies the population.|The city has a large population.
-porch|a place at the front of a house|We sat on the porch.|The porch is nice.|She read on the porch.
-port|a place where ships come|The ship arrived at the port.|She works at the port.|The port is busy.
-portion|a part of something|She ate a small portion.|Divide it into portions.|The portion is enough.
-pose|to stand or sit for a photo|She posed for the camera.|He posed for the picture.|The model posed.
-position|a place or job|She is in a good position.|He took the position.|The position is open.
-possess|to own something|She possesses great skill.|He possesses a car.|They possess land.
-possibly|maybe|She might possibly come.|Possibly, it is true.|He possibly forgot.
-postcard|a card sent by mail|She sent a postcard.|I got a postcard.|The postcard has a picture.
-poster|a large printed picture on a wall|She hung a poster of her favorite band.|The poster shows a movie ad.|He put a poster on the wall.
-potato|a round vegetable that grows underground|She boiled the potato for dinner.|I like baked potato.|The potato is cheap.
-pour|to make liquid flow|Pour the milk into the glass.|She poured water slowly.|He poured coffee into cups.
-power|the ability to control or energy|He has power over people.|Electricity is a kind of power.|She wants more power.
-powerful|very strong|The king is powerful.|She has a powerful voice.|A powerful storm came.
-practice|to do something again to get better|Practice makes perfect.|She practices piano daily.|I need more practice.
-pray|to talk to God|She prays every night.|He prayed for health.|They prayed together.
-precious|very valuable|Gold is precious.|She keeps her precious ring safe.|Time is precious.
-predict|to say what will happen|I predict rain tomorrow.|She predicted the winner.|He predicted the storm.
-pregnant|carrying a baby inside|She is pregnant.|My sister is pregnant.|A pregnant woman needs rest.
-present|a gift or now|She gave me a present.|The present is wrapped.|He is present today.
-president|the leader of a country|The president gave a speech.|She voted for the president.|He became president.
-press|to push or a media group|Press the button to start.|She pressed the clothes.|The press asked questions.
-pretend|to act as if something is true|She pretended to be sick.|He pretended to sleep.|Do not pretend.
-prevent|to stop something from happening|Wash hands to prevent disease.|She prevented the accident.|He prevented the fire.
-price|the cost of something|What is the price?|The price is high.|She checked the price.
-pride|feeling good about yourself|She felt pride in her work.|He took pride in his son.|Pride is important.
-primary|first or most important|This is the primary color.|She is in primary school.|The primary goal is clear.
-prince|a king's son|The prince married the princess.|He is a prince.|The prince rode a horse.
-principal|the head of a school or most important|The principal spoke to students.|She is the principal.|The principal reason is clear.
-print|to put words on paper|Print the document.|She printed the photo.|He printed the report.
-printer|a machine that prints|The printer is out of paper.|She bought a new printer.|The printer broke.
-prisoner|a person in prison|The prisoner escaped.|He is a prisoner.|They released the prisoner.
-prize|a reward for winning|She won a prize.|He got a prize for writing.|The prize is a trophy.
-probably|likely or very possible|She will probably come.|It is probably true.|He probably forgot.
-problem|a difficulty or trouble|We have a problem.|She solved the problem.|There is no problem.
-produce|to make or grow|The farm produces milk.|She produces results.|He produces videos.
-production|making things|The factory increased production.|Production is slow.|She works in production.
-professor|a teacher at a university|She is a professor.|He became a professor.|The professor teaches math.
-profile|a description of a person|She updated her profile.|The profile has a photo.|His profile is public.
-program|a set of instructions or a show|She watched a TV program.|The program is useful.|He wrote a computer program.
-project|a planned piece of work|We are doing a project.|The project is due soon.|She finished the project.
-promote|to advertise or raise in rank|They promoted the movie.|She was promoted to manager.|He promoted the product.
-pronounce|to say a word correctly|How do you pronounce it?|She pronounced the name.|He pronounced the word.
-proper|correct or suitable|Use proper grammar.|She wore proper clothes.|The proper way is safe.
-protect|to keep safe|She protected the baby.|The police protect us.|He protects his family.
-protein|food that builds muscle|Eat protein after exercise.|Eggs have protein.|She needs more protein.
-protest|to speak against something|They protested the war.|She joined the protest.|He protested loudly.
-prove|to show something is true|She proved her innocence.|He proved the theory.|Can you prove it?
-province|a part of a country|She lives in a province.|The province is large.|He visited the province.
-publish|to print and sell a book|She published a book.|He published an article.|They publish newspapers.
-pudding|a sweet soft dessert|She made pudding.|I like chocolate pudding.|The pudding is creamy.
-pull|to move toward you|Pull the door open.|She pulled the rope.|He pulled the cart.
-pumpkin|a large round orange vegetable|She carved a pumpkin.|We ate pumpkin pie.|The pumpkin is big.
-punish|to make someone suffer for wrong|The teacher punished him.|She was punished for lying.|He punished the child.
-puppet|a toy moved by hand|She played with a puppet.|The puppet show was fun.|He made a puppet.
-puppy|a baby dog|The puppy is cute.|She adopted a puppy.|He played with the puppy.
-pure|not mixed with anything else|This is pure gold.|She is pure of heart.|The water is pure.
-purpose|the reason for doing something|What is the purpose?|She has a clear purpose.|The purpose is to help.
-push|to move away from you|Push the door open.|She pushed the cart.|He pushed the button.
-put|to place something somewhere|Put the book on the table.|She put on her coat.|He put the key away.
-pyramid|a shape with a square base|The pyramid is ancient.|We saw a pyramid.|She built a pyramid.
-queen|a female ruler|The queen is powerful.|She is a queen.|The queen waved.
-quick|fast or in a short time|Take a quick shower.|She gave a quick answer.|He is quick to learn.
-quickly|in a fast way|She ran quickly.|He finished quickly.|Come quickly.
-quietly|in a soft way|She spoke quietly.|He entered quietly.|Walk quietly.
-quite|very or fairly|She is quite smart.|It is quite cold.|He is quite tall.
-rabbit|a small animal with long ears|The rabbit hopped away.|She has a pet rabbit.|Rabbits eat carrots.
-race|a competition of speed|She won the race.|He ran a race.|The race was close.
-rail|a bar to hold or tracks for trains|Hold the rail.|She sat on the rail.|The rail is cold.
-railway|a track for trains|The railway is long.|She traveled by railway.|The railway crosses the town.
-rainbow|colors in the sky after rain|We saw a rainbow.|The rainbow has seven colors.|She drew a rainbow.
-raincoat|a coat for rain|Wear a raincoat.|She bought a raincoat.|The raincoat is yellow.
-raise|to lift or increase|Raise your hand.|She raised the child.|They raised the price.
-rank|a position in a group|She has a high rank.|He improved his rank.|The rank is important.
-rare|not common|This is a rare bird.|She found a rare coin.|The disease is rare.
-rarely|not often|She rarely eats out.|He rarely complains.|I rarely see him.
-rate|a speed or price|The rate is low.|She has a high heart rate.|Check the rate.
-raw|not cooked|Eat raw vegetables.|She ate raw fish.|The meat is raw.
-reach|to get to a place or stretch|Reach for the top shelf.|She reached the goal.|He reached the station.
-react|to answer with action|She reacted quickly.|He reacted to the news.|I reacted with surprise.
-reader|a person who reads|She is a fast reader.|The reader enjoyed the book.|He is a reader.
-ready|prepared to do something|I am ready to go.|She is ready for school.|Are you ready?
-realize|to understand or become aware|I realized the mistake.|She realized the truth.|He realized he was late.
-reason|why something happens|What is the reason?|She gave a reason.|There is a reason.
-receive|to get something|She received a gift.|I received an email.|He received the news.
-recently|a short time ago|She moved here recently.|I saw him recently.|He left recently.
-recipe|instructions for cooking|She followed the recipe.|I have a recipe for cake.|The recipe is easy.
-recommend|to say something is good|I recommend this book.|She recommended the restaurant.|He recommended me.
-record|a stored fact or a disc|Keep a record of expenses.|She broke the record.|He played a record.
-recycle|to use again|Recycle the bottles.|She recycles paper.|We recycle waste.
-reduce|to make smaller|Reduce the speed.|She reduced the price.|He reduced the risk.
-reflect|to bounce light or think|The mirror reflects light.|She reflected on the day.|He reflected the sun.
-refresh|to make fresh again|Refresh the page.|She refreshed her memory.|A shower refreshes.
-refuse|to say no|She refused the offer.|He refused to help.|I refuse to go.
-register|to sign up|Register for the class.|She registered her name.|He registered online.
-regular|usual or normal|She is a regular customer.|He is a regular guy.|The bus is regular.
-relate|to connect things|I relate to the story.|She related the events.|He relates to music.
-relative|a family member|She visited her relative.|He is a close relative.|My relative lives far.
-release|to let go or make public|She released the bird.|He released the movie.|They released the report.
-religion|belief in God or gods|She studies religion.|He has a religion.|Religion is important.
-rely|to depend on someone|I rely on you.|She relies on her family.|He relies on the bus.
-remark|a comment or to say|She made a remark.|He remarked on the weather.|I heard a remark.
-remind|to help remember|Remind me to call her.|She reminded me.|He reminded us.
-remove|to take away|Remove the shoes.|She removed the stain.|He removed the lid.
-rent|money paid for a house or to hire|Pay the rent monthly.|She rents an apartment.|He rented a car.
-repeat|to do or say again|Repeat the word.|She repeated the song.|He repeated the question.
-reply|to answer|She replied to my email.|He replied quickly.|I waited for a reply.
-reporter|a person who reports news|She is a reporter.|The reporter asked questions.|He works as a reporter.
-request|to ask for something|She made a request.|I have a request.|He sent a request.
-require|to need something|She requires help.|The job requires skill.|It requires patience.
-research|study to find new things|She does research.|He published research.|The research is new.
-resident|a person who lives somewhere|She is a resident of the city.|He is a long-time resident.|The residents complained.
-resolve|to fix a problem|She resolved the issue.|He resolved the conflict.|We resolved it.
-resort|a place for vacation or to use|We stayed at a resort.|She went to a ski resort.|He resorted to tricks.
-respect|to admire or care|She respects her parents.|He showed respect.|I have respect for you.
-response|an answer|She gave a quick response.|I waited for a response.|He had no response.
-responsible|in charge or trustworthy|She is responsible for the team.|He is responsible.|Be responsible.
-rest|to relax or the remainder|Take a rest.|She rested all day.|The rest is history.
-result|what happens because of something|The result was good.|She got the result.|He waited for the result.
-return|to come back|She returned home.|He returned the book.|I will return soon.
-review|to check or a report|She wrote a review.|He reviewed the book.|I gave a review.
-reward|something you get for good work|She got a reward.|He offered a reward.|The reward is a medal.
-ribbon|a thin strip of cloth|She tied a ribbon.|He wore a ribbon.|The ribbon is red.
-rich|having a lot of money|He is very rich.|She married a rich man.|They are rich.
-ride|to sit on a horse or vehicle|She rides a bike.|He rode a horse.|I ride the bus.
-right|correct or the side|That is the right answer.|Turn right at the corner.|She is right.
-ripe|ready to eat|The fruit is ripe.|She picked a ripe mango.|The banana is ripe.
-risk|a chance of danger|It is a risk.|She took a risk.|He avoided the risk.
-road|a path for cars|The road is long.|She crossed the road.|He drove on the road.
-roar|a loud deep sound|The lion roared loudly.|The crowd roared.|She heard a roar.
-rob|to steal from someone|They robbed the bank.|He was robbed at night.|She got robbed.
-rock|a hard piece of stone|She sat on a rock.|He threw a rock.|The rock is heavy.
-rod|a thin stick|The fishing rod is long.|He used a metal rod.|She held the rod.
-role|a part in a play or a job|She played the lead role.|He has an important role.|What is your role?
-roof|the top of a building|The roof is red.|She climbed on the roof.|Rain fell on the roof.
-root|the part of a plant underground|The root holds the plant.|She pulled the root.|Carrots are roots.
-rose|a flower with thorns|She gave him a rose.|The rose is red.|He bought a rose.
-round|in the shape of a circle|The table is round.|She has a round face.|Draw a round shape.
-route|a way to get somewhere|Take this route.|She knows the route.|The route is short.
-row|a line of things|Sit in the front row.|She planted a row of corn.|He is in row five.
-rub|to move your hand over something|She rubbed her eyes.|He rubbed the lamp.|Rub the stain away.
-rubbish|things you throw away|Put rubbish in the bin.|The rubbish smells.|Throw the rubbish away.
-rude|not polite|That was rude.|She was rude to me.|He is rude sometimes.
-ruin|to destroy something|She ruined the cake.|The rain ruined the picnic.|He ruined his shoes.
-ruler|a tool for measuring or a leader|Use a ruler to draw.|The ruler is long.|She is a ruler.
-runner|a person who runs|She is a fast runner.|He is a marathon runner.|The runner won.
-rural|about the countryside|She lives in a rural area.|The rural school is small.|He likes rural life.
-rust|a red-brown coat on iron|The bike has rust.|Remove the rust.|Rust is on the gate.
-safe|not dangerous|This place is safe.|She is safe at home.|Keep it safe.
-sail|to travel on a boat with wind|They sail the boat.|She sailed across the sea.|He raised the sail.
-sailor|a person who works on a ship|The sailor is strong.|She is a sailor.|He became a sailor.
-salary|money you earn monthly|She has a good salary.|He paid the salary.|The salary is fair.
-salmon|a pink fish|She cooked salmon.|I like grilled salmon.|Salmon is healthy.
-salty|with salt|The soup is salty.|She likes salty snacks.|This fish is salty.
-same|not different|We are the same age.|She wore the same dress.|It is the same thing.
-sand|tiny grains of rock|She walked on the sand.|The beach has sand.|He played in the sand.
-sandwich|bread with filling|She ate a sandwich.|I made a sandwich.|The sandwich is good.
-sauce|a liquid for food|Add sauce to the pasta.|She made tomato sauce.|The sauce is hot.
-saucer|a small plate for a cup|Put the cup on the saucer.|She dropped the saucer.|The saucer is white.
-save|to keep safe or keep money|Save the file.|She saved money.|He saved the child.
-say|to speak words|What did you say?|She said hello.|He said yes.
-scan|to look at quickly or use a machine|Scan the barcode.|She scanned the document.|He scanned the page.
-scared|afraid|I am scared of spiders.|She is scared of the dark.|He looked scared.
-scarf|cloth for your neck|She wore a scarf.|The scarf is warm.|He bought a scarf.
-scene|a part of a play or a view|The scene was beautiful.|She loved the scene.|He remembered the scene.
-schedule|a plan of times|Check the schedule.|She has a busy schedule.|The schedule changed.
-science|the study of nature and facts|She studies science.|I like science class.|Science explains things.
-scientist|a person who studies science|She is a scientist.|He became a scientist.|The scientist made a discovery.
-score|points in a game|The score was two to one.|She scored a goal.|He checked the score.
-scream|to shout loudly|She screamed in fear.|He screamed for help.|The baby screamed.
-screw|a metal pin with a spiral|Tighten the screw.|She used a screw.|The screw is loose.
-script|the text of a play|She read the script.|He wrote the script.|The script is long.
-seafood|animals from the sea|She loves seafood.|We ate seafood.|Seafood is expensive.
-search|to look for something|Search for your keys.|She searched the web.|He searched the room.
-seat|a place to sit|Take a seat.|She sat in the front seat.|The seat is empty.
-second|after first or a short time|She came second.|Wait a second.|He is second in line.
-secretary|a person who types and organizes|The secretary answered the phone.|She is a secretary.|He hired a secretary.
-secure|safe or to fix safely|Keep it secure.|She secured the door.|He felt secure.
-see|to use your eyes|I see you.|She can see clearly.|He saw the bird.
-seed|a small part that grows into a plant|Plant the seed.|She bought seeds.|The seed grew.
-seem|to appear|You seem happy.|She seems tired.|It seems easy.
-self|your own person|Believe in yourself.|She is herself.|He knows himself.
-sell|to give something for money|She sells fruit.|He sold his car.|They sell cheap.
-semester|half of a school year|The semester is over.|She studies each semester.|It is the last semester.
-senior|older or higher rank|She is a senior manager.|He is a senior citizen.|My senior is kind.
-sensible|making good sense|She is sensible.|He gave a sensible answer.|Be sensible.
-sentence|words in a group|Write a sentence.|She gave a sentence.|The sentence is long.
-series|a number of similar things|She watched the series.|It is a series of books.|The series ended.
-serious|not joking|He is serious.|She has a serious problem.|Be serious.
-servant|a person who works for another|The servant brought tea.|She has a servant.|He was a servant.
-service|work done for others|The service is good.|She does public service.|He paid for service.
-set|to put something in place|Set the table.|She set the alarm.|He set the goal.
-settle|to make a home or fix|She settled in the city.|He settled the bill.|They settled the matter.
-seventeen|the number after sixteen|She is seventeen.|Seventeen came.|He is seventeen years old.
-several|more than two but not many|Several people came.|She read several books.|He made several calls.
-sew|to join cloth with thread|She sewed a dress.|He sewed a button.|I sew by hand.
-shade|a dark place out of sun|Sit in the shade.|The tree gives shade.|She found shade.
-shake|to move quickly up and down|Shake hands.|She shook the bottle.|He shook his head.
-shallow|not deep|The water is shallow.|She is shallow.|The dish is shallow.
-shampoo|soap for hair|She washed hair with shampoo.|I bought shampoo.|The shampoo smells nice.
-shape|the form of something|What shape is it?|It has a square shape.|She made a shape.
-shark|a large fish with sharp teeth|Sharks swim in the sea.|We saw a shark.|The shark is dangerous.
-shave|to remove hair with a blade|He shaved his beard.|She shaved her legs.|I shave daily.
-shed|a small building or to drop|The shed has tools.|She shed tears.|He shed the coat.
-sheep|a woolly farm animal|The sheep eats grass.|She has sheep.|The sheep is white.
-shelf|a flat board for holding things|Put the book on the shelf.|The shelf is full.|She built a shelf.
-shelter|a place to stay safe|Find shelter from rain.|The shelter is warm.|She gave shelter.
-shine|to give light|The sun shines.|She shined the shoes.|The star shines.
-shiny|reflecting light|The coin is shiny.|She has shiny hair.|The car is shiny.
-shirt|a piece of clothing for the upper body|She wore a shirt.|He bought a shirt.|The shirt is blue.
-shoe|a covering for your foot|Put on your shoes.|She bought shoes.|My shoe is tight.
-shop|a place to buy things|Go to the shop.|She works in a shop.|The shop is open.
-shopping|buying things|I went shopping.|She likes shopping.|We did shopping.
-short|not long|She has short hair.|The story is short.|He is short.
-shorts|short trousers|She wore shorts.|He bought shorts.|The shorts are blue.
-should|used to give advice|You should study.|She should go.|He should try.
-shout|to say something loudly|She shouted for help.|He shouted at me.|Do not shout.
-show|to let someone see|Show me your ticket.|She showed the photo.|He showed the way.
-shrimp|a small sea animal|She ate shrimp.|I like shrimp.|The shrimp is cooked.
-shut|to close|Shut the door.|She shut the window.|He shut the book.
-sick|not well|She is sick.|He feels sick.|I am sick of it.
-side|the edge or part|Come to my side.|She sat on the side.|This side is better.
-sigh|to breathe out deeply|She sighed with relief.|He sighed loudly.|I sighed.
-sign|a board with words or to write your name|Read the sign.|She signed the paper.|He gave a sign.
-signature|your written name|Add your signature.|She has a signature.|He signed his signature.
-silence|no sound|The silence was loud.|She kept silence.|There was silence.
-silk|a soft cloth from worms|She wore a silk dress.|The silk is smooth.|He bought silk.
-silver|a shiny gray metal|She wore a silver ring.|The silver is bright.|He has silver hair.
-simple|easy or not complex|The answer is simple.|She is simple.|It is a simple task.
-simply|in a simple way|She simply smiled.|He simply said no.|I simply love it.
-sincere|honest and true|She is sincere.|He gave a sincere answer.|Be sincere.
-singer|a person who sings|She is a singer.|He is a famous singer.|The singer sang.
-sink|a bowl for washing or to go down|Wash in the sink.|The ship sank.|She sank in the mud.
-sir|a polite word for a man|Yes, sir.|She called him sir.|He is a sir.
-sit|to be on a chair|Sit down, please.|She sat on the chair.|He sat quietly.
-situation|a condition or state|The situation is bad.|She understood the situation.|He is in a tough situation.
-sixteen|the number after fifteen|She is sixteen.|Sixteen people came.|He is sixteen years old.
-sixty|the number six times ten|He is sixty.|She earned sixty dollars.|It costs sixty.
-skate|to move on ice or wheels|She skated on ice.|He skated in the park.|They skate together.
-skill|an ability|She has skill.|He learned a skill.|Practice improves skill.
-skip|to jump or leave out|Skip the line.|She skipped class.|He skipped a meal.
-sky|the space above earth|The sky is blue.|Look at the sky.|Birds fly in the sky.
-slave|a person owned by another|He was a slave.|She freed the slave.|Slaves had no rights.
-sleepy|wanting to sleep|I am sleepy.|She is sleepy.|He feels sleepy.
-slice|a thin piece|Cut a slice.|She ate a slice.|He took a slice.
-slight|small or thin|There is a slight chance.|She is slight.|He felt a slight pain.
-slim|thin|She is slim.|He has a slim build.|The phone is slim.
-slipper|a soft shoe for home|She wore slippers.|He bought slippers.|The slippers are warm.
-slow|not fast|The car is slow.|She is slow to learn.|He drives slow.
-small|little in size|She has a small dog.|The room is small.|He has a small car.
-smart|intelligent or well-dressed|She is smart in math.|He looks smart today.|You are smart.
-smile|a happy look on your face|She has a big smile.|He smiled at me.|I like your smile.
-smooth|flat and soft|The table is smooth.|She has smooth skin.|The ride was smooth.
-snail|a slow animal with a shell|The snail moved slowly.|She saw a snail.|The snail left a trail.
-snake|a long legless reptile|She is afraid of snakes.|The snake bit the mouse.|He caught a snake.
-sneaker|a soft shoe for sports|She wore sneakers.|He bought new sneakers.|The sneakers are white.
-snow|white frozen water|The snow fell all night.|She made a snowman.|We played in snow.
-so|for that reason or very much|I was tired so I slept.|It is so hot.|She is so nice.
-soak|to make wet|Soak the clothes.|She soaked in the tub.|The beans soaked overnight.
-soccer|a game with a ball kicked by feet|They play soccer.|She loves soccer.|He is a soccer player.
-society|all the people in a community|She serves society.|Society changes fast.|He studied society.
-soda|a sweet fizzy drink|She drank a soda.|I bought a soda.|He likes soda.
-sofa|a long seat for many people|She sat on the sofa.|The sofa is soft.|He slept on the sofa.
-software|programs for a computer|She wrote software.|I installed software.|The software is new.
-solar|from the sun|They use solar power.|She bought solar lights.|The solar panel works.
-solid|hard and firm|The wall is solid.|It turned solid.|She has a solid plan.
-solution|an answer to a problem|Find a solution.|She found a solution.|The solution is simple.
-some|a few or a part|I want some water.|She has some money.|He ate some bread.
-somehow|in some way|We got there somehow.|She managed somehow.|He did it somehow.
-something|a thing that is not named|I want something to eat.|She said something.|He gave me something.
-somewhat|a little bit|She is somewhat tired.|It is somewhat true.|He felt somewhat sad.
-somewhere|in some place|She lives somewhere near.|I lost it somewhere.|We went somewhere.
-song|music with words|She sang a song.|I like this song.|He wrote a song.
-sore|hurting or painful|My leg is sore.|She has a sore throat.|He felt sore.
-sort|a type or to arrange|What sort of book?|She sorted the mail.|He sorted the clothes.
-soul|the spiritual part of a person|She has a kind soul.|He sold his soul.|The soul is eternal.
-soup|a liquid food|She made soup.|I like tomato soup.|The soup is hot.
-source|where something comes from|What is the source?|She found the source.|The source is a river.
-southern|from the south|She lives in the southern part.|The southern sky is clear.|He has a southern accent.
-souvenir|a gift from a place|She bought a souvenir.|I kept a souvenir.|The souvenir is small.
-spade|a tool for digging or a card suit|She used a spade.|He drew a spade.|The spade dug deep.
-spark|a small flash of fire|A spark started the fire.|She saw a spark.|He made a spark.
-speaker|a person who speaks or a device|She is a good speaker.|The speaker is loud.|He is a speaker.
-special|better than usual|Today is special.|She is special.|It is a special day.
-specific|exact or particular|Be specific.|She gave a specific answer.|He has a specific goal.
-speed|how fast something moves|What is your speed?|She drove at high speed.|The speed limit is fifty.
-spend|to use money or time|She spends money carefully.|I spend time reading.|He spent the day.
-spice|a powder for flavor|She added spice.|I like spice.|The spice is strong.
-spider|an eight-legged insect|The spider crawled.|She saw a spider.|A spider made a web.
-spin|to turn around fast|Spin the wheel.|She spun around.|He spun the top.
-spirit|a soul or a lively feeling|She has a good spirit.|The spirit is free.|He believed in spirits.
-spit|to push liquid from your mouth|Do not spit.|She spat out the food.|He spat on the ground.
-split|to divide into parts|Split the wood.|She split the group.|He split the cost.
-sponge|a soft thing for cleaning|Use a sponge to clean.|She squeezed the sponge.|The sponge is wet.
-sport|a physical game|She plays a sport.|He likes sport.|What sport do you like?
-spray|to force liquid in drops|Spray the plants.|She sprayed perfume.|He sprayed the wall.
-spread|to cover a surface|Spread butter on bread.|She spread the news.|He spread the map.
-square|a shape with four equal sides|Draw a square.|The square is in the town.|She cut a square.
-squirrel|a small furry animal|The squirrel ate a nut.|She saw a squirrel.|A squirrel climbed the tree.
-stack|a pile of things|A stack of books.|She stacked the plates.|He made a stack.
-stadium|a large place for sports|We went to the stadium.|The stadium is full.|She played in the stadium.
-stage|a raised floor for shows|She stood on stage.|He performed on stage.|The stage is lit.
-stair|one step in stairs|She climbed the stair.|The stair is steep.|He fell down the stairs.
-stale|not fresh|The bread is stale.|She threw the stale bread.|The cake is stale.
-stamp|a small piece of paper for mail|Put a stamp on the letter.|She collected stamps.|The stamp is old.
-standard|a level or normal|It is the standard size.|She met the standard.|The standard is high.
-stare|to look hard|She stared at me.|He stared at the screen.|Do not stare.
-starve|to be very hungry|They starved without food.|She starved herself.|He will not starve.
-state|a part of a country or condition|She lives in a state.|The state is big.|He is in a bad state.
-station|a place for trains or buses|Go to the station.|She waited at the station.|The station is near.
-stay|to remain in a place|Stay here.|She stayed home.|He stayed overnight.
-steak|a thick piece of meat|She cooked a steak.|I like steak rare.|The steak is tender.
-steal|to take without permission|He stole money.|She stole a kiss.|Do not steal.
-steel|a strong metal|The bridge is made of steel.|She used steel.|Steel is strong.
-steer|to guide a car|She steered the car.|He steered the ship.|I steer carefully.
-step|one foot movement|Take a step.|She took a step forward.|He missed a step.
-stick|a thin piece of wood|She picked a stick.|He used a stick.|The stick is long.
-stiff|hard to bend|My neck is stiff.|She has stiff muscles.|The door is stiff.
-sting|to hurt with a point|A bee stung me.|She got a sting.|The sting hurt.
-stitch|a loop of thread in sewing|She made a stitch.|The stitch is tight.|He removed a stitch.
-stock|a supply of things|We have stock.|She bought stock.|The stock is low.
-stone|a hard piece of rock|She threw a stone.|The wall is stone.|He picked up a stone.
-stop|to not move or a station|Stop the car.|She stopped at the stop.|He made a stop.
-store|a place to buy things or to keep|Go to the store.|She stored the food.|He stored the data.
-story|a tale or a floor|She told a story.|He read a story.|It is a two-story house.
-stove|a cooker|She cooks on the stove.|The stove is hot.|He turned on the stove.
-strain|to pull hard or filter|She strained her back.|He strained the juice.|The strain was heavy.
-stranger|a person you do not know|Do not talk to strangers.|She met a stranger.|He is a stranger.
-straw|a tube for drinking or dry grass|She drank through a straw.|He used a straw.|The straw is yellow.
-strawberry|a red sweet fruit|She ate a strawberry.|I like strawberry.|The strawberry is sweet.
-street|a road in a town|She crossed the street.|He lives on this street.|The street is busy.
-stress|pressure in life|She has stress.|He is under stress.|Stress is bad.
-strict|very firm about rules|The teacher is strict.|She is strict with kids.|He follows strict rules.
-strike|to hit or to stop work|She struck the ball.|He went on strike.|The workers struck.
-strip|a long thin piece|She tore a strip.|He stripped the bed.|A strip of paper.
-stroke|a gentle touch or a medical issue|She gave a stroke.|He had a stroke.|She stroked the cat.
-structure|how something is built|The structure is strong.|She studied the structure.|He built a structure.
-struggle|to try hard|She struggled to breathe.|He struggled with math.|They struggled.
-studio|a room for artists or filming|She works in a studio.|He recorded in a studio.|The studio is small.
-stuff|things or material|Put your stuff away.|She bought stuff.|He has stuff.
-style|a way of doing things|She has her own style.|He likes that style.|The style is modern.
-subject|a topic or a person|The subject is hard.|She is the subject.|He changed the subject.
-succeed|to do well|She succeeded in the test.|He succeeded in business.|They succeeded.
-successful|having good results|She is successful.|He is a successful writer.|The plan was successful.
-suck|to pull with your mouth|She sucked the candy.|He sucked the drink.|The baby sucked.
-sudden|happening fast|A sudden noise.|She felt a sudden fear.|It was sudden.
-suffer|to feel pain|She suffered a lot.|He suffered from flu.|They suffered.
-suggest|to give an idea|I suggest you rest.|She suggested a movie.|He suggested we go.
-suit|a set of clothes or to fit|He wore a suit.|This color suits you.|She bought a suit.
-suitcase|a bag for travel|She packed the suitcase.|He carried a suitcase.|The suitcase is heavy.
-sum|the total or an amount|The sum is ten.|She paid a sum.|Add the sum.
-summer|the hot season|Summer is hot.|We swim in summer.|I love summer.
-sunlight|light from the sun|The sunlight is bright.|She opened the curtain to sunlight.|He stood in sunlight.
-sunrise|when the sun comes up|We watched the sunrise.|The sunrise is beautiful.|She woke at sunrise.
-sunset|when the sun goes down|The sunset is pretty.|We saw the sunset.|She loves sunsets.
-super|very good or above|That is super cool.|She is super nice.|He felt super.
-supper|the evening meal|We had supper.|She made supper.|Supper is ready.
-support|to help or hold up|She supports her family.|He supported the idea.|I need support.
-suppose|to think something is true|I suppose so.|She supposed he left.|He is supposed to be here.
-surely|certainly|She will surely come.|He is surely right.|It surely is.
-surface|the top of something|The surface is smooth.|She touched the surface.|He cleaned the surface.
-surgery|an operation on the body|She had surgery.|He needs surgery.|The surgery went well.
-surprise|something unexpected|It was a surprise.|She surprised him.|He gave a surprise.
-surround|to be all around|Trees surround the house.|They surrounded him.|She was surrounded.
-survive|to stay alive|She survived the crash.|He survived the cold.|They survived.
-swallow|to take food into your body|Swallow the pill.|She swallowed the food.|A swallow flew by.
-swan|a white bird with a long neck|The swan swam.|She saw a swan.|The swan is graceful.
-swear|to promise or say bad words|I swear it is true.|He swore at her.|She swore an oath.
-sweater|a warm knitted top|She wore a sweater.|He bought a sweater.|The sweater is warm.
-sweet|tasting like sugar|She likes sweet things.|The cake is sweet.|Honey is sweet.
-swell|to become bigger|Her ankle swelled up.|The balloon swelled.|It will swell.
-swing|to move back and forth|She swings on the swing.|He swung the bat.|The swing is fun.
-sword|a long sharp blade|The knight had a sword.|She drew her sword.|He held the sword.
-sympathy|feeling sorry for others|She showed sympathy.|I offer my sympathy.|He needs sympathy.
-symptom|a sign of illness|Fever is a symptom.|She has symptoms.|It is a symptom.
-table|a piece of furniture for eating|Put it on the table.|She sat at the table.|The table is wooden.
-tail|the back part of an animal|The dog wagged its tail.|The cat has a long tail.|He pulled the tail.
-take|to get and carry|Take your umbrella.|She took a photo.|He took the book.
-talent|a natural ability|She has talent for music.|He showed talent.|She has a talent.
-talk|to speak with words|We talked for hours.|She talked to me.|He talked loudly.
-tame|not wild|The lion is tame.|She tamed the horse.|He is tame.
-tank|a container for liquid or a war vehicle|Fill the tank with gas.|The tank is full.|The tank is big.
-tape|a sticky strip|Use tape to fix it.|She cut the tape.|He taped the box.
-target|a goal or something to hit|Hit the target.|She reached the target.|He aimed at the target.
-taste|the flavor of food|I like the taste.|She tasted the soup.|The taste is good.
-tax|money paid to the government|Pay your tax.|She paid tax.|The tax is high.
-tea|a hot drink from leaves|She drinks tea.|I made tea.|The tea is hot.
-teach|to give knowledge|She teaches English.|He taught me math.|I teach kids.
-team|a group working together|We are a team.|She joined the team.|The team won.
-tease|to make fun of someone|Do not tease the cat.|She teased her brother.|He teased her.
-technique|a way of doing something|She used a new technique.|He learned the technique.|The technique works.
-technology|machines and science|Technology is fast.|She works in technology.|He loves technology.
-telephone|a device for talking|Call me on the telephone.|She answered the telephone.|The telephone rang.
-tell|to say something to someone|Tell me the truth.|She told a story.|He told me.
-temperature|how hot or cold|Check the temperature.|The temperature is high.|She took the temperature.
-temple|a building for worship|She prayed in the temple.|The temple is old.|He visited the temple.
-ten|the number after nine|She is ten years old.|Ten students came.|He counted to ten.
-tender|soft or kind|The meat is tender.|She gave a tender touch.|He is tender.
-tense|feeling nervous or a verb form|She felt tense.|The situation was tense.|He used past tense.
-tent|a cloth shelter for camping|We slept in a tent.|She set up the tent.|The tent is small.
-terrible|very bad|The weather was terrible.|She had a terrible day.|He felt terrible.
-test|a check of knowledge|I passed the test.|She took a test.|The test is hard.
-textbook|a book for study|She read the textbook.|I bought a textbook.|The textbook is thick.
-thank|to show gratitude|Thank you very much.|She thanked me.|He thanked her.
-thankful|feeling grateful|I am thankful for you.|She is thankful.|We are thankful.
-that|the one there|That is my book.|She said that.|I want that.
-theater|a place for plays|We went to the theater.|She acted in the theater.|The theater is old.
-them|the people there|I saw them.|She gave it to them.|He knows them.
-theme|the main idea|The theme is love.|She chose a theme.|The theme is dark.
-then|after that|We ate, then slept.|She went home then.|Then we left.
-there|in that place|Go there.|She is there.|Put it there.
-these|the ones here|These are my books.|I like these.|She bought these.
-they|the people or things|They are here.|She saw them.|They left.
-thief|a person who steals|The thief stole my bag.|She caught the thief.|He is a thief.
-thing|an object or idea|What is that thing?|She lost her things.|He bought a thing.
-third|after second|She came third.|He is third.|The third book.
-thirst|the need for water|I have thirst.|She quenched her thirst.|He felt thirst.
-thirteen|the number after twelve|She is thirteen.|Thirteen came.|He is thirteen years old.
-this|the one here|This is my book.|I like this.|She read this.
-thorough|complete and careful|She did a thorough check.|He is thorough.|It was thorough.
-those|the ones there|Those are mine.|I like those.|She took those.
-thought|an idea in your mind|I had a thought.|She shared a thought.|He wrote a thought.
-thread|a thin string for sewing|She used a thread.|The thread is red.|He threaded the needle.
-threaten|to say you will hurt|He threatened me.|She threatened to leave.|They threatened us.
-three|the number after two|She has three kids.|Three people came.|He counted to three.
-throne|the chair of a king|The king sat on the throne.|She has a throne.|He took the throne.
-throw|to send through the air|Throw the ball.|She threw the paper.|He threw it away.
-thunder|the loud sound after lightning|We heard thunder.|The thunder was loud.|She feared thunder.
-ticket|a paper for entry|I bought a ticket.|She showed her ticket.|He lost his ticket.
-tickle|to touch lightly to make laugh|She tickled the baby.|He tickled her.|It tickles.
-tidy|neat and clean|Keep your room tidy.|She is tidy.|He made it tidy.
-tiger|a big wild cat with stripes|The tiger roared.|She saw a tiger.|The tiger is fierce.
-tile|a square piece for floor|The floor has tiles.|She laid tiles.|The tile is blue.
-till|until or a money box|Wait till I come.|She worked till late.|The till is empty.
-timber|wood for building|We used timber.|She bought timber.|The timber is cut.
-timetable|a schedule of times|Check the timetable.|The timetable is set.|She has a timetable.
-tiny|very small|A tiny bug.|She has a tiny room.|He is tiny.
-tip|the end or advice or extra money|Give a tip.|She left a tip.|The tip is sharp.
-tired|needing rest|I am tired.|She is tired.|He feels tired.
-title|the name of a book|What is the title?|She read the title.|The title is long.
-toast|bread made brown or a drink|She ate toast.|He made a toast.|I like toast.
-tobacco|a plant used for smoking|Smoking tobacco is bad.|She grew tobacco.|He uses tobacco.
-toe|a digit on your foot|She stubbed her toe.|He has big toes.|I hurt my toe.
-toilet|a place for body waste|Go to the toilet.|She cleaned the toilet.|The toilet is broken.
-tomorrow|the day after today|See you tomorrow.|She comes tomorrow.|It is tomorrow.
-ton|a unit of weight|It weighs a ton.|She lifted a ton.|The truck carries a ton.
-tongue|the muscle in your mouth|Stick out your tongue.|She bit her tongue.|He has a long tongue.
-too|also or too much|I want to come too.|It is too hot.|She is too tired.
-tooth|a hard white thing in your mouth|Brush your teeth.|She lost a tooth.|He has a tooth.
-toothache|pain in your tooth|I have a toothache.|She has a toothache.|He cried from toothache.
-toothpaste|paste for cleaning teeth|Use toothpaste.|She bought toothpaste.|The toothpaste is mint.
-topic|a subject to talk about|Change the topic.|She chose a topic.|The topic is hard.
-tornado|a spinning storm|A tornado hit the town.|She saw a tornado.|The tornado was strong.
-tortoise|a slow animal with a shell|The tortoise is slow.|She saw a tortoise.|A tortoise lives long.
-total|the whole amount|What is the total?|The total is high.|She counted the total.
-tough|hard or strong|He is tough.|The meat is tough.|It was a tough day.
-tourist|a person who travels|She is a tourist.|Many tourists come.|He is a tourist.
-towel|a cloth for drying|Use a towel.|She dried with a towel.|The towel is wet.
-tower|a tall building|The tower is high.|She climbed the tower.|He saw the tower.
-toy|a thing to play with|She has a toy.|He bought a toy.|The toy is fun.
-track|a path or marks|Follow the track.|She ran on the track.|He lost the track.
-trade|to buy and sell or exchange|They trade goods.|She trades stocks.|He made a trade.
-tradition|a custom passed down|It is a tradition.|She follows tradition.|He respects tradition.
-traffic|cars on the road|The traffic is heavy.|She hates traffic.|He got stuck in traffic.
-trail|a path in nature|She walked the trail.|He followed the trail.|The trail is long.
-trainer|a person who trains|The trainer helped her.|She is a trainer.|He hired a trainer.
-training|learning a skill|She has training.|He is in training.|The training is hard.
-transfer|to move to another place|She transferred to a new school.|He transferred money.|I transferred files.
-translate|to change words to another language|She translated the book.|He translated the text.|I translate English.
-transport|to carry or a vehicle|She used public transport.|He transported goods.|The transport is late.
-trap|to catch or a device|She set a trap.|He trapped the mouse.|The trap is empty.
-travel|to go from one place to another|She loves to travel.|He traveled abroad.|We travel often.
-tray|a flat thing to carry|She carried a tray.|He put the tray down.|The tray is full.
-treat|to care for or be nice|She treated me well.|He treated the dog.|It is a treat.
-treatment|medical care|She needs treatment.|He got treatment.|The treatment worked.
-tree|a tall plant with a trunk|The tree is tall.|She climbed the tree.|He planted a tree.
-trend|a popular style|It is a trend.|She follows trends.|He set a trend.
-triangle|a shape with three sides|Draw a triangle.|The triangle is red.|She made a triangle.
-tribe|a group of people|The tribe lives in the forest.|She met the tribe.|He is part of a tribe.
-trip|a journey or to fall|We took a trip.|She tripped over.|He planned a trip.
-trolley|a cart or a tram|She pushed the trolley.|He rode the trolley.|The trolley is full.
-trophy|a prize for winning|She won a trophy.|He held the trophy.|The trophy is gold.
-trouble|a problem|She is in trouble.|He caused trouble.|I have trouble.
-trousers|pants|She wore trousers.|He bought trousers.|The trousers are long.
-true|correct or real|It is true.|She told the truth.|He is true.
-trumpet|a brass musical instrument|She plays the trumpet.|He blew the trumpet.|The trumpet is loud.
-trust|to believe in someone|I trust you.|She trusts him.|He earned trust.
-truth|what is real|Tell the truth.|She knows the truth.|He spoke the truth.
-tub|a large container|She filled the tub.|He sat in the tub.|The tub is full.
-tuck|to fold something in|She tucked the shirt in.|He tucked the blanket.|I tucked the note.
-tulip|a colorful spring flower|She planted a tulip.|The tulip is red.|He gave her a tulip.
-tumble|to fall over|She tumbled down the hill.|He tumbled over.|The blocks tumbled.
-tune|a melody|She sang a tune.|He hummed a tune.|The tune is catchy.
-turkey|a big bird we eat|We ate turkey for dinner.|She cooked a turkey.|The turkey is big.
-turtle|a slow animal with a shell|The turtle hid in its shell.|She saw a turtle.|A turtle lives long.
-tutor|a private teacher|She hired a tutor.|He is a tutor.|The tutor helps her.
-twenty|the number after nineteen|She is twenty.|Twenty people came.|He is twenty years old.
-twig|a small thin branch|She picked a twig.|He broke a twig.|The twig is dry.
-twist|to turn something|Twist the cap off.|She twisted the rope.|He twisted his ankle.
-two|the number after one|She has two cats.|Two people came.|He counted to two.
-typical|normal or usual|It is a typical day.|She is a typical student.|He is typical.
-umbrella|a cover for rain|Open your umbrella.|She forgot her umbrella.|The umbrella is big.
-uncle|your parent's brother|My uncle lives far.|She has an uncle.|He is my uncle.
-under|below something|The cat is under the table.|She hid under the bed.|He went under.
-underline|to draw a line under|Underline the word.|She underlined the title.|He underlined it.
-underwear|clothes under other clothes|She bought underwear.|He packed underwear.|The underwear is clean.
-unemployed|without a job|He is unemployed.|She became unemployed.|He is unemployed now.
-unfair|not fair|That is unfair.|She was unfair.|He treated me unfair.
-uniform|clothes that look the same|She wore a uniform.|The school has a uniform.|He is in uniform.
-unique|one of a kind|She is unique.|It is a unique style.|He is unique.
-unite|to join together|They united to fight.|She united the team.|We united.
-university|a school after high school|She goes to university.|He studies at university.|The university is big.
-unknown|not known|The answer is unknown.|She is unknown.|He went to an unknown place.
-unlike|different from|Unlike me, she is tall.|He is unlike his brother.|Unlike you, I am quiet.
-unload|to take things out|Unload the truck.|She unloaded the groceries.|He unloaded the bags.
-unlucky|having bad luck|He is unlucky.|She felt unlucky.|I am unlucky today.
-unpack|to take things out of bags|Unpack your bag.|She unpacked the boxes.|He unpacked the suitcase.
-until|up to a time|Wait until tomorrow.|She stayed until night.|He worked until five.
-up|toward a higher place|Look up.|She went up.|He jumped up.
-upgrade|to make something better|She upgraded the phone.|He upgraded the app.|I upgraded my laptop.
-upon|on top of|Sit upon the chair.|She acted upon advice.|He leaned upon the wall.
-upset|sad or to disturb|She is upset.|He upset her.|I am upset.
-urban|about the city|She lives in an urban area.|Urban life is busy.|He likes urban art.
-urgent|needing quick action|It is urgent.|She had an urgent call.|He sent an urgent message.
-us|the people speaking|She gave it to us.|He saw us.|They invited us.
-used|not new or accustomed|It is used.|She is used to it.|He bought a used car.
-useless|not useful|This is useless.|She found it useless.|He felt useless.
-usual|normal|It is usual.|She came at the usual time.|He is usual.
-usually|most of the time|She usually walks.|He usually eats lunch.|I usually sleep early.
-vaccine|a shot to prevent sickness|She got a vaccine.|He took the vaccine.|The vaccine works.
-vague|not clear|The answer was vague.|She is vague.|He gave a vague idea.
-valid|accepted as good|The ticket is valid.|She has a valid reason.|It is valid.
-valley|a low area between hills|They walked in the valley.|The valley is green.|She lives in a valley.
-value|how much something is worth|What is the value?|She knows its value.|He added value.
-vanilla|a sweet flavor|She likes vanilla.|I bought vanilla ice cream.|The vanilla is sweet.
-vapor|gas from a liquid|Steam is vapor.|She saw vapor.|He breathed vapor.
-various|many different|She has various books.|He visited various places.|They are various.
-vary|to be different|Prices vary.|She varies her work.|The results vary.
-vast|very big|The desert is vast.|She saw a vast ocean.|It is a vast field.
-vehicle|a car or machine|The vehicle is fast.|She drove a vehicle.|He bought a vehicle.
-velvet|a soft cloth|She wore velvet.|The dress is velvet.|He touched velvet.
-vendor|a person who sells|She is a street vendor.|The vendor sold food.|He bought from a vendor.
-verb|a word for an action|Learn the verb.|She used a verb.|The verb is to go.
-versus|against|It is us versus them.|Brazil versus Argentina.|She fought versus him.
-very|to a high degree|It is very hot.|She is very kind.|He is very fast.
-vessel|a ship or a container|The vessel sailed.|She used a vessel.|The vessel is big.
-vet|a doctor for animals|Take the dog to the vet.|She is a vet.|He called the vet.
-via|by way of|She sent it via email.|He came via train.|I went via road.
-vice|a bad habit or a second leader|He has a vice.|She is vice president.|The vice is bad.
-victim|a person hurt by a crime|She is a victim.|He helped the victim.|The victim cried.
-video|a moving picture|She watched a video.|He made a video.|The video is funny.
-viewer|a person who watches|She is a viewer.|The viewers liked it.|He is a viewer.
-villain|a bad person in a story|The villain lost.|She played the villain.|He is the villain.
-vine|a climbing plant|The vine grew on the wall.|She planted a vine.|He cut the vine.
-violate|to break a rule|He violated the law.|She violated the contract.|They violated the peace.
-violent|using force to hurt|He is violent.|She was violent.|The movie was violent.
-violin|a string instrument|She plays violin.|He bought a violin.|The violin is old.
-virtual|not real but on computer|They met in a virtual world.|She took a virtual class.|He works virtual.
-virus|a tiny germ that causes illness|She caught a virus.|He has a virus.|The virus spread.
-visible|able to be seen|The star is visible.|She is visible.|It is visible.
-visit|to go see someone|She visited her grandma.|I visited my friend.|He visited me.
-visitor|a person who comes to see|We had a visitor.|She is a visitor.|He welcomed the visitor.
-vital|very important|This is vital.|She has a vital role.|He played a vital part.
-vivid|bright and clear|She has a vivid dream.|He gave a vivid description.|The colors are vivid.
-vocal|about the voice|She has vocal talent.|He is vocal.|She took vocal lessons.
-volcano|a mountain that erupts|The volcano erupted.|She saw a volcano.|The volcano is active.
-volleyball|a game played over a net|They play volleyball.|She loves volleyball.|He hit the volleyball.
-volume|the amount of sound or space|Turn up the volume.|The volume is high.|She measured the volume.
-vote|to choose in an election|She voted for him.|He cast a vote.|We voted.
-vow|a serious promise|She made a vow.|He took a vow.|They kept the vow.
-vowel|a letter like a, e, i, o, u|Learn the vowels.|She wrote a vowel.|The vowel is a.
-wage|money paid for work|She earns a good wage.|He raised the wage.|The wage is fair.
-waist|the middle of your body|She has a small waist.|He measured his waist.|The belt fits the waist.
-waiter|a person who serves food|The waiter brought food.|She called the waiter.|He is a waiter.
-waitress|a woman who serves food|The waitress smiled.|She is a waitress.|He thanked the waitress.
-walk|to move on foot|We walk to school.|She walks daily.|He took a walk.
-wallet|a small case for money|She put money in the wallet.|He lost his wallet.|The wallet is leather.
-wander|to walk without a goal|She wandered the streets.|He wandered in the park.|They wandered.
-want|to wish for something|I want water.|She wants a gift.|He wants to go.
-wardrobe|a place for clothes|She opened the wardrobe.|He bought a wardrobe.|The wardrobe is full.
-warm|not hot or cold|She is warm.|The soup is warm.|He wore warm clothes.
-warn|to say something bad may happen|She warned me.|He warned of danger.|I warned them.
-warning|a notice of danger|It is a warning.|She gave a warning.|He saw the warning.
-wasp|a stinging insect|A wasp stung me.|She saw a wasp.|The wasp flew away.
-watch|to look at or a clock|She watched TV.|He checked his watch.|I watched the movie.
-waterfall|water falling down|We saw a waterfall.|The waterfall is tall.|She loves the waterfall.
-watermelon|a big green sweet fruit|She ate watermelon.|I bought watermelon.|The watermelon is sweet.
-wax|a soft material for candles|She used wax.|He melted wax.|The wax is soft.
-we|the people speaking|We are friends.|We go together.|We did it.
-weakness|a lack of strength|She has a weakness.|He showed weakness.|It is a weakness.
-wealthy|having a lot of money|He is wealthy.|She is wealthy.|They are wealthy.
-weapon|a thing to fight with|He has a weapon.|She used a weapon.|The weapon is old.
-weather|sun, rain, or wind|How is the weather?|The weather is nice.|She checked the weather.
-web|a net made by a spider or internet|The spider made a web.|She surfed the web.|He searched the web.
-wedding|a marriage ceremony|They had a wedding.|She attended the wedding.|He went to the wedding.
-weed|a wild plant|Pull the weed.|She pulled weeds.|The weed grew.
-weekday|a day not Saturday or Sunday|She works on weekdays.|He is busy on weekdays.|I study on weekdays.
-weekly|every week|She has a weekly meeting.|He gets a weekly report.|It is weekly.
-weigh|to measure weight|Weigh the bag.|She weighed herself.|He weighed the fruit.
-weight|how heavy something is|What is the weight?|She lost weight.|He lifted the weight.
-welcome|to greet warmly|Welcome to my home.|She felt welcome.|He gave a welcome.
-well|in a good way|She did well.|He sings well.|I feel well.
-western|from the west|She lives in the western part.|He has a western accent.|It is western.
-wet|with water|The clothes are wet.|She got wet.|He is wet.
-what|a question word|What is your name?|What did you say?|What happened?
-wheat|a grain for flour|She ate wheat.|He grows wheat.|Wheat is in bread.
-wheelchair|a chair with wheels|She uses a wheelchair.|He helped the wheelchair.|The wheelchair is new.
-when|at what time|When are you coming?|She asked when.|He knows when.
-where|in what place|Where is the bank?|Where are you?|She knows where.
-wherever|in any place|I will go wherever you go.|She sits wherever she wants.|He followed her wherever.
-which|what one of a group|Which book do you want?|She asked which.|Which is better?
-while|during the time|I read while eating.|She slept while I worked.|Wait a while.
-whistle|to make a high sound with your lips or a device|She whistled a tune.|He blew the whistle.|I heard a whistle.
-whirl|to spin fast|She whirled around.|He whirled the stick.|The leaves whirled.
-who|what person|Who is there?|Who called you?|She asked who.
-whoever|any person who|Whoever comes is welcome.|She will help whoever.|Give it to whoever.
-whom|to whom|To whom did you give it?|She asked to whom.|Whom did you see?
-why|for what reason|Why are you late?|I do not know why.|She asked why.
-wide|large from side to side|The road is wide.|She has wide eyes.|The door is wide.
-widen|to make wider|They widened the road.|She widened the hole.|He widened the gap.
-widow|a woman whose husband died|She is a widow.|The widow lives alone.|He helped the widow.
-wife|a married woman|He loves his wife.|She is his wife.|My wife cooks well.
-wild|not tame|A wild animal.|She saw a wild bird.|The plant is wild.
-will|showing future or a wish|I will go tomorrow.|She will help you.|He has a strong will.
-willing|ready to do|She is willing to help.|He is willing to try.|I am willing.
-wind|moving air|The wind is strong.|She felt the wind.|He wound the clock.
-windy|with a lot of wind|It is windy today.|The day is windy.|She hates windy weather.
-wing|the part that flies|The bird has a wing.|She broke her wing.|He drew a wing.
-wink|to close one eye quickly|She winked at me.|He gave a wink.|I winked back.
-winter|the cold season|Winter is cold.|We ski in winter.|She loves winter.
-wire|a thin metal line|Cut the wire.|She tied the wire.|The wire is thin.
-wise|smart and experienced|He is wise.|She gave wise advice.|A wise old man.
-wish|to want something|I wish you luck.|She made a wish.|He wished for peace.
-witch|a woman with magic|The witch cast a spell.|She dressed as a witch.|He feared the witch.
-withdraw|to take out|She withdrew money.|He withdrew from the game.|I withdrew my hand.
-without|not having|I went without him.|She came without a coat.|He is without a job.
-witness|a person who saw something|She is a witness.|He witnessed the crime.|I witnessed it.
-woman|an adult female|She is a woman.|He met a woman.|The woman is kind.
-wonderful|very good|It was wonderful.|She is wonderful.|He felt wonderful.
-wooden|made of wood|The chair is wooden.|She has a wooden box.|He built a wooden house.
-wool|soft hair from sheep|The sweater is wool.|She spun wool.|He wore wool.
-work|to do a job|She works hard.|He works at a bank.|I work from home.
-workout|exercise|She did a workout.|He had a workout.|The workout was hard.
-world|the earth|Travel the world.|She loves the world.|He saw the world.
-worm|a small soft animal|The bird ate a worm.|She saw a worm.|A worm dug in soil.
-worry|to feel anxious|Do not worry.|She worries a lot.|He worried about her.
-worship|to pray to God|They worship in church.|She worships daily.|He worships God.
-worth|having value|It is worth it.|She is worth it.|The book is worth reading.
-wound|a hurt on the body|He has a wound.|She cleaned the wound.|The wound healed.
-wrap|to cover something|Wrap the gift.|She wrapped the baby.|He wrapped the box.
-wrist|the joint of your hand|She hurt her wrist.|He wore a watch on his wrist.|My wrist hurts.
-writer|a person who writes|She is a writer.|He is a famous writer.|The writer wrote a book.
-wrong|not right|That is wrong.|She was wrong.|He did wrong.
-yard|a place by the house|Play in the yard.|She has a yard.|He mowed the yard.
-yawn|to open your mouth wide|She yawned loudly.|He yawned because he was tired.|I yawned.
-year|twelve months|A year has twelve months.|She is ten years old.|This year is good.
-yeast|a small living thing for bread|Add yeast to bread.|She used yeast.|The yeast rose.
-yell|to shout loudly|She yelled at me.|He yelled for help.|Do not yell.
-yes|a word meaning it is true|Yes, I agree.|She said yes.|He answered yes.
-yet|up to now or but|Not yet.|She has not come yet.|Yet, he tried.
-yoga|body exercises for health|She does yoga.|He practices yoga.|Yoga relaxes me.
-yogurt|a food made from milk|She ate yogurt.|I like yogurt.|He bought yogurt.
-you|the person spoken to|You are nice.|I like you.|You did it.
-your|belonging to you|This is your book.|Your bag is here.|Is it your car?
-yourself|you yourself|Do it yourself.|Take care of yourself.|You know yourself.
-youth|the time of being young|She is in her youth.|He wasted his youth.|Youth is short.
-zero|the number 0|It is zero degrees.|She has zero money.|The count is zero.
-zipper|a fastener for clothes|Close the zipper.|She opened the zipper.|The zipper is stuck.
-zoo|a place with animals|We went to the zoo.|She loves the zoo.|He works at the zoo.
-acorn|the seed of an oak tree|The squirrel ate an acorn.|She found an acorn.|Acorns fall in autumn.
-add|to put together or include|Add two and three.|She added sugar.|He added a comment.
-age|how old you are or a period|What is your age?|She is of age.|The stone age.
-agree|to have the same opinion|I agree with you.|She agreed to help.|They agreed.
-aim|a goal or to point|What is your aim?|She aimed at the target.|He has an aim.
-aisle|a passage between seats|Walk down the aisle.|She sat by the aisle.|The aisle is clear.
-alike|similar or the same|They look alike.|Twins are alike.|We think alike.
-alive|living not dead|He is alive.|She kept the plant alive.|Stay alive.
-almond|a kind of nut|She ate an almond.|Almonds are healthy.|He bought almonds.
-almost|nearly but not quite|It is almost done.|She almost fell.|He is almost home.
-alphabet|the letters of a language|Learn the alphabet.|She knows the alphabet.|The alphabet has 26 letters.
-always|all the time|She always comes on time.|He is always happy.|I always brush my teeth.
-angel|a good spirit|The angel has wings.|She is an angel.|He saw an angel.
-anger|a strong feeling of being mad|He felt anger.|She showed anger.|Anger is bad.
-angry|feeling mad|She is angry.|He got angry.|Why are you angry?
-annoy|to make someone a little mad|Do not annoy me.|She annoyed him.|He annoyed the cat.
-ant|a small insect|The ant carried a leaf.|She saw an ant.|Ants work hard.
-anybody|any person|Can anybody help?|Anybody can come.|She asked anybody.
-anything|any thing|Do you want anything?|She can do anything.|He did not say anything.
-ape|a large monkey|An ape climbed the tree.|She saw an ape.|The ape is strong.
-appear|to come into view|She appeared suddenly.|He appeared on TV.|It appeared.
-apricot|a small orange fruit|She ate an apricot.|I like apricots.|The apricot is soft.
-apron|a cloth worn to keep clothes clean|She wore an apron.|He put on an apron.|The apron is white.
-arm|the upper limb of the body|She broke her arm.|He held my arm.|I raised my arm.
-armchair|a soft chair with arms|She sat in the armchair.|He slept in the armchair.|The armchair is old.
-arrive|to come to a place|She arrived home.|He arrived late.|They arrived.
-arrow|a pointed stick or a symbol|She shot an arrow.|He followed the arrow.|The arrow is sharp.
-asleep|sleeping|She is asleep.|He fell asleep.|I am asleep.
-attic|a room under the roof|She stored things in the attic.|He climbed to the attic.|The attic is dusty.
-auto|a car|She bought an auto.|He drove an auto.|The auto is fast.
-avocado|a green fruit|She ate an avocado.|I like avocado.|The avocado is ripe.
-aware|knowing about something|She is aware of the risk.|He became aware.|I am aware.
-away|not here|Go away.|She is away.|He went away.
-backpack|a bag on your back|She carried a backpack.|He packed a backpack.|The backpack is heavy.
-bacon|a fried meat from pork|She cooked bacon.|I like bacon.|He ate bacon.
-badge|a small sign of honor|She wore a badge.|He earned a badge.|The badge is gold.
-bake|to cook in an oven|She baked a cake.|He baked bread.|I baked cookies.
-baker|a person who bakes|She is a baker.|He works as a baker.|The baker made bread.
-balcony|a platform outside a room|She stood on the balcony.|He sat on the balcony.|The balcony is small.
-balloon|a bag of air for fun|She blew up a balloon.|He held a balloon.|The balloon popped.
-bandage|a cloth for a wound|She put on a bandage.|He wrapped a bandage.|The bandage is white.
-banjo|a stringed instrument|She plays the banjo.|He bought a banjo.|The banjo is loud.
-barbecue|food cooked on a grill|We had a barbecue.|She made barbecue.|He cooked barbecue.
-bare|not covered|He walked bare foot.|The tree is bare.|She has bare hands.
-bargain|a good deal or to negotiate|It was a bargain.|She bargained for it.|He got a bargain.
-barn|a farm building|The cow is in the barn.|She stored hay in the barn.|The barn is red.
-base|the bottom or starting point|The base is strong.|She built a base.|He touched the base.
-basement|a room under a house|She stored boxes in the basement.|He went to the basement.|The basement is dark.
-basin|a bowl for water|She washed in the basin.|He filled the basin.|The basin is clean.
-bat|an animal or a stick|The bat flew at night.|She swung the bat.|He hit with a bat.
-bathe|to wash your body|She bathed the baby.|He bathed daily.|I bathed in the river.
-bathtub|a tub for bathing|She filled the bathtub.|He sat in the bathtub.|The bathtub is white.
-bay|a part of the sea|The boat is in the bay.|She sailed into the bay.|The bay is calm.
-bead|a small ball with a hole|She wore beads.|He strung a bead.|The bead is red.
-beak|the hard mouth of a bird|The bird has a beak.|She saw a beak.|The beak is sharp.
-bear|a large furry animal|The bear is big.|She saw a bear.|He cannot bear it.
-beast|a wild animal|The beast roared.|She fought the beast.|He is a beast.
-beaver|an animal that builds dams|The beaver built a dam.|She saw a beaver.|The beaver has a flat tail.
-because|for the reason that|I stayed because of rain.|She left because she was tired.|He came because of you.
-bedsheet|a cloth for a bed|She changed the bedsheet.|He washed the bedsheet.|The bedsheet is clean.
-bedtime|the time to sleep|It is bedtime.|She read at bedtime.|He went to bedtime.
-beet|a red root vegetable|She cooked beet.|I like beet salad.|The beet is red.
-beetle|an insect with a hard shell|The beetle crawled.|She saw a beetle.|A beetle is small.
-beg|to ask strongly|She begged for help.|He begged for food.|They begged.
-beggar|a person who asks for money|The beggar sat on the street.|She gave money to the beggar.|He is a beggar.
-believe|to think something is true|I believe you.|She believes in God.|He believes me.
-belly|the stomach part|My belly is full.|She rubbed her belly.|He has a big belly.
-bench|a long seat|She sat on a bench.|He slept on a bench.|The bench is old.
-bend|to curve or make a curve|Bend the wire.|She bent down.|The road bends.
-best|the most good|She is the best.|He is the best player.|This is the best.
-bib|a cloth for a baby's neck|She put on a bib.|The baby wore a bib.|He bought a bib.
-bible|the holy book of Christians|She read the bible.|He opened the bible.|The bible is old.
-bind|to tie together|She bound the books.|He bound the sticks.|They bound the pages.
-bird|an animal that flies|The bird sang.|She saw a bird.|He has a pet bird.
-biscuit|a small bread or a cookie|She ate a biscuit.|He bought biscuits.|The biscuit is hard.
-bitter|not sweet or sour|Coffee is bitter.|She felt bitter.|The medicine is bitter.
-blackberry|a small dark fruit|She ate a blackberry.|I like blackberries.|The blackberry is sweet.
-blackboard|a board to write on|Write on the blackboard.|She erased the blackboard.|The blackboard is green.
-blame|to say someone did wrong|Do not blame me.|She blamed him.|He took the blame.
-blank|empty or not written|The page is blank.|She gave a blank look.|He stared at the blank page.
-blend|to mix together|Blend the fruits.|She blended the soup.|He blended colors.
-blind|not able to see|He is blind.|She helped the blind man.|The blind dog is old.
-blond|having light hair|She has blond hair.|He is blond.|The blond girl smiled.
-blood|the red liquid in your body|She donated blood.|He lost blood.|Blood is red.
-blue|the color of the sky|The sky is blue.|She wore blue.|He likes blue.
-blueberry|a small blue fruit|She ate blueberries.|I like blueberries.|The blueberry is small.
-boat|a vehicle for water|We rode a boat.|She owns a boat.|The boat is fast.
-bolt|a metal pin or a flash|Tighten the bolt.|A bolt of lightning.|She threw a bolt.
-bomb|a thing that explodes|The bomb exploded.|She heard a bomb.|He dropped a bomb.
-bookcase|a shelf for books|Put the book on the bookcase.|She bought a bookcase.|The bookcase is full.
-bookmark|a thing to mark a page|Use a bookmark.|She made a bookmark.|He lost the bookmark.
-boot|a strong shoe or car trunk|She wore boots.|He opened the boot.|The boot is black.
-booth|a small closed space|She sat in a booth.|He called from a booth.|The booth is private.
-boring|not interesting|The movie is boring.|She is bored.|He finds it boring.
-boss|the person in charge|She is the boss.|He is my boss.|The boss called.
-bounce|to jump back|The ball bounced.|She bounced the ball.|He bounced high.
-bound|tied or going to|She is bound to win.|He is bound for home.|The book is bound.
-bowl|a round dish|She ate from a bowl.|He filled the bowl.|The bowl is empty.
-boyfriend|a male romantic partner|She has a boyfriend.|He is her boyfriend.|She met her boyfriend.
-braid|hair woven together|She braided her hair.|He made a braid.|The braid is long.
-branch|a part of a tree or company|The branch broke.|She climbed a branch.|He opened a branch.
-brass|a yellow metal|The trumpet is brass.|She polished brass.|He has brass.
-bread|food made from flour|She baked bread.|I eat bread.|He bought bread.
-breeze|a soft wind|A breeze blew.|She felt a breeze.|The breeze is cool.
-brick|a block for building|The wall is made of brick.|She laid a brick.|He carried a brick.
-bridge|a way over water|Cross the bridge.|She built a bridge.|The bridge is long.
-bring|to carry to here|Bring me a glass.|She brought food.|He brought a friend.
-broccoli|a green vegetable|She ate broccoli.|I like broccoli.|He cooked broccoli.
-broken|not working or split|The chair is broken.|She has a broken arm.|He is broken.
-brook|a small stream|We sat by the brook.|She crossed the brook.|The brook is clear.
-brow|the forehead or eyebrow|She wiped her brow.|He has a heavy brow.|She raised her brow.
-brown|the color of wood|She has brown eyes.|He wore a brown coat.|The bear is brown.
-bubble|a ball of air in liquid|The bubble popped.|She blew a bubble.|He saw a bubble.
-buckle|a fastener for a belt|Fasten the buckle.|She buckled her belt.|The buckle is metal.
-buddy|a friend|He is my buddy.|She has a buddy.|My buddy called.
-bug|an insect or a problem|She saw a bug.|He fixed a bug.|The bug flew away.
-builder|a person who builds|She is a builder.|He hired a builder.|The builder finished.
-bulb|a light part or a plant seed|Change the bulb.|She planted a bulb.|The bulb is bright.
-bun|a small bread or hair knot|She ate a bun.|He tied his hair in a bun.|The bun is soft.
-bunch|a group of things|She bought a bunch of flowers.|He has a bunch of keys.|A bunch came.
-bunny|a small rabbit|The bunny hopped away.|She petted the bunny.|The bunny ate a carrot.
-burden|a heavy load or worry|She carries a burden.|He felt the burden.|The burden is heavy.
-burn|to be on fire|She burned the toast.|He got a burn.|The fire burned.
-burrow|a hole for an animal|The rabbit dug a burrow.|She found a burrow.|He dug a burrow.
-burst|to break open suddenly|The balloon burst.|She burst into tears.|He burst out laughing.
-but|showing a difference|I like it but it is expensive.|She came but late.|He is tall but thin.
-butcher|a person who sells meat|The butcher cut the meat.|She bought from a butcher.|He is a butcher.
-button|a small thing to push or fasten|Press the button.|She sewed a button.|The button is red.
-buyer|a person who buys|She is a buyer.|The buyer paid cash.|He found a buyer.
-cab|a taxi|She took a cab.|He called a cab.|The cab is yellow.
-cabbage|a leafy vegetable|She cooked cabbage.|I like cabbage.|He bought a cabbage.
-cactus|a desert plant|The cactus has spines.|She has a cactus.|He watered the cactus.
-cage|a box with bars for animals|The bird is in a cage.|She opened the cage.|He built a cage.
-calf|a baby cow or leg part|The calf drank milk.|She has a sore calf.|He saw a calf.
-calm|quiet and peaceful|Stay calm.|She is calm.|The sea is calm.
-camper|a person who camps or a van|The camper set a tent.|She is a camper.|He drove a camper.
-can|a metal container or to be able|Open the can.|I can swim.|She can help.
-canary|a yellow bird|The canary sings.|She has a canary.|He heard a canary.
-cancel|to stop something planned|Cancel the meeting.|She cancelled the flight.|He cancelled the order.
-cane|a walking stick or plant|He used a cane.|She walked with a cane.|The cane is wooden.
-capital|a main city or money|Brasilia is the capital.|She has capital.|He raised capital.
-card|a piece of stiff paper or a game|Send a card.|She played a card.|He drew a card.
-careful|paying attention|Be careful.|She is careful.|He drives careful.
-careless|not paying attention|He is careless.|She made a careless error.|Do not be careless.
-carpenter|a person who works with wood|She is a carpenter.|He hired a carpenter.|The carpenter built it.
-carpet|a soft covering for the floor|The carpet is soft.|She cleaned the carpet.|He bought a carpet.
-carry|to hold and move|Carry the bag.|She carried a baby.|He carried water.
-carton|a box for food or drink|She bought a carton of milk.|He opened the carton.|The carton is empty.
-carve|to cut a shape|She carved a pumpkin.|He carved the meat.|They carved a figure.
-cash|money in coins or notes|Pay in cash.|She has cash.|He withdrew cash.
-cask|a barrel for drink|The wine is in a cask.|She opened a cask.|He rolled a cask.
-cast|to throw or actors|She cast a line.|He was cast in the play.|The cast is good.
-caterpillar|a young butterfly|The caterpillar crawled.|She saw a caterpillar.|It became a butterfly.
-catfish|a fish with whiskers|She caught a catfish.|He cooked catfish.|The catfish is big.
-cauliflower|a white vegetable|She cooked cauliflower.|I like cauliflower.|He bought cauliflower.
-cause|why something happens|What is the cause?|She caused a problem.|He fought for a cause.
-cell|a small room or body part|He is in a cell.|The cell is small.|She studied cells.
-cement|a powder for building|They used cement.|She mixed cement.|The cement dried.
-center|the middle part|She stood in the center.|The center is busy.|He marked the center.
-chain|metal rings joined together|She wore a chain.|He pulled the chain.|The chain is strong.
-chalk|white stuff for writing|She wrote with chalk.|He picked up chalk.|The chalk is white.
-champ|a champion or winner|She is a champ.|He is a true champ.|The champ won.
-change|to make different or money|She changed her mind.|He gave change.|I changed clothes.
-chapter|a part of a book|Read the next chapter.|She wrote a chapter.|The chapter is long.
-charcoal|black fuel for fire|She used charcoal.|He grilled on charcoal.|The charcoal is hot.
-chat|to talk in a friendly way|We chatted for hours.|She chatted with me.|He chatted online.
-cheap|not expensive|The shoes are cheap.|She bought cheap food.|It is cheap.
-cheer|to shout with joy|She cheered for the team.|He cheered loudly.|We cheered.
-cheerful|happy and bright|She is cheerful.|He has a cheerful face.|They are cheerful.
-chef|a person who cooks professionally|She is a chef.|He is a chef.|The chef cooked.
-chess|a board game|She plays chess.|He won at chess.|Chess is hard.
-chick|a baby chicken|The chick peeped.|She has a chick.|He saw a chick.
-chicken|a bird or its meat|She cooked chicken.|He ate chicken.|The chicken is big.
-childhood|the time of being a child|She had a happy childhood.|He remembers childhood.|It was childhood.
-chill|cold or to relax|I feel a chill.|She chilled the drink.|He felt a chill.
-chime|a bell sound|The chime rang.|She heard a chime.|He rang a chime.
-chip|a small piece or food|She ate a chip.|He broke a chip.|The chip is small.
-chirp|a bird sound|The bird chirped.|She heard a chirp.|He chirped.
-chive|a green herb|She added chives.|I like chives.|He cut chives.
-choke|to not breathe|She choked on water.|He choked him.|I choked.
-chop|to cut with force|Chop the wood.|She chopped the onion.|He chopped a tree.
-chopstick|a stick for eating|She used chopsticks.|He ate with chopsticks.|I have chopsticks.
-chorus|a repeated part of a song|Sing the chorus.|She sang the chorus.|He joined the chorus.
-chunk|a big piece|She cut a chunk.|He ate a chunk.|The chunk is big.
-cinema|a place to watch movies|We went to the cinema.|She likes cinema.|He works in cinema.
-cinnamon|a brown spice|She added cinnamon.|I like cinnamon.|The cinnamon is sweet.
-city|a big town|She lives in the city.|He visited the city.|The city is big.
-clamp|a tool to hold tight|She used a clamp.|He tightened the clamp.|The clamp holds.
-classroom|a room for teaching|The students are in the classroom.|She taught in the classroom.|He entered the classroom.
-claw|a sharp nail on an animal|The cat has claws.|She showed her claws.|He scratched with claws.
-clear|easy to see or understand|It is clear.|She made it clear.|He is clear.
-clerk|a person who works in an office|She is a clerk.|He asked the clerk.|The clerk helped.
-cliff|a high rock face|She stood on the cliff.|He fell off the cliff.|The cliff is high.
-cling|to hold tight|She clung to him.|He clung to the rope.|They clung together.
-clip|a small fastener or to cut|She used a clip.|He clipped the nail.|The clip is small.
-clog|to block a pipe|The sink is clogged.|She clogged the drain.|He wore clogs.
-cloth|material for making clothes|She bought cloth.|He cut the cloth.|The cloth is soft.
-cloud|a white thing in the sky|A cloud covered the sun.|She saw a cloud.|He flew through clouds.
-clove|a spice or a part of garlic|She added a clove.|He used a clove.|The clove is small.
-clown|a funny person in a circus|The clown made us laugh.|She dressed as a clown.|He is a clown.
-clump|a small group of things|A clump of grass.|She saw a clump.|He dug a clump.
-coach|a teacher for sports or a bus|She is the coach.|He hired a coach.|The coach trained them.
-coal|black rock for fuel|They burned coal.|She has coal.|He dug coal.
-cob|the middle part of corn|Eat the corn cob.|She has a cob.|He ate the cob.
-cobweb|a spider's web|The cobweb is in the corner.|She cleaned the cobweb.|He saw a cobweb.
-cockroach|a dirty insect|The cockroach ran.|She killed a cockroach.|He hates cockroaches.
-cocoa|a powder for chocolate|She made cocoa.|I like hot cocoa.|He drank cocoa.
-code|a set of rules or symbols|Enter the code.|She cracked the code.|He wrote code.
-coffee|a drink from beans|She drank coffee.|I need coffee.|He made coffee.
-coil|a spiral or wire|She wound the coil.|He saw a coil.|The coil is tight.
-college|a school after high school|She goes to college.|He finished college.|I study at college.
-colt|a young horse|The colt ran.|She has a colt.|He trained the colt.
-comet|a bright object in space|She saw a comet.|He watched the comet.|A comet flew.
-comfort|a feeling of ease|She gave comfort.|He found comfort.|I need comfort.
-compare|to see how things are alike|Compare the two.|She compared prices.|He compared results.
-compass|a tool for direction|She used a compass.|He followed the compass.|The compass points north.
-cone|a shape with a point|She bought an ice cream cone.|He made a cone.|The cone is red.
-control|to be in charge|She controls the group.|He lost control.|I have control.
-cooker|a stove for cooking|She bought a cooker.|He used a cooker.|The cooker is hot.
-cool|a little cold or nice|It is cool tonight.|She is cool.|He looks cool.
-copper|a red-brown metal|The wire is copper.|She wore copper.|He used copper.
-coral|a sea animal|She saw coral.|The coral is red.|He touched coral.
-cork|a plug for a bottle|She pulled the cork.|He opened the cork.|The cork is tight.
-corner|the place where walls meet|Stand in the corner.|She hid in the corner.|He turned the corner.
-costume|special clothes for a role|She wore a costume.|He bought a costume.|The costume is funny.
-cot|a small bed|She slept on a cot.|He set up a cot.|The cot is small.
-could|past of can|I could not go.|She could help.|He could do it.
-county|a part of a state|She lives in the county.|He works for the county.|The county is large.
-couple|two people or things|They are a couple.|She has a couple.|He saw a couple.
-courage|brave feeling|She has courage.|He showed courage.|It takes courage.
-court|a place for games or law|They played on the court.|She went to court.|He is in court.
-cove|a small bay|She swam in the cove.|He found a cove.|The cove is safe.
-cow|a farm animal that gives milk|The cow gives milk.|She milked the cow.|He has a cow.
-crab|a sea animal with claws|She caught a crab.|He ate a crab.|The crab is red.
-cracker|a thin crisp bread|She ate a cracker.|He bought crackers.|The cracker is salty.
-cramp|a sudden muscle pain|She had a cramp.|He got a cramp.|The cramp hurt.
-cranberry|a small red fruit|She drank cranberry juice.|He ate cranberries.|The cranberry is sour.
-crate|a wooden box|She put it in a crate.|He shipped a crate.|The crate is heavy.
-crawl|to move on hands and knees|The baby crawled.|She crawled under.|He crawled slowly.
-crazy|very strange or mad|He is crazy.|She went crazy.|That is crazy.
-creak|to make a long low noise|The door creaked.|She heard a creak.|The floor creaked.
-creature|a living thing|The creature moved.|She saw a creature.|A strange creature came.
-creek|a small stream|We crossed the creek.|She fished in the creek.|The creek is shallow.
-crew|a team of workers|The crew worked hard.|She joined the crew.|He leads the crew.
-cricket|an insect or a game|The cricket chirped.|She heard a cricket.|He plays cricket.
-croak|a frog's sound|The frog croaked.|She heard a croak.|He croaked.
-crocodile|a large reptile|The crocodile is dangerous.|She saw a crocodile.|He feared the crocodile.
-crook|a criminal or a bend|He is a crook.|She has a crook in her arm.|The crook stole money.
-crosswalk|a place to cross the street|Use the crosswalk.|She walked on the crosswalk.|He stopped at the crosswalk.
-crow|a black bird|The crow flew.|She saw a crow.|He heard a crow.
-crown|a royal hat or top part|The queen wears a crown.|She won the crown.|He has a crown.
-cruise|a ship trip|They went on a cruise.|She took a cruise.|He loves cruises.
-crunch|to crush with sound|She crunched the chips.|He heard a crunch.|I crunched it.
-crush|to press hard or a liking|She crushed the can.|He has a crush.|I crushed it.
-crystal|a clear rock|She wore a crystal.|He saw a crystal.|The crystal is clear.
-cub|a baby bear or lion|The cub played.|She saw a cub.|He fed the cub.
-cuddle|to hug closely|She cuddled the baby.|He cuddled with her.|I cuddle my dog.
-cue|a signal or a stick|She gave a cue.|He used a cue.|I missed the cue.
-cupcake|a small cake|She baked a cupcake.|He ate a cupcake.|I like cupcakes.
-curb|the edge of the road|Step off the curb.|She parked at the curb.|He hit the curb.
-curly|with curls|She has curly hair.|He has curly hair.|The dog has curly fur.
-current|now or a flow|The current is strong.|She is current.|He checked the current.
-curry|a spicy dish|She made curry.|I like curry.|He ate curry.
-custard|a sweet cream dessert|She made custard.|I like custard.|He ate custard.
-custom|a habit or usual|It is a custom.|She follows custom.|He has a custom.
-cute|pretty and lovely|The puppy is cute.|She is cute.|He found it cute.
-cyclist|a person who rides a bike|She is a cyclist.|He rides as a cyclist.|The cyclist won.
-daffodil|a yellow spring flower|She picked a daffodil.|He planted daffodils.|The daffodil is yellow.
-dagger|a short knife|She held a dagger.|He found a dagger.|The dagger is sharp.
-dairy|milk products|She bought dairy.|He works in dairy.|I like dairy.
-daisy|a white flower|She picked a daisy.|He gave her a daisy.|The daisy is white.
-damp|a little wet|The cloth is damp.|She felt damp.|He wiped the damp.
-dancer|a person who dances|She is a dancer.|He is a good dancer.|The dancer moved.
-dangerous|likely to hurt|It is dangerous.|She is dangerous.|He felt dangerous.
-dare|to challenge or be brave|I dare you.|She dared to try.|He took a dare.
-darn|to mend or a mild curse|Darn it.|She darned the sock.|He said darn.
-dart|a small pointed thing|She threw a dart.|He dodged a dart.|A dart flew.
-daughter|a female child|She is my daughter.|He has a daughter.|My daughter is five.
-daytime|the time when the sun is up|She works in daytime.|He sleeps in daytime.|It is daytime.
-daze|a confused feeling|She was in a daze.|He walked in a daze.|I felt a daze.
-deal|an agreement|We made a deal.|She dealt the cards.|He has a deal.
-decade|ten years|She lived there a decade.|He waited a decade.|It was a decade ago.
-decide|to make a choice|I decided to go.|She decided yes.|He decided fast.
-deck|a floor of a ship or cards|She stood on deck.|He shuffled the deck.|The deck is clean.
-deed|an act or a paper|She did a good deed.|He signed the deed.|It was a brave deed.
-deer|a wild animal|The deer ran.|She saw a deer.|He hunted deer.
-delay|to make late|Rain delayed the flight.|She delayed the meeting.|He caused a delay.
-delete|to remove|Delete the file.|She deleted the email.|He deleted it.
-deliver|to bring something|She delivered the package.|He delivered food.|They delivered it.
-den|a room or animal home|The lion has a den.|She went to her den.|He found a den.
-deny|to say no or not true|She denied the claim.|He denied it.|I deny it.
-depend|to need or trust|It depends on you.|She depends on him.|He depends on luck.
-desert|a dry sandy place or to leave|The desert is hot.|She crossed the desert.|He deserted the army.
-deserve|to earn or be worthy|You deserve it.|She deserved the win.|He deserved it.
-desk|a table for work|She sat at the desk.|He bought a desk.|The desk is clean.
-destroy|to break completely|They destroyed the building.|She destroyed the file.|He destroyed it.
-develop|to grow or make|She developed the app.|He developed a plan.|It developed slowly.
-dew|water drops in morning|The grass has dew.|She saw dew.|He touched the dew.
-dial|to call a number|Dial the number.|She dialed 911.|He dialed.
-dice|small cubes for games|Roll the dice.|She threw dice.|He has dice.
-diet|food you eat|She is on a diet.|He eats a healthy diet.|I changed my diet.
-difficult|not easy|The test is difficult.|She found it difficult.|He is difficult.
-dill|a green herb|She added dill.|I like dill.|He grew dill.
-dime|a ten-cent coin|She gave me a dime.|He found a dime.|I have a dime.
-dimple|a small dent in the face|She has a dimple.|He smiled with a dimple.|The dimple is cute.
-diner|a small restaurant|We ate at a diner.|She is a diner.|He opened a diner.
-ding|a bell sound|She heard a ding.|He rang a ding.|The ding was loud.
-dip|to go into liquid or a sauce|She dipped the chip.|He dipped his toe.|I like dip.
-direct|straight or to guide|Go direct.|She directed the play.|He is direct.
-disagree|to not agree|I disagree with you.|She disagreed.|He disagreed politely.
-disappear|to go away|The sun disappeared.|She disappeared.|He disappeared.
-discuss|to talk about|We discussed the plan.|She discussed it.|He discussed with me.
-dish|a plate or food|Wash the dish.|She cooked a dish.|He ate a dish.
-disk|a flat round thing|She saved to a disk.|He inserted the disk.|The disk is full.
-display|to show or a screen|She displayed the work.|He saw the display.|The display is big.
-dive|to jump into water|She dove into the pool.|He dived deep.|I dive often.
-dizzy|feeling spinning|I feel dizzy.|She is dizzy.|He felt dizzy.
-do|to perform an action|What do you do?|She did the work.|He did it.
-dodge|to move quickly away|She dodged the ball.|He dodged the car.|I dodged.
-doe|a female deer|She saw a doe.|He has a doe.|The doe ran.
-dollar|US money|It costs a dollar.|She has a dollar.|He earned a dollar.
-dome|a round roof|The dome is high.|She saw a dome.|He built a dome.
-donkey|an animal like a small horse|The donkey carried goods.|She rode a donkey.|He has a donkey.
-donut|a sweet round cake|She ate a donut.|I like donuts.|He bought a donut.
-doorbell|a bell at the door|Ring the doorbell.|She heard the doorbell.|He pressed the doorbell.
-doormat|a mat at the door|Wipe feet on the doormat.|She shook the doormat.|He left shoes on the doormat.
-dot|a small round mark|Connect the dots.|She made a dot.|He saw a dot.
-dough|soft mix for bread|She kneaded dough.|He rolled the dough.|The dough rose.
-down|to a lower place|Sit down.|She went down.|He fell down.
-downhill|toward a lower place|Walk downhill.|She ran downhill.|It is downhill.
-downtown|the center of a city|She lives downtown.|He works downtown.|We went downtown.
-draft|a first writing or wind|She wrote a draft.|He felt a draft.|I finished the draft.
-drag|to pull along|She dragged the bag.|He dragged it.|I dragged the chair.
-drain|a pipe for water or to remove|The drain is clogged.|She drained the water.|He cleaned the drain.
-drake|a male duck|She saw a drake.|He has a drake.|The drake swam.
-drawer|a box that slides|Open the drawer.|She put it in the drawer.|He closed the drawer.
-dream|thoughts when sleeping or a goal|She had a dream.|He dreams big.|I dreamt of you.
-drift|to float slowly|The boat drifted.|She drifted away.|He let it drift.
-drill|a tool to make holes|She used a drill.|He drilled a hole.|I practiced a drill.
-driveway|a private road for a car|She parked in the driveway.|He washed the driveway.|The driveway is long.
-drizzle|light rain|It drizzled all day.|She felt a drizzle.|A drizzle fell.
-drool|to let saliva fall|The baby drooled.|She wiped the drool.|He drooled.
-drop|a small amount of liquid or to fall|A drop of water.|She dropped the cup.|He dropped it.
-drown|to die in water|She almost drowned.|He drowned in the pool.|Do not drown.
-drum|a musical instrument|She played the drum.|He hit the drum.|The drum is loud.
-drunk|having too much alcohol|He is drunk.|She got drunk.|Do not drive drunk.
-dryer|a machine to dry clothes|She used the dryer.|He bought a dryer.|The dryer is hot.
-duckling|a baby duck|The duckling followed mom.|She saw a duckling.|He has a duckling.
-dude|an informal word for a man|He is a cool dude.|Hey dude.|She saw a dude.
-duet|a song for two|They sang a duet.|She performed a duet.|He joined the duet.
-dumb|not smart or unable to speak|That was dumb.|He felt dumb.|She is not dumb.
-dumpling|a small cooked dough|She ate a dumpling.|I like dumplings.|He made dumplings.
-dung|animal waste|The field has dung.|She stepped in dung.|He cleaned the dung.
-dunk|to dip in liquid or a basketball move|Dunk the cookie.|She dunked the ball.|He dunked it.
-dustpan|a pan for dust|She used a dustpan.|He swept into the dustpan.|I need a dustpan.
-dusty|covered in dust|The shelf is dusty.|She cleaned the dusty room.|It is dusty.
-dwell|to live somewhere|They dwell in the forest.|She dwells in town.|He dwells there.
-dye|to color something|She dyed her hair.|He dyed the cloth.|I dyed it red.
-earache|pain in the ear|I have an earache.|She has an earache.|He complained of earache.
-early|before the usual time|She came early.|I woke up early.|He left early.
-earth|the planet we live on|Earth is round.|We live on earth.|The earth moves.
-earthquake|a shaking of the ground|An earthquake hit.|She felt the earthquake.|The earthquake was strong.
-ease|no difficulty|She did it with ease.|He felt at ease.|It was ease.
-eastern|from the east|She lives in the eastern part.|He is eastern.|The eastern sky.
-eaves|the edge of a roof|Birds sit on the eaves.|She cleaned the eaves.|The eaves dripped.
-eclipse|when the sun or moon is blocked|We saw an eclipse.|The eclipse was dark.|She watched the eclipse.
-eel|a long thin fish|She caught an eel.|He ate an eel.|The eel is slippery.
-eggplant|a purple vegetable|She cooked eggplant.|I like eggplant.|He bought an eggplant.
-eggshell|the hard outside of an egg|She broke the eggshell.|He peeled the eggshell.|The eggshell is thin.
-eighth|after seventh|She came eighth.|He is eighth.|The eighth day.
-either|one or the other or also not|I do not like either.|She chose either.|He did not either.
-elect|to choose by vote|They elected a leader.|She was elected.|He elected to go.
-elephant|a very big animal|The elephant is big.|She saw an elephant.|He rode an elephant.
-elf|a small magical person|An elf helped Santa.|She dressed as an elf.|He saw an elf.
-elm|a type of tree|She sat under an elm.|He planted an elm.|The elm is tall.
-empty|with nothing inside|The glass is empty.|She emptied the bag.|He made it empty.
-ending|the last part|The ending was sad.|She liked the ending.|He saw the ending.
-enemy|a person who fights you|He is my enemy.|She faced the enemy.|The enemy lost.
-engine|a machine that makes power|Start the engine.|She fixed the engine.|The engine is loud.
-enough|as much as needed|I have enough.|She ate enough.|He slept enough.
-entire|the whole thing|She read the entire book.|He ate the entire cake.|The entire day.
-entry|going in or a record|She made an entry.|He blocked the entry.|The entry is free.
-eraser|a thing to remove pencil marks|Use an eraser.|She has an eraser.|He bought an eraser.
-escape|to get away|She escaped the room.|He escaped from jail.|They escaped.
-essay|a short piece of writing|She wrote an essay.|He read the essay.|The essay is long.
-event|something that happens|The event is tomorrow.|She went to the event.|He planned an event.
-everyday|daily or normal|This is an everyday task.|She uses everyday words.|He does everyday chores.
-everywhere|in all places|She looked everywhere.|He went everywhere.|I searched everywhere.
-example|a thing that shows how|Give me an example.|She gave an example.|For example, this.
-exchange|to give and get|They exchanged gifts.|She exchanged money.|He exchanged seats.
-exciting|making you feel eager|The game was exciting.|She is exciting.|He found it exciting.
-exercise|physical activity|She does exercise.|He exercised daily.|Exercise is good.
-expect|to think something will come|I expect a call.|She expected rain.|He expected it.
-expert|a person who knows a lot|She is an expert.|He is an expert in math.|Ask an expert.
-express|to show clearly or fast|She expressed her feelings.|He sent it express.|I expressed myself.
-eye|the part you see with|She has blue eyes.|He opened his eye.|My eye hurts.
-eyelid|the skin covering your eye|She closed her eyelid.|He has a heavy eyelid.|The eyelid twitched.
-fable|a story with a lesson|She read a fable.|He wrote a fable.|The fable is old.
-fact|something true|It is a fact.|She knows the fact.|He told a fact.
-fade|to lose color|The color faded.|She faded away.|He faded slowly.
-faint|weak or to fall down|She felt faint.|He gave a faint smile.|I fainted.
-fake|not real|It is fake.|She has a fake bag.|He wore a fake beard.
-falcon|a fast bird|The falcon flew fast.|She saw a falcon.|He trained a falcon.
-family|parents and children|I love my family.|She has a family.|He is family.
-fan|a thing to make air or a supporter|She used a fan.|He is a fan.|The fan blows.
-far|a long way|Is it far?|She lives far.|He went far.
-farmer|a person who farms|He is a farmer.|She married a farmer.|The farmer worked.
-fast|quick or no eating|He is fast.|She ran fast.|He fasted.
-fatal|causing death|It was fatal.|She had a fatal wound.|He made a fatal error.
-father|a male parent|He is my father.|She loves her father.|My father is kind.
-faucet|a tap for water|Turn on the faucet.|She opened the faucet.|The faucet leaks.
-fawn|a baby deer|She saw a fawn.|He has a fawn.|The fawn is small.
-feast|a big meal|We had a feast.|She made a feast.|He enjoyed the feast.
-fee|money you pay|Pay the fee.|She charged a fee.|The fee is low.
-feed|to give food|She fed the baby.|He fed the dog.|I feed the birds.
-fell|past tense of fall|She fell down.|He fell off.|It fell.
-felt|a soft cloth or past of feel|She felt the pain.|He wore felt.|I felt cold.
-fence|a wall around a yard|She climbed the fence.|He built a fence.|The fence is white.
-fern|a green plant|She has a fern.|He planted a fern.|The fern is green.
-ferret|a small furry animal|She has a ferret.|He saw a ferret.|The ferret ran.
-fetch|to get and bring|She fetched water.|He fetched the ball.|I fetched it.
-fever|high body heat|She has a fever.|He got a fever.|The fever broke.
-fiber|a thread or food part|Eat more fiber.|She has fiber.|The fiber is strong.
-fiction|stories that are not real|She reads fiction.|He writes fiction.|It is fiction.
-fierce|very strong or wild|The tiger is fierce.|She is fierce.|He looked fierce.
-fifth|after fourth|She came fifth.|He is fifth.|The fifth day.
-fighter|a person who fights|She is a fighter.|He is a good fighter.|The fighter won.
-figure|a shape or number|She saw a figure.|He drew a figure.|The figure is eight.
-filter|a thing to clean|Change the filter.|She used a filter.|He filtered the water.
-fin|a fish's arm|The shark has a fin.|She saw a fin.|He has a fin.
-fine|good or a payment|I am fine.|She paid a fine.|He is fine.
-fingernail|the hard part on your finger|She broke a fingernail.|He cut his fingernail.|My fingernail is long.
-fir|a type of pine tree|She planted a fir.|He cut a fir.|The fir is green.
-firefly|a bug that lights up|We saw a firefly.|She caught a firefly.|He watched a firefly.
-firewood|wood for a fire|She chopped firewood.|He carried firewood.|The firewood is dry.
-fisherman|a person who fishes|He is a fisherman.|She met a fisherman.|The fisherman fished.
-fist|a closed hand|She made a fist.|He hit with a fist.|My fist is tight.
-fizz|bubbles in a drink|The soda has fizz.|She heard a fizz.|It fizzed.
-flag|a piece of cloth for a country|She raised the flag.|He waved a flag.|The flag is red.
-flannel|a soft warm cloth|She wore flannel.|He bought flannel.|The flannel is soft.
-flare|a bright light|She saw a flare.|He lit a flare.|The flare was bright.
-flask|a small bottle|She drank from a flask.|He filled the flask.|The flask is silver.
-flat|smooth and level|The floor is flat.|She has a flat tire.|He lives in a flat.
-flea|a small jumping insect|The dog has a flea.|She saw a flea.|He killed a flea.
-fleece|soft wool|The jacket is fleece.|She wore fleece.|He bought fleece.
-flesh|the soft part of the body|She cut her flesh.|He ate the flesh.|The flesh is tender.
-flick|a quick light hit|She flicked the light.|He gave a flick.|I flicked it.
-flight|a trip in a plane|The flight was long.|She caught a flight.|He missed his flight.
-flimsy|thin and weak|The paper is flimsy.|She is flimsy.|He made a flimsy excuse.
-flip|to turn over|Flip the coin.|She flipped the page.|He flipped it.
-flipper|a fin for swimming|She wore flippers.|He has a flipper.|The flipper is blue.
-flood|too much water|The flood came.|She saw a flood.|He flooded the field.
-florist|a person who sells flowers|She is a florist.|He bought from a florist.|The florist arranged flowers.
-floss|thread for teeth|Use floss daily.|She flossed her teeth.|He bought floss.
-flu|a sickness with fever|She has the flu.|He caught the flu.|I had the flu.
-fluff|soft light stuff|The pillow has fluff.|She patted the fluff.|He removed the fluff.
-fluke|a lucky accident|It was a fluke.|She had a fluke.|He won by fluke.
-flunk|to fail a test|She flunked the exam.|He flunked math.|I flunked.
-flutter|to fly lightly|The butterfly fluttered.|She fluttered her eyelashes.|He felt a flutter.
-foal|a young horse|She saw a foal.|He has a foal.|The foal is small.
-fob|a key chain|She used a fob.|He pressed the fob.|The fob opened the door.
-fodder|food for animals|She fed the fodder.|He bought fodder.|The fodder is hay.
-fog|thick cloud near ground|The fog is thick.|She drove in fog.|He saw fog.
-foggy|with a lot of fog|It is foggy.|She drove in foggy weather.|He is foggy.
-follow|to go after|Follow me.|She followed the car.|He followed the rules.
-font|a style of letters|Change the font.|She chose a font.|The font is small.
-foolish|not smart|He is foolish.|She was foolish.|It is foolish.
-foot|the end of your leg|My foot hurts.|She has a small foot.|He stepped on my foot.
-footstep|a step sound|I heard a footstep.|She followed a footstep.|He made a footstep.
-forbid|to not allow|I forbid you.|She forbade him.|He forbade it.
-ford|to cross a river|We forded the river.|She drove through the ford.|He crossed the ford.
-forecast|a weather report|Check the forecast.|She watched the forecast.|He gave a forecast.
-foreign|from another country|She speaks a foreign language.|He has a foreign accent.|It is foreign.
-forgive|to stop being mad|I forgive you.|She forgave him.|He forgave me.
-formal|official and serious|Wear formal clothes.|She is formal.|He gave a formal speech.
-forth|forward|Back and forth.|She went forth.|He came forth.
-fortress|a strong fort|They entered the fortress.|She saw a fortress.|He built a fortress.
-forty|the number after thirty-nine|She is forty.|He has forty dollars.|It costs forty.
-foster|to care for a child|They fostered a child.|She fostered a kitten.|He was fostered.
-found|past of find or to start|I found it.|She founded a company.|He found the key.
-fountain|water shooting up|We saw a fountain.|She threw a coin in the fountain.|The fountain is beautiful.
-fowl|a bird like a chicken|She cooked fowl.|He has fowl.|The fowl is in the yard.
-fox|a wild animal with a bushy tail|The fox ran fast.|She saw a fox.|He has a fox.
-frank|honest and direct|Be frank with me.|She is frank.|He gave a frank answer.
-fray|to wear out or a fight|The rope frayed.|She frayed the edge.|He saw a fray.
-free|not costing or not trapped|It is free.|She is free.|He set it free.
-freeway|a big road for cars|We drove on the freeway.|She took the freeway.|The freeway is busy.
-freezer|a box for ice|Put it in the freezer.|She opened the freezer.|He bought a freezer.
-freshman|a first-year student|She is a freshman.|He is a freshman.|The freshman came.
-friar|a religious man|The friar prayed.|She met a friar.|He is a friar.
-friendship|being friends|Our friendship is strong.|She values friendship.|He built a friendship.
-fright|a sudden fear|She got a fright.|He felt a fright.|I had a fright.
-fringe|the edge or a bang of hair|She cut her fringe.|He has a fringe.|The fringe is short.
-fritter|a fried cake or to waste|She made a fritter.|He frittered away time.|I ate a fritter.
-frost|ice on things or cake covering|The frost is on the grass.|She put frost on the cake.|He saw frost.
-frosting|sweet covering on cake|She added frosting.|He ate the frosting.|The frosting is white.
-frozen|hard from cold|The pond is frozen.|She ate frozen food.|He is frozen.
-fry|to cook in oil|She fried an egg.|He fried chicken.|I fry fish.
-full|with everything in|My glass is full.|She is full.|The room is full.
-fumble|to feel around clumsily|She fumbled for keys.|He fumbled the ball.|I fumbled.
-fund|money for a purpose|She started a fund.|He gave to the fund.|The fund is big.
-funeral|a ceremony for the dead|We went to the funeral.|She attended a funeral.|He planned the funeral.
-fur|soft hair on animals|The cat has fur.|She wore fur.|He touched the fur.
-furious|very angry|She is furious.|He was furious.|They are furious.
-furrow|a groove in the ground|She made a furrow.|He planted in a furrow.|The furrow is deep.
-further|more or farther|Go further.|She walked further.|He has further plans.
-fury|strong anger|She felt fury.|He showed fury.|The fury was strong.
-fuzz|soft light hair|She has fuzz on her face.|He felt fuzz.|The fuzz is soft.
-gadget|a small useful device|She bought a gadget.|He used a gadget.|The gadget is new.
-gamble|to play for money|He gambled money.|She gambled on it.|They gambled.
-gang|a group of people|The gang met.|She joined a gang.|He ran with a gang.
-garage|a place for a car|Park in the garage.|She opened the garage.|He built a garage.
-garden|a place for plants|She works in the garden.|He planted a garden.|The garden is big.
-garment|a piece of clothing|She washed the garment.|He bought a garment.|The garment is new.
-gas|fuel or air|The car needs gas.|She smelled gas.|He bought gas.
-gasp|a quick breath|She gasped in surprise.|He gave a gasp.|I gasped.
-gather|to come together|They gathered for the party.|She gathered flowers.|He gathered them.
-gear|equipment or a car part|She packed her gear.|He shifted gear.|The gear is ready.
-gecko|a small lizard|She saw a gecko.|He has a gecko.|The gecko climbed.
-gel|a soft jelly|She used hair gel.|He applied gel.|The gel is clear.
-gem|a precious stone|She wore a gem.|He found a gem.|The gem is blue.
-gentleman|a polite man|He is a gentleman.|She met a gentleman.|He acts like a gentleman.
-germ|a tiny living thing|Wash to kill germs.|She caught a germ.|He spread germs.
-gesture|a movement of the hand|She made a gesture.|He gave a gesture.|I saw a gesture.
-giant|very big|The giant is tall.|She saw a giant.|He is a giant.
-giggle|to laugh lightly|She giggled.|He giggled.|I heard a giggle.
-ginger|a spicy root|She added ginger.|I like ginger.|He cooked with ginger.
-girl|a female child|She is a girl.|He has a girl.|The girl is happy.
-glacier|a large mass of ice|We saw a glacier.|She visited a glacier.|The glacier is cold.
-glade|an open space in a forest|We rested in a glade.|She found a glade.|He walked through the glade.
-glare|a strong light|She saw a glare.|He had a glare.|The glare hurt.
-glass|a hard clear thing or a cup|The window is glass.|She drank a glass.|He broke the glass.
-gleam|to shine|She gleamed with joy.|He had a gleam.|The metal gleamed.
-glide|to move smoothly|She glided on ice.|He glided down.|The bird glided.
-glimmer|a small light|She saw a glimmer.|He had a glimmer of hope.|A glimmer appeared.
-glimpse|a quick look|I caught a glimpse.|She gave a glimpse.|He saw a glimpse.
-glitter|shiny pieces|She added glitter.|He wore glitter.|The glitter sparkled.
-globe|the earth or a round model|She spun the globe.|He bought a globe.|The globe is round.
-gloss|a shine|She added gloss.|He has gloss.|The gloss is shiny.
-glue|a sticky thing|Use glue to stick.|She applied glue.|He bought glue.
-gnarled|twisted and old|The tree is gnarled.|He has gnarled hands.|It is gnarled.
-gnaw|to bite hard|The dog gnawed the bone.|She gnawed the nail.|He gnawed.
-gnome|a small garden figure|She has a gnome.|He saw a gnome.|The gnome is cute.
-goalkeeper|a player who stops goals|She is the goalkeeper.|He is a goalkeeper.|The goalkeeper saved.
-goatee|a small beard on the chin|He has a goatee.|She shaved the goatee.|He grew a goatee.
-goblet|a drinking cup|She drank from a goblet.|He raised a goblet.|The goblet is gold.
-goggles|eye protection|She wore goggles.|He bought goggles.|The goggles are clear.
-gong|a metal disc that rings|She hit the gong.|He heard a gong.|The gong sounded.
-goodness|being good|She has goodness.|He showed goodness.|Goodness matters.
-goof|a silly mistake|I made a goof.|She is a goof.|He goofed up.
-goofy|silly|He is goofy.|She has a goofy smile.|It is goofy.
-gorge|a deep valley or to eat a lot|She gorged on food.|We saw a gorge.|He walked through the gorge.
-gorilla|a big ape|The gorilla is strong.|She saw a gorilla.|He feared the gorilla.
-gossip|talk about others|She likes gossip.|He heard gossip.|They gossiped.
-gourd|a hard-shelled fruit|She grew a gourd.|He carved a gourd.|The gourd is dry.
-gout|a joint sickness|He has gout.|She treats gout.|Gout hurts.
-graceful|moving beautifully|She is graceful.|He danced graceful.|She is a graceful dancer.
-grade|a school level or mark|She got a good grade.|He is in grade five.|What grade?
-graft|to join plant parts|She grafted the tree.|He took a graft.|The graft worked.
-gram|a small weight unit|It weighs a gram.|She measured a gram.|He bought a gram.
-granddad|an informal word for grandfather|My granddad is old.|She loves her granddad.|He is my granddad.
-grandma|an informal word for grandmother|My grandma is kind.|She is my grandma.|He visited grandma.
-granny|an informal word for grandmother|My granny bakes cookies.|She is a granny.|He saw granny.
-granola|a breakfast mix|She ate granola.|I like granola.|He bought granola.
-grape|a small fruit|She ate a grape.|He picked a grape.|The grape is sweet.
-grapefruit|a sour fruit|She ate grapefruit.|I like grapefruit.|He squeezed grapefruit.
-graph|a drawing of numbers|She drew a graph.|He studied the graph.|The graph shows data.
-grasshopper|a jumping insect|The grasshopper jumped.|She saw a grasshopper.|He caught a grasshopper.
-grate|to rub into small pieces|Grate the cheese.|She grated carrot.|He used a grate.
-grateful|feeling thanks|I am grateful.|She is grateful.|He felt grateful.
-grave|a place for a dead body|She visited the grave.|He dug a grave.|The grave is old.
-gravel|small stones|The road has gravel.|She walked on gravel.|He bought gravel.
-gravity|the force pulling down|Gravity pulls things.|She studied gravity.|He felt gravity.
-gravy|a sauce for meat|She made gravy.|I like gravy.|He poured gravy.
-greasy|with too much oil|The food is greasy.|She has greasy hands.|He wiped greasy hands.
-greenhouse|a glass house for plants|She grows plants in a greenhouse.|He built a greenhouse.|The greenhouse is warm.
-greeting|a hello|She gave a greeting.|He sent a greeting.|I received a greeting.
-grid|a pattern of lines|Draw on the grid.|She used a grid.|The grid is square.
-griddle|a flat pan for cooking|She cooked on a griddle.|He heated the griddle.|The griddle is hot.
-grieve|to feel sad for a loss|She grieved for him.|He grieved deeply.|They grieved.
-grill|to cook on a grill or a grill|She grilled chicken.|He used the grill.|I grill meat.
-grimace|a twisted face|She made a grimace.|He saw a grimace.|I grimaced.
-grin|a big smile|She grinned at me.|He gave a grin.|I grinned.
-grinder|a tool to grind|She used a grinder.|He bought a grinder.|The grinder works.
-grip|a tight hold|She held a grip.|He lost his grip.|I gripped it.
-grizzly|a big bear|The grizzly is big.|She saw a grizzly.|He feared the grizzly.
-groan|a low sound of pain|He groaned in pain.|She groaned.|I heard a groan.
-groom|a man getting married or to clean|She is the groom.|He groomed the horse.|The groom smiled.
-groove|a channel or a beat|The record has a groove.|She found a groove.|He made a groove.
-grouch|a person who complains|He is a grouch.|She is a grouch.|Do not be a grouch.
-ground|the earth under us|Sit on the ground.|She fell to the ground.|He dug the ground.
-grove|a small group of trees|We walked in a grove.|She has a grove.|He planted a grove.
-growl|a low animal sound|The dog growled.|She heard a growl.|He growled.
-grownup|an adult|I am a grownup.|She is a grownup.|He is grownup.
-grub|food or a larva|She cooked grub.|He ate grub.|The grub is good.
-gruel|thin food like soup|She ate gruel.|He made gruel.|The gruel is thin.
-gruesome|horrible|The scene was gruesome.|She saw a gruesome thing.|It was gruesome.
-grumble|to complain quietly|He grumbled about work.|She grumbled.|I heard a grumble.
-grunt|a low sound|The pig grunted.|He gave a grunt.|She grunted.
-guacamole|avocado dip|She made guacamole.|I like guacamole.|He ate guacamole.
-guava|a tropical fruit|She ate a guava.|I like guava.|The guava is pink inside.
-guest|a person you invite|We had a guest.|She is a guest.|He welcomed the guest.
-guidebook|a book for tourists|She bought a guidebook.|He read the guidebook.|The guidebook helped.
-guild|a group of workers|She joined the guild.|He is in a guild.|The guild met.
-guitar|a string instrument|She plays guitar.|He has a guitar.|The guitar is loud.
-guitarist|a person who plays guitar|She is a guitarist.|He is a good guitarist.|The guitarist played.
-gulf|a big bay|The gulf is wide.|She crossed the gulf.|He sailed the gulf.
-gull|a sea bird|The gull flew.|She saw a gull.|He fed the gull.
-gully|a small valley|The water ran in the gully.|She crossed the gully.|He fell in the gully.
-gumdrop|a chewy candy|She ate a gumdrop.|He bought gumdrops.|The gumdrop is sweet.
-gummy|sticky|The candy is gummy.|She has gummy bears.|He felt gummy.
-gunner|a soldier who shoots|The gunner aimed.|She is a gunner.|He is a gunner.
-gunpowder|a powder that explodes|They used gunpowder.|She smelled gunpowder.|He bought gunpowder.
-guppy|a small fish|She has a guppy.|He saw a guppy.|The guppy swims.
-gurgle|a bubbling sound|The water gurgled.|She heard a gurgle.|He gurgled.
-gush|to flow out fast|Water gushed out.|She gushed praise.|He felt blood gush.
-gusto|with great energy|She sang with gusto.|He ate with gusto.|They worked with gusto.
-gutter|a drain at the street edge|Clean the gutter.|She saw the gutter.|He fell in the gutter.
-gymnast|a person who does gymnastics|She is a gymnast.|He is a gymnast.|The gymnast flipped.
-habit|something you do often|Biting nails is a habit.|She has a habit.|He broke the habit.
-hack|to cut or break into systems|He hacked the site.|She hacked the code.|They hacked.
-hacksaw|a saw for metal|She used a hacksaw.|He bought a hacksaw.|The hacksaw cut.
-haddock|a kind of fish|She ate haddock.|He caught haddock.|The haddock is white.
-haggle|to argue about price|She haggled the price.|He haggled with them.|I haggled.
-hail|ice rain or to call|It hailed yesterday.|She hailed a taxi.|He hailed me.
-haircut|a cutting of hair|She got a haircut.|He needs a haircut.|The haircut is short.
-hairline|the edge of hair|He has a thin hairline.|She checked her hairline.|The hairline is fine.
-hairpin|a pin for hair|She used a hairpin.|He found a hairpin.|The hairpin is gold.
-halcyon|peaceful and happy|Those were halcyon days.|She remembers halcyon times.|It was halcyon.
-halfway|in the middle of the way|We stopped halfway.|She is halfway done.|He met me halfway.
-hall|a large room or corridor|She walked in the hall.|He is in the hall.|The hall is big.
-hallmark|a sign of quality|It is a hallmark.|She has a hallmark.|The hallmark is clear.
-halt|to stop|Halt!|She halted the car.|He came to a halt.
-halter|a rope for a horse|She put on a halter.|He led with a halter.|The halter is leather.
-hamlet|a small village|She lives in a hamlet.|He visited a hamlet.|The hamlet is small.
-hammer|a tool for nails|She used a hammer.|He hit with a hammer.|The hammer is heavy.
-hamster|a small furry pet|She has a hamster.|He bought a hamster.|The hamster ran.
-handbag|a bag for women|She carried a handbag.|He bought a handbag.|The handbag is red.
-handful|what fits in one hand|She took a handful.|He had a handful.|A handful of nuts.
-handicap|a disadvantage|He has a handicap.|She overcame the handicap.|The handicap is small.
-handlebar|the bar on a bike|Hold the handlebar.|She gripped the handlebar.|He adjusted the handlebar.
-handler|a person who trains or manages|She is a dog handler.|He is a handler.|The handler trained.
-handout|a free paper|She gave a handout.|He took a handout.|I read the handout.
-handshake|a greeting by shaking hands|They shook hands.|She gave a handshake.|He had a handshake.
-handsome|good-looking (man)|He is handsome.|She thinks he is handsome.|He is a handsome man.
-handwriting|the way you write|Her handwriting is neat.|He has bad handwriting.|I cannot read his handwriting.
-handy|useful|This tool is handy.|She is handy.|He is handy.
-hanger|a thing to hang clothes|Put it on a hanger.|She used a hanger.|He bought hangers.
-hangnail|a small piece of skin|She has a hangnail.|He pulled a hangnail.|It is a hangnail.
-hangover|a sick feeling after drinking|He has a hangover.|She has a hangover.|I feel a hangover.
-hanker|to want very much|She hankered for home.|He hankered for food.|I hanker for it.
-happiness|feeling happy|She spread happiness.|He found happiness.|Happiness is good.
-happy|feeling good|I am happy.|She is happy.|He is a happy man.
-hard|not easy or not soft|The rock is hard.|She works hard.|It is hard.
-harden|to make hard|The cement hardened.|She hardened her heart.|He hardened the steel.
-hardware|tools or computer parts|She bought hardware.|He works with hardware.|The hardware is new.
-hardwood|strong wood|The floor is hardwood.|She used hardwood.|He cut hardwood.
-harm|damage|Do not harm it.|She did harm.|He meant no harm.
-harmful|causing damage|Smoking is harmful.|It is harmful.|She avoided harmful things.
-harmonica|a small mouth instrument|She played the harmonica.|He has a harmonica.|The harmonica is small.
-harness|straps for an animal|She put on a harness.|He used a harness.|The harness is tight.
-harpoon|a spear for fish|He threw a harpoon.|She saw a harpoon.|The harpoon hit.
-harvest|to pick crops|They harvested corn.|She helped harvest.|He worked the harvest.
-hash|chopped food or a mark|She made hash.|He ate hash.|Use a hash tag.
-haste|speed|She acted in haste.|He left in haste.|I did it in haste.
-hasty|too fast|That was hasty.|She made a hasty choice.|He was hasty.
-hatchback|a car type|She drives a hatchback.|He bought a hatchback.|The hatchback is small.
-hateful|full of hate|He is hateful.|She heard hateful words.|It was hateful.
-haughty|too proud|She is haughty.|He gave a haughty look.|They were haughty.
-haul|to pull or carry|She hauled the load.|He hauled the boat.|I hauled it.
-haven|a safe place|It is a haven.|She found a haven.|He made a haven.
-havoc|great disorder|The storm caused havoc.|She caused havoc.|It was havoc.
-haystack|a pile of hay|She hid in the haystack.|He climbed the haystack.|The haystack is big.
-hazard|a danger|It is a hazard.|She saw a hazard.|He avoided the hazard.
-hazelnut|a small nut|She ate a hazelnut.|He bought hazelnuts.|The hazelnut is brown.
-hazy|not clear|The sky is hazy.|She is hazy.|He has hazy memory.
-headdress|a head covering|She wore a headdress.|He made a headdress.|The headdress is colorful.
-header|text at the top|She wrote a header.|He read the header.|The header is bold.
-headgear|something for the head|She wore headgear.|He bought headgear.|The headgear is protective.
-headland|a piece of land into the sea|We stood on the headland.|She saw the headland.|He climbed the headland.
-headlight|a light on a car|Turn on the headlight.|She checked the headlight.|The headlight is bright.
-headphone|a device for ears|She wore headphones.|He bought headphones.|The headphones are loud.
-headquarters|the main office|She went to headquarters.|He works at headquarters.|The headquarters is big.
-headset|headphones with a mic|She wore a headset.|He used a headset.|The headset is clear.
-headstone|a stone on a grave|She saw the headstone.|He read the headstone.|The headstone is old.
-headwind|wind blowing against|The headwind slowed us.|She fought the headwind.|He felt the headwind.
-heal|to get better|The cut healed.|She healed him.|It will heal.
-health|being well|She has good health.|He lost his health.|Health is important.
-heap|a pile|She made a heap.|He dug through the heap.|The heap is big.
-hearse|a car for a coffin|The hearse drove slowly.|She saw a hearse.|He drove a hearse.
-heart|the organ that pumps blood|She has a good heart.|He listened to his heart.|The heart beats.
-heartbeat|one beat of the heart|She heard her heartbeat.|He felt a heartbeat.|The heartbeat is fast.
-heartbreak|great sadness|She felt heartbreak.|He had heartbreak.|It was heartbreak.
-hearten|to encourage|She heartened him.|He was heartened.|It heartened us.
-hearth|the fireplace|They sat by the hearth.|She lit the hearth.|He warmed by the hearth.
-heartless|without pity|He is heartless.|She is heartless.|It was heartless.
-heath|open wild land|They walked on the heath.|She saw a heath.|He crossed the heath.
-heave|to lift with effort|She heaved the box.|He gave a heave.|We heaved it.
-heavy|with a lot of weight|The box is heavy.|She is heavy.|He lifted the heavy box.
-heavyweight|a very heavy person|He is a heavyweight.|She fought a heavyweight.|The heavyweight won.
-hedge|a wall of bushes|She trimmed the hedge.|He hid behind the hedge.|The hedge is green.
-hedgehog|a small animal with spines|She saw a hedgehog.|He has a hedgehog.|The hedgehog rolled.
-heft|weight|She felt the heft.|He lifted with heft.|It has heft.
-heifer|a young cow|She has a heifer.|He bought a heifer.|The heifer ate.
-heighten|to make higher|She heightened the wall.|He heightened the fear.|It heightened.
-heir|a person who inherits|She is the heir.|He is the heir.|The heir got it.
-held|past tense of hold|She held the baby.|He held my hand.|I held it.
-helix|a spiral|The DNA is a helix.|She saw a helix.|It is a helix.
-helm|the steering of a ship|She took the helm.|He stood at the helm.|The helm turned.
-helmet|a hard hat for safety|She wore a helmet.|He bought a helmet.|The helmet is strong.
-helpful|giving help|She is helpful.|He was helpful.|That is helpful.
-hem|the edge of cloth|She sewed the hem.|He folded the hem.|The hem is short.
-hemp|a plant for fiber|She used hemp.|He grew hemp.|The hemp is strong.
-henna|a dye for skin or hair|She used henna.|He applied henna.|The henna is red.
-herd|a group of animals|She saw a herd.|He led the herd.|The herd moved.
-hereby|by this|I hereby declare.|She hereby agrees.|He hereby orders.
-hereditary|passed from parents|It is hereditary.|She has a hereditary condition.|He is hereditary.
-hermit|a person who lives alone|He is a hermit.|She met a hermit.|The hermit lives alone.
-hernia|a body problem|He has a hernia.|She fixed the hernia.|The hernia hurt.
-heroic|very brave|She did a heroic act.|He is heroic.|It was heroic.
-heron|a bird with long legs|The heron stood in water.|She saw a heron.|He watched a heron.
-hew|to cut with an ax|He hewed the wood.|She hewed a stone.|They hewed trees.
-hexagon|a shape with six sides|Draw a hexagon.|She saw a hexagon.|It is a hexagon.
-hibernate|to sleep all winter|The bear hibernates.|She studied hibernation.|He hibernated.
-hibiscus|a tropical flower|She has a hibiscus.|He planted a hibiscus.|The hibiscus is red.
-hickory|a type of tree|She used hickory.|He cut hickory.|The hickory is hard.
-hideaway|a secret place|She has a hideaway.|He found a hideaway.|It is a hideaway.
-hideout|a secret place|The thief has a hideout.|She found a hideout.|He hid in a hideout.
-highbrow|very intellectual|She is highbrow.|He likes highbrow books.|It is highbrow.
-highland|high land|They live in the highland.|She visited the highland.|The highland is cold.
-highly|very much|She is highly skilled.|He is highly paid.|It is highly important.
-highness|a royal title|Your highness.|She is her highness.|He is his highness.
-hike|a long walk in nature|We went on a hike.|She hiked the trail.|He took a hike.
-hiker|a person who hikes|She is a hiker.|He is a hiker.|The hiker rested.
-hillbilly|a person from the mountains|He is a hillbilly.|She met a hillbilly.|The hillbilly lived there.
-hillside|the side of a hill|She climbed the hillside.|He built on the hillside.|The hillside is steep.
-hind|at the back|The hind legs are strong.|She touched the hind part.|It is hind.
-hinder|to make slow or stop|Do not hinder me.|She hindered the plan.|He hindered progress.
-hindsight|looking back at the past|In hindsight, it was wrong.|She had hindsight.|He used hindsight.
-hint|a small suggestion|Give me a hint.|She dropped a hint.|He took the hint.
-hippo|a large river animal|The hippo is big.|She saw a hippo.|He has a hippo.
-hiss|a sound like a snake|The cat hissed.|She heard a hiss.|He hissed.
-historic|famous in history|It is a historic day.|She visited a historic site.|He made a historic speech.
-history|the study of the past|She studies history.|He loves history.|History is interesting.
-hitchhike|to travel by free rides|He hitchhiked home.|She hitchhiked.|I hitchhiked.
-hither|to here|Come hither.|She went hither.|He came hither.
-hoard|to collect and hide|She hoarded food.|He hoarded coins.|They hoarded.
-hoarse|a rough voice|I am hoarse.|She is hoarse.|He has a hoarse voice.
-hobby|something you do for fun|She has a hobby.|He likes his hobby.|My hobby is reading.
-hobnob|to mix socially|She hobnobbed with them.|He hobnobbed.|They hobnobbed.
-hobo|a poor traveler|He is a hobo.|She met a hobo.|The hobo walked.
-hog|a big pig|The hog ate a lot.|She has a hog.|He raised a hog.
-hoist|to lift up|She hoisted the flag.|He hoisted the box.|I hoisted it.
-holder|a thing that holds|She is the holder.|He is a card holder.|The holder is empty.
-holdup|a delay or robbery|There was a holdup.|She caused a holdup.|He saw a holdup.
-hollow|empty inside|The tree is hollow.|She has a hollow sound.|He felt hollow.
-holly|a plant with red berries|She picked holly.|He decorated with holly.|The holly is red.
-holy|religious and good|This is a holy place.|She is holy.|He said holy words.
-homeland|your own country|She loves her homeland.|He returned to his homeland.|They fought for homeland.
-homemade|made at home|She made homemade bread.|I like homemade food.|He gave homemade gifts.
-homer|a baseball score|He hit a homer.|She saw a homer.|He scored a homer.
-hometown|your town of birth|She is from my hometown.|He visited his hometown.|I miss my hometown.
-homework|work for home|She did homework.|He finished homework.|I have homework.
-homily|a short sermon|The priest gave a homily.|She heard a homily.|He listened to the homily.
-hominy|a corn dish|She cooked hominy.|I like hominy.|He ate hominy.
-honey|a sweet food from bees|She ate honey.|He bought honey.|I like honey.
-honeycomb|wax cells for honey|She saw a honeycomb.|He cut a honeycomb.|The honeycomb is sweet.
-honeydew|a green melon|She ate honeydew.|I like honeydew.|He bought honeydew.
-honeysuckle|a sweet-smelling flower|She smelled honeysuckle.|He planted honeysuckle.|The honeysuckle is sweet.
-honorable|having honor|He is honorable.|She is honorable.|It was honorable.
-hoodwink|to trick someone|He hoodwinked her.|She was hoodwinked.|They hoodwinked.
-hoof|a horse's foot|The horse has a hoof.|She cleaned the hoof.|He heard the hoof.
-hoot|an owl's sound|The owl hooted.|She heard a hoot.|He hooted.
-hop|to jump on one foot|The frog hopped.|She hopped over.|He hopped.
-hopper|a container or a jumper|The hopper is full.|She is a hopper.|He filled the hopper.
-hopscotch|a jumping game|She played hopscotch.|He drew hopscotch.|They played hopscotch.
-horizon|the line where sky meets earth|The sun set on the horizon.|She watched the horizon.|He saw the horizon.
-horizontal|flat and level|Draw a horizontal line.|She laid it horizontal.|He is horizontal.
-horoscope|a prediction from stars|She read her horoscope.|He checks his horoscope.|The horoscope says.
-horrendous|very bad|The weather was horrendous.|She had a horrendous day.|It is horrendous.
-horrid|very unpleasant|She is horrid.|He felt horrid.|It was horrid.
-horror|great fear|She felt horror.|He saw the horror.|It was horror.
-horsefly|a fly that bites horses|The horsefly bit.|She saw a horsefly.|He swatted a horsefly.
-horseradish|a spicy root|She ate horseradish.|He grated horseradish.|The horseradish is hot.
-horseshoe|a shoe for a horse|She nailed the horseshoe.|He found a horseshoe.|The horseshoe is iron.
-hospice|care for the very sick|She went to hospice.|He is in hospice.|The hospice is quiet.
-host|a person who receives guests|She is the host.|He is a good host.|The host welcomed us.
-hostel|a cheap place to stay|She stayed in a hostel.|He booked a hostel.|The hostel is cheap.
-hostile|unfriendly|He is hostile.|She faced a hostile crowd.|It was hostile.
-hotdog|a sausage in bread|She ate a hotdog.|He bought a hotdog.|I like hotdogs.
-hotel|a place to sleep when traveling|She stayed at a hotel.|He booked a hotel.|The hotel is big.
-hothouse|a warm glass house|She has a hothouse.|He grew plants in a hothouse.|The hothouse is warm.
-hourglass|a sand timer|She turned the hourglass.|He watched the hourglass.|The hourglass is old.
-house|a building to live in|She lives in a house.|He bought a house.|The house is big.
-houseboat|a boat you live on|She lives on a houseboat.|He saw a houseboat.|The houseboat is on the lake.
-houseplant|a plant for inside|She has a houseplant.|He watered the houseplant.|The houseplant is green.
-housewife|a woman who works at home|She is a housewife.|He married a housewife.|She is a happy housewife.
-housing|houses for people|They need housing.|She works in housing.|He found housing.
-hovel|a poor small house|He lives in a hovel.|She saw a hovel.|The hovel is dirty.
-howdy|an informal hello|Howdy, partner.|She said howdy.|He greeted with howdy.
-hub|the center part|The hub of the wheel.|She is the hub.|He is at the hub.
-hubcap|a cover for a wheel|The hubcap fell off.|She lost a hubcap.|He polished the hubcap.
-huddle|to crowd together|They huddled for warmth.|She huddled with them.|He huddled close.
-hue|a color|It is a nice hue.|She chose a hue.|He saw a hue.
-hug|to hold tightly|She gave a hug.|He hugged me.|I need a hug.
-hula|a dance|She danced the hula.|He saw a hula.|The hula is fun.
-hullabaloo|a loud noise|What a hullabaloo.|She caused a hullabaloo.|He heard a hullabaloo.
-hum|a low sound|She hummed a tune.|He heard a hum.|I hummed.
-humane|kind to people|Be humane.|She is humane.|He was humane.
-humanity|all people|She served humanity.|He studied humanity.|Humanity needs peace.
-humbug|nonsense|That is humbug.|She called it humbug.|He said humbug.
-humdrum|boring and normal|Life is humdrum.|She is humdrum.|He had a humdrum day.
-humidifier|a machine for moist air|She bought a humidifier.|He used a humidifier.|The humidifier is on.
-humiliate|to make someone feel shame|He humiliated her.|She felt humiliated.|They humiliated him.
-hummingbird|a very small bird|She saw a hummingbird.|He has a hummingbird.|The hummingbird is fast.
-hummus|a chickpea paste|She ate hummus.|I like hummus.|He made hummus.
-hunch|a feeling you have|I have a hunch.|She had a hunch.|He followed his hunch.
-hundred|the number 100|She has a hundred.|He counted to a hundred.|It is a hundred.
-hung|past tense of hang|She hung the picture.|He hung up.|I hung the coat.
-hunter|a person who hunts|He is a hunter.|She is a hunter.|The hunter shot.
-hurdle|a barrier to jump|She cleared the hurdle.|He jumped a hurdle.|The hurdle is high.
-hurrah|a shout of joy|Hurrah!|She shouted hurrah.|They cheered hurrah.
-hurry|to go fast|Hurry up.|She is in a hurry.|He hurried.
-hurtle|to move very fast|The car hurtled.|She hurtled down.|He hurtled past.
-husband|a married man|She loves her husband.|He is my husband.|Her husband is kind.
-husky|a dog or a strong voice|She has a husky.|He has a husky voice.|The husky is strong.
-hustle|to move fast or work hard|She hustled to work.|He hustled.|They hustled.
-hyacinth|a spring flower|She planted a hyacinth.|He saw a hyacinth.|The hyacinth is purple.
-hydrant|a water pipe for fire|Open the hydrant.|She found a hydrant.|He used the hydrant.
-hydraulic|using water power|The lift is hydraulic.|She studied hydraulic.|He used hydraulic.
-hyena|a wild animal|The hyena laughed.|She saw a hyena.|He heard a hyena.
-hype|too much talk|The hype was big.|She fell for the hype.|He made hype.
-hyper|too active|She is hyper.|He is hyper.|The kid is hyper.
-hypnotize|to control the mind|She hypnotized him.|He tried to hypnotize.|I am hypnotized.
-a|one single thing or person|I have a dog.|She ate a sandwich.|He saw a car.
-again|one more time|Do it again.|She came again.|He called again.
-all|every thing or every person|All the kids played.|She ate all the food.|All is well.
-and|joining two things|Tea and coffee.|She and I went.|He and she are friends.
-as|in the same way or during|As I said, come.|She works as a nurse.|He came as a guest.
-be|to exist|I want to be happy.|She will be there.|Let it be.
-by|near or by means of|Come by car.|She sat by me.|He passed by.
-every|each one|Every day I read.|Every person left.|She comes every week.
-have|to own or hold|I have a car.|She has a dog.|He has money.
-her|belonging to a female|That is her book.|I saw her.|She gave her a gift.
-him|a male person as object|I saw him.|She gave it to him.|He helped him.
-must|have to do something|I must go now.|She must study.|He must eat.
-my|belonging to me|This is my book.|My name is Ana.|It is my car.
-not|used to say no|I do not know.|She is not here.|He is not tall.
-once|one time|I went once.|She came once.|He saw it once.
-other|different one|She has other plans.|He took the other.|I want another one.
-out|not inside|Go out.|She is out.|He went out.
-she|a female person|She is my sister.|She is nice.|She came.
-than|compared to|He is taller than me.|She is better than you.|I am faster than him.
-the|a word before nouns|The sun is bright.|I saw the dog.|She has the key.
-their|belonging to them|It is their house.|She took their books.|Their car is red.
-to|toward a place|Go to school.|She gave it to me.|He went to work.
-with|together with|Come with me.|She is with him.|He is with us.
-would|showing a possible action|I would go.|She would help.|He would like it.
-across|from one side to the other|Walk across the road.|She swam across.|He came across.
-activity|something you do|Swimming is an activity.|She does an activity.|He likes activity.
-adult|a grown-up|She is an adult.|He is an adult.|Only adults enter.
-afraid|feeling fear|I am afraid of dogs.|She is afraid.|He was afraid.
-answer|a reply or to reply|Give me an answer.|She answered me.|He knows the answer.
-apple|a round red or green fruit|She ate an apple.|I like apples.|He picked an apple.
-aunt|your parent's sister|She is my aunt.|I visited my aunt.|My aunt lives far.
-baby|a very young child|She has a baby.|The baby cried.|He held the baby.
-bad|not good|It is bad.|She feels bad.|He is a bad man.
-band|a group of musicians|The band played.|She joined a band.|He is in a band.
-bath|washing your body in water|She took a bath.|He had a bath.|I need a bath.
-beach|sand by the sea|We went to the beach.|She walked on the beach.|He lay on the beach.
-bed|where you sleep|Go to bed.|She made the bed.|He lay in bed.
-before|earlier than|Come before eight.|She left before me.|He ate before.
-beginning|the start part|At the beginning, it was hard.|She read the beginning.|He saw the beginning.
-between|in the middle of two|Sit between us.|She is between them.|He stood between.
-bike|a bicycle|She rode a bike.|He has a bike.|The bike is new.
-birthday|the day you were born|Happy birthday.|She had a birthday.|It is my birthday.
-black|the darkest color|The cat is black.|She wore black.|He has black hair.
-blonde|having light yellow hair|She is blonde.|He has blonde hair.|The blonde girl smiled.
-bottle|a container for liquid|Open the bottle.|She drank from the bottle.|He bought a bottle.
-breakfast|the first meal|I eat breakfast.|She made breakfast.|He skipped breakfast.
-build|to make something|They built a house.|She built a wall.|He builds things.
-bye|a word for leaving|Bye, see you.|She said bye.|He waved bye.
-cannot|not able to|I cannot go.|She cannot swim.|He cannot see.
-career|your work life|She has a career.|He started a career.|It is her career.
-chart|a drawing of facts|Look at the chart.|She made a chart.|He read the chart.
-choose|to pick one|Choose a color.|She chose a book.|He chose wisely.
-climb|to go up|Climb the tree.|She climbed the hill.|He climbed up.
-cold|not warm|It is cold today.|She feels cold.|He has a cold.
-computer|a machine for work|She uses a computer.|He bought a computer.|The computer is on.
-cook|to make food|She cooks dinner.|He cooked a meal.|I cook daily.
-cooking|making food|She loves cooking.|He is cooking.|Cooking is fun.
-cost|the price or to be priced|What does it cost?|It costs a lot.|She paid the cost.
-cousin|your aunt or uncle's child|She is my cousin.|He is my cousin.|I saw my cousin.
-create|to make something new|She created a game.|He created art.|They created it.
-culture|the ways of a people|She studied culture.|He loves culture.|It is our culture.
-cup|a small drinking container|She drank a cup.|He filled the cup.|The cup is hot.
-customer|a person who buys|She is a customer.|He served the customer.|The customer paid.
-dancing|moving to music|She loves dancing.|He is dancing.|They went dancing.
-description|words that tell about|She gave a description.|He read the description.|The description is clear.
-dialogue|talk between people|Read the dialogue.|She wrote a dialogue.|He heard the dialogue.
-dictionary|a book of words|Check the dictionary.|She used a dictionary.|He bought a dictionary.
-dog|a common pet|The dog barked.|She has a dog.|He walked the dog.
-drink|a liquid to drink or to take in|Drink water.|She had a drink.|He bought a drink.
-during|at the same time as|She slept during class.|He worked during the day.|I ate during lunch.
-easy|not hard|The test is easy.|She found it easy.|It is easy.
-eleven|the number after ten|She is eleven.|He counted to eleven.|Eleven people came.
-euro|European money|It costs a euro.|She paid in euros.|He has euros.
-explain|to make clear|Explain it to me.|She explained the rule.|He explained it.
-fall|to drop down|Leaves fall in autumn.|She fell down.|He will fall.
-favourite|the one you like most|It is my favourite.|She has a favourite.|He is her favourite.
-fill|to make full|Fill the glass.|She filled the bag.|He filled it.
-final|last|This is the final test.|She won the final.|He took the final.
-finish|to end or complete|She finished the work.|He finished early.|I finished it.
-fish|an animal that swims|She caught a fish.|He ate fish.|The fish swam.
-five|the number after four|She has five kids.|He counted to five.|Five came.
-food|things you eat|I like food.|She bought food.|He cooked food.
-friend|a person you like|She is my friend.|He is a good friend.|I have a friend.
-get|to receive or become|Get a book.|She got a gift.|He got it.
-give|to hand something to someone|Give me the book.|She gave a gift.|He gave it.
-good|not bad|She is good.|He is a good man.|It is good.
-grandmother|the mother of your parent|My grandmother is kind.|She visited grandmother.|He loves grandmother.
-green|the color of grass|The grass is green.|She wore green.|He likes green.
-grow|to get bigger|Plants grow.|She grew tall.|He grew up.
-head|the top of your body|My head hurts.|She turned her head.|He has a big head.
-hi|an informal hello|Hi, how are you?|She said hi.|He waved hi.
-ice|frozen water|The ice is cold.|She put ice in the drink.|He slipped on ice.
-important|that matters a lot|This is important.|She is important.|He has important work.
-improve|to make better|She improved her English.|He improved his game.|I improved it.
-include|to put in|The list includes you.|She included me.|He included it.
-interest|something you like or pay|She has an interest.|He showed interest.|It interests me.
-interview|a talk for a job or news|She had an interview.|He gave an interview.|I watched the interview.
-introduce|to present someone|Introduce me.|She introduced herself.|He introduced us.
-island|land in water|We went to an island.|She lives on an island.|He saw an island.
-jeans|blue trousers|She wore jeans.|He bought jeans.|The jeans are tight.
-join|to come together|Join us.|She joined the club.|He joined them.
-journey|a trip|It was a long journey.|She took a journey.|He made a journey.
-keep|to hold or continue|Keep the book.|She kept the key.|He kept going.
-know|to have knowledge|I know her.|She knows the answer.|He knows me.
-large|big in size or amount|She has a large house.|They live in a large city.|This shirt is too large.
-later|after now|See you later.|She came later.|He left later.
-laugh|to make a happy sound|She laughed.|He made me laugh.|I laugh a lot.
-leg|the limb for walking|She broke her leg.|He has a sore leg.|My leg hurts.
-let|to allow|Let me go.|She let him in.|He let it happen.
-life|being alive|Life is short.|She loves life.|He gave his life.
-list|things written in order|Make a list.|She read the list.|He made a list.
-live|to be alive or to reside|She lives here.|He lives alone.|They live together.
-local|from your area|She is local.|He bought local food.|It is local.
-long|not short|The road is long.|She has long hair.|He waited long.
-lot|a large amount|I have a lot of work.|She ate a lot.|He has a lot.
-lunch|the midday meal|We had lunch.|She made lunch.|He ate lunch.
-main|most important|The main road.|She is the main person.|He has a main role.
-make|to create|Make a cake.|She made a dress.|He made it.
-man|a male adult|He is a man.|She saw a man.|The man is tall.
-many|a large number|Many people came.|She has many friends.|He made many calls.
-match|a game or to go together|They played a match.|She matched the colors.|He watched the match.
-meal|food eaten at one time|We had a meal.|She cooked a meal.|He ate a meal.
-meaning|what something means|What is the meaning?|She understood the meaning.|He asked the meaning.
-meeting|people coming together|We had a meeting.|She went to a meeting.|He called a meeting.
-mile|a unit of distance|It is a mile away.|She ran a mile.|He walked a mile.
-milk|a white drink from cows|She drank milk.|He bought milk.|The milk is cold.
-miss|to not hit or to feel loss|I miss you.|She missed the bus.|He missed the shot.
-model|a small copy or a person|She is a model.|He built a model.|The model is good.
-money|what you use to buy|She has money.|He earned money.|I need money.
-mouse|a small animal or a device|She saw a mouse.|He clicked the mouse.|The mouse is small.
-move|to change place|Move the chair.|She moved quickly.|He made a move.
-movie|a film|We watched a movie.|She likes the movie.|He saw a movie.
-mum|an informal word for mother|My mum is kind.|She called her mum.|He loves his mum.
-museum|a place with old things|We visited a museum.|She works at a museum.|He saw the museum.
-near|not far|She lives near.|He is near.|The store is near.
-need|to require|I need help.|She needs water.|He needs rest.
-neighbour|a person living next door|She is my neighbour.|He met the neighbour.|I have a neighbour.
-never|not ever|I never lie.|She never came.|He never eats meat.
-news|new information|I heard the news.|She watched the news.|He read the news.
-next|coming after|What is next?|She is next.|He came next.
-night|the dark time|It is night.|She slept at night.|He works at night.
-nine|the number after eight|She is nine.|He has nine.|Nine came.
-ninety|the number nine times ten|She is ninety.|He has ninety.|It costs ninety.
-nothing|not anything|I have nothing.|She saw nothing.|He said nothing.
-o'clock|the word for time|It is three o'clock.|Come at five o'clock.|She left at eight o'clock.
-off|not on|Turn it off.|She is off.|He went off.
-often|many times|She comes often.|He calls often.|I see her often.
-oh|a sound of surprise|Oh, I see.|Oh, that is nice.|Oh no.
-onion|a strong-smelling vegetable|She cut an onion.|I like onions.|He bought an onion.
-opinion|what you think|What is your opinion?|She gave an opinion.|He has an opinion.
-page|one side of paper|Turn the page.|She read a page.|He wrote a page.
-painting|a picture made with paint|She saw a painting.|He made a painting.|The painting is old.
-paper|material for writing|She wrote on paper.|He bought paper.|The paper is white.
-paragraph|a group of sentences|Read the paragraph.|She wrote a paragraph.|He saw the paragraph.
-park|a green place or to leave a car|We went to the park.|She parked the car.|He walked in the park.
-partner|a person you work or live with|She is my partner.|He has a partner.|I trust my partner.
-passport|a travel document|Show your passport.|She lost her passport.|He has a passport.
-past|the time before now|That is in the past.|She lived in the past.|He talked about the past.
-pay|to give money|Pay the bill.|She paid for food.|He paid me.
-pen|a tool for writing|Use a pen.|She has a pen.|He lost his pen.
-pepper|a spicy plant or spice|She added pepper.|He ate pepper.|The pepper is hot.
-period|a length of time|Wait a period.|She had a period.|He ended a period.
-person|a human being|She is a good person.|He is a person.|One person came.
-phone|a device to call|Answer the phone.|She called on the phone.|He bought a phone.
-phrase|a small group of words|Learn this phrase.|She used a phrase.|He wrote a phrase.
-piano|a musical instrument|She plays the piano.|He bought a piano.|The piano is big.
-piece|a part of something|Take a piece.|She cut a piece.|He ate a piece.
-place|a location|This is a nice place.|She has a place.|He found a place.
-plane|an airplane|She took a plane.|He flew a plane.|The plane is fast.
-plant|a living thing that grows|Water the plant.|She bought a plant.|He planted a tree.
-player|a person who plays|She is a player.|He is a good player.|The player scored.
-point|a sharp end or to show|What is your point?|She pointed at it.|He made a point.
-police|the people who protect|Call the police.|She is a police officer.|He saw the police.
-policeman|a male police officer|The policeman helped.|She saw a policeman.|He is a policeman.
-pool|a place for swimming|We swam in the pool.|She has a pool.|He cleaned the pool.
-popular|liked by many|She is popular.|He is popular.|It is popular.
-positive|good or certain|She is positive.|He gave a positive answer.|Be positive.
-possible|able to happen|It is possible.|She made it possible.|He thinks it is possible.
-post|a mail or a job|She sent a post.|He got the post.|I posted a letter.
-pound|a unit of weight or money|It weighs a pound.|She lost a pound.|He paid a pound.
-prefer|to like more|I prefer tea.|She prefers coffee.|He prefers it.
-prepare|to get ready|Prepare the food.|She prepared the room.|He prepared for the test.
-pretty|nice to look at|She is pretty.|It is a pretty day.|He has a pretty face.
-product|something made|She bought a product.|He made a product.|The product is good.
-purple|a color between red and blue|She wore purple.|He has purple hair.|The sky is purple.
-quarter|one fourth or a coin|A quarter is left.|She paid a quarter.|He gave a quarter.
-question|something you ask|Ask a question.|She answered the question.|He has a question.
-quiet|making no sound|Be quiet.|She is quiet.|The room is quiet.
-radio|a device for listening|She listened to the radio.|He bought a radio.|The radio is on.
-rain|water from clouds|It will rain.|She likes rain.|He walked in rain.
-read|to look at words|Read the book.|She read a story.|He reads daily.
-reading|looking at words|She loves reading.|He is reading.|I finished reading.
-real|not fake|It is real.|She is real.|He has a real diamond.
-really|truly|I really like it.|She is really nice.|He is really tall.
-red|the color of blood|She wore red.|He has a red car.|The apple is red.
-relax|to rest and be calm|She relaxed.|He relaxed at home.|I relaxed.
-remember|to keep in mind|I remember you.|She remembered it.|He remembered me.
-report|a written account|She wrote a report.|He read the report.|I filed a report.
-restaurant|a place to eat out|We ate at a restaurant.|She works at a restaurant.|He opened a restaurant.
-rice|a white grain|She cooked rice.|I like rice.|He ate rice.
-river|a long flow of water|We crossed the river.|She swam in the river.|He fished in the river.
-room|a space in a building|She is in the room.|He cleaned the room.|The room is big.
-routine|a normal way of doing|It is my routine.|She has a routine.|He follows routine.
-rule|a thing you must follow|Follow the rule.|She made a rule.|He broke the rule.
-run|to move fast|She ran home.|He ran a race.|I run daily.
-sad|not happy|She is sad.|He felt sad.|I am sad.
-salad|a dish of raw vegetables|She made a salad.|I like salad.|He ate salad.
-salt|a white mineral for food|Add salt.|She put salt.|He needs salt.
-school|a place for learning|Go to school.|She is at school.|He goes to school.
-sea|a large body of salt water|We went to the sea.|She swam in the sea.|He saw the sea.
-section|a part of something|Read this section.|She made a section.|He is in the section.
-send|to make something go|Send me a letter.|She sent an email.|He sent it.
-seven|the number after six|She is seven.|He has seven.|Seven came.
-share|to give part|Share the food.|She shared her book.|He shared it.
-shower|water for washing or light rain|Take a shower.|She had a shower.|He took a shower.
-similar|almost the same|They are similar.|She is similar to me.|He has a similar car.
-sing|to make music with voice|She sang a song.|He sang loudly.|I sing in the shower.
-sister|a female sibling|She is my sister.|He has a sister.|My sister is kind.
-six|the number after five|She is six.|He has six.|Six came.
-skirt|a woman's garment|She wore a skirt.|He bought a skirt.|The skirt is short.
-sleep|to rest with closed eyes|Go to sleep.|She slept well.|He slept early.
-somebody|some person|Somebody came.|She saw somebody.|He called somebody.
-someone|some person|Someone is at the door.|She met someone.|He saw someone.
-sometimes|at some times|She sometimes comes.|He sometimes calls.|I sometimes eat out.
-son|a male child|She has a son.|He is my son.|My son is young.
-soon|in a short time|See you soon.|She comes soon.|He will arrive soon.
-sorry|feeling bad about something|I am sorry.|She is sorry.|He said sorry.
-sound|something you hear|I heard a sound.|She made a sound.|He listened to the sound.
-south|the direction opposite north|They live in the south.|The wind is south.|He went south.
-space|empty area or the sky|There is space.|She needs space.|He saw space.
-speak|to use words|Speak English.|She spoke to me.|He spoke softly.
-spell|to write letters|Spell your name.|She spelled it wrong.|He spelled the word.
-spelling|writing letters correctly|Her spelling is good.|He checked the spelling.|Spelling matters.
-spring|the season after winter|Flowers bloom in spring.|She likes spring.|He walks in spring.
-stand|to be on your feet|Stand up.|She stood by the door.|He stood still.
-star|a bright point in the sky|She saw a star.|He is a star.|I wish on a star.
-start|to begin|Start the car.|She started the book.|He made a start.
-statement|a thing you say|She made a statement.|He read the statement.|I heard a statement.
-still|not moving or up to now|Sit still.|She is still here.|He is still working.
-strong|with a lot of power|He is strong.|She is strong.|He lifted the strong box.
-student|a person who learns|She is a student.|He is a good student.|The student studied.
-study|to learn or a room for study|She studied hard.|He studied English.|I study daily.
-success|doing well|She had success.|He tasted success.|Success is sweet.
-sugar|a sweet white powder|Add sugar.|She put sugar.|He likes sugar.
-sun|the star that gives light|The sun is bright.|She loves the sun.|He felt the sun.
-supermarket|a large food shop|She went to the supermarket.|He bought at the supermarket.|The supermarket is big.
-sure|certain|I am sure.|She is sure.|He made sure.
-swim|to move in water|She swam in the pool.|He swims daily.|I learned to swim.
-swimming|the sport of moving in water|She likes swimming.|He is swimming.|Swimming is fun.
-tall|high|The man is tall.|She is tall.|The tree is tall.
-taxi|a car you pay to ride|Take a taxi.|She called a taxi.|He is in a taxi.
-teacher|a person who teaches|She is a teacher.|He is my teacher.|The teacher taught.
-teenager|a young person thirteen to nineteen|She is a teenager.|He is a teenager.|The teenager is tall.
-television|a device for watching shows|She watched television.|He bought a television.|The television is on.
-tennis|a game with a ball and racket|She plays tennis.|He likes tennis.|Tennis is fun.
-text|written words|Read the text.|She sent a text.|He wrote a text.
-thanks|a word for gratitude|Thanks a lot.|She gave thanks.|He said thanks.
-think|to use your mind|I think so.|She thought about it.|He thinks fast.
-thirsty|wanting to drink|I am thirsty.|She is thirsty.|He was thirsty.
-thousand|the number ten times hundred|She has a thousand.|He counted to a thousand.|It costs a thousand.
-through|from one side to the other|Walk through the door.|She went through.|He passed through.
-time|hours and minutes|What time is it?|She has time.|He wasted time.
-today|this day|Today is Monday.|She came today.|He is here today.
-together|with each other|We are together.|She came together.|They worked together.
-tomato|a red fruit|She ate a tomato.|I like tomatoes.|He cut a tomato.
-tonight|this night|See you tonight.|She comes tonight.|He is free tonight.
-town|a small city|She lives in a town.|He visited a town.|The town is small.
-train|a vehicle on rails or to teach|She took a train.|He trained the dog.|I rode a train.
-try|to attempt|Try again.|She tried hard.|He tried it.
-turn|a chance or to move around|It is your turn.|She turned left.|He turned it.
-twelve|the number after eleven|She is twelve.|He has twelve.|Twelve came.
-twice|two times|I called twice.|She came twice.|He did it twice.
-type|a kind or to use a keyboard|What type is it?|She typed a letter.|He typed fast.
-understand|to know the meaning|I understand you.|She understood it.|He understood.
-upstairs|to a higher floor|Go upstairs.|She ran upstairs.|He is upstairs.
-use|to put to work or a purpose|Use a pen.|She used it.|He found a use.
-useful|helping you|This is useful.|She is useful.|He found it useful.
-vacation|time away from work|We went on vacation.|She took a vacation.|He planned a vacation.
-vegetable|a plant you eat|Eat your vegetable.|She cooked vegetables.|He bought vegetables.
-village|a small town|She lives in a village.|He visited a village.|The village is quiet.
-wait|to stay until something comes|Wait for me.|She waited patiently.|He waited.
-wake|to stop sleeping|Wake up.|She woke early.|He woke me.
-wall|a side of a room|Hang it on the wall.|She painted the wall.|He hit the wall.
-wash|to clean with water|Wash your hands.|She washed the car.|He washed up.
-water|the liquid you drink|Drink water.|She gave water.|He drank water.
-way|a road or a method|This is the way.|She knows the way.|He found a way.
-wear|to have on your body|Wear a coat.|She wore a dress.|He wears jeans.
-website|a place on the internet|Visit the website.|She has a website.|He made a website.
-week|seven days|A week has seven days.|She worked all week.|He came last week.
-weekend|Saturday and Sunday|We rested on the weekend.|She went away for the weekend.|He worked on the weekend.
-west|the direction opposite east|They live in the west.|The sun sets in the west.|He went west.
-white|the color of snow|She wore white.|He has a white shirt.|The cloud is white.
-win|to beat others|She won the game.|He will win.|I want to win.
-window|a glass opening in a wall|Open the window.|She looked out the window.|He broke the window.
-wine|a drink from grapes|She drank wine.|He bought wine.|The wine is red.
-word|a unit of language|Learn the word.|She wrote a word.|He knows the word.
-worker|a person who works|She is a worker.|He is a hard worker.|The worker came.
-write|to put words on paper|Write your name.|She wrote a letter.|He writes daily.
-writing|putting words on paper|She loves writing.|He is writing.|I finished writing.
-yellow|the color of the sun|She wore yellow.|He has a yellow car.|The flower is yellow.
-yesterday|the day before today|She came yesterday.|I saw him yesterday.|He left yesterday.
-young|not old|She is young.|He is a young man.|They are young.
-April|the fourth month|April is warm.|She was born in April.|He came in April.
-CD|a disc for music|She played a CD.|He bought a CD.|The CD is old.
-December|the last month|December is cold.|She was born in December.|He came in December.
-DVD|a disc for movies|She watched a DVD.|He bought a DVD.|The DVD is scratched.
-February|the second month|February is short.|She was born in February.|He came in February.
-Friday|the day after Thursday|Friday is a workday.|She came on Friday.|He left on Friday.
-I|the person speaking|I am happy.|I like you.|I did it.
-it|a thing or animal|It is a cat.|I want it.|She saw it.
-January|the first month|January is cold.|She was born in January.|He came in January.
-July|the seventh month|July is hot.|She was born in July.|He came in July.
-June|the sixth month|June is warm.|She was born in June.|He came in June.
-March|the third month|March is windy.|She was born in March.|He came in March.
-May|the fifth month|May is nice.|She was born in May.|He came in May.
-may-modal|used to show possible action|It may rain.|She may come.|He may be late.
-Monday|the day after Sunday|Monday is a workday.|She came on Monday.|He left on Monday.
-November|the eleventh month|November is cool.|She was born in November.|He came in November.
-October|the tenth month|October is colorful.|She was born in October.|He came in October.
-OK|all right|It is OK.|She is OK.|That is OK.
-Saturday|the day after Friday|Saturday is free.|She came on Saturday.|He left on Saturday.
-September|the ninth month|September is cool.|She was born in September.|He came in September.
-Sunday|the first day of the week|Sunday is rest day.|She came on Sunday.|He left on Sunday.
-T-shirt|a casual shirt|She wore a T-shirt.|He bought a T-shirt.|The T-shirt is white.
-Thursday|the day after Wednesday|Thursday is busy.|She came on Thursday.|He left on Thursday.
-Tuesday|the day after Monday|Tuesday is normal.|She came on Tuesday.|He left on Tuesday.
-TV|a device for watching|She watched TV.|He bought a TV.|The TV is big.
-Wednesday|the day after Tuesday|Wednesday is midweek.|She came on Wednesday.|He left on Wednesday.
-have to|must do|I have to go.|She has to study.|He has to work.
-ice cream|a frozen sweet|She ate ice cream.|I like ice cream.|He bought ice cream.
-next to|beside|Sit next to me.|She lives next to him.|He is next to her.
-no one|nobody|No one came.|She saw no one.|He is no one special.
-might|possibly will|It might rain.|She might come.|He might help.
-shall|used for offers or future|Shall we go?|I shall return.|We shall see.
-such|of that kind|Such a day.|She is such a person.|It was such fun.
-whose|belonging to whom|Whose is this?|She asked whose.|Whose book is it?
-able|having the power to do|I am able to go.|She is able.|He is able.
-abroad|in another country|She lives abroad.|He traveled abroad.|They went abroad.
-accident|something bad that happens|It was an accident.|She had an accident.|He saw an accident.
-achieve|to reach a goal|She achieved her goal.|He achieved success.|I achieved it.
-actually|really or in fact|I actually like it.|She actually came.|He actually is.
-advertise|to tell people to buy|They advertised the product.|She advertised online.|He advertised it.
-advertisement|a notice for selling|I saw an advertisement.|She made an advertisement.|He read the advertisement.
-advertising|the work of selling|She works in advertising.|He likes advertising.|Advertising is big.
-ah|a sound of surprise|Ah, I see.|Ah, that is nice.|Ah, now I know.
-along|from one end to the other|Walk along the road.|She came along.|He went along.
-among|in the middle of a group|She is among friends.|He found it among them.|I sat among them.
-app|a computer program on a phone|She downloaded an app.|He made an app.|The app is free.
-appearance|how something looks|Her appearance changed.|He has a nice appearance.|She checked her appearance.
-architect|a person who designs buildings|She is an architect.|He hired an architect.|The architect drew.
-argument|a disagreement|They had an argument.|She won the argument.|He started an argument.
-army|the military|He joined the army.|She served in the army.|The army marched.
-athlete|a person who plays sports|She is an athlete.|He is a strong athlete.|The athlete ran.
-attention|looking or thinking carefully|Pay attention.|She gave attention.|He needs attention.
-average|normal or middle|She is average.|He is an average student.|The average is ten.
-bar|a place to drink or a long piece|She went to a bar.|He bought a bar.|The bar is busy.
-based|with a base|The movie is based on a book.|It is based in New York.|She is based here.
-behave|to act in a good way|Behave yourself.|She behaved well.|He behaved badly.
-belong|to be owned by|This book belongs to me.|She belongs here.|He belongs to the club.
-benefit|a good result or help|She got a benefit.|He has a benefit.|It is a benefit.
-billion|a thousand million|The world has a billion people.|She won a billion.|He earned a billion.
-boil|to heat until bubbles|Boil the water.|She boiled an egg.|He boiled the milk.
-businessman|a man who works in business|He is a businessman.|She met a businessman.|The businessman traveled.
-camping|sleeping in tents|We went camping.|She loves camping.|He is camping.
-cartoon|a funny drawing or show|She watched a cartoon.|He drew a cartoon.|The cartoon is funny.
-certainly|for sure|I will certainly come.|She is certainly right.|He certainly is.
-chemistry|the study of matter|She studies chemistry.|He likes chemistry.|Chemistry is hard.
-clever|smart|She is clever.|He is a clever boy.|It is a clever plan.
-closed|not open|The door is closed.|The store is closed.|She closed the book.
-clothing|clothes you wear|She bought clothing.|He washed clothing.|The clothing is clean.
-coast|land by the sea|We drove along the coast.|She lives on the coast.|He saw the coast.
-community|a group of people living together|She serves the community.|He is part of the community.|The community is safe.
-condition|the state of something|The car is in good condition.|She has a condition.|He checked the condition.
-connected|joined together|They are connected.|She is connected.|He felt connected.
-continent|a large land mass|Asia is a continent.|She lives on a continent.|He visited a continent.
-correctly|in a right way|She did it correctly.|He answered correctly.|I wrote it correctly.
-creative|making new ideas|She is creative.|He is a creative person.|It is creative work.
-criminal|a person who breaks the law|He is a criminal.|She caught a criminal.|The criminal ran.
-crowd|a lot of people|The crowd cheered.|She saw a crowd.|He joined the crowd.
-daily|every day|She works daily.|He exercises daily.|I read daily.
-dead|not alive|The plant is dead.|He is dead.|She found a dead bird.
-designer|a person who designs|She is a designer.|He hired a designer.|The designer worked.
-detective|a person who solves crimes|She is a detective.|He is a detective.|The detective searched.
-device|a machine or tool|She used a device.|He bought a device.|The device is small.
-differently|in a different way|She sees it differently.|He did it differently.|I think differently.
-digital|using numbers or computers|She has a digital watch.|He uses digital tools.|It is digital.
-divorced|no longer married|She is divorced.|He is divorced.|They are divorced.
-download|to get files from the internet|Download the file.|She downloaded the app.|He downloaded it.
-driving|using a car|She is driving.|He learned driving.|Driving is fun.
-education|learning at school|She has a good education.|He values education.|Education is important.
-electrical|about electricity|The wire is electrical.|She used electrical tools.|It is electrical.
-electronic|using electricity and computers|She has an electronic device.|He bought electronic parts.|It is electronic.
-employ|to give work to|They employ many people.|She employs him.|He employed her.
-employee|a person who works for a company|She is an employee.|He is a new employee.|The employee worked.
-enormous|very big|The elephant is enormous.|She has an enormous house.|It is enormous.
-environment|the world around us|Protect the environment.|She cares for the environment.|He studied the environment.
-evidence|facts that prove|There is evidence.|She found evidence.|He gave evidence.
-exactly|precisely|That is exactly right.|She is exactly on time.|He said exactly.
-exist|to be real|Does it exist?|She exists.|He proved it exists.
-explanation|words that make clear|She gave an explanation.|He read the explanation.|I need an explanation.
-extreme|very far or very strong|The weather is extreme.|She is extreme.|It is extreme.
-extremely|very much|It is extremely cold.|She is extremely smart.|He is extremely tired.
-factor|a thing that affects|It is a factor.|She considered the factor.|He found a factor.
-fail|to not succeed|She failed the test.|He failed to win.|I failed.
-female|a woman or girl|She is a female.|He is a female teacher.|The female is strong.
-field|open land or a subject|She works in a field.|He played in the field.|It is her field.
-firstly|the first point|Firstly, I agree.|She said firstly.|He went firstly.
-fishing|catching fish|She went fishing.|He likes fishing.|Fishing is fun.
-flying|moving in the air|The bird is flying.|She is flying.|He is flying.
-following|coming next|Read the following.|She has a following.|He is following.
-fortunately|by good luck|Fortunately, we were saved.|She arrived fortunately.|Fortunately, it worked.
-frog|a jumping animal|The frog jumped.|She saw a frog.|He caught a frog.
-gap|an empty space|There is a gap.|She filled the gap.|He saw a gap.
-goal|something you want to reach|She reached her goal.|He scored a goal.|My goal is clear.
-god|a divine being|She believes in god.|He prayed to god.|God is great.
-gold|a yellow precious metal|She wore gold.|He found gold.|The ring is gold.
-gun|a weapon that shoots|He has a gun.|She saw a gun.|The gun is loaded.
-happily|in a happy way|She smiled happily.|He worked happily.|They lived happily.
-height|how tall|The wall is high in height.|She measured her height.|What is the height?
-hero|a person who does brave things|She is my hero.|He is a hero.|The hero saved us.
-herself|she herself|She did it herself.|She hurt herself.|She bought herself a gift.
-hold|to keep in your hand|Hold the baby.|She held my hand.|He held it tight.
-human|a person|We are human.|She is human.|He is a human.
-identify|to say who or what|She identified the man.|He identified the bird.|I identified it.
-illness|a sickness|She has an illness.|He fought the illness.|The illness is gone.
-included|put in with others|Dessert is included.|She was included.|He felt included.
-including|with others inside|Everyone came, including me.|She bought books, including this.|He invited all, including us.
-increase|to make more|She increased the price.|He increased speed.|The cost increased.
-incredible|very amazing|It is incredible.|She is incredible.|He did an incredible job.
-independent|free or on your own|She is independent.|He is independent.|They are independent.
-individual|one single person|Each individual matters.|She is an individual.|He is an individual.
-industry|making things in factories|She works in industry.|He is in the car industry.|The industry is big.
-informal|not formal|It is an informal party.|She gave an informal talk.|He dressed informal.
-inside|in the middle of|Come inside.|She is inside.|He went inside.
-instruction|words that tell you what to do|Read the instruction.|She gave an instruction.|He followed the instruction.
-instructor|a person who teaches|She is an instructor.|He hired an instructor.|The instructor helped.
-intelligent|very smart|She is intelligent.|He is an intelligent man.|It is intelligent.
-international|between countries|It is an international flight.|She has an international job.|He works international.
-invention|a new thing made|It is a great invention.|She made an invention.|He saw the invention.
-invite|to ask someone to come|Invite her.|She invited us.|He invited me.
-involve|to include or take part|It involves work.|She involved herself.|He involved the team.
-itself|the thing itself|It is itself.|She hurt itself.|He saw itself.
-jam|sweet fruit spread|She put jam on bread.|I like jam.|He made jam.
-jewellery|rings and necklaces|She wears jewellery.|He bought jewellery.|The jewellery is gold.
-joke|something funny|She told a joke.|He laughed at the joke.|It was a joke.
-kid|a child|The kid played.|She has a kid.|He is a kid.
-king|a male ruler|The king ruled.|She saw the king.|He is the king.
-knife|a tool for cutting|Use a knife.|She cut with a knife.|He sharpened the knife.
-knock|to hit on a door|Knock on the door.|She knocked twice.|He knocked.
-lady|a polite word for a woman|She is a lady.|He is a gentleman.|The lady smiled.
-lamp|a light in a room|Turn on the lamp.|She bought a lamp.|The lamp is on.
-laughter|the sound of laughing|She heard laughter.|He filled the room with laughter.|Laughter is good.
-law|rules made by government|It is the law.|She follows the law.|He broke the law.
-lazy|not wanting to work|He is lazy.|She is lazy.|Do not be lazy.
-leader|a person who leads|She is the leader.|He is a good leader.|The leader spoke.
-learning|getting knowledge|She loves learning.|He is learning.|Learning is fun.
-least|the smallest|At least try.|She did the least.|He has the least.
-lecture|a talk for learning|She gave a lecture.|He attended a lecture.|The lecture was long.
-lemon|a sour yellow fruit|She squeezed a lemon.|I like lemon.|He cut a lemon.
-less|a smaller amount|I want less.|She has less time.|He ate less.
-level|a height or a stage|The water is at a high level.|She reached a level.|He is at level two.
-likely|probably true|It is likely to rain.|She is likely to come.|He is likely right.
-link|a connection or to connect|Click the link.|She linked them.|He found a link.
-listener|a person who listens|She is a listener.|He is a good listener.|The listener heard.
-lorry|a big truck|The lorry carried goods.|She saw a lorry.|He drove a lorry.
-loudly|in a loud way|She spoke loudly.|He laughed loudly.|They sang loudly.
-lovely|very nice|She is lovely.|It is a lovely day.|He has a lovely garden.
-low|not high|The price is low.|She bent low.|He kept it low.
-lucky|having good luck|I am lucky.|She is lucky.|He was lucky.
-mail|letters sent by post|Check the mail.|She sent mail.|He got mail.
-mark|a spot or to write|Make a mark.|She marked the paper.|He left a mark.
-material|cloth or stuff used|The material is strong.|She bought material.|He chose material.
-mathematics|the study of numbers|She loves mathematics.|He teaches mathematics.|Mathematics is hard.
-maths|short for mathematics|She is good at maths.|He does maths.|Maths is fun.
-media|news and TV|The media reported it.|She works in media.|He watches media.
-medicine|drugs that heal|Take the medicine.|She needs medicine.|He bought medicine.
-memory|the power to remember|She has a good memory.|He lost his memory.|My memory is strong.
-mention|to say something|Did she mention it?|He mentioned you.|I mentioned it.
-metal|a hard material like iron|The box is metal.|She used metal.|He found metal.
-method|a way of doing something|Use this method.|She taught a method.|He tried a method.
-middle|the center part|Sit in the middle.|She stood in the middle.|He is in the middle.
-mind|your brain or to care|I changed my mind.|She has a good mind.|He lost his mind.
-mobile|able to move|She is mobile.|He has a mobile phone.|It is mobile.
-monkey|a smart animal|The monkey ate a banana.|She saw a monkey.|He has a monkey.
-moon|the bright thing in night sky|Look at the moon.|The moon is full.|She saw the moon.
-mostly|mostly means most of the time|She is mostly happy.|He is mostly right.|It is mostly true.
-motorcycle|a two-wheeled vehicle|She rode a motorcycle.|He bought a motorcycle.|The motorcycle is fast.
-musical|about music|She has a musical talent.|He is musical.|It is a musical show.
-narrow|not wide|The road is narrow.|She went through a narrow gap.|He is narrow.
-nature|the world of plants and animals|She loves nature.|He walked in nature.|Nature is beautiful.
-neck|the part between head and body|My neck hurts.|She has a long neck.|He touched his neck.
-neither|not one and not the other|Neither of them came.|She did not either.|He chose neither.
-noisy|making a lot of sound|The kids are noisy.|She is noisy.|It is noisy.
-normal|usual|It is normal.|She is a normal person.|He is normal.
-normally|usually|She normally walks.|He normally eats lunch.|I normally sleep early.
-novel|a long story in a book|She wrote a novel.|He read a novel.|The novel is good.
-nowhere|not in any place|She is nowhere.|He went nowhere.|I found it nowhere.
-nut|a hard seed|She ate a nut.|He cracked a nut.|The nut is small.
-officer|a person with a job in police or army|She is an officer.|He is a police officer.|The officer helped.
-onto|to a place on top|Jump onto the bed.|She climbed onto the rock.|He put it onto the table.
-option|a choice|You have an option.|She chose an option.|He gave an option.
-ordinary|normal|It is an ordinary day.|She is ordinary.|He is an ordinary man.
-organization|a group with a purpose|She works for an organization.|He joined an organization.|The organization helps.
-organize|to arrange things|Organize your desk.|She organized the party.|He organized the files.
-owner|the person who owns|She is the owner.|He is the owner of the shop.|The owner came.
-palace|a large royal house|The queen lives in a palace.|She visited the palace.|He saw the palace.
-particular|specific or special|This particular book is good.|She has a particular taste.|He is particular.
-pattern|a repeated design|She saw a pattern.|He made a pattern.|The pattern is nice.
-peace|no war or quiet|We want peace.|She felt peace.|He made peace.
-perform|to do a show or a task|She performed on stage.|He performed the task.|They performed.
-permission|allowing something|Ask for permission.|She gave permission.|He got permission.
-pet|an animal you keep|She has a pet.|He is a pet lover.|The pet is cute.
-physics|the study of energy and matter|She studies physics.|He likes physics.|Physics is hard.
-pilot|a person who flies a plane|She is a pilot.|He is a pilot.|The pilot flew.
-plate|a flat dish|Put food on the plate.|She washed the plate.|He used a plate.
-pleased|happy with something|She is pleased.|He is pleased with the gift.|I am pleased.
-pop|a kind of music or a sound|She likes pop music.|He heard a pop.|The balloon popped.
-possession|something you own|She lost a possession.|He has a possession.|It is my possession.
-possibility|a chance it may happen|There is a possibility.|She saw a possibility.|He is a possibility.
-prison|a place for criminals|He went to prison.|She is in prison.|The prison is big.
-process|steps to do something|Learn the process.|She followed the process.|He started the process.
-professional|working for money or skilled|She is a professional.|He is a professional player.|It is professional.
-progress|moving forward|She made progress.|He tracked progress.|The progress is slow.
-promise|a strong yes|She made a promise.|He kept his promise.|I promise.
-provide|to give what is needed|She provided food.|He provided help.|They provided water.
-pub|a place for drinks|They met at the pub.|She went to the pub.|He opened a pub.
-public|for everyone|The park is public.|She spoke in public.|He is a public figure.
-quality|how good something is|The quality is good.|She has quality.|He checked the quality.
-rather|more exactly or instead|I would rather go.|She rather likes it.|He is rather tall.
-recent|not long ago|She saw a recent photo.|He gave a recent report.|It is recent.
-reception|a welcome or a desk|The reception was warm.|She stood at reception.|He called reception.
-recognize|to know from before|I recognize you.|She recognized him.|He recognized the song.
-recording|a saved sound or video|She made a recording.|He played the recording.|The recording is clear.
-refer|to point to or send to|She referred to the book.|He referred me.|I referred to it.
-region|an area|The region is large.|She lives in the region.|He visited the region.
-relationship|how two people are together|They have a relationship.|She is in a relationship.|He values the relationship.
-repair|to fix something|She repaired the car.|He made a repair.|I repaired it.
-replace|to put a new one in place|She replaced the bulb.|He replaced the old one.|I replaced it.
-researcher|a person who researches|She is a researcher.|He is a good researcher.|The researcher worked.
-respond|to answer|She responded quickly.|He responded to me.|I responded.
-ring|a circle or to make a sound|She wore a ring.|He rang the bell.|I rang the phone.
-rise|to go up or an increase|The sun will rise.|She rose early.|He saw a rise.
-running|moving fast on foot|She loves running.|He is running.|Running is good.
-sadly|in a sad way|She cried sadly.|He looked sadly.|I sighed sadly.
-sailing|traveling by boat|She went sailing.|He loves sailing.|Sailing is fun.
-sale|when things are sold cheap|The sale is today.|She found a sale.|He put it on sale.
-scary|making you afraid|The movie is scary.|She is scared.|He told a scary story.
-screen|a flat display|Look at the screen.|She has a big screen.|He touched the screen.
-season|a time of year|Summer is a season.|She loves this season.|He worked all season.
-secondly|the second point|Secondly, I agree.|She said secondly.|He went secondly.
-secret|not told to others|It is a secret.|She has a secret.|He told a secret.
-sense|one of five ways to feel or meaning|She has a good sense.|He lost his sense.|I sensed it.
-separate|apart or not together|They are separate.|She is separate.|He kept them separate.
-serve|to give food or work for|She served dinner.|He served the country.|They served us.
-sheet|a cloth for bed or a paper|She changed the sheet.|He wrote on a sheet.|The sheet is clean.
-ship|a large boat|The ship sailed.|She boarded the ship.|He worked on the ship.
-shoulder|the top of your arm|My shoulder hurts.|She has a sore shoulder.|He shrugged his shoulder.
-since|from a time until now|I have known her since 2010.|She has been here since morning.|He left since then.
-singing|making music with voice|She loves singing.|He is singing.|I heard singing.
-single|only one or not married|She is single.|He is a single man.|It is a single room.
-site|a place or a website|She visited the site.|He built a site.|The site is old.
-size|how big or small|What size is it?|She is a small size.|He has a big size.
-ski|to move on snow|She can ski.|He skied down.|I ski often.
-skiing|the sport of moving on snow|She loves skiing.|He went skiing.|Skiing is fun.
-skin|the outside of your body|She has soft skin.|He has dark skin.|My skin is dry.
-slowly|in a slow way|She walked slowly.|He drove slowly.|I spoke slowly.
-smartphone|a phone with computer power|She has a smartphone.|He bought a smartphone.|The smartphone is new.
-smell|a thing you nose can feel|I smell smoke.|She has a good smell.|He smells bad.
-smoke|gray air from fire or to use tobacco|I see smoke.|She does not smoke.|He blew smoke.
-smoking|using tobacco|Smoking is bad.|She quit smoking.|He is smoking.
-soap|a bar for washing|Wash with soap.|She bought soap.|The soap is white.
-social|about people or friendly|She is social.|He is a social person.|It is a social event.
-sock|a covering for your foot|She wore a sock.|He lost a sock.|The sock is warm.
-soft|not hard|The pillow is soft.|She has soft skin.|He is soft.
-soldier|a person in the army|He is a soldier.|She is a soldier.|The soldier fought.
-solve|to find an answer|Solve the problem.|She solved it.|He solved the puzzle.
-speech|a talk to people|She gave a speech.|He heard a speech.|The speech was good.
-spoon|a tool for eating|Use a spoon.|She ate with a spoon.|He stirred with a spoon.
-stomach|the body part that digests|My stomach hurts.|She has a full stomach.|He has a stomach.
-storm|bad weather with wind|The storm came.|She feared the storm.|He saw the storm.
-straight|not curved|Draw a straight line.|She went straight.|He is straight.
-strange|not normal|That is strange.|She heard a strange sound.|He is strange.
-stupid|not smart|That is stupid.|She felt stupid.|He is not stupid.
-suddenly|quickly and without warning|She suddenly stopped.|He suddenly left.|It suddenly rained.
-suggestion|an idea to think about|She gave a suggestion.|He took a suggestion.|I have a suggestion.
-surprised|feeling unexpected|I am surprised.|She was surprised.|He looked surprised.
-surprising|causing surprise|It is surprising.|She had a surprising result.|He made a surprising move.
-survey|a set of questions|She took a survey.|He answered a survey.|The survey is short.
-symbol|a sign for something|The dove is a symbol.|She drew a symbol.|He used a symbol.
-system|a set of parts working together|The system is down.|She built a system.|He fixed the system.
-tablet|a small pill or a device|Take the tablet.|She bought a tablet.|He used a tablet.
-task|a piece of work|Do the task.|She finished the task.|He gave a task.
-teaching|the work of teaching|She loves teaching.|He is teaching.|Teaching is hard.
-teenage|being thirteen to nineteen|She is a teenage girl.|He has a teenage son.|The teenage years.
-term|a word or a period|What does the term mean?|She used a term.|He served a term.
-themselves|they themselves|They did it themselves.|They bought themselves gifts.|They are themselves.
-thick|not thin|The book is thick.|She has thick hair.|He cut a thick slice.
-thin|not thick|She is thin.|He is a thin man.|The paper is thin.
-thinking|using your mind|She is thinking.|He loves thinking.|I am thinking.
-tie|to fasten or a score|She tied a bow.|He wore a tie.|The game ended in a tie.
-tool|a thing you use to work|Use a tool.|She bought a tool.|He needs a tool.
-top|the highest part|Go to the top.|She is on top.|He reached the top.
-touch|to feel with your hand|Touch the screen.|She felt a touch.|He touched it.
-tour|a trip around|We took a tour.|She gave a tour.|He went on a tour.
-tourism|travel for fun|Tourism is big here.|She works in tourism.|He studied tourism.
-towards|in the direction of|Walk towards me.|She moved towards him.|He came towards us.
-traditional|following old ways|It is traditional.|She wore traditional dress.|He is traditional.
-traveller|a person who travels|She is a traveller.|He is a traveller.|The traveller stopped.
-truck|a big vehicle for goods|The truck carried goods.|She drove a truck.|He saw a truck.
-twin|one of two born together|She has a twin.|He is a twin.|They are twins.
-underground|under the ground|The train goes underground.|She walked underground.|It is underground.
-understanding|knowing and caring|She has understanding.|He showed understanding.|Thank you for understanding.
-unfortunately|by bad luck|Unfortunately, it rained.|She was unfortunately late.|Unfortunately, no.
-unhappy|not happy|She is unhappy.|He is unhappy.|They felt unhappy.
-unit|one part of a whole|The unit is small.|She measured a unit.|He bought a unit.
-united|joined together|We are united.|She is united with us.|They are united.
-unusual|not normal|It is unusual.|She has an unusual name.|He saw something unusual.
-user|a person who uses|She is a user.|He is a new user.|The user clicked.
-van|a vehicle for carrying goods|She drove a van.|He bought a van.|The van is big.
-variety|many different kinds|She offers variety.|He likes variety.|There is a variety.
-view|what you see or to see|The view is nice.|She has a view.|He viewed it.
-voice|the sound of speaking|She has a sweet voice.|He lost his voice.|I heard a voice.
-war|fighting between countries|The war ended.|She studied the war.|He fought in war.
-washing|cleaning with water|She did the washing.|He is washing.|The washing is done.
-wave|moving water or to say hello|A wave hit the boat.|She gave a wave.|He waved at me.
-weak|not strong|He is weak.|She is weak.|The tea is weak.
-wheel|a round thing that turns|The car has a wheel.|She turned the wheel.|He fixed the wheel.
-whole|all of something|Eat the whole cake.|She read the whole book.|He saw the whole thing.
-winner|a person who wins|She is a winner.|He is the winner.|The winner smiled.
-wood|material from trees|The table is wood.|She cut wood.|He bought wood.
-working|doing work|She is working.|He is a working man.|It is working.
-worried|feeling bad about something|I am worried.|She is worried.|He felt worried.
-worse|more bad|It is worse.|She felt worse.|He did worse.
-worst|the most bad|It is the worst.|She had the worst day.|He is the worst.
-wow|a sound of surprise|Wow, that is big.|Wow, nice.|Wow, look.
-yours|belonging to you|This is yours.|The book is yours.|It is yours.
-according to|as said by|According to the news, it rained.|She acted according to plan.|He went according to rule.
-all right|OK or acceptable|It is all right.|She is all right.|That is all right.
-any more|no longer|I do not want any more.|She does not come any more.|He has no more.
-per cent|part of a hundred|It is ten per cent.|She gave fifty per cent.|He saved per cent.
-used to|did it before|I used to smoke.|She used to live here.|He used to come.
+cat|A cat is a small furry animal that people often keep as a pet in their homes.|The cat sleeps on the sofa.|My cat likes fish.|A cat ran past me.|O gato dorme no sofá.|Meu gato gosta de peixe.|Um gato correu por mim.
+about|You use about to show the subject of something or to mean almost a number.|We talked about the movie.|This book is about dogs.|It costs about ten dollars.|Nós conversamos sobre o filme.|Este livro é sobre cachorros.|Custa cerca de dez dólares.
+above|Something that is above something else is in a higher position than it.|The picture hangs above the sofa.|A plane flew above the clouds.|Keep your hands above the table.|O quadro está pendurado acima do sofá.|Um avião voou acima das nuvens.|Mantenha as mãos acima da mesa.
+act|If you act, you do something, or you play a role in a play or movie.|Think before you act.|She acts in school plays.|He acted very strange today.|Pense antes de agir.|Ela atua em peças da escola.|Ele agiu muito estranho hoje.
+active|Someone who is active moves a lot and likes doing things instead of resting.|My grandfather is still very active.|She stays active by swimming.|Active kids sleep better at night.|Meu avô ainda é muito ativo.|Ela se mantém ativa nadando.|Crianças ativas dormem melhor à noite.
+actor|An actor is a man or woman who plays a character in movies, plays, or shows.|The actor played a doctor on TV.|That actor is very famous.|He wants to be an actor.|O ator fez papel de médico na TV.|Aquele ator é muito famoso.|Ele quer ser ator.
+actress|An actress is a woman who plays a character in movies, plays, or shows.|The actress won a big prize.|She is my favorite actress.|The actress smiled for photos.|A atriz ganhou um grande prêmio.|Ela é minha atriz favorita.|A atriz sorriu para as fotos.
+address|An address is the information that tells exactly where a person lives or works.|Write your address on the form.|I forgot her home address.|Send the letter to this address.|Escreva seu endereço no formulário.|Eu esqueci o endereço da casa dela.|Envie a carta para este endereço.
+advice|Advice is an idea or opinion you give someone to help them decide what to do.|My dad gives me good advice.|She asked for advice about school.|Thanks for the useful advice.|Meu pai me dá bons conselhos.|Ela pediu conselhos sobre a escola.|Obrigado pelo conselho útil.
+after|You use after to say that something happens later than another time or event.|We eat dessert after dinner.|Call me after class.|She arrived after the movie started.|Comemos sobremesa depois do jantar.|Me ligue depois da aula.|Ela chegou depois que o filme começou.
+afternoon|The afternoon is the part of the day between noon and the evening.|We play soccer in the afternoon.|The shop closes this afternoon.|I study English every afternoon.|Jogamos futebol à tarde.|A loja fecha hoje à tarde.|Eu estudo inglês toda tarde.
+against|You use against when one thing touches, opposes, or competes with another thing.|Lean the bike against the wall.|Our team played against their school.|He voted against the plan.|Encoste a bicicleta na parede.|Nosso time jogou contra a escola deles.|Ele votou contra o plano.
+ago|You use ago to say that something happened at a time before now.|I moved here two years ago.|She called me an hour ago.|Long ago there were no cars.|Mudei para cá há dois anos.|Ela me ligou há uma hora.|Há muito tempo não havia carros.
+air|Air is the mixture of gases all around us that people and animals breathe.|Open the window for fresh air.|Birds fly through the air.|The air feels cold today.|Abra a janela para entrar ar fresco.|Os pássaros voam pelo ar.|O ar está frio hoje.
+airport|An airport is a place where airplanes arrive and leave and passengers travel.|We drove to the airport early.|Her flight leaves from the airport.|I met him at the airport.|Fomos de carro ao aeroporto cedo.|O voo dela sai do aeroporto.|Encontrei ele no aeroporto.
+allow|If you allow something, you let someone do it or let it happen.|Mom does not allow late nights.|They allow dogs in this park.|The teacher allowed questions.|Minha mãe não permite dormir tarde.|Eles permitem cachorros neste parque.|O professor permitiu perguntas.
+alone|Someone who is alone has no other people with them.|She likes to walk alone.|He lives alone in the city.|Leave me alone, please.|Ela gosta de caminhar sozinha.|Ele mora sozinho na cidade.|Me deixe em paz, por favor.
+already|You use already to say that something happened before now or sooner than expected.|I already finished my homework.|The movie has already started.|She already knows the answer.|Eu já terminei minha lição de casa.|O filme já começou.|Ela já sabe a resposta.
+also|You use also to add one more thing or to say that something is true too.|I also like pizza.|She sings and also dances.|Bring your brother also.|Eu também gosto de pizza.|Ela canta e também dança.|Traga seu irmão também.
+amazing|Something that is amazing is very surprising and makes you feel wonder.|The view from the top is amazing.|She gave an amazing performance.|That magic trick was amazing.|A vista do topo é incrível.|Ela fez uma apresentação incrível.|Aquele truque de mágica foi incrível.
+amount|An amount is how much of something there is or how much you have.|Add a small amount of salt.|The amount of rain was huge.|Check the amount on the bill.|Adicione uma pequena quantidade de sal.|A quantidade de chuva foi enorme.|Confira o valor na conta.
+animal|An animal is a living thing that can move and is not a plant or a person.|The dog is a friendly animal.|Wild animals live in the forest.|My favorite animal is the panda.|O cachorro é um animal amigável.|Animais selvagens vivem na floresta.|Meu animal favorito é o panda.
+another|You use another to mean one more thing or a different thing of the same kind.|Can I have another cookie?|We moved to another city.|Try another way to solve it.|Posso pegar outro biscoito?|Nós mudamos para outra cidade.|Tente outro jeito de resolver isso.
+any|You use any to talk about one or some, when it does not matter which one.|Do you have any questions?|I do not have any money.|Choose any color you like.|Você tem alguma pergunta?|Eu não tenho dinheiro nenhum.|Escolha qualquer cor que você gostar.
+anyone|Anyone means any person at all, and it does not matter who.|Can anyone help me carry this?|I did not see anyone outside.|Is anyone home right now?|Alguém pode me ajudar a carregar isso?|Não vi ninguém lá fora.|Tem alguém em casa agora?
+anywhere|Anywhere means in or to any place, and it does not matter which place.|You can sit anywhere you like.|I cannot find my keys anywhere.|We can go anywhere tonight.|Você pode sentar onde quiser.|Não consigo achar minhas chaves em lugar nenhum.|Podemos ir a qualquer lugar hoje à noite.
+apartment|An apartment is a set of rooms where someone lives inside a larger building.|She lives in a small apartment.|Our apartment is on the third floor.|They rent an apartment downtown.|Ela mora em um apartamento pequeno.|Nosso apartamento fica no terceiro andar.|Eles alugam um apartamento no centro.
+area|An area is a part of a place, a region, or a surface.|This area has many schools.|The play area is for kids.|Rain covered the whole area.|Esta região tem muitas escolas.|A área de brincar é para crianças.|A chuva cobriu toda a região.
+around|You use around to mean on every side of something or near a place.|We walked around the lake.|She travels around the world.|Come around five o'clock.|Caminhamos ao redor do lago.|Ela viaja pelo mundo.|Venha por volta das cinco horas.
+art|Art is the making of beautiful things like paintings, drawings, and statues.|She studies art at school.|The museum shows modern art.|His art hangs on the wall.|Ela estuda arte na escola.|O museu exibe arte moderna.|A arte dele está pendurada na parede.
+artist|An artist is a person who makes paintings, drawings, or other works of art.|The artist painted my portrait.|A street artist drew with chalk.|She is a talented young artist.|O artista pintou meu retrato.|Um artista de rua desenhou com giz.|Ela é uma artista jovem e talentosa.
+ask|If you ask something, you say a question or you request something from someone.|Ask the teacher for help.|He asked me my name.|May I ask a question?|Peça ajuda ao professor.|Ele me perguntou meu nome.|Posso fazer uma pergunta?
+at|You use at to say where something is or when something happens.|Meet me at the door.|Class starts at nine.|She is at work now.|Me encontre na porta.|A aula começa às nove.|Ela está no trabalho agora.
+autumn|Autumn is the season between summer and winter, when leaves fall from trees.|Leaves fall in autumn.|Autumn days get shorter.|We go back to school in autumn.|As folhas caem no outono.|Os dias de outono ficam mais curtos.|Voltamos à escola no outono.
+awesome|Something that is awesome is extremely good or makes you feel great admiration.|The concert last night was awesome.|You did an awesome job.|That new game looks awesome.|O show de ontem à noite foi demais.|Você fez um trabalho incrível.|Aquele jogo novo parece demais.
+awful|Something that is awful is very bad or very unpleasant.|The food tasted awful.|I feel awful today.|What awful weather we have.|A comida estava horrível.|Eu me sinto péssimo hoje.|Que tempo horrível.
+back|Your back is the part of your body behind you, between your neck and your legs.|My back hurts after sitting.|She carried the bag on her back.|Lie on your back and rest.|Minhas costas doem depois de sentar.|Ela carregou a bolsa nas costas.|Deite de costas e descanse.
+bag|A bag is a container made of soft material that you use to carry things.|Pack your bag for school.|She bought a new bag.|Put the groceries in the bag.|Arrume sua mochila para a escola.|Ela comprou uma bolsa nova.|Coloque as compras na sacola.
+ball|A ball is a round object that you throw, kick, or hit in games.|Kick the ball to me.|The dog chased the ball.|He threw the ball high.|Chute a bola para mim.|O cachorro correu atrás da bola.|Ele jogou a bola para o alto.
+banana|A banana is a long curved fruit with yellow skin and soft sweet flesh.|I eat a banana for breakfast.|She peeled the banana slowly.|Monkeys love bananas.|Eu como uma banana no café da manhã.|Ela descascou a banana devagar.|Macacos adoram bananas.
+bank|A bank is a business that keeps people's money safe and lends money.|I went to the bank today.|The bank opens at nine.|She keeps her savings in the bank.|Eu fui ao banco hoje.|O banco abre às nove.|Ela guarda suas economias no banco.
+baseball|Baseball is a game in which two teams hit a ball with a bat and run.|We play baseball on Saturdays.|He caught the baseball easily.|Baseball is popular in America.|Jogamos beisebol aos sábados.|Ele pegou a bola de beisebol facilmente.|O beisebol é popular nos Estados Unidos.
+basket|A basket is a container made of thin pieces of wood or other material woven together.|Put the eggs in the basket.|She carries a picnic basket.|The basket is full of fruit.|Coloque os ovos na cesta.|Ela carrega uma cesta de piquenique.|A cesta está cheia de frutas.
+basketball|Basketball is a game in which two teams throw a ball through a high ring.|They play basketball after school.|She shoots the basketball well.|Basketball is my favorite sport.|Eles jogam basquete depois da escola.|Ela arremessa bem a bola de basquete.|Basquete é meu esporte favorito.
+bathroom|A bathroom is a room that has a toilet and usually a sink or a shower.|The bathroom is down the hall.|I wash my hands in the bathroom.|Our house has two bathrooms.|O banheiro fica no fim do corredor.|Eu lavo as mãos no banheiro.|Nossa casa tem dois banheiros.
+bean|A bean is a seed of a plant that people cook and eat as food.|Rice and beans are common here.|She cooked beans for dinner.|This plant grows green beans.|Arroz e feijão são comuns aqui.|Ela cozinhou feijão para o jantar.|Esta planta dá vagens.
+beat|If you beat something, you hit it many times, or you win against someone.|Our team beat the champions.|My heart beats fast when running.|Beat the eggs with a fork.|Nosso time venceu os campeões.|Meu coração bate rápido quando corro.|Bata os ovos com um garfo.
+beautiful|Someone or something that is beautiful is very pretty and pleasant to look at.|The sunset is beautiful tonight.|She wore a beautiful dress.|What a beautiful garden you have.|O pôr do sol está lindo hoje à noite.|Ela usou um vestido lindo.|Que jardim lindo você tem.
+become|To become something means to start to be that thing.|She wants to become a doctor.|The weather became cold fast.|He became famous online.|Ela quer se tornar médica.|O tempo ficou frio rápido.|Ele ficou famoso na internet.
+bedroom|A bedroom is a room in a house that people use for sleeping.|My bedroom is upstairs.|Clean your bedroom today.|She reads in her bedroom.|Meu quarto fica no andar de cima.|Limpe seu quarto hoje.|Ela lê no quarto dela.
+beef|Beef is the meat from a cow that people eat.|We had beef for dinner.|This beef is very tender.|She does not eat beef.|Comemos carne no jantar.|Esta carne é muito macia.|Ela não come carne bovina.
+beer|Beer is an alcoholic drink made from grain such as barley.|He ordered a cold beer.|My dad drinks beer on weekends.|This bar sells local beer.|Ele pediu uma cerveja gelada.|Meu pai bebe cerveja nos fins de semana.|Este bar vende cerveja local.
+begin|When something begins, it starts, or when you begin it, you make it start.|Classes begin in September.|Let us begin the lesson now.|The movie begins at eight.|As aulas começam em setembro.|Vamos começar a lição agora.|O filme começa às oito.
+behind|Something that is behind something else is at the back of it.|Hide behind the door.|The garden is behind the house.|She stood behind me in line.|Esconda-se atrás da porta.|O jardim fica atrás da casa.|Ela ficou atrás de mim na fila.
+bell|A bell is a metal object that makes a ringing sound to give a signal.|The school bell rang loudly.|Press the door bell once.|I heard the church bell.|O sino da escola tocou alto.|Aperte a campainha uma vez.|Eu ouvi o sino da igreja.
+below|Something that is below something else is in a lower position than it.|The temperature fell below zero.|Read the notes below the text.|Her apartment is below ours.|A temperatura caiu abaixo de zero.|Leia as notas abaixo do texto.|O apartamento dela fica abaixo do nosso.
+belt|A belt is a band of leather or cloth that you wear around your waist.|Fasten your seat belt please.|He wore a black leather belt.|My pants need a belt.|Aperte o cinto de segurança, por favor.|Ele usava um cinto de couro preto.|Minha calça precisa de um cinto.
+beside|Something that is beside something else is at the side of it or next to it.|Sit beside me at lunch.|The phone is beside the bed.|She walked beside her friend.|Sente ao meu lado no almoço.|O telefone está ao lado da cama.|Ela caminhou ao lado da amiga.
+better|Something that is better is of a higher quality or more good than something else.|This book is better than that one.|I feel better today.|She sings better than me.|Este livro é melhor que aquele.|Eu me sinto melhor hoje.|Ela canta melhor que eu.
+bicycle|A bicycle is a vehicle with two wheels that you move by pushing pedals.|She rides her bicycle to work.|I got a bicycle for my birthday.|The bicycle has a flat tire.|Ela vai de bicicleta ao trabalho.|Ganhei uma bicicleta de aniversário.|A bicicleta está com o pneu furado.
+big|Something that is big is large in size or amount.|They live in a big house.|A big dog ran past us.|She has a big family.|Eles moram numa casa grande.|Um cachorro grande correu por nós.|Ela tem uma família grande.
+bill|A bill is a piece of paper that shows how much money you must pay.|Pay the bill before Friday.|The waiter brought the bill.|Our electric bill is high.|Pague a conta antes de sexta-feira.|O garçom trouxe a conta.|Nossa conta de luz está alta.
+birth|Birth is the event of a baby coming out of its mother's body.|What is your date of birth?|She gave birth to twins.|The birth happened at dawn.|Qual é a sua data de nascimento?|Ela deu à luz gêmeos.|O nascimento aconteceu ao amanhecer.
+bit|A bit is a small piece or a small amount of something.|I want a bit of cake.|Wait a bit, please.|The glass broke into bits.|Quero um pouquinho de bolo.|Espere um pouco, por favor.|O vidro quebrou em pedacinhos.
+bite|If you bite something, you cut into it or hold it with your teeth.|The dog might bite strangers.|Take a bite of this apple.|She bit her lip nervously.|O cachorro pode morder estranhos.|Dê uma mordida nesta maçã.|Ela mordeu o lábio nervosa.
+blanket|A blanket is a large thick cloth that keeps you warm in bed.|Pull the blanket over you.|We sat on a blanket outside.|This blanket is very soft.|Puxe o cobertor sobre você.|Sentamos numa manta lá fora.|Este cobertor é muito macio.
+block|A block is a solid piece of something hard, or a square area of streets.|Kids build towers with blocks.|The bank is one block away.|Ice formed a solid block.|Crianças constroem torres com blocos.|O banco fica a um quarteirão daqui.|O gelo formou um bloco sólido.
+blouse|A blouse is a loose shirt worn by women or girls.|She wore a white blouse.|This blouse has blue flowers.|Her blouse is made of silk.|Ela usou uma blusa branca.|Esta blusa tem flores azuis.|A blusa dela é de seda.
+blow|If you blow, you push air out of your mouth, or wind moves something.|Blow out the candles now.|The wind blows hard today.|She blows on her hot soup.|Sopre as velas agora.|O vento sopra forte hoje.|Ela sopra a sopa quente.
+board|A board is a flat piece of wood or a flat surface used for a purpose.|Write the answer on the board.|He nailed the board to the wall.|Check the notice board for news.|Escreva a resposta no quadro.|Ele pregou a tábua na parede.|Olhe o mural para ver novidades.
+body|Your body is all the physical parts that make up a person or an animal.|Exercise keeps your body strong.|The human body needs water.|She has paint on her body.|Exercício mantém seu corpo forte.|O corpo humano precisa de água.|Ela tem tinta no corpo.
+bone|A bone is one of the hard white parts inside the body of a person or animal.|The dog buried a bone.|He broke a bone in his arm.|Fish have many small bones.|O cachorro enterrou um osso.|Ele quebrou um osso do braço.|Peixes têm muitos ossos pequenos.
+book|A book is a number of printed pages held together that you can read.|I am reading a good book.|She borrowed a book from the library.|This book has three hundred pages.|Estou lendo um livro bom.|Ela pegou um livro emprestado da biblioteca.|Este livro tem trezentas páginas.
+bookstore|A bookstore is a shop where people can buy books.|We met at the bookstore.|The bookstore closes at nine.|She bought a novel at the bookstore.|Nós nos encontramos na livraria.|A livraria fecha às nove.|Ela comprou um romance na livraria.
+bored|If you are bored, you feel tired and unhappy because nothing is interesting.|The kids felt bored at home.|I get bored in long meetings.|She looked bored during class.|As crianças se sentiram entediadas em casa.|Eu fico entediado em reuniões longas.|Ela parecia entediada durante a aula.
+born|When a baby is born, it comes out of its mother's body and starts life.|I was born in June.|The baby was born healthy.|She was born in Brazil.|Eu nasci em junho.|O bebê nasceu saudável.|Ela nasceu no Brasil.
+borrow|If you borrow something, you take it from someone and give it back later.|Can I borrow your pen?|He borrowed a book from me.|Never borrow money from strangers.|Posso pegar sua caneta emprestada?|Ele pegou um livro emprestado comigo.|Nunca pegue dinheiro emprestado de estranhos.
+both|You use both to talk about two people or things together.|Both my parents work.|She ate both cookies.|They both arrived late.|Meus dois pais trabalham.|Ela comeu os dois biscoitos.|Os dois chegaram atrasados.
+bottom|The bottom of something is the lowest part of it.|The keys are at the bottom.|Look at the bottom of the page.|The ship sank to the bottom.|As chaves estão no fundo.|Olhe no final da página.|O navio afundou até o fundo.
+box|A box is a container with flat sides and usually a lid.|Put the toys in the box.|She opened the box carefully.|The box is made of cardboard.|Coloque os brinquedos na caixa.|Ela abriu a caixa com cuidado.|A caixa é feita de papelão.
+boy|A boy is a male child, the son of his parents.|The boy kicked the ball.|He is a smart little boy.|The boys play outside daily.|O menino chutou a bola.|Ele é um menino esperto.|Os meninos brincam lá fora todo dia.
+brain|Your brain is the organ inside your head that you use to think and feel.|The brain controls the body.|Use your brain to solve it.|Sleep helps your brain rest.|O cérebro controla o corpo.|Use a cabeça para resolver isso.|O sono ajuda seu cérebro a descansar.
+brave|Someone who is brave is not afraid to do dangerous or difficult things.|The brave girl saved the cat.|He was brave during the storm.|Be brave and try again.|A menina corajosa salvou o gato.|Ele foi corajoso durante a tempestade.|Seja corajoso e tente de novo.
+break|If you break something, you damage it so it separates into pieces.|Do not break the glass.|We take a break at noon.|She broke her pencil tip.|Não quebre o copo.|Fazemos uma pausa ao meio-dia.|Ela quebrou a ponta do lápis.
+breath|Your breath is the air that you take into your lungs and let out again.|Take a deep breath now.|He held his breath underwater.|Her breath smelled like mint.|Respire fundo agora.|Ele prendeu a respiração debaixo d'água.|O hálito dela tinha cheiro de menta.
+breathe|When you breathe, you take air into your lungs and push it out again.|Open the window and breathe.|She could hardly breathe.|Breathe slowly when you feel nervous.|Abra a janela e respire.|Ela mal conseguia respirar.|Respire devagar quando estiver nervoso.
+bright|Something that is bright gives a lot of light or has a strong color.|The sun is very bright today.|She has a bright smile.|Turn on the bright lamp.|O sol está muito forte hoje.|Ela tem um sorriso radiante.|Ligue a lâmpada brilhante.
+brother|Your brother is a boy or man who has the same parents as you.|My brother lives in Spain.|She has two older brothers.|His brother plays the guitar.|Meu irmão mora na Espanha.|Ela tem dois irmãos mais velhos.|O irmão dele toca violão.
+brush|A brush is a tool with hairs or wires that you use for cleaning or painting.|I brush my teeth twice daily.|She bought a new hair brush.|He paints with a small brush.|Eu escovo os dentes duas vezes por dia.|Ela comprou uma escova de cabelo nova.|Ele pinta com um pincel pequeno.
+bucket|A bucket is a round open container with a handle, used for carrying water.|Fill the bucket with water.|She carried a bucket of sand.|The bucket has a small hole.|Encha o balde de água.|Ela carregou um balde de areia.|O balde tem um furinho.
+building|A building is a structure like a house or office that has walls and a roof.|That building has thirty floors.|They built a new building downtown.|The old building is a museum.|Aquele prédio tem trinta andares.|Eles construíram um prédio novo no centro.|O prédio antigo é um museu.
+bus|A bus is a large vehicle that carries many people along a road.|I take the bus to school.|The bus arrives at eight.|She waited for the bus.|Eu pego o ônibus para a escola.|O ônibus chega às oito.|Ela esperou pelo ônibus.
+business|Business is the work of making, buying, and selling things for money.|She runs her own business.|The family business sells bread.|Business is slow this month.|Ela administra o próprio negócio.|O negócio da família vende pão.|Os negócios estão lentos este mês.
+busy|Someone who is busy has many things to do and little free time.|I am too busy to talk.|The roads are busy at five.|She keeps busy with work.|Estou ocupado demais para conversar.|As ruas estão movimentadas às cinco.|Ela se mantém ocupada com o trabalho.
+butter|Butter is a soft yellow food made from cream that you spread on bread.|Spread butter on the bread.|This butter tastes very fresh.|She melted butter in the pan.|Passe manteiga no pão.|Esta manteiga está bem fresca.|Ela derreteu manteiga na panela.
+buy|If you buy something, you get it by paying money for it.|I want to buy a new phone.|She buys fruit every week.|We bought tickets online.|Quero comprar um celular novo.|Ela compra frutas toda semana.|Compramos ingressos pela internet.
+cabinet|A cabinet is a piece of furniture with doors or shelves used for storing things.|The cups are in the cabinet.|She opened the kitchen cabinet.|The cabinet holds our files.|As xícaras estão no armário.|Ela abriu o armário da cozinha.|O armário guarda nossas pastas.
+cafe|A cafe is a small restaurant where people buy coffee, drinks, and light food.|We met at a cafe downtown.|The cafe serves great coffee.|She works at a cafe.|Nós nos encontramos numa cafeteria no centro.|A cafeteria serve um café ótimo.|Ela trabalha numa cafeteria.
+cake|A cake is a sweet food made by baking flour, eggs, sugar, and butter.|We ate cake at the party.|She baked a chocolate cake.|Blow the candles on your cake.|Comemos bolo na festa.|Ela assou um bolo de chocolate.|Sopre as velas do seu bolo.
+call|If you call someone, you telephone them, or you give a name to something.|Call me when you arrive.|We call him Jimmy.|She called the doctor today.|Me ligue quando você chegar.|Nós o chamamos de Jimmy.|Ela ligou para o médico hoje.
+camera|A camera is a piece of equipment that you use to take photographs.|She took photos with her camera.|My phone has a good camera.|He bought a new camera.|Ela tirou fotos com a câmera dela.|Meu celular tem uma câmera boa.|Ele comprou uma câmera nova.
+camp|A camp is a place where people stay in tents or small shelters outdoors.|We slept at a camp by the lake.|The kids go to summer camp.|They set up camp before dark.|Dormimos num acampamento à beira do lago.|As crianças vão ao acampamento de verão.|Eles montaram o acampamento antes de escurecer.
+candle|A candle is a stick of wax with a string inside that burns to give light.|She lit a candle for dinner.|The candle burned all night.|Blow out the candle, please.|Ela acendeu uma vela para o jantar.|A vela queimou a noite toda.|Sopre a vela, por favor.
+cap|A cap is a soft flat hat that has a curved part at the front.|He wears a red cap.|Put on your cap; it is sunny.|She lost her baseball cap.|Ele usa um boné vermelho.|Coloque seu boné; está ensolarado.|Ela perdeu o boné de beisebol.
+captain|A captain is the person who leads a team, a ship, or a group of people.|The captain led the team well.|She is the captain of the ship.|The captain gave orders calmly.|O capitão liderou bem o time.|Ela é a capitã do navio.|O capitão deu ordens com calma.
+car|A car is a road vehicle with four wheels and an engine for a few people.|He drives a red car.|Our car needs new tires.|She parked the car outside.|Ele dirige um carro vermelho.|Nosso carro precisa de pneus novos.|Ela estacionou o carro do lado de fora.
+care|Care is the attention or help you give so someone stays safe and healthy.|She takes care of her sister.|Handle the glass with care.|I do not care about sports.|Ela cuida da irmã dela.|Manuseie o copo com cuidado.|Eu não me importo com esportes.
+carefully|If you do something carefully, you do it with attention so you avoid mistakes.|Drive carefully in the rain.|She listened carefully to the story.|Walk carefully on the ice.|Dirija com cuidado na chuva.|Ela ouviu a história com atenção.|Ande com cuidado no gelo.
+carrot|A carrot is a long thin orange vegetable that grows under the ground.|Rabbits love to eat carrots.|She cut the carrot into sticks.|I add carrots to the soup.|Coelhos adoram comer cenouras.|Ela cortou a cenoura em palitos.|Eu coloco cenouras na sopa.
+cart|A cart is a small vehicle with wheels that you push or pull to carry things.|She pushed the shopping cart.|The cart was full of food.|Return the cart to the store.|Ela empurrou o carrinho de compras.|O carrinho estava cheio de comida.|Devolva o carrinho à loja.
+case|A case is a container for holding things, or a particular situation or example.|Keep your glasses in this case.|In that case, call me.|The police studied the case.|Guarde seus óculos neste estojo.|Nesse caso, me ligue.|A polícia estudou o caso.
+castle|A castle is a large strong stone building built long ago to protect people.|The castle stands on the hill.|We visited an old castle.|Knights lived in the castle.|O castelo fica na colina.|Visitamos um castelo antigo.|Cavaleiros moravam no castelo.
+catch|If you catch something that is moving, you take hold of it with your hands.|Catch the ball with two hands.|I catch the bus at seven.|She caught a cold last week.|Pegue a bola com as duas mãos.|Eu pego o ônibus às sete.|Ela pegou um resfriado semana passada.
+ceiling|The ceiling is the inside surface that forms the top of a room.|A fan hangs from the ceiling.|The ceiling is painted white.|Water leaked from the ceiling.|Um ventilador está pendurado no teto.|O teto é pintado de branco.|Água vazou do teto.
+celebrate|If you celebrate, you do something enjoyable to mark a special day or event.|We celebrate her birthday tonight.|They celebrated with a big dinner.|Let us celebrate the good news.|Comemoramos o aniversário dela hoje à noite.|Eles comemoraram com um grande jantar.|Vamos comemorar a boa notícia.
+cent|A cent is a small coin worth one hundredth of a dollar.|It costs ninety-nine cents.|I found a cent on the floor.|Save every cent you earn.|Custa noventa e nove centavos.|Achei um centavo no chão.|Economize cada centavo que você ganhar.
+century|A century is a period of one hundred years, ten decades.|The church is a century old.|This century brought new technology.|The castle is five centuries old.|A igreja tem um século de existência.|Este século trouxe novas tecnologias.|O castelo tem cinco séculos.
+certain|If you are certain about something, you are sure that it is true.|I am certain she is right.|He felt certain about the plan.|Are you certain of the time?|Tenho certeza de que ela está certa.|Ele estava certo sobre o plano.|Você tem certeza da hora?
+chair|A chair is a piece of furniture with a back and legs for one person to sit on.|Sit on the chair, please.|She pulled a chair to the table.|This chair is very comfortable.|Sente na cadeira, por favor.|Ela puxou uma cadeira para a mesa.|Esta cadeira é muito confortável.
+chance|A chance is a possibility that something will happen or an opportunity to do it.|Give me a chance to try.|There is a chance of rain.|He had one last chance.|Me dê uma chance de tentar.|Há chance de chuva.|Ele teve uma última chance.
+channel|A channel is a numbered station on a television that shows one kind of program.|Change the channel, please.|Her favorite channel shows cartoons.|This channel has good movies.|Mude de canal, por favor.|O canal favorito dela passa desenhos.|Este canal tem bons filmes.
+character|A character is a person in a story, movie, or play, or a quality that makes someone who they are.|The main character is a brave girl.|He is a funny character.|My favorite character dies early.|A personagem principal é uma menina corajosa.|Ele é uma figura engraçada.|Meu personagem favorito morre cedo.
+charge|To charge means to ask someone to pay money, or to fill a battery with power.|They charge ten dollars for entry.|I charge my phone at night.|The hotel charged us for parking.|Eles cobram dez dólares pela entrada.|Eu carrego meu celular à noite.|O hotel nos cobrou pelo estacionamento.
+check|If you check something, you look at it carefully to be sure it is right or safe.|Check the door is locked.|Let me check the price first.|I will check my email now.|Verifique se a porta está trancada.|Deixe eu verificar o preço primeiro.|Vou verificar meu e-mail agora.
+cheese|Cheese is a solid food made from milk that people eat.|I like cheese on my sandwich.|She bought cheese at the market.|Mice are said to love cheese.|Gosto de queijo no meu sanduíche.|Ela comprou queijo no mercado.|Dizem que ratos adoram queijo.
+cherry|A cherry is a small round red fruit with a hard seed inside.|She put a cherry on the cake.|Cherries are sweet and red.|We picked cherries in June.|Ela colocou uma cereja no bolo.|Cerejas são doces e vermelhas.|Colhemos cerejas em junho.
+chest|Your chest is the front part of your body between your neck and your stomach.|He felt pain in his chest.|The treasure chest is heavy.|She keeps clothes in a chest.|Ele sentiu dor no peito.|O baú do tesouro é pesado.|Ela guarda roupas num baú.
+child|A child is a young person, a son or a daughter.|The child plays in the yard.|She has one child at school.|Every child needs love.|A criança brinca no quintal.|Ela tem um filho na escola.|Toda criança precisa de amor.
+chin|Your chin is the bottom part of your face below your mouth.|He rubbed his chin thinking.|Food fell on her chin.|The boxer has a strong chin.|Ele esfregou o queixo pensando.|Comida caiu no queixo dela.|O boxeador tem um queixo forte.
+chocolate|Chocolate is a sweet brown food made from cocoa beans.|She loves dark chocolate.|I bought chocolate for the kids.|Hot chocolate warms you up.|Ela adora chocolate amargo.|Comprei chocolate para as crianças.|Chocolate quente te aquece.
+choice|A choice is the act of picking one thing from several possible options.|You made a good choice.|We had no choice but to wait.|The menu offers many choices.|Você fez uma boa escolha.|Não tínhamos outra escolha senão esperar.|O cardápio oferece muitas opções.
+church|A church is a building where Christians go to pray.|They go to church on Sunday.|The church bells ring at noon.|Our church is very old.|Eles vão à igreja no domingo.|Os sinos da igreja tocam ao meio-dia.|Nossa igreja é muito antiga.
+circle|A circle is a perfectly round shape like a ring.|Draw a circle on the paper.|We sat in a circle.|The kids ran in a circle.|Desenhe um círculo no papel.|Sentamos em círculo.|As crianças correram em círculo.
+class|A class is a group of students who learn together, or one lesson they have.|Our class has thirty students.|The math class starts at nine.|She missed class yesterday.|Nossa turma tem trinta alunos.|A aula de matemática começa às nove.|Ela faltou à aula ontem.
+classmate|A classmate is a person who is in the same class at school as you.|My classmate helped me study.|She sits beside her classmate.|I met an old classmate today.|Meu colega de turma me ajudou a estudar.|Ela senta ao lado do colega de turma.|Encontrei um antigo colega de turma hoje.
+clean|Clean describes something that has no dirt, and the verb means to remove dirt from it.|Keep your room clean.|She cleans the kitchen daily.|I need to clean my shoes.|Mantenha seu quarto limpo.|Ela limpa a cozinha todo dia.|Preciso limpar meus sapatos.
+clearly|If something is done clearly, it is done in a way that is easy to see or understand.|Speak clearly, please.|I clearly remember that day.|The sign is clearly visible.|Fale claramente, por favor.|Eu me lembro claramente daquele dia.|A placa está claramente visível.
+click|If you click a button on a screen or mouse, you press it to make something happen.|Click the blue button to start.|She clicked the link in the email.|Click here to see more.|Clique no botão azul para começar.|Ela clicou no link do e-mail.|Clique aqui para ver mais.
+clock|A clock is a device that shows what time it is.|The clock on the wall stopped.|I look at the clock often.|The clock shows three thirty.|O relógio da parede parou.|Eu olho para o relógio com frequência.|O relógio mostra três e trinta.
+close|To close means to shut something, and the word also describes something near in space or time.|Please close the window.|The store closes at ten.|We live close to the beach.|Por favor, feche a janela.|A loja fecha às dez.|Moramos perto da praia.
+closet|A closet is a small room or a cabinet used for storing clothes.|My shirts hang in the closet.|She hid in the closet.|The closet is full of shoes.|Minhas camisas ficam penduradas no armário.|Ela se escondeu no armário.|O armário está cheio de sapatos.
+clothes|Clothes are the things like shirts and pants that people wear on their bodies.|She washed her clothes today.|I bought new clothes for school.|Hang the clothes outside.|Ela lavou as roupas dela hoje.|Comprei roupas novas para a escola.|Estenda as roupas lá fora.
+cloudy|When the sky is cloudy, many clouds cover it and the sun is hidden.|The sky is cloudy this morning.|It stayed cloudy all day.|Cloudy weather is good for walking.|O céu está nublado esta manhã.|Ficou nublado o dia todo.|Tempo nublado é bom para caminhar.
+club|A club is a group of people who meet because they share an interest.|She joined a chess club.|The music club meets on Fridays.|Our club has fifty members.|Ela entrou num clube de xadrez.|O clube de música se reúne às sextas.|Nosso clube tem cinquenta membros.
+coat|A coat is a warm piece of clothing with sleeves worn over other clothes.|Wear a coat; it is cold.|She hung her coat by the door.|His coat has big pockets.|Vista um casaco; está frio.|Ela pendurou o casaco perto da porta.|O casaco dele tem bolsos grandes.
+coin|A coin is a flat round piece of metal used as money.|She dropped a coin in the box.|I collect old coins.|He flipped a coin to decide.|Ela deixou cair uma moeda na caixa.|Eu coleciono moedas antigas.|Ele jogou uma moeda para decidir.
+collar|A collar is the part of a shirt or coat that goes around the neck.|His collar was white and clean.|The dog wears a red collar.|Button your collar up.|O colarinho dele estava branco e limpo.|O cachorro usa uma coleira vermelha.|Abotoe seu colarinho até em cima.
+collect|If you collect things, you gather them together or keep them as a hobby.|She collects stamps from many countries.|We collect shells at the beach.|He collects old coins.|Ela coleciona selos de muitos países.|Nós colecionamos conchas na praia.|Ele coleciona moedas antigas.
+color|A color is what something looks like when light hits it, like red or blue.|My favorite color is blue.|What color is your car?|She colored the picture red.|Minha cor favorita é azul.|De que cor é o seu carro?|Ela coloriu o desenho de vermelho.
+come|If you come somewhere, you move toward the place where the speaker is.|Come here, please.|She came to my party.|Come with me to the store.|Venha aqui, por favor.|Ela veio à minha festa.|Venha comigo à loja.
+common|Something that is common happens often or is shared by many people.|This name is very common.|We share a common hobby.|Colds are common in winter.|Este nome é muito comum.|Nós compartilhamos um hobby em comum.|Resfriados são comuns no inverno.
+company|A company is a business that sells things, or the state of being with someone.|She works for a big company.|I enjoy your company tonight.|The company sells phones.|Ela trabalha numa empresa grande.|Eu aprecio sua companhia hoje à noite.|A empresa vende celulares.
+complete|Complete describes something that has all its parts, and the verb means to finish it.|She completed the puzzle fast.|The form is now complete.|I completed my homework early.|Ela completou o quebra-cabeça rápido.|O formulário agora está completo.|Eu terminei minha lição de casa cedo.
+concert|A concert is a show where musicians play music live for people to hear.|We went to a rock concert.|The concert starts at eight.|She sang at the concert.|Fomos a um show de rock.|O show começa às oito.|Ela cantou no show.
+connect|If you connect two things, you join them together so they work as one.|Connect the cable to the TV.|The bridge connects two towns.|I connect my phone to wifi.|Conecte o cabo na TV.|A ponte liga duas cidades.|Eu conecto meu celular no wi-fi.
+continue|If you continue doing something, you keep doing it without stopping.|Please continue reading the book.|The rain continued all night.|She continued walking home.|Por favor, continue lendo o livro.|A chuva continuou a noite toda.|Ela continuou caminhando para casa.
+conversation|A conversation is talking between two or more people who share ideas.|We had a long conversation.|Their conversation was about music.|She joined our conversation.|Tivemos uma conversa longa.|A conversa deles era sobre música.|Ela entrou na nossa conversa.
+cookie|A cookie is a small sweet flat baked food, often eaten as a snack.|I ate a cookie with milk.|She baked cookies for us.|The jar is full of cookies.|Comi um biscoito com leite.|Ela assou biscoitos para nós.|O pote está cheio de biscoitos.
+copy|If you copy something, you make another thing that is the same as it.|Copy the sentence into your notebook.|She copied the answer from me.|Make a copy of this key.|Copie a frase no seu caderno.|Ela copiou a resposta de mim.|Faça uma cópia desta chave.
+corn|Corn is a plant with yellow seeds that people eat as food.|We ate corn on the grill.|Farmers grow corn in the field.|I like corn in my salad.|Comemos milho na grelha.|Fazendeiros plantam milho no campo.|Gosto de milho na minha salada.
+correct|Correct means right or without mistakes, and the verb means to fix a mistake in it.|Your answer is correct.|The teacher corrected my test.|Check if the time is correct.|Sua resposta está correta.|A professora corrigiu minha prova.|Verifique se a hora está certa.
+cotton|Cotton is a soft white plant fiber used to make cloth and clothes.|This shirt is made of cotton.|Cotton grows in warm places.|The towel is pure cotton.|Esta camisa é feita de algodão.|O algodão cresce em lugares quentes.|A toalha é puro algodão.
+cough|If you cough, you push air out of your throat loudly, often because you are sick.|He has a bad cough.|Cover your mouth when you cough.|She coughed all night long.|Ele está com uma tosse forte.|Cubra a boca quando tossir.|Ela tossiu a noite toda.
+count|If you count, you say numbers in order or find out how many things there are.|Count from one to ten.|She counted the money twice.|Can you count the stars?|Conte de um a dez.|Ela contou o dinheiro duas vezes.|Você consegue contar as estrelas?
+country|A country is a nation, a large area of land with its own government.|Brazil is a big country.|She visits a new country yearly.|Which country do you like?|O Brasil é um país grande.|Ela visita um país novo todo ano.|De qual país você gosta?
+course|A course is a set of lessons on a subject, or the direction something goes.|I took an English course.|The course lasts six weeks.|She finished the course early.|Eu fiz um curso de inglês.|O curso dura seis semanas.|Ela terminou o curso mais cedo.
+cover|If you cover something, you put something over it to hide or protect it.|Cover the pot with a lid.|She covered her face with hands.|Snow covered the whole field.|Cubra a panela com uma tampa.|Ela cobriu o rosto com as mãos.|A neve cobriu todo o campo.
+crack|A crack is a line where something splits or begins to break.|The wall has a long crack.|I cracked an egg for breakfast.|Be careful, the ice may crack.|A parede tem uma rachadura comprida.|Eu quebrei um ovo no café da manhã.|Cuidado, o gelo pode rachar.
+crash|A crash is a violent hit between things, or a computer suddenly stopping.|Two cars crashed on the road.|The plane crashed into the sea.|I heard a crash outside.|Dois carros bateram na estrada.|O avião caiu no mar.|Ouvi um estrondo lá fora.
+cream|Cream is the thick rich part of milk, or a soft lotion you put on skin.|She put cream in her coffee.|Use cream on dry skin.|The cake has whipped cream.|Ela colocou creme no café.|Use creme na pele seca.|O bolo tem chantilly.
+credit|Credit is money you can borrow and pay back later, or praise given for work.|She bought it on credit.|Give him credit for trying.|His credit card is full.|Ela comprou no crediário.|Dê a ele o mérito por tentar.|O cartão de crédito dele está estourado.
+crime|A crime is an act that breaks the law and can be punished.|Stealing is a crime.|The city has little crime.|He reported the crime fast.|Roubar é crime.|A cidade tem pouca criminalidade.|Ele denunciou o crime rápido.
+cross|If you cross something, you go from one side of it to the other.|Look both ways before you cross.|She crossed the street slowly.|We crossed the river by boat.|Olhe para os dois lados antes de atravessar.|Ela atravessou a rua devagar.|Atravessamos o rio de barco.
+crowded|A place that is crowded has too many people or things in it.|The bus was crowded this morning.|The beach gets crowded on weekends.|The party was loud and crowded.|O ônibus estava lotado esta manhã.|A praia fica lotada nos fins de semana.|A festa estava barulhenta e lotada.
+cry|If you cry, tears fall from your eyes because you are sad or hurt.|The baby cries at night.|Do not cry over small things.|She cried at the sad movie.|O bebê chora à noite.|Não chore por coisas pequenas.|Ela chorou no filme triste.
+cupboard|A cupboard is a piece of furniture with doors for storing dishes or food.|The plates are in the cupboard.|Open the cupboard and look.|The cupboard is full of cups.|Os pratos estão no armário.|Abra o armário e olhe.|O armário está cheio de xícaras.
+curtain|A curtain is a piece of cloth that hangs over a window to block light or give privacy.|Close the curtains at night.|The curtains are light blue.|She opened the curtains for light.|Feche as cortinas à noite.|As cortinas são azul-claras.|Ela abriu as cortinas para entrar luz.
+cushion|A cushion is a soft bag filled with soft material that makes a seat comfortable.|She put a cushion on the chair.|The sofa has soft cushions.|He sat on the floor cushion.|Ela colocou uma almofada na cadeira.|O sofá tem almofadas macias.|Ele sentou na almofada do chão.
+cut|If you cut something, you divide or open it with a sharp tool like a knife.|Cut the bread into slices.|She cut her finger cooking.|He cuts the grass weekly.|Corte o pão em fatias.|Ela cortou o dedo cozinhando.|Ele corta a grama toda semana.
+cycle|A cycle is a series of events that repeat in the same order.|Life has a natural cycle.|The seasons form a cycle.|He rides a cycle to work.|A vida tem um ciclo natural.|As estações formam um ciclo.|Ele vai de bicicleta ao trabalho.
+dad|Dad is an informal word people use for their father.|My dad cooks on Sundays.|Her dad works at a bank.|Ask your dad for help.|Meu pai cozinha aos domingos.|O pai dela trabalha num banco.|Peça ajuda ao seu pai.
+dance|If you dance, you move your body to music in a rhythmic way.|They dance at every party.|She learned to dance salsa.|We danced all night long.|Eles dançam em toda festa.|Ela aprendeu a dançar salsa.|Dançamos a noite toda.
+danger|Danger is the possibility that something will hurt or harm you.|Stay away from danger.|Fire is a real danger.|The sign warns of danger.|Fique longe do perigo.|Fogo é um perigo real.|A placa avisa sobre perigo.
+dark|A place that is dark has little or no light.|The room was dark at night.|She is afraid of the dark.|It gets dark at six.|O quarto estava escuro à noite.|Ela tem medo do escuro.|Escurece às seis.
+date|A date is a day on the calendar, or a planned romantic meeting.|What is the date today?|Save the date for the party.|They went on a date.|Qual é a data de hoje?|Reserve a data para a festa.|Eles saíram num encontro.
+day|A day is the time between when the sun rises and when it sets, or a period of 24 hours.|Have a nice day!|She works five days a week.|The day was hot and long.|Tenha um bom dia!|Ela trabalha cinco dias por semana.|O dia foi quente e longo.
+deaf|Someone who is deaf cannot hear anything at all, or can hear very little.|The deaf man uses sign language.|Her grandmother is nearly deaf.|Deaf people read lips well.|O homem surdo usa linguagem de sinais.|A avó dela é quase surda.|Pessoas surdas leem lábios bem.
+dear|Someone or something that is dear to you is loved or valued a lot.|She is a dear friend of mine.|Dear Sir, I write to you.|Her daughter is very dear.|Ela é uma amiga querida minha.|Prezado Senhor, escrevo para você.|A filha dela é muito querida.
+death|Death is the end of a person's or an animal's life.|The family cried after his death.|The news reported her death.|Death is part of life.|A família chorou depois da morte dele.|O jornal noticiou a morte dela.|A morte faz parte da vida.
+deep|Something that is deep goes a long way down from its top.|The pool is very deep here.|Take a deep breath slowly.|The well is fifty meters deep.|A piscina é bem funda aqui.|Respire fundo devagar.|O poço tem cinquenta metros de profundidade.
+degree|A degree is a level of study at a university, or a unit for measuring heat or angles.|She has a degree in law.|The temperature dropped five degrees.|He earned his degree last year.|Ela tem diploma em direito.|A temperatura caiu cinco graus.|Ele conseguiu seu diploma ano passado.
+delicious|Food that is delicious has a very good taste that people enjoy.|This soup is delicious.|She cooked a delicious dinner.|The cake smells delicious.|Esta sopa está deliciosa.|Ela cozinhou um jantar delicioso.|O bolo tem um cheiro delicioso.
+dentist|A dentist is a doctor who checks and fixes people's teeth.|I go to the dentist yearly.|The dentist checked her teeth.|My dentist is very gentle.|Vou ao dentista todo ano.|O dentista examinou os dentes dela.|Meu dentista é muito gentil.
+department|A department is one part of a large company, school, or government.|She works in the sales department.|The shoe department is upstairs.|Each department has a manager.|Ela trabalha no departamento de vendas.|A seção de sapatos fica no andar de cima.|Cada departamento tem um gerente.
+describe|If you describe something, you say what it is like so others can picture it.|Describe your best friend to me.|She described the man to police.|Can you describe the picture?|Descreva seu melhor amigo para mim.|Ela descreveu o homem para a polícia.|Você consegue descrever a foto?
+design|A design is a plan or drawing that shows how something will be made or look.|The design of the car is modern.|She works in graphic design.|They showed a new design.|O design do carro é moderno.|Ela trabalha com design gráfico.|Eles mostraram um design novo.
+dessert|Dessert is sweet food eaten after the main part of a meal.|We had ice cream for dessert.|What dessert did you order?|She baked dessert for guests.|Comemos sorvete de sobremesa.|Que sobremesa você pediu?|Ela assou uma sobremesa para as visitas.
+detail|A detail is one small part or fact about something.|Tell me every detail.|The report has many details.|Check the details before signing.|Me conte cada detalhe.|O relatório tem muitos detalhes.|Confira os detalhes antes de assinar.
+diary|A diary is a book in which someone writes what happens each day.|She writes in her diary nightly.|I keep a diary since January.|Her diary holds all secrets.|Ela escreve no diário dela toda noite.|Eu mantenho um diário desde janeiro.|O diário dela guarda todos os segredos.
+die|When a person, animal, or plant dies, it stops living.|Plants die without water.|My grandfather died last year.|Many fish died in the lake.|As plantas morrem sem água.|Meu avô morreu ano passado.|Muitos peixes morreram no lago.
+difference|A difference is a way in which two things are not the same.|What is the difference between them?|I can see a big difference.|There is little difference in price.|Qual é a diferença entre eles?|Eu consigo ver uma grande diferença.|Há pouca diferença no preço.
+different|Something that is different is not the same as another thing.|They have different ideas.|She wears different styles.|My taste is different from yours.|Eles têm ideias diferentes.|Ela usa estilos diferentes.|Meu gosto é diferente do seu.
+dig|If you dig, you use a tool or your hands to make a hole in the ground.|The dog digs in the yard.|They dug a hole for the tree.|Kids love to dig sand.|O cachorro cava no quintal.|Eles cavaram um buraco para a árvore.|Crianças adoram cavar na areia.
+dinner|Dinner is the main meal of the day, usually eaten in the evening.|We have dinner at seven.|Mom cooks dinner every night.|Come over for dinner tomorrow.|Jantamos às sete.|Mamãe cozinha o jantar toda noite.|Venha jantar aqui amanhã.
+direction|A direction is the way something moves, points, or faces.|He walked in the wrong direction.|Which direction is the beach?|Ask her for directions to town.|Ele andou na direção errada.|Em que direção fica a praia?|Pergunte a ela o caminho para a cidade.
+director|A director is a person who manages a company or leads a movie or play.|The director made a great film.|She is the school director.|The director gave new orders.|O diretor fez um ótimo filme.|Ela é a diretora da escola.|O diretor deu novas ordens.
+dirty|Something that is dirty has dirt on it and needs cleaning.|Your shoes are very dirty.|Wash your dirty hands now.|The floor got dirty fast.|Seus sapatos estão muito sujos.|Lave suas mãos sujas agora.|O chão sujou rápido.
+discover|If you discover something, you find it or learn it for the first time.|Scientists discover new species.|We discovered a hidden beach.|She discovered a talent for art.|Cientistas descobrem novas espécies.|Descobrimos uma praia escondida.|Ela descobriu um talento para arte.
+discussion|A discussion is a serious talk in which people share ideas about a topic.|We had a discussion about money.|The class had a good discussion.|Their discussion became heated.|Tivemos uma discussão sobre dinheiro.|A turma teve uma boa discussão.|A discussão deles ficou acalorada.
+disease|A disease is a sickness, a condition that makes a body work badly.|Doctors fight disease daily.|The disease spread quickly.|Clean water prevents disease.|Médicos combatem doenças diariamente.|A doença se espalhou rápido.|Água limpa previne doenças.
+distance|Distance is how far apart two things or places are.|The distance is about five miles.|We walked a long distance.|Keep a safe distance from cars.|A distância é de cerca de cinco milhas.|Caminhamos uma longa distância.|Mantenha uma distância segura dos carros.
+divide|If you divide something, you split it into smaller parts.|Divide the cake into four pieces.|We divided the work between us.|Six divided by two is three.|Divida o bolo em quatro pedaços.|Dividimos o trabalho entre nós.|Seis dividido por dois é três.
+doctor|A doctor is a person trained to treat people who are sick or hurt.|Go see a doctor today.|The doctor gave me medicine.|She wants to be a doctor.|Vá ver um médico hoje.|O médico me deu remédio.|Ela quer ser médica.
+document|A document is a paper or file that has written information on it.|Sign the document at the bottom.|She sent the document by email.|This document is very important.|Assine o documento no final.|Ela enviou o documento por e-mail.|Este documento é muito importante.
+doll|A doll is a toy that looks like a small person or baby.|The girl plays with her doll.|She collects old dolls.|My doll has brown hair.|A menina brinca com a boneca dela.|Ela coleciona bonecas antigas.|Minha boneca tem cabelo castanho.
+dolphin|A dolphin is a smart sea animal that swims fast and sometimes jumps.|Dolphins jump out of the water.|We saw dolphins on the boat.|The dolphin is very playful.|Golfinhos saltam para fora da água.|Vimos golfinhos do barco.|O golfinho é muito brincalhão.
+door|A door is the flat piece of wood or metal you open to enter or leave a room.|Close the door behind you.|Someone knocked on the door.|She locked the door at night.|Feche a porta atrás de você.|Alguém bateu na porta.|Ela trancou a porta à noite.
+double|Something that is double is twice as much, or made of two parts.|I want a double burger.|The price doubled this year.|Fold the paper in double.|Quero um hambúrguer duplo.|O preço dobrou este ano.|Dobre o papel em duas.
+doubt|A doubt is a feeling that something may not be true or right.|I have doubts about the plan.|There is no doubt she won.|She doubted his story.|Tenho dúvidas sobre o plano.|Não há dúvida de que ela venceu.|Ela duvidou da história dele.
+downstairs|Something that is downstairs is on a lower floor of a building.|The kitchen is downstairs.|She ran downstairs for breakfast.|Come downstairs right now.|A cozinha fica no andar de baixo.|Ela desceu correndo para o café da manhã.|Desça agora mesmo.
+dozen|A dozen is a group of exactly twelve things, like eggs.|I bought a dozen eggs.|She ordered two dozen roses.|A dozen people came.|Comprei uma dúzia de ovos.|Ela encomendou duas dúzias de rosas.|Uma dúzia de pessoas veio.
+drama|A drama is a serious play or movie, or an exciting event in real life.|She loves drama on TV.|The play is a family drama.|Too much drama at school.|Ela adora drama na TV.|A peça é um drama familiar.|Drama demais na escola.
+draw|If you draw, you make a picture with a pen or pencil.|She draws animals very well.|Draw a house on the paper.|I like to draw faces.|Ela desenha animais muito bem.|Desenhe uma casa no papel.|Gosto de desenhar rostos.
+drawing|A drawing is a picture made with a pen or a pencil.|Her drawing won a prize.|The kid made a drawing of us.|I hung her drawing up.|O desenho dela ganhou um prêmio.|A criança fez um desenho nosso.|Eu pendurei o desenho dela.
+dress|A dress is a piece of clothing for a woman or girl that covers the body and legs.|She wore a red dress.|The dress fits her perfectly.|I bought a dress for the party.|Ela usou um vestido vermelho.|O vestido cai perfeitamente nela.|Comprei um vestido para a festa.
+drive|If you drive, you control a car or other vehicle so it moves.|She drives to work daily.|He learned to drive last year.|Drive slowly in the rain.|Ela dirige para o trabalho todo dia.|Ele aprendeu a dirigir ano passado.|Dirija devagar na chuva.
+driver|A driver is a person who drives a car or other vehicle.|The bus driver waved at us.|She is a careful driver.|The taxi driver knows the city.|O motorista do ônibus acenou para nós.|Ela é uma motorista cuidadosa.|O taxista conhece a cidade.
+drug|A drug is a medicine, or an illegal substance that changes how the body works.|The doctor gave me a drug.|Never take illegal drugs.|This drug helps my headache.|O médico me deu um remédio.|Nunca use drogas ilegais.|Este remédio ajuda minha dor de cabeça.
+dry|Something dry has no water in or on it, and the verb means to remove the water from it.|The clothes are dry now.|Dry your hands on the towel.|The desert is very dry.|As roupas estão secas agora.|Seque as mãos na toalha.|O deserto é muito seco.
+due|Something that is due is expected to happen, arrive, or be paid.|The rent is due on Monday.|Her baby is due in March.|The report is due tomorrow.|O aluguel vence na segunda-feira.|O bebê dela está previsto para março.|O relatório é para amanhã.
+dull|Something that is dull is not bright, not sharp, or not interesting.|The movie was long and dull.|The knife is too dull to cut.|The sky looks dull today.|O filme era longo e chato.|A faca está cega demais para cortar.|O céu está cinzento hoje.
+dust|Dust is tiny bits of dry dirt that float in the air or sit on surfaces.|The shelf is covered in dust.|She wiped dust off the table.|Dust floated in the sunlight.|A prateleira está coberta de poeira.|Ela tirou o pó da mesa.|Poeira flutuava na luz do sol.
+each|You use each to talk about every single one of a group separately.|Each student has a book.|They each got a gift.|Each day brings new work.|Cada aluno tem um livro.|Cada um deles ganhou um presente.|Cada dia traz trabalho novo.
+eagle|An eagle is a large strong bird that hunts other animals for food.|The eagle flew over the mountain.|We saw an eagle near the lake.|The eagle has sharp eyes.|A águia voou sobre a montanha.|Vimos uma águia perto do lago.|A águia tem olhos afiados.
+ear|Your ear is the part of your head that you hear with.|She whispered in my ear.|My ear hurts today.|He pulled the dog's ear.|Ela sussurrou no meu ouvido.|Meu ouvido dói hoje.|Ele puxou a orelha do cachorro.
+earn|If you earn money, you get it in return for your work.|She earns good money teaching.|He earns a salary monthly.|Hard work earns respect.|Ela ganha um bom dinheiro ensinando.|Ele ganha um salário por mês.|Trabalho duro conquista respeito.
+east|East is the direction in which the sun rises every morning.|The sun rises in the east.|They live east of the city.|Wind blew from the east.|O sol nasce no leste.|Eles moram a leste da cidade.|O vento soprou do leste.
+eat|If you eat, you put food in your mouth, chew it, and swallow it.|We eat dinner at seven.|She eats fruit every morning.|The baby is eating well.|Jantamos às sete.|Ela come fruta toda manhã.|O bebê está comendo bem.
+edge|The edge of something is its outside line, where it ends.|Stand back from the edge.|The cup sits at the edge.|She lives on the edge of town.|Afaste-se da borda.|O copo está na borda.|Ela mora na periferia da cidade.
+effect|An effect is a result or change that something causes.|The medicine had a good effect.|The storm had a bad effect.|Music has a calming effect.|O remédio teve um bom efeito.|A tempestade teve um efeito ruim.|A música tem um efeito calmante.
+egg|An egg is an oval object with a hard shell that a bird lays, and people often eat it as food.|I eat an egg for breakfast.|She boiled an egg quickly.|The hen laid an egg.|Eu como um ovo no café da manhã.|Ela cozinhou um ovo rapidinho.|A galinha botou um ovo.
+eighteen|Eighteen is the number that comes after seventeen and before nineteen.|She turned eighteen last week.|Eighteen students passed the exam.|The store opens at eighteen hundred hours.|Ela fez dezoito anos semana passada.|Dezoito alunos passaram na prova.|A loja abre às dezoito horas.
+eighty|Eighty is the number equal to ten times eight, four times twenty.|My grandpa is eighty years old.|She drove eighty miles today.|The book costs eighty dollars.|Meu avô tem oitenta anos.|Ela dirigiu oitenta milhas hoje.|O livro custa oitenta dólares.
+elbow|Your elbow is the joint in the middle of your arm that lets it bend.|He hurt his elbow playing ball.|Put your elbows off the table.|She touched her elbow gently.|Ele machucou o cotovelo jogando bola.|Tire os cotovelos da mesa.|Ela tocou o cotovelo dela de leve.
+electric|Something that is electric works using electricity from a cord or battery.|We bought an electric car.|The electric bill is high.|She plays electric guitar.|Compramos um carro elétrico.|A conta de luz está alta.|Ela toca guitarra elétrica.
+elevator|An elevator is a machine that carries people up and down between floors of a building.|Take the elevator to the top.|The elevator is broken today.|We rode the elevator up.|Pegue o elevador até o topo.|O elevador está quebrado hoje.|Subimos de elevador.
+else|You use else to mean other or different from what was already said.|Do you want anything else?|Who else is coming tonight?|Eat your food or else.|Você quer mais alguma coisa?|Quem mais vem hoje à noite?|Coma sua comida, ou então.
+email|An email is a message sent from one computer or phone to another.|Send me an email tomorrow.|She checks email every morning.|I got your email last night.|Me mande um e-mail amanhã.|Ela checa o e-mail toda manhã.|Recebi seu e-mail ontem à noite.
+end|The end of something is its last part or the point where it stops.|The movie has a sad end.|We waited until the end.|The road ends at the beach.|O filme tem um final triste.|Esperamos até o fim.|A estrada termina na praia.
+energy|Energy is the power that lets you move and do things.|I have no energy today.|The sun gives us energy.|Kids have a lot of energy.|Estou sem energia hoje.|O sol nos dá energia.|Crianças têm muita energia.
+engineer|An engineer is a person who designs and builds machines, roads, or structures.|The engineer built a bridge.|She works as an engineer.|An engineer fixed the machine.|O engenheiro construiu uma ponte.|Ela trabalha como engenheira.|Um engenheiro consertou a máquina.
+enjoy|If you enjoy something, you like doing it very much.|I enjoy swimming in the sea.|She enjoys cooking for friends.|We enjoyed the party a lot.|Gosto de nadar no mar.|Ela gosta de cozinhar para os amigos.|Aproveitamos muito a festa.
+enter|If you enter a place, you go into it through a door or opening.|Enter the room quietly.|Press enter to submit.|He entered the building fast.|Entre na sala em silêncio.|Aperte enter para enviar.|Ele entrou no prédio rapidamente.
+envelope|An envelope is a flat paper cover that holds a letter.|Put the letter in the envelope.|She sealed the envelope tight.|The envelope arrived today.|Coloque a carta no envelope.|Ela lacrou bem o envelope.|O envelope chegou hoje.
+equal|Two things that are equal are the same in amount, size, or value.|Two plus two equals four.|All people deserve equal rights.|Cut the cake in equal parts.|Dois mais dois é igual a quatro.|Todas as pessoas merecem direitos iguais.|Corte o bolo em partes iguais.
+equipment|Equipment is the set of tools or things you need for an activity.|We bought camping equipment.|The gym has new equipment.|Check your equipment before starting.|Compramos equipamento de camping.|A academia tem equipamento novo.|Confira seu equipamento antes de começar.
+error|An error is a mistake in something that was done or written.|There is an error in the report.|She found an error in the code.|Correct your errors, please.|Há um erro no relatório.|Ela achou um erro no código.|Corrija seus erros, por favor.
+especially|You use especially to mean more than usual or mainly.|I love music, especially jazz.|It is especially hot today.|She cooks especially well.|Adoro música, principalmente jazz.|Está especialmente quente hoje.|Ela cozinha especialmente bem.
+even|You use even to show that something is surprising or to make a word stronger.|Even kids can do this.|He did not even say hello.|The number two is even.|Até crianças conseguem fazer isso.|Ele nem disse olá.|O número dois é par.
+evening|The evening is the part of the day between the afternoon and the night.|We take walks in the evening.|Good evening, everyone.|The evening air feels cool.|Nós caminhamos à noite.|Boa noite, pessoal.|O ar da noite está fresco.
+ever|You use ever to mean at any time, especially in questions and negative sentences.|Have you ever been to Paris?|Nothing ever happens here.|That was the best party ever.|Você já esteve em Paris?|Nada nunca acontece aqui.|Aquela foi a melhor festa de todas.
+everybody|Everybody means every person in a group, with nobody left out.|Everybody loves pizza.|Is everybody ready to go?|She said hi to everybody.|Todo mundo adora pizza.|Todo mundo está pronto para ir?|Ela disse oi para todo mundo.
+everyone|Everyone means all the people in a group, with nobody left out.|Everyone stood up for the song.|I want everyone to be happy.|Everyone knows her name.|Todos ficaram de pé para a música.|Quero que todos sejam felizes.|Todo mundo conhece o nome dela.
+everything|Everything means all the things in a group, with nothing left out.|Everything in the store is cheap.|She forgot everything we said.|Everything will be all right.|Tudo na loja é barato.|Ela esqueceu tudo que dissemos.|Tudo vai ficar bem.
+exact|Something that is exact is completely correct, with no error.|Tell me the exact time.|That is the exact same shirt.|What is the exact address?|Me diga a hora exata.|Aquela é exatamente a mesma camisa.|Qual é o endereço exato?
+exam|An exam is an important test of what someone has learned at school.|The final exam is on Friday.|I studied hard for the exam.|She passed the exam easily.|A prova final é na sexta-feira.|Estudei muito para a prova.|Ela passou na prova facilmente.
+excellent|Something that is excellent is extremely good, as good as possible.|The food was excellent tonight.|She did an excellent job.|Your English is excellent.|A comida estava excelente hoje à noite.|Ela fez um trabalho excelente.|Seu inglês é excelente.
+except|You use except to mean not including the thing that comes after it.|Everyone came except John.|I like all fruits except banana.|The shop is open except Sundays.|Todos vieram, menos o John.|Gosto de todas as frutas, menos banana.|A loja abre todo dia, exceto domingos.
+excited|Someone who is excited feels very happy and eager about something that will happen.|The kids are excited about the trip.|She felt excited for the concert.|He is excited to start work.|As crianças estão animadas com a viagem.|Ela ficou animada para o show.|Ele está animado para começar a trabalhar.
+excuse|An excuse is a reason someone gives to explain a mistake.|She made an excuse for being late.|Excuse me, where is the bank?|That excuse is not good enough.|Ela deu uma desculpa pelo atraso.|Com licença, onde fica o banco?|Essa desculpa não é boa o suficiente.
+exit|An exit is a door or way that leads out of a place.|Find the nearest exit now.|The exit is on the left.|She took the exit quickly.|Encontre a saída mais próxima agora.|A saída fica à esquerda.|Ela pegou a saída rapidamente.
+expensive|Something that is expensive costs a lot of money to buy.|This watch is too expensive.|Dinner at that place is expensive.|She bought an expensive bag.|Este relógio é caro demais.|O jantar naquele lugar é caro.|Ela comprou uma bolsa cara.
+experience|An experience is something that happens to you, or the knowledge you get from doing things.|She has years of experience.|Traveling is a great experience.|I want more work experience.|Ela tem anos de experiência.|Viajar é uma ótima experiência.|Quero mais experiência de trabalho.
+explore|If you explore a place, you travel around it to learn what is there.|We explored the old castle.|Kids love to explore the forest.|She explored the city alone.|Exploramos o castelo antigo.|Crianças adoram explorar a floresta.|Ela explorou a cidade sozinha.
+extra|Something extra is more than what is usual or needed.|Take an extra jacket tonight.|She earns extra money tutoring.|There is extra food in the fridge.|Leve um casaco extra hoje à noite.|Ela ganha dinheiro extra dando aulas particulares.|Tem comida extra na geladeira.
+eyebrow|Your eyebrow is the line of short hair above your eye.|She raised one eyebrow slowly.|His eyebrows are thick and dark.|The makeup colors her eyebrows.|Ela levantou uma sobrancelha devagar.|As sobrancelhas dele são grossas e escuras.|A maquiagem colore as sobrancelhas dela.
+face|Your face is the front part of your head, with your eyes, nose, and mouth.|Wash your face with soap.|She has a kind face.|He turned his face away.|Lave o rosto com sabão.|Ela tem um rosto gentil.|Ele virou o rosto para o outro lado.
+factory|A factory is a large building where machines or workers make things.|Cars are made in a factory.|The factory employs many people.|She works at a food factory.|Carros são fabricados numa fábrica.|A fábrica emprega muitas pessoas.|Ela trabalha numa fábrica de alimentos.
+fair|Something that is fair treats everyone the same way, without favoring anyone.|The judge was fair to all.|It is not fair to cheat.|We went to the county fair.|O juiz foi justo com todos.|Não é justo trapacear.|Fomos à feira do condado.
+false|Something that is false is not true or not real.|The answer is false.|He gave a false name.|False rumors spread fast.|A resposta é falsa.|Ele deu um nome falso.|Rumores falsos se espalham rápido.
+familiar|Something that is familiar is easy to recognize because you have seen it before.|Her voice sounds familiar.|This street looks familiar.|I am familiar with the area.|A voz dela parece familiar.|Esta rua parece familiar.|Eu conheço bem a região.
+famous|Someone or something that is famous is known by many people.|She is a famous singer.|He became famous online.|That restaurant is famous for pizza.|Ela é uma cantora famosa.|Ele ficou famoso na internet.|Aquele restaurante é famoso pela pizza.
+fantastic|Something that is fantastic is extremely good or wonderful to see or have.|We had a fantastic vacation.|The view is fantastic tonight.|You look fantastic in that dress.|Tivemos férias fantásticas.|A vista está fantástica hoje à noite.|Você está fantástica naquele vestido.
+fare|A fare is the money you pay for a trip on a bus, train, or taxi.|The bus fare is two dollars.|She paid the taxi fare.|Train fares went up.|A passagem de ônibus custa dois dólares.|Ela pagou a corrida de táxi.|As passagens de trem subiram.
+farm|A farm is land where crops grow or animals are kept for food.|They live on a farm.|The farm has many cows.|We visited a farm in summer.|Eles moram numa fazenda.|A fazenda tem muitas vacas.|Visitamos uma fazenda no verão.
+fashion|Fashion is the popular style of clothes at a time.|She works in the fashion industry.|This dress is out of fashion.|Fashion changes every year.|Ela trabalha na indústria da moda.|Este vestido está fora de moda.|A moda muda todo ano.
+fat|Someone or something that is fat has a lot of body mass or is thick.|The cat is fat and lazy.|She cooked the meat fat.|He got fat eating junk food.|O gato é gordo e preguiçoso.|Ela cozinhou a gordura da carne.|Ele engordou comendo besteira.
+fault|A fault is the responsibility for a mistake or a problem.|It was my fault we lost.|The accident was her fault.|Sorry, that was my fault.|Foi minha culpa termos perdido.|O acidente foi culpa dela.|Desculpa, foi minha culpa.
+favor|A favor is a kind act you do to help someone.|Can you do me a favor?|She asked a favor of him.|He returned the favor later.|Você pode me fazer um favor?|Ela pediu um favor a ele.|Ele retribuiu o favor depois.
+fear|Fear is the feeling you have when something might hurt you.|She has a fear of spiders.|He faced his fear bravely.|Fear kept me awake.|Ela tem medo de aranhas.|Ele enfrentou o medo com coragem.|O medo me manteve acordado.
+feature|A feature is an important part or quality of something.|The phone has a new feature.|Her best feature is her smile.|This app has many features.|O celular tem uma função nova.|A melhor característica dela é o sorriso.|Este aplicativo tem muitos recursos.
+feel|If you feel something, you sense it with your body or know it in your heart.|I feel tired today.|She feels happy at home.|He felt the cold wind.|Me sinto cansado hoje.|Ela se sente feliz em casa.|Ele sentiu o vento frio.
+feeling|A feeling is an emotion like happiness or fear that you have inside.|I have a good feeling today.|She shared her feelings with me.|That is a strange feeling.|Tenho um bom pressentimento hoje.|Ela compartilhou os sentimentos dela comigo.|Essa é uma sensação estranha.
+festival|A festival is a public celebration or party, often lasting days.|The music festival is in June.|We went to a food festival.|The festival lasts three days.|O festival de música é em junho.|Fomos a um festival de comida.|O festival dura três dias.
+few|You use few to mean a small number of things.|Only a few people came.|She has few friends here.|A few days passed quietly.|Só algumas pessoas vieram.|Ela tem poucos amigos aqui.|Alguns dias se passaram tranquilamente.
+fifteen|Fifteen is the number that comes after fourteen and before sixteen.|She is fifteen years old.|The bus leaves in fifteen minutes.|Fifteen kids joined the class.|Ela tem quinze anos.|O ônibus sai em quinze minutos.|Quinze crianças entraram na turma.
+fifty|Fifty is the number ten times five, half of one hundred.|He is fifty years old.|It costs fifty dollars.|Fifty people attended the meeting.|Ele tem cinquenta anos.|Custa cinquenta dólares.|Cinquenta pessoas participaram da reunião.
+fight|If you fight, you try to hurt or defeat someone, or you struggle against something.|The boys fight over the ball.|She fought for her rights.|They had a big fight.|Os meninos brigam pela bola.|Ela lutou pelos direitos dela.|Eles tiveram uma briga grande.
+file|A file is a collection of information stored together, or a folder of papers.|Save the file on your computer.|She opened the file folder.|The file has all records.|Salve o arquivo no seu computador.|Ela abriu a pasta de arquivos.|O arquivo tem todos os registros.
+film|A film is a movie, or a very thin layer of something.|We watched a good film.|The film was two hours long.|She directed a short film.|Assistimos a um bom filme.|O filme tinha duas horas de duração.|Ela dirigiu um curta-metragem.
+finally|You use finally to mean at last, after waiting a long time.|The train finally arrived.|She finally finished her book.|Finally, we can eat dinner.|O trem finalmente chegou.|Ela finalmente terminou o livro dela.|Finalmente, podemos jantar.
+find|If you find something, you see it or get it after looking for it.|I cannot find my keys.|She found a great job.|We found the answer online.|Não consigo achar minhas chaves.|Ela achou um ótimo emprego.|Achamos a resposta na internet.
+finger|A finger is one of the five long parts of your hand.|She wore a ring on her finger.|He cut his finger while cooking.|Point with your finger.|Ela usava um anel no dedo.|Ele cortou o dedo enquanto cozinhava.|Aponte com o dedo.
+fire|Fire is the hot bright flames that burn things like wood or paper.|The fire warmed the room.|There was a fire in the kitchen.|She lit a fire outside.|O fogo aqueceu o quarto.|Houve um incêndio na cozinha.|Ela acendeu uma fogueira lá fora.
+firm|Something that is firm is not soft, or strong and steady.|The bed is firm and comfortable.|She gave a firm answer.|Hold the rope firm and tight.|A cama é firme e confortável.|Ela deu uma resposta firme.|Segure a corda firme e apertada.
+first|Something that is first comes before all the others in a line or order.|She finished first in the race.|This is my first day here.|First, wash your hands.|Ela terminou em primeiro lugar na corrida.|Este é meu primeiro dia aqui.|Primeiro, lave as mãos.
+fit|If something fits, it is the right size or shape, and to be fit means to be healthy.|These shoes fit perfectly.|She works out to stay fit.|The jacket does not fit well.|Estes sapatos servem perfeitamente.|Ela se exercita para se manter em forma.|A jaqueta não serve bem.
+fix|If you fix something, you repair it or make it work again.|He fixed the broken chair.|Can you fix my phone?|She fixed the leaking tap.|Ele consertou a cadeira quebrada.|Você consegue consertar meu celular?|Ela consertou a torneira que vazava.
+flame|A flame is the bright burning part of a fire.|The candle flame flickered.|Flames rose from the fire.|The flame is hot and bright.|A chama da vela tremia.|Chamas subiram do fogo.|A chama é quente e brilhante.
+flash|A flash is a sudden bright light that lasts a very short time.|A flash of lightning lit the sky.|She took a photo with a flash.|The news flashed on the screen.|Um relâmpago iluminou o céu.|Ela tirou uma foto com flash.|A notícia surgiu na tela.
+flavor|The flavor of a food or drink is its particular taste.|This soup has a rich flavor.|What flavor is your favorite?|The flavor reminds me of home.|Esta sopa tem um sabor rico.|Qual sabor é o seu favorito?|O sabor me lembra de casa.
+float|If something floats, it stays on the surface of water without sinking.|Boats float on the lake.|She floats on her back.|The balloon floats in the air.|Barcos flutuam no lago.|Ela flutua de costas.|O balão flutua no ar.
+floor|The floor is the flat surface inside a building that you walk on.|Sweep the floor every day.|She dropped her phone on the floor.|The floor is made of wood.|Varra o chão todo dia.|Ela deixou o celular cair no chão.|O chão é de madeira.
+flour|Flour is a white powder made from grain that is used to make bread and cakes.|Mix flour with water to make dough.|She bought a bag of flour.|The recipe needs two cups of flour.|Misture farinha com água para fazer a massa.|Ela comprou um pacote de farinha.|A receita precisa de duas xícaras de farinha.
+flower|A flower is the colored part of a plant with petals.|She picked a flower for mom.|The garden has many flowers.|Roses are my favorite flower.|Ela colheu uma flor para a mamãe.|O jardim tem muitas flores.|Rosas são minha flor favorita.
+fly|To fly means to move through the air with wings or in a plane, and a small insect has the same name.|Birds fly in the sky.|She flies to London tomorrow.|The fly landed on the food.|Os pássaros voam no céu.|Ela voa para Londres amanhã.|A mosca pousou na comida.
+fold|If you fold something, you bend it so one part lies over another.|Fold the paper in half.|She folded the clothes neatly.|Fold the dough gently.|Dobre o papel ao meio.|Ela dobrou as roupas direitinho.|Misture a massa delicadamente.
+folk|Folk means people, or the traditional style of a group of people.|Folk music is popular here.|The folk dance was beautiful.|Old folk tell great stories.|A música folk é popular aqui.|A dança folclórica foi linda.|Os mais velhos contam ótimas histórias.
+fond|If you are fond of someone or something, you like them a lot.|She is fond of her teacher.|He is fond of chocolate cake.|They are fond of each other.|Ela gosta muito da professora dela.|Ele adora bolo de chocolate.|Eles gostam muito um do outro.
+fool|A fool is a person who does silly or stupid things.|Do not be a fool.|He acted like a fool.|She fooled him easily.|Não seja bobo.|Ele agiu como um bobo.|Ela o enganou facilmente.
+football|Football is a game played by kicking a ball, or a game played by carrying an oval ball.|They play football every weekend.|He kicked the football high.|Football is popular worldwide.|Eles jogam futebol todo fim de semana.|Ele chutou a bola de futebol para o alto.|O futebol é popular no mundo todo.
+for|You use for to show who a thing is intended to help or serve, or how long it lasts.|This gift is for you.|She works for a big company.|I waited for an hour.|Este presente é para você.|Ela trabalha para uma empresa grande.|Esperei por uma hora.
+forehead|Your forehead is the part of your face above your eyes.|She has a small forehead.|He wiped the sweat from his forehead.|The hat covered her forehead.|Ela tem uma testa pequena.|Ele enxugou o suor da testa.|O chapéu cobria a testa dela.
+forest|A forest is a large area of land covered with many trees.|We walked through the forest.|The forest is dark and quiet.|Animals live in the forest.|Caminhamos pela floresta.|A floresta é escura e silenciosa.|Animais vivem na floresta.
+forget|If you forget something, you fail to remember it when you want to.|I forgot my umbrella today.|Do not forget to call me.|She forgot her keys at work.|Esqueci meu guarda-chuva hoje.|Não esqueça de me ligar.|Ela esqueceu as chaves no trabalho.
+fork|A fork is a tool with pointed ends that you use to pick up food.|Use a fork to eat the pasta.|The fork is on the left.|She held a fork and knife.|Use um garfo para comer a massa.|O garfo fica à esquerda.|Ela segurava um garfo e uma faca.
+form|A form is a printed paper with spaces to fill in, or the shape of something.|Fill in this form please.|The form asks your name and age.|The cloud had the form of a heart.|Preencha este formulário, por favor.|O formulário pede seu nome e idade.|A nuvem tinha a forma de um coração.
+former|Something that is former existed or was true before now.|The former president visited us.|He is a former teacher here.|The former building was torn down.|O ex-presidente nos visitou.|Ele é um ex-professor daqui.|O prédio antigo foi demolido.
+forward|Something that moves forward goes in the direction in front of it.|Look forward to your visit.|She leaned forward to listen.|Step forward, please.|Esperamos sua visita com alegria.|Ela se inclinou para a frente para ouvir.|Dê um passo à frente, por favor.
+fourteen|Fourteen is the number that comes after thirteen and before fifteen.|She is fourteen years old.|Fourteen days passed slowly.|He counts to fourteen.|Ela tem catorze anos.|Catorze dias se passaram devagar.|Ele conta até catorze.
+fourth|You use fourth for the thing that comes after the third.|She came fourth in the race.|Today is the fourth of July.|He got a fourth helping.|Ela chegou em quarto lugar na corrida.|Hoje é quatro de julho.|Ele repetiu pela quarta vez.
+frame|A frame is the border that holds a picture, window, or door.|The photo is in a nice frame.|She bought a wooden frame.|He fixed the picture frame.|A foto está numa moldura bonita.|Ela comprou uma moldura de madeira.|Ele consertou a moldura do quadro.
+freedom|Freedom is the right or ability to do what you want.|They fought for freedom.|She values her freedom deeply.|Everyone deserves freedom.|Eles lutaram por liberdade.|Ela valoriza muito a liberdade dela.|Todo mundo merece liberdade.
+fresh|Something that is fresh is new or has just been made or picked.|Buy fresh bread in the morning.|The air is fresh after rain.|She picked fresh flowers.|Compre pão fresco de manhã.|O ar fica fresco depois da chuva.|Ela colheu flores frescas.
+fridge|A fridge is a cold box that keeps food fresh.|Put the milk in the fridge.|She opened the fridge for a snack.|The fridge is full of food.|Coloque o leite na geladeira.|Ela abriu a geladeira para pegar um lanche.|A geladeira está cheia de comida.
+friendly|Someone who is friendly is kind and pleasant to other people.|She is very friendly to everyone.|The dog is friendly and calm.|We had a friendly chat.|Ela é muito simpática com todos.|O cachorro é amigável e calmo.|Tivemos uma conversa amigável.
+frighten|If something frightens you, it makes you feel scared or afraid.|Loud noises frighten the baby.|The movie did not frighten her.|Do not frighten the cat.|Barulhos altos assustam o bebê.|O filme não assustou ela.|Não assuste o gato.
+from|You use from to show where something starts, comes, or was made.|I am from Brazil.|She walked from home to school.|The gift is from my friend.|Eu sou do Brasil.|Ela foi a pé de casa até a escola.|O presente é do meu amigo.
+front|The front of something is the part that faces forward or is seen first.|Sit in the front seat.|The front door is locked.|She stood in front of me.|Sente no banco da frente.|A porta da frente está trancada.|Ela ficou na minha frente.
+fruit|Fruit is the sweet part of a plant that people eat, like apples and oranges.|She eats fruit for breakfast.|The fruit bowl is empty.|Fresh fruit is healthy.|Ela come fruta no café da manhã.|A fruteira está vazia.|Fruta fresca é saudável.
+fuel|Fuel is material like gas or wood that is burned to make energy.|The car needs more fuel.|Wood is used as fuel.|Fuel prices went up.|O carro precisa de mais combustível.|Madeira é usada como combustível.|Os preços do combustível subiram.
+fun|Fun is enjoyment or pleasure, the good feeling of doing something you like.|We had fun at the party.|It is fun to learn new things.|The game was a lot of fun.|Nós nos divertimos na festa.|É divertido aprender coisas novas.|O jogo foi muito divertido.
+funny|Something that is funny makes people laugh, or is strange.|He told a funny joke.|That is a funny hat.|She made a funny face.|Ele contou uma piada engraçada.|Que chapéu engraçado.|Ela fez uma careta engraçada.
+furniture|Furniture is the large things in a room like chairs, tables, and beds.|We bought new furniture.|The room has old furniture.|She moved the furniture around.|Compramos móveis novos.|O quarto tem móveis antigos.|Ela mudou os móveis de lugar.
+future|The future is the time that has not come yet.|I plan for the future.|The future looks bright.|She dreams about the future.|Eu planejo para o futuro.|O futuro parece promissor.|Ela sonha com o futuro.
+gallery|A gallery is a room or building where art is shown to the public.|We visited the art gallery.|The gallery shows new paintings.|She works at a gallery.|Visitamos a galeria de arte.|A galeria exibe pinturas novas.|Ela trabalha numa galeria.
+game|A game is an activity you play for fun, often with rules.|We played a board game.|The game was very exciting.|She won the game easily.|Jogamos um jogo de tabuleiro.|O jogo foi muito emocionante.|Ela ganhou o jogo facilmente.
+garbage|Garbage is the things people throw away because they do not want them.|Take out the garbage tonight.|The garbage smells bad.|Put the garbage in the bin.|Tire o lixo hoje à noite.|O lixo está com cheiro ruim.|Jogue o lixo na lixeira.
+garlic|Garlic is a small white plant with a strong smell used in cooking.|She added garlic to the sauce.|Garlic keeps vampires away.|I chopped some garlic cloves.|Ela colocou alho no molho.|Alho afasta vampiros.|Eu piquei alguns dentes de alho.
+gate|A gate is a door-like opening in a fence or wall.|Open the gate and come in.|The garden gate is old.|She closed the gate behind her.|Abra o portão e entre.|O portão do jardim é velho.|Ela fechou o portão atrás dela.
+general|Something that is general is about all or most things, not one detail.|In general, I agree with you.|The general idea is clear.|He gave a general answer.|De modo geral, concordo com você.|A ideia geral está clara.|Ele deu uma resposta genérica.
+gentle|Someone or something that is gentle is soft, kind, and careful not to hurt.|The dog is gentle with kids.|She has a gentle voice.|Be gentle with the baby.|O cachorro é gentil com crianças.|Ela tem uma voz suave.|Seja gentil com o bebê.
+geography|Geography is the study of the Earth, its lands, and its people.|She studies geography at school.|Geography teaches about rivers.|I like learning geography.|Ela estuda geografia na escola.|A geografia ensina sobre rios.|Gosto de aprender geografia.
+ghost|A ghost is the spirit of a dead person that some believe can appear.|Do you believe in ghosts?|The ghost story scared us.|She dressed as a ghost.|Você acredita em fantasmas?|A história de fantasma nos assustou.|Ela se vestiu de fantasma.
+gift|A gift is something you give to someone to make them happy.|She gave me a nice gift.|The gift is wrapped in paper.|He has a gift for music.|Ela me deu um presente legal.|O presente está embrulhado em papel.|Ele tem dom para música.
+giraffe|A giraffe is a very tall African animal with a long neck.|Giraffes eat leaves from tall trees.|The giraffe has a long neck.|We saw giraffes at the zoo.|Girafas comem folhas de árvores altas.|A girafa tem um pescoço longo.|Vimos girafas no zoológico.
+girlfriend|A girlfriend is a girl or woman that someone loves romantically.|He introduced his girlfriend to us.|She is my girlfriend now.|His girlfriend lives nearby.|Ele apresentou a namorada dele para nós.|Ela é minha namorada agora.|A namorada dele mora perto.
+glad|Someone who is glad feels happy and pleased about something.|I am glad you came.|She is glad to help.|We were glad to see you.|Fico feliz que você veio.|Ela está feliz em ajudar.|Ficamos felizes em ver você.
+glasses|Glasses are a pair of lenses worn on the face to help someone see better.|He wears glasses to read.|I lost my glasses today.|She cleaned her glasses carefully.|Ele usa óculos para ler.|Perdi meus óculos hoje.|Ela limpou os óculos com cuidado.
+glove|A glove is a cover for the hand with parts for each finger.|Put on your gloves; it is cold.|She wore leather gloves.|He lost a glove outside.|Coloque suas luvas; está frio.|Ela usou luvas de couro.|Ele perdeu uma luva lá fora.
+go|If you go somewhere, you move or travel from one place to another.|We go to school by bus.|She goes to work early.|Let us go to the park.|Vamos à escola de ônibus.|Ela vai ao trabalho cedo.|Vamos ao parque.
+goat|A goat is a farm animal with horns that eats grass and gives milk.|The goat climbed the rocky hill.|We milk the goat every morning.|The goat ate my newspaper.|A cabra subiu a colina rochosa.|Ordenhamos a cabra toda manhã.|A cabra comeu meu jornal.
+golden|Something that is golden has the bright yellow color of gold.|The sunset was golden tonight.|She wore a golden necklace.|He has a golden retriever.|O pôr do sol estava dourado hoje à noite.|Ela usava um colar dourado.|Ele tem um golden retriever.
+golf|Golf is a game in which you hit a small ball into holes in the ground.|He plays golf on weekends.|The golf course is nearby.|She hit the golf ball far.|Ele joga golfe nos fins de semana.|O campo de golfe fica perto.|Ela bateu a bola de golfe longe.
+goodbye|You say goodbye when someone is leaving or when you end a conversation.|Say goodbye to your friends.|She waved goodbye at the door.|We said goodbye at the airport.|Diga tchau aos seus amigos.|Ela acenou tchau na porta.|Nós nos despedimos no aeroporto.
+goose|A goose is a large bird like a big duck that lives near water.|The goose swam in the pond.|We saw a goose at the farm.|The goose chased the kids.|O ganso nadou na lagoa.|Vimos um ganso na fazenda.|O ganso correu atrás das crianças.
+government|The government is the group of people who lead and run a country.|The government built new schools.|She works for the government.|The government changed the law.|O governo construiu escolas novas.|Ela trabalha para o governo.|O governo mudou a lei.
+grab|If you grab something, you take it quickly with your hand.|Grab your bag and run.|He grabbed my arm firmly.|She grabbed the last cookie.|Pegue sua bolsa e corra.|Ele segurou meu braço com firmeza.|Ela pegou o último biscoito.
+grain|A grain is a small seed like rice or wheat that people eat as food.|Rice is a common grain.|The farmer grows grain.|Eat more whole grains.|Arroz é um grão comum.|O fazendeiro planta grãos.|Coma mais grãos integrais.
+grammar|Grammar is the set of rules for how words go together in a language.|She studies English grammar.|Grammar helps you write well.|The teacher checks our grammar.|Ela estuda gramática de inglês.|A gramática ajuda você a escrever bem.|A professora verifica nossa gramática.
+grandchild|A grandchild is a child of your son or daughter.|Their grandchild visits on Sundays.|She has five grandchildren.|He loves his grandchildren.|O neto deles visita aos domingos.|Ela tem cinco netos.|Ele ama os netos dele.
+grandfather|Your grandfather is the father of your father or mother.|My grandfather tells great stories.|Her grandfather is ninety.|He visits his grandfather weekly.|Meu avô conta ótimas histórias.|O avô dela tem noventa anos.|Ele visita o avô dele toda semana.
+grandparent|A grandparent is a father or mother of your parent.|My grandparents live nearby.|She respects her grandparents.|Grandparents often spoil kids.|Meus avós moram perto.|Ela respeita os avós dela.|Avós costumam mimar as crianças.
+grass|Grass is the common green plant that covers the ground in fields.|The grass needs cutting today.|She sat on the grass.|Grass grows fast in spring.|A grama precisa ser cortada hoje.|Ela sentou na grama.|A grama cresce rápido na primavera.
+gray|Gray is the color between black and white, like rain clouds.|The sky is gray today.|She has gray hair now.|He wore a gray suit.|O céu está cinza hoje.|Ela tem cabelo grisalho agora.|Ele usou um terno cinza.
+great|Something that is great is very good, very big, or very important.|We had a great time.|She did a great job.|That is a great idea.|Nós nos divertimos muito.|Ela fez um ótimo trabalho.|Essa é uma ótima ideia.
+greet|If you greet someone, you say hello or welcome them.|She greeted us at the door.|He greeted me with a smile.|We greeted the guests warmly.|Ela nos cumprimentou na porta.|Ele me cumprimentou com um sorriso.|Recebemos os convidados calorosamente.
+grocery|Groceries are the food and household things you buy at a store.|She bought groceries for the week.|I put the groceries away.|The grocery store is nearby.|Ela comprou as compras da semana.|Eu guardei as compras.|O mercado fica perto.
+group|A group is a number of people or things that are together.|We worked in a group of five.|The group met at the park.|Join our study group.|Trabalhamos num grupo de cinco.|O grupo se encontrou no parque.|Junte-se ao nosso grupo de estudos.
+guard|A guard is a person who protects a place or watches it.|The guard checked our tickets.|A guard stands at the gate.|The guard watched the door.|O segurança conferiu nossos ingressos.|Um guarda fica no portão.|O guarda vigiava a porta.
+guess|If you guess, you give an answer without knowing if it is right.|Take a guess at the answer.|I guessed the right number.|She guessed his age correctly.|Tente adivinhar a resposta.|Eu adivinhei o número certo.|Ela adivinhou a idade dele certinho.
+guide|A guide is a person or book that shows you the way or explains things.|The guide showed us the city.|She bought a travel guide.|A guide led us safely.|O guia nos mostrou a cidade.|Ela comprou um guia de viagem.|Um guia nos conduziu com segurança.
+gum|Gum is a sweet rubber-like candy that you chew but do not swallow.|She chewed gum during class.|The gum lost its flavor.|He blew a bubble with gum.|Ela mascou chiclete durante a aula.|O chiclete perdeu o sabor.|Ele fez uma bola com o chiclete.
+guy|A guy is an informal word for a man or boy.|He is a nice guy.|That guy works at the gym.|I met a guy at the party.|Ele é um cara legal.|Aquele cara trabalha na academia.|Conheci um cara na festa.
+gym|A gym is a room or building where people exercise their bodies.|She goes to the gym daily.|I lift weights at the gym.|The gym opens at six.|Ela vai à academia todo dia.|Eu levanto peso na academia.|A academia abre às seis.
+hair|Hair is the thin strands that grow on your head and body.|She brushed her hair carefully.|He has long black hair.|Cut your hair; it is too long.|Ela escovou o cabelo com cuidado.|Ele tem cabelo preto comprido.|Corte seu cabelo; está comprido demais.
+half|A half is one of two equal parts of something.|Cut the apple in half.|She ate half the cake.|It is half past three.|Corte a maçã ao meio.|Ela comeu metade do bolo.|São três e meia.
+ham|Ham is meat from the leg of a pig, often sliced for sandwiches.|We ate ham for dinner.|She put ham on the sandwich.|The ham is salty and good.|Comemos presunto no jantar.|Ela colocou presunto no sanduíche.|O presunto é salgado e gostoso.
+hamburger|A hamburger is a round flat piece of cooked meat served in bread.|He ordered a hamburger and fries.|The hamburger was juicy.|She made hamburgers for lunch.|Ele pediu um hambúrguer com batata frita.|O hambúrguer estava suculento.|Ela fez hambúrgueres para o almoço.
+hand|Your hand is the part at the end of your arm with fingers.|Hold my hand tightly.|She washed her hands well.|He raised his hand in class.|Segure minha mão com força.|Ela lavou bem as mãos.|Ele levantou a mão na aula.
+handle|If you handle something, you deal with it or hold it in your hands.|She handles stress very well.|He handled the problem calmly.|I can handle it myself.|Ela lida muito bem com o estresse.|Ele resolveu o problema com calma.|Eu consigo resolver sozinho.
+hang|If you hang something, you put it on a hook or nail so it stays up.|Hang your coat on the hook.|She hung the picture on the wall.|Hang the clothes outside.|Pendure seu casaco no gancho.|Ela pendurou o quadro na parede.|Estenda as roupas lá fora.
+happen|When something happens, it takes place or occurs in time.|What happened last night?|It happened at the store.|Nothing happened today.|O que aconteceu ontem à noite?|Aconteceu na loja.|Nada aconteceu hoje.
+harbor|A harbor is a part of the coast where ships can stay safe from storms.|The ship came into the harbor.|We watched boats in the harbor.|The harbor is calm today.|O navio entrou no porto.|Observamos os barcos no porto.|O porto está calmo hoje.
+hardly|You use hardly to mean almost not or only just.|I can hardly hear you.|She hardly sleeps at night.|We hardly ever eat out.|Mal consigo ouvir você.|Ela quase não dorme à noite.|Quase nunca comemos fora.
+hat|A hat is a covering that you wear on your head.|Put on your hat; it is cold.|She wore a red hat.|He bought a baseball hat.|Coloque seu chapéu; está frio.|Ela usou um chapéu vermelho.|Ele comprou um boné de beisebol.
+hate|If you hate something, you dislike it very much or feel anger toward it.|I hate washing dishes.|She hates cold weather.|He hates being late.|Odeio lavar louça.|Ela odeia tempo frio.|Ele odeia se atrasar.
+he|You use he to talk about a man or boy who has already been mentioned.|He is my brother.|He works at a bank.|He loves soccer.|Ele é meu irmão.|Ele trabalha num banco.|Ele adora futebol.
+headache|A headache is a pain inside your head that can last for hours.|I have a bad headache.|She took medicine for her headache.|Bright lights give me headaches.|Estou com uma dor de cabeça forte.|Ela tomou remédio para a dor de cabeça.|Luzes fortes me dão dor de cabeça.
+healthy|Something healthy is good for your body, and a person in good health is well.|Eat healthy food every day.|She is very healthy and strong.|Exercise keeps you healthy.|Coma comida saudável todo dia.|Ela é muito saudável e forte.|Exercício mantém você saudável.
+hear|If you hear something, sounds reach your ears and you notice them.|I hear music outside.|She heard the phone ring.|Did you hear that noise?|Ouço música lá fora.|Ela ouviu o telefone tocar.|Você ouviu aquele barulho?
+heat|Heat is the feeling or quality of being hot, like from a fire.|The heat made me sweat.|She turned up the heat.|The heat was unbearable.|O calor me fez suar.|Ela aumentou o aquecedor.|O calor estava insuportável.
+heaven|Heaven is the place where some believe good people go after death.|Some believe in heaven.|She prayed for heaven.|Heaven must be beautiful.|Alguns acreditam no paraíso.|Ela rezou pelo paraíso.|O paraíso deve ser lindo.
+heel|Your heel is the back part of your foot under your ankle.|My heel hurts after walking.|She wore high heels.|The shoe rubbed her heel.|Meu calcanhar dói depois de caminhar.|Ela usou salto alto.|O sapato esfregou o calcanhar dela.
+helicopter|A helicopter is a flying machine with spinning blades on top.|The helicopter landed on the roof.|We saw a helicopter overhead.|She flew the helicopter safely.|O helicóptero pousou no telhado.|Vimos um helicóptero acima de nós.|Ela pilotou o helicóptero com segurança.
+hello|You say hello when you greet someone or answer the phone.|Say hello to your aunt.|She said hello warmly.|Hello, how are you?|Diga olá para a sua tia.|Ela disse olá calorosamente.|Olá, como você está?
+help|If you help someone, you do part of their work or make their task easier.|Can you help me carry this?|She helped me with homework.|I need help with math.|Você pode me ajudar a carregar isso?|Ela me ajudou com a lição de casa.|Preciso de ajuda com matemática.
+hen|A hen is a female chicken that lays eggs on a farm.|The hen laid three eggs.|She feeds the hens daily.|The hen clucked loudly.|A galinha botou três ovos.|Ela alimenta as galinhas todo dia.|A galinha cacarejou alto.
+herb|An herb is a plant whose leaves are used in cooking or medicine.|She added herbs to the soup.|Basil is a common herb.|I grow herbs on my windowsill.|Ela colocou ervas na sopa.|Manjericão é uma erva comum.|Eu planto ervas no peitoril da janela.
+here|You use here to mean in or to this place where you are.|Come here right now.|She lives here alone.|Put the box here.|Venha aqui agora mesmo.|Ela mora aqui sozinha.|Coloque a caixa aqui.
+hers|You use hers to mean the thing that belongs to a woman or girl already mentioned.|The book is hers.|That car is hers.|Is this coat hers?|O livro é dela.|Aquele carro é dela.|Este casaco é dela?
+hey|You say hey to get someone's attention or as an informal greeting.|Hey, look at this!|Hey, how are you doing?|Hey, wait for me.|Ei, olha isso!|Ei, como você está?|Ei, espere por mim.
+hide|If you hide something, you put it where it cannot be seen or found.|Hide the candy from the kids.|She hid the key under the mat.|Do not hide from me.|Esconda o doce das crianças.|Ela escondeu a chave debaixo do capacho.|Não se esconda de mim.
+high|Something that is high is far above the ground or above other things.|The mountain is very high.|She jumped high in the air.|The price is too high.|A montanha é muito alta.|Ela pulou alto no ar.|O preço é alto demais.
+hill|A hill is an area of land that is higher than the land around it but smaller than a mountain.|We climbed the hill together.|The house sits on a hill.|She rolled down the hill.|Subimos a colina juntos.|A casa fica numa colina.|Ela rolou colina abaixo.
+himself|You use himself to talk about the same man or boy who did the action.|He did it all by himself.|He hurt himself playing ball.|He bought himself a gift.|Ele fez tudo sozinho.|Ele se machucou jogando bola.|Ele comprou um presente para si mesmo.
+hire|If you hire someone, you pay them to work for you.|We hired a new teacher.|She hired a driver for the trip.|They hired him for his skill.|Contratamos um professor novo.|Ela contratou um motorista para a viagem.|Eles o contrataram pela habilidade dele.
+his|You use his to show that something belongs to a man or boy.|That book is his.|His car is red.|I met his brother today.|Aquele livro é dele.|O carro dele é vermelho.|Conheci o irmão dele hoje.
+hit|If you hit something, you strike it hard with your hand or an object.|He hit the ball hard.|She hit her head on the door.|The car hit the wall.|Ele bateu forte na bola.|Ela bateu a cabeça na porta.|O carro bateu na parede.
+hockey|Hockey is a game played on ice or a field in which players hit a small puck or ball with sticks.|They play hockey in winter.|Hockey is popular in Canada.|She watched hockey on TV.|Eles jogam hóquei no inverno.|O hóquei é popular no Canadá.|Ela assistiu hóquei na TV.
+hole|A hole is an empty opening or space in something solid.|There is a hole in my sock.|The dog dug a hole.|I fell into a hole.|Tem um buraco na minha meia.|O cachorro cavou um buraco.|Eu caí num buraco.
+holiday|A holiday is a day when people do not work, often to celebrate something.|Christmas is a big holiday.|We go on holiday in July.|The office is closed on holidays.|O Natal é um grande feriado.|Tiramos férias em julho.|O escritório fecha nos feriados.
+home|Your home is the place where you live and where you belong.|She stays home on weekends.|Welcome home, honey.|Home is where the heart is.|Ela fica em casa nos fins de semana.|Bem-vindo a casa, querido.|Lar é onde está o coração.
+honest|Someone who is honest tells the truth and does not cheat or steal.|Be honest with me.|She is an honest person.|Give me an honest answer.|Seja honesto comigo.|Ela é uma pessoa honesta.|Me dê uma resposta honesta.
+honor|An honor is special respect or a prize given to someone for something they did.|It was an honor to meet you.|They gave him honors for bravery.|She won honors at school.|Foi uma honra conhecer você.|Eles lhe deram honrarias pela coragem.|Ela ganhou honrarias na escola.
+hood|A hood is a cover for the head, or the cover over a car's engine.|Put up your hood; it is raining.|She wears a hood in winter.|Open the hood to check the engine.|Levante seu capuz; está chovendo.|Ela usa capuz no inverno.|Abra o capô para verificar o motor.
+hope|If you hope for something, you want it to happen and think it is possible.|I hope you feel better.|She hopes to visit Japan.|We hope for good weather.|Espero que você se sinta melhor.|Ela espera visitar o Japão.|Esperamos por um tempo bom.
+horn|A horn is a hard pointed growth on an animal's head, or a car's noise-maker.|The bull has sharp horns.|The truck honked its horn.|She blew the horn loudly.|O touro tem chifres afiados.|O caminhão tocou a buzina.|Ela soprou a corneta bem alto.
+horse|A horse is a large four-legged animal that people ride.|She rides a horse on weekends.|The horse ran fast.|He fed the horse carrots.|Ela anda a cavalo nos fins de semana.|O cavalo correu rápido.|Ele deu cenouras para o cavalo.
+hospital|A hospital is a building where sick or hurt people are treated by doctors.|She was born in a hospital.|I visited her at the hospital.|The hospital is two blocks away.|Ela nasceu num hospital.|Visitei ela no hospital.|O hospital fica a dois quarteirões daqui.
+hot|Something that is hot has a high temperature, or tastes of strong pepper.|The soup is too hot to eat.|It is hot today.|Careful, the stove is hot.|A sopa está quente demais para comer.|Está quente hoje.|Cuidado, o fogão está quente.
+hour|An hour is a period of sixty minutes, one twenty-fourth of a day.|I waited an hour for her.|The movie lasts two hours.|She arrives in an hour.|Esperei uma hora por ela.|O filme dura duas horas.|Ela chega em uma hora.
+household|A household is all the people who live together in one house.|We are a household of five.|Each household has one vote.|The household chores are done.|Somos uma família de cinco.|Cada residência tem um voto.|As tarefas de casa estão feitas.
+how|You use how to ask in what way something is done or what it is like.|How are you today?|How do you make this dish?|How much is this?|Como você está hoje?|Como você faz este prato?|Quanto custa isso?
+however|You use however to mean but, or in spite of what was just said.|It is cold; however, we went out.|However, I disagree.|She tried hard; however, she failed.|Está frio; mesmo assim, saímos.|No entanto, eu discordo.|Ela se esforçou; no entanto, falhou.
+huge|Something that is huge is extremely big, much bigger than normal.|The elephant is huge.|We saw a huge wave.|She made a huge mistake.|O elefante é enorme.|Vimos uma onda enorme.|Ela cometeu um erro enorme.
+humor|Humor is the quality that makes people laugh or smile.|He has a good sense of humor.|Her humor makes everyone laugh.|I appreciate dry humor.|Ele tem um bom senso de humor.|O humor dela faz todos rirem.|Eu aprecio humor sarcástico.
+hungry|Someone who is hungry wants to eat because their body needs food.|I am hungry after work.|She was hungry for breakfast.|The kids are always hungry.|Estou com fome depois do trabalho.|Ela estava com fome para o café da manhã.|As crianças estão sempre com fome.
+hunt|If you hunt, you chase animals to catch them, or you search hard for something.|They hunt deer in the forest.|I hunt for my keys daily.|She hunts for a new job.|Eles caçam veados na floresta.|Eu procuro minhas chaves todo dia.|Ela procura um emprego novo.
+hurt|If something hurts you, it causes you pain or injury.|Did I hurt your feelings?|She hurt her knee playing ball.|It hurts to walk.|Eu magoei seus sentimentos?|Ela machucou o joelho jogando bola.|Dói para andar.
+hut|A hut is a small simple house, often with one room.|They built a hut in the woods.|She lives in a beach hut.|The hut was made of wood.|Eles construíram uma cabana no mato.|Ela mora numa cabana de praia.|A cabana era feita de madeira.
+idea|An idea is a thought or a plan in your mind.|That is a great idea.|She had an idea for a game.|His idea changed everything.|Essa é uma ótima ideia.|Ela teve uma ideia para um jogo.|A ideia dele mudou tudo.
+ideal|Something that is ideal is the best possible kind for a purpose.|This is the ideal place to live.|The weather was ideal for a walk.|She has an ideal job.|Este é o lugar ideal para morar.|O tempo estava ideal para um passeio.|Ela tem um emprego ideal.
+if|You use if to talk about things that might happen or might be true.|If it rains, we stay home.|If you are hungry, eat.|If I had money, I would travel.|Se chover, ficamos em casa.|Se você estiver com fome, coma.|Se eu tivesse dinheiro, viajaria.
+ill|Someone who is ill is sick and does not feel well.|She is ill today.|He stayed home because he was ill.|The child became ill.|Ela está doente hoje.|Ele ficou em casa porque estava doente.|A criança ficou doente.
+image|An image is a picture or a photograph of something.|Look at this image of my family.|She drew an image of a cat.|The image is blurry.|Olhe esta foto da minha família.|Ela desenhou a imagem de um gato.|A imagem está borrada.
+imagine|If you imagine something, you make a picture of it in your mind.|Imagine a world without war.|I can imagine the story easily.|Just imagine the possibilities.|Imagine um mundo sem guerra.|Consigo imaginar a história facilmente.|Só imagine as possibilidades.
+immediately|If something happens immediately, it happens right now without waiting.|Come here immediately.|She answered immediately.|I went to bed immediately.|Venha aqui imediatamente.|Ela respondeu imediatamente.|Fui dormir imediatamente.
+impossible|Something that is impossible cannot happen or cannot be done at all.|It is impossible to fly.|Nothing is impossible.|That task seems impossible.|É impossível voar.|Nada é impossível.|Aquela tarefa parece impossível.
+in|You use in to say that something is inside a place or happens during a time.|She lives in a house.|Put the key in the pocket.|I read a book in bed.|Ela mora numa casa.|Coloque a chave no bolso.|Eu leio um livro na cama.
+inch|An inch is a small unit for measuring length, about 2.5 centimeters.|The table is twelve inches wide.|She grew an inch this year.|He moved an inch closer.|A mesa tem doze polegadas de largura.|Ela cresceu uma polegada este ano.|Ele chegou uma polegada mais perto.
+income|Your income is the money you earn from work or other sources.|Her income is high this year.|He has a steady income.|We live on a small income.|A renda dela está alta este ano.|Ele tem uma renda estável.|Vivemos com uma renda pequena.
+indeed|You use indeed to mean really or in fact, to agree strongly.|She is indeed very smart.|Indeed, that is true.|It is indeed a great day.|Ela é mesmo muito esperta.|De fato, isso é verdade.|É realmente um ótimo dia.
+index|An index is a list at the back of a book that helps you find information.|Check the index for the page.|The index has all topics.|Use the index to find it.|Confira o índice para achar a página.|O índice tem todos os assuntos.|Use o índice para encontrar.
+indoor|Something that is indoor happens or is used inside a building.|We play indoor games on rainy days.|The indoor pool is warm.|She prefers indoor activities.|Brincamos dentro de casa em dias de chuva.|A piscina interna é quente.|Ela prefere atividades dentro de casa.
+infant|An infant is a very young baby, too small to walk or talk.|The infant slept peacefully.|She carried the infant gently.|An infant needs a lot of care.|O bebê dormiu tranquilamente.|Ela carregou o bebê com cuidado.|Um bebê precisa de muito cuidado.
+information|Information is the facts that you learn, share, or store about something.|I need more information.|She gave me useful information.|The website has good information.|Preciso de mais informação.|Ela me deu informações úteis.|O site tem boas informações.
+initial|Something that is initial is the first or comes at the beginning.|Her initial reaction was surprise.|He wrote his initials on the paper.|The initial stage is hard.|A reação inicial dela foi surpresa.|Ele escreveu as iniciais dele no papel.|A fase inicial é difícil.
+injury|An injury is damage to part of your body, like a cut or a break.|She has a knee injury.|The injury healed quickly.|He got an injury at work.|Ela tem uma lesão no joelho.|A lesão sarou rápido.|Ele se machucou no trabalho.
+ink|Ink is the colored liquid used for writing or printing.|The pen ran out of ink.|She wrote in blue ink.|Ink stained my shirt.|A caneta ficou sem tinta.|Ela escreveu com tinta azul.|Tinta manchou minha camisa.
+inner|Something that is inner is inside, farther from the outside edge.|The inner room is quiet.|He found inner peace.|The inner layer is soft.|A sala interna é silenciosa.|Ele encontrou paz interior.|A camada interna é macia.
+insect|An insect is a small creature with six legs, like an ant or a bee.|An ant is an insect.|She caught an insect in a jar.|Insects live everywhere.|Uma formiga é um inseto.|Ela pegou um inseto num pote.|Insetos vivem em todo lugar.
+insist|If you insist on something, you say firmly that it must happen or is true.|She insisted on helping.|He insisted we stay.|I insist you try it.|Ela insistiu em ajudar.|Ele insistiu que ficássemos.|Insisto que você experimente.
+instead|You use instead to say that one thing is done or used in place of another.|Let us walk instead of driving.|She stayed home instead.|Instead of tea, drink coffee.|Vamos a pé em vez de dirigir.|Ela ficou em casa em vez disso.|Em vez de chá, beba café.
+instrument|An instrument is a tool for music like a piano, or a precise tool for work.|She plays a musical instrument.|The piano is an instrument.|He tuned his instrument.|Ela toca um instrumento musical.|O piano é um instrumento.|Ele afinou o instrumento dele.
+intend|If you intend to do something, you plan or mean to do it.|I intend to go tomorrow.|She intends to call you.|What do you intend to do?|Pretendo ir amanhã.|Ela pretende ligar para você.|O que você pretende fazer?
+interested|Someone who is interested wants to know or learn more about something.|She is interested in science.|I am interested in your story.|He seemed interested in the job.|Ela se interessa por ciência.|Estou interessado na sua história.|Ele parecia interessado no emprego.
+interesting|Something that is interesting makes you want to know more about it.|This book is very interesting.|She told an interesting story.|The lecture was interesting.|Este livro é muito interessante.|Ela contou uma história interessante.|A palestra foi interessante.
+internet|The internet is the world-wide network that connects computers and phones.|I searched the internet for answers.|She works on the internet.|The internet is fast here.|Pesquisei na internet por respostas.|Ela trabalha na internet.|A internet é rápida aqui.
+into|You use into to show movement to the inside of something.|Jump into the pool.|She went into the room.|Pour the milk into the cup.|Pule na piscina.|Ela entrou no quarto.|Despeje o leite na xícara.
+invent|If you invent something, you make or think of it for the first time.|He invented a new machine.|She invented a game for kids.|They invented a better mouse trap.|Ele inventou uma máquina nova.|Ela inventou um jogo para crianças.|Eles inventaram uma ratoeira melhor.
+invitation|An invitation is a request asking someone to come to an event.|She sent me an invitation.|I got an invitation to the party.|He declined the invitation.|Ela me enviou um convite.|Recebi um convite para a festa.|Ele recusou o convite.
+iron|Iron is a strong hard metal, or a heated tool that makes clothes smooth.|Iron is used to make steel.|She irons her shirts.|The iron gate is old.|Ferro é usado para fazer aço.|Ela passa as camisas dela.|O portão de ferro é velho.
+issue|An issue is a problem to solve or a topic that people discuss.|We discussed the issue at work.|There is an issue with the car.|She raised an important issue.|Discutimos o problema no trabalho.|Há um problema com o carro.|Ela levantou uma questão importante.
+item|An item is one single thing in a list, a group, or a store.|Each item costs ten dollars.|Add this item to the list.|The store sells many items.|Cada item custa dez dólares.|Adicione este item à lista.|A loja vende muitos itens.
+its|You use its to show that something belongs to the thing already mentioned.|The dog wagged its tail.|The cat licked its paw.|Its color is green.|O cachorro balançou o rabo.|O gato lambeu a pata.|A cor dele é verde.
+jacket|A jacket is a short coat worn on the upper body.|She wore a warm jacket.|I bought a new jacket.|His jacket has a hood.|Ela usou uma jaqueta quente.|Comprei uma jaqueta nova.|A jaqueta dele tem capuz.
+jar|A jar is a glass or clay container with a wide top for storing food.|She opened the jar of jam.|Put the coins in the jar.|The jar is made of glass.|Ela abriu o pote de geleia.|Coloque as moedas no pote.|O pote é feito de vidro.
+jazz|Jazz is a style of music with strong rhythm and made-up parts.|She listens to jazz at night.|Jazz started in New Orleans.|He plays jazz on the piano.|Ela ouve jazz à noite.|O jazz começou em Nova Orleans.|Ele toca jazz no piano.
+jealous|Someone who is jealous wants what another person has or fears losing them.|She is jealous of her sister.|Do not be jealous.|He felt jealous of the new guy.|Ela tem ciúme da irmã.|Não tenha ciúme.|Ele sentiu ciúme do cara novo.
+jelly|Jelly is a sweet soft food that shakes, made from fruit juice and sugar.|She put jelly on her toast.|The kids love jelly.|Jelly is made from fruit.|Ela passou geleia na torrada.|As crianças adoram geleia.|Geleia é feita de fruta.
+jewel|A jewel is a valuable stone like a diamond, used in rings and necklaces.|She wore a jewel on her neck.|The crown has many jewels.|He bought a jewel for her.|Ela usava uma joia no pescoço.|A coroa tem muitas joias.|Ele comprou uma joia para ela.
+job|A job is the work someone does to earn money.|She got a new job.|He loves his job.|I need a better job.|Ela conseguiu um emprego novo.|Ele ama o emprego dele.|Preciso de um emprego melhor.
+jog|If you jog, you run slowly and steadily for exercise.|She jogs in the park daily.|I jog three miles each morning.|He jogged past the lake.|Ela corre no parque todo dia.|Corro três milhas toda manhã.|Ele correu passando pelo lago.
+joint|A joint is the place where two bones meet, like the knee or the elbow.|My knee is a joint.|The joint hurts when I bend.|She has a hip joint problem.|Meu joelho é uma articulação.|A articulação dói quando eu dobro.|Ela tem um problema na articulação do quadril.
+journal|A journal is a book where you write what happens each day, or a serious magazine.|She writes in her journal daily.|I keep a travel journal.|The journal records my thoughts.|Ela escreve no diário dela todo dia.|Eu mantenho um diário de viagem.|O diário registra meus pensamentos.
+joy|Joy is a feeling of great happiness and delight inside.|Her eyes filled with joy.|The news brought joy to all.|She danced with joy.|Os olhos dela se encheram de alegria.|A notícia trouxe alegria a todos.|Ela dançou de alegria.
+juice|Juice is the liquid inside fruit or vegetables that people drink.|She drinks orange juice daily.|I bought apple juice.|The juice is cold and sweet.|Ela bebe suco de laranja todo dia.|Comprei suco de maçã.|O suco está gelado e doce.
+jump|If you jump, you push your body up into the air with your legs.|Jump over the puddle.|She jumped with joy.|He jumped high for the ball.|Pule por cima da poça.|Ela pulou de alegria.|Ele pulou alto para pegar a bola.
+junior|Someone who is junior is younger or lower in rank than others.|He is a junior at school.|She is my junior by two years.|He plays on the junior team.|Ele está no penúltimo ano da escola.|Ela é dois anos mais nova que eu.|Ele joga no time júnior.
+just|You use just to mean only, exactly, or very recently.|I just arrived home.|She just finished her meal.|Just a minute, please.|Acabei de chegar em casa.|Ela acabou de terminar a refeição.|Só um minuto, por favor.
+kettle|A kettle is a container with a lid and spout used to boil water.|The kettle is boiling.|She put the kettle on.|Pour water from the kettle.|A chaleira está fervendo.|Ela colocou a chaleira no fogo.|Despeje água da chaleira.
+key|A key is a small metal tool that opens a lock.|She lost her house key.|Insert the key into the lock.|The key turned easily.|Ela perdeu a chave de casa.|Insira a chave na fechadura.|A chave girou facilmente.
+kick|If you kick something, you hit it with your foot.|He kicked the ball hard.|She kicked off her shoes.|The horse kicked the fence.|Ele chutou a bola com força.|Ela tirou os sapatos chutando.|O cavalo deu um coice na cerca.
+kill|If you kill a living thing, you cause its death.|Smoking kills many people.|The hunter killed a deer.|They killed the insects.|Fumar mata muitas pessoas.|O caçador matou um veado.|Eles mataram os insetos.
+kilometer|A kilometer is a unit for measuring distance, equal to one thousand meters.|We walked two kilometers.|The run is five kilometers.|It is one kilometer away.|Caminhamos dois quilômetros.|A corrida é de cinco quilômetros.|Fica a um quilômetro de distância.
+kind|A kind person is nice and helpful to others, and the word also means a type of thing.|She is a kind person.|What kind of music do you like?|He is kind to animals.|Ela é uma pessoa gentil.|Que tipo de música você gosta?|Ele é gentil com os animais.
+kingdom|A kingdom is a country ruled by a king or a queen.|The kingdom was peaceful.|She rules the kingdom.|The fairy tale had a kingdom.|O reino era pacífico.|Ela governa o reino.|O conto de fadas tinha um reino.
+kitchen|A kitchen is the room in a house where food is cooked.|She cooks in the kitchen.|The kitchen is clean.|I help in the kitchen.|Ela cozinha na cozinha.|A cozinha está limpa.|Eu ajudo na cozinha.
+kitten|A kitten is a baby cat that is small and playful.|The kitten is so cute.|She adopted a kitten.|The kitten played with yarn.|O gatinho é tão fofo.|Ela adotou um gatinho.|O gatinho brincou com o novelo de lã.
+knee|Your knee is the joint in the middle of your leg that lets it bend.|Bend your knee slowly.|She hurt her knee.|He fell on his knees.|Dobre o joelho devagar.|Ela machucou o joelho.|Ele caiu de joelhos.
+knit|If you knit, you make cloth from wool using long needles.|She knits a scarf in winter.|I learned to knit.|She knitted a sweater.|Ela tricota um cachecol no inverno.|Aprendi a tricotar.|Ela tricotou um suéter.
+knot|A knot is a tight twist made in rope, string, or hair.|Tie a knot in the rope.|The knot is too tight.|He undid the knot.|Dê um nó na corda.|O nó está apertado demais.|Ele desfez o nó.
+knowledge|Knowledge is what a person knows and understands about things.|She has a lot of knowledge.|Knowledge is power.|He gained knowledge through study.|Ela tem muito conhecimento.|Conhecimento é poder.|Ele ganhou conhecimento através do estudo.
+lab|A lab is a room or building where scientists do experiments.|She works in a lab.|The lab has new equipment.|He tested the sample in the lab.|Ela trabalha num laboratório.|O laboratório tem equipamento novo.|Ele testou a amostra no laboratório.
+labor|Labor is hard physical work done by people, or the process of giving birth.|The labor is hard but good.|She went into labor.|Labor Day is in September.|O trabalho é duro mas bom.|Ela entrou em trabalho de parto.|O Dia do Trabalho é em setembro.
+ladder|A ladder is a tool with steps that you use to climb up or down.|Use the ladder to reach the top.|He climbed the ladder.|She bought a tall ladder.|Use a escada para alcançar o topo.|Ele subiu na escada.|Ela comprou uma escada alta.
+lake|A lake is a large area of water with land all around it.|We swam in the lake.|The lake is calm today.|She lives near a lake.|Nadamos no lago.|O lago está calmo hoje.|Ela mora perto de um lago.
+lamb|A lamb is a young sheep, covered in soft wool.|The lamb followed its mother.|She held the lamb gently.|Lambs are born in spring.|O cordeiro seguiu a mãe.|Ela segurou o cordeiro com cuidado.|Os cordeiros nascem na primavera.
+land|Land is the part of the Earth that is not water, or an area of ground someone owns.|The plane landed safely.|We bought land to build on.|The ship reached land.|O avião pousou com segurança.|Compramos um terreno para construir.|O navio chegou à terra firme.
+language|A language is the words and rules people use to speak and write, like English.|English is a global language.|She studies three languages.|Language changes over time.|O inglês é uma língua global.|Ela estuda três idiomas.|A língua muda com o tempo.
+laptop|A laptop is a small computer you can carry around.|I work on my laptop.|She bought a new laptop.|The laptop battery is dead.|Trabalho no meu notebook.|Ela comprou um notebook novo.|A bateria do notebook acabou.
+last|The last thing comes after all the others, and the verb means to continue.|She was the last to leave.|The battery lasts a day.|This is the last time.|Ela foi a última a sair.|A bateria dura um dia.|Esta é a última vez.
+late|Someone or something that is late arrives or happens after the expected time.|I am late for work.|She arrived late to the party.|The train is running late.|Estou atrasado para o trabalho.|Ela chegou atrasada na festa.|O trem está atrasado.
+latest|The latest thing is the most recent one that exists or happened.|She bought the latest phone.|Check the latest news.|The latest model is faster.|Ela comprou o celular mais recente.|Veja as últimas notícias.|O modelo mais recente é mais rápido.
+laundry|Laundry is the clothes and sheets that need to be washed.|I did the laundry today.|She folded the laundry.|The laundry room is downstairs.|Lavei a roupa hoje.|Ela dobrou a roupa lavada.|A lavanderia fica no andar de baixo.
+lawn|A lawn is the area of cut grass around a house.|He mowed the lawn.|The lawn is green and neat.|Kids play on the lawn.|Ele cortou a grama.|O gramado está verde e aparado.|Crianças brincam no gramado.
+lawyer|A lawyer is a person whose job is to help people with the law.|She hired a lawyer.|He is a lawyer by profession.|The lawyer argued the case.|Ela contratou um advogado.|Ele é advogado de profissão.|O advogado defendeu o caso.
+layer|A layer is one level or thin sheet of something lying on another.|Add a layer of paint.|The cake has three layers.|There is a layer of dust.|Adicione uma camada de tinta.|O bolo tem três camadas.|Há uma camada de poeira.
+lead|If you lead, you go in front and show others the way, or you are winning.|She leads the team well.|The path leads to the beach.|He led the group to safety.|Ela lidera bem o time.|A trilha leva à praia.|Ele guiou o grupo para um lugar seguro.
+leaf|A leaf is a flat green part of a plant that grows on a stem or branch.|A leaf fell on my head.|The tree has green leaves.|She picked up a leaf.|Uma folha caiu na minha cabeça.|A árvore tem folhas verdes.|Ela pegou uma folha.
+league|A league is a group of teams or countries that play or work together.|The team plays in a league.|She joined a bowling league.|The league has ten teams.|O time joga numa liga.|Ela entrou numa liga de boliche.|A liga tem dez times.
+lean|If you lean, you bend your body or rest against something, and the word also describes a thin person.|Lean against the wall.|He is tall and lean.|She leaned over the fence.|Encoste-se na parede.|Ele é alto e magro.|Ela se inclinou sobre a cerca.
+learn|If you learn something, you get knowledge or a skill through study or practice.|She learns English at school.|I want to learn to swim.|He learns fast.|Ela aprende inglês na escola.|Quero aprender a nadar.|Ele aprende rápido.
+leather|Leather is a material made from the skin of an animal, used for shoes and bags.|She bought a leather bag.|The leather jacket is soft.|He polished his leather shoes.|Ela comprou uma bolsa de couro.|A jaqueta de couro é macia.|Ele deu brilho nos sapatos de couro.
+leave|If you leave, you go away from a place or person.|Leave the house now.|She left early today.|Do not leave me alone.|Saia de casa agora.|Ela saiu cedo hoje.|Não me deixe sozinho.
+left|The left is the side opposite to the right, the side of the heart.|Turn left at the corner.|She writes with her left hand.|The door is on the left.|Vire à esquerda na esquina.|Ela escreve com a mão esquerda.|A porta fica à esquerda.
+legal|Something that is legal is allowed by the law of a country.|It is legal to vote at eighteen.|She asked for legal advice.|Drinking alcohol is legal.|É permitido votar aos dezoito.|Ela pediu orientação jurídica.|É permitido beber álcool.
+lemonade|Lemonade is a sweet drink made from lemons, sugar, and water.|She made lemonade in summer.|I bought a glass of lemonade.|Lemonade is sour and sweet.|Ela fez limonada no verão.|Comprei um copo de limonada.|Limonada é azeda e doce.
+lend|If you lend something, you let someone use it and they give it back later.|Lend me your pen, please.|She lent her car to me.|He lent me some money.|Me empreste sua caneta, por favor.|Ela me emprestou o carro dela.|Ele me emprestou um dinheiro.
+lens|A lens is a curved piece of glass that makes things look bigger or clearer.|The camera lens is dirty.|She wore contact lenses.|The lens magnifies the image.|A lente da câmera está suja.|Ela usou lentes de contato.|A lente amplia a imagem.
+lesson|A lesson is a period of time when someone learns or teaches something.|The lesson lasted one hour.|She teaches piano lessons.|Today's lesson is about math.|A aula durou uma hora.|Ela dá aulas de piano.|A aula de hoje é sobre matemática.
+letter|A letter is a written message sent to someone, or one symbol like A or B.|I wrote a letter to grandma.|She sent a letter by mail.|The letter arrived on Monday.|Escrevi uma carta para a vovó.|Ela enviou uma carta pelo correio.|A carta chegou na segunda-feira.
+lettuce|Lettuce is a green leafy vegetable often eaten in salads.|She added lettuce to the salad.|I bought lettuce at the market.|Lettuce is low in calories.|Ela colocou alface na salada.|Comprei alface no mercado.|Alface tem poucas calorias.
+library|A library is a place where you can borrow books or read them.|I go to the library to study.|The library has many books.|She works at the library.|Vou à biblioteca para estudar.|A biblioteca tem muitos livros.|Ela trabalha na biblioteca.
+lick|If you lick something, you touch it with your tongue.|The dog licked my face.|She licked the ice cream.|He licked his lips.|O cachorro lambeu meu rosto.|Ela lambeu o sorvete.|Ele lambeu os lábios.
+lie|If you lie, you say something that is not true, or you rest your body flat.|He lied about his age.|She lies on the sofa.|Do not lie to me.|Ele mentiu sobre a idade dele.|Ela deita no sofá.|Não minta para mim.
+lift|If you lift something, you raise it up to a higher place.|Lift the box carefully.|She lifted the baby up.|He lifted weights at the gym.|Levante a caixa com cuidado.|Ela levantou o bebê.|Ele levantou peso na academia.
+light|Light is the brightness that lets you see, and the word also describes something that is not heavy.|Turn on the light.|This bag is light to carry.|She woke up to light.|Acenda a luz.|Esta bolsa é leve de carregar.|Ela acordou com a claridade.
+like|If you like something, you enjoy it, and the word also means similar to.|I like pizza very much.|She likes swimming.|Do you like this song?|Eu gosto muito de pizza.|Ela gosta de nadar.|Você gosta desta música?
+limb|A limb is an arm, a leg, or a large branch of a tree.|He lost a limb in the accident.|The tree limb broke off.|She broke a limb skiing.|Ele perdeu um membro no acidente.|O galho da árvore quebrou.|Ela quebrou um membro esquiando.
+line|A line is a long thin mark, or a row of people waiting.|Draw a straight line.|Wait in line for tickets.|She crossed the line.|Desenhe uma linha reta.|Espere na fila pelos ingressos.|Ela cruzou a linha.
+linen|Linen is a strong cloth made from the flax plant, used for sheets and shirts.|The sheets are linen.|She bought linen for the table.|Linen feels soft.|Os lençóis são de linho.|Ela comprou linho para a mesa.|O linho é macio.
+lion|A lion is a large wild cat that lives in Africa and hunts animals.|The lion roared loudly.|We saw a lion at the zoo.|The lion is the king of animals.|O leão rugiu alto.|Vimos um leão no zoológico.|O leão é o rei dos animais.
+liquid|A liquid is a substance that flows like water and is not solid.|Water is a liquid.|Pour the liquid into a glass.|Oil is a liquid too.|Água é um líquido.|Despeje o líquido num copo.|Óleo também é um líquido.
+listen|If you listen, you pay attention to sounds with your ears.|Listen to the teacher.|She listened carefully.|I like to listen to music.|Ouça a professora.|Ela ouviu com atenção.|Gosto de ouvir música.
+liter|A liter is a unit for measuring liquid, equal to one thousand milliliters.|The bottle holds one liter.|She drank a liter of water.|Buy a liter of milk.|A garrafa comporta um litro.|Ela bebeu um litro de água.|Compre um litro de leite.
+little|Something that is little is small in size or amount.|She has a little dog.|There is a little milk left.|He has little patience.|Ela tem um cachorrinho.|Sobrou um pouquinho de leite.|Ele tem pouca paciência.
+lively|Someone or something that is lively is full of energy and life.|The party was lively.|She has a lively personality.|The market was lively.|A festa estava animada.|Ela tem uma personalidade animada.|O mercado estava movimentado.
+living|Someone living is alive, and the word also means the money a person earns.|She is still living at home.|He makes a living as a teacher.|Living costs are high.|Ela ainda mora em casa.|Ele ganha a vida como professor.|O custo de vida é alto.
+load|A load is a heavy amount of something that is carried, or the act of putting it on.|He carried a heavy load.|She loaded the truck.|The load was too heavy.|Ele carregou uma carga pesada.|Ela carregou o caminhão.|A carga estava pesada demais.
+loan|A loan is money that you borrow and must pay back.|She took a loan for a car.|He paid off the loan.|The bank gave a loan.|Ela fez um empréstimo para um carro.|Ele quitou o empréstimo.|O banco concedeu um empréstimo.
+locate|If you locate something, you find exactly where it is.|I cannot locate my phone.|She located the address.|He located the missing cat.|Não consigo localizar meu celular.|Ela localizou o endereço.|Ele localizou o gato desaparecido.
+lock|If you lock something, you secure it with a key so it cannot be opened.|Lock the door at night.|She locked the car.|He forgot to lock the gate.|Tranque a porta à noite.|Ela trancou o carro.|Ele esqueceu de trancar o portão.
+lodge|A lodge is a small house or hotel where people stay, often in nature.|We stayed at a lodge in the mountains.|The lodge was cozy.|She rented a lodge.|Ficamos num chalé nas montanhas.|A pousada era aconchegante.|Ela alugou um chalé.
+lonely|Someone who is lonely feels sad because they are alone.|She felt lonely at night.|He was lonely without friends.|Loneliness is hard.|Ela se sentiu sozinha à noite.|Ele estava solitário sem amigos.|A solidão é difícil.
+look|If you look at something, you turn your eyes toward it to see it.|Look at that bird.|She looked at me.|Look out the window.|Olhe aquele pássaro.|Ela olhou para mim.|Olhe pela janela.
+lord|A lord is a man with power or a title, or a name for God.|The lord ruled the land.|She prayed to the Lord.|He became a lord.|O senhor governava as terras.|Ela rezou ao Senhor.|Ele se tornou um lorde.
+lose|If you lose something, you no longer have it or cannot find it.|Do not lose your keys.|She lost the game.|He lost his way.|Não perca suas chaves.|Ela perdeu o jogo.|Ele se perdeu.
+lost|Someone who is lost does not know where they are or how to get where they want.|We are lost in the woods.|She felt lost in the city.|The child got lost.|Estamos perdidos no mato.|Ela se sentiu perdida na cidade.|A criança se perdeu.
+loud|Something that is loud makes a lot of sound that is easy to hear.|The music is too loud.|She spoke in a loud voice.|The party was loud.|A música está alta demais.|Ela falou em voz alta.|A festa estava barulhenta.
+lounge|A lounge is a comfortable room where people sit and relax.|We sat in the lounge.|The lounge is comfortable.|She waited in the lounge.|Sentamos na sala de estar.|O saguão é confortável.|Ela esperou na sala de espera.
+love|If you love someone, you have a strong warm feeling for them.|I love my family.|She loves her dog.|They are in love.|Eu amo minha família.|Ela ama o cachorro dela.|Eles estão apaixonados.
+lover|A lover is a person that someone loves in a romantic way.|He is her lover.|They are lovers.|She lost her lover.|Ele é o amante dela.|Eles são amantes.|Ela perdeu o amante.
+lower|If you lower something, you bring it down to a smaller place or reduced level.|Lower the price, please.|She lowered her voice.|He lowered the box slowly.|Baixe o preço, por favor.|Ela baixou a voz.|Ele abaixou a caixa devagar.
+luck|Luck is the chance that makes good or bad things happen to you.|Good luck on your test.|She had bad luck today.|Luck helped him win.|Boa sorte na sua prova.|Ela teve azar hoje.|A sorte ajudou ele a vencer.
+luggage|Luggage is the bags and suitcases you carry when you travel.|She packed her luggage.|The luggage was heavy.|He lost his luggage.|Ela fez as malas dela.|A bagagem estava pesada.|Ele perdeu a bagagem dele.
+lump|A lump is a small solid piece or swelling with no clear shape.|There is a lump on the floor.|She found a lump on her arm.|Sugar lumps are in the bowl.|Tem um caroço no chão.|Ela achou um caroço no braço.|Os cubos de açúcar estão na tigela.
+lung|A lung is one of the two organs in the chest used for breathing.|Smoking hurts your lungs.|He has a lung problem.|Deep breaths fill the lungs.|Fumar prejudica seus pulmões.|Ele tem um problema no pulmão.|Respirar fundo enche os pulmões.
+machine|A machine is a device with moving parts that does a job.|The machine washes clothes.|She uses a sewing machine.|The machine is broken.|A máquina lava roupas.|Ela usa uma máquina de costura.|A máquina está quebrada.
+magazine|A magazine is a thin book with pictures and articles that comes out regularly.|I read a magazine on the plane.|She bought a fashion magazine.|The magazine is monthly.|Li uma revista no avião.|Ela comprou uma revista de moda.|A revista é mensal.
+magic|Magic is a power that seems to make impossible things happen.|The magician performed magic on stage.|She believes in magic.|The show had real magic.|O mágico apresentou mágica no palco.|Ela acredita em mágica.|O show teve mágica de verdade.
+maid|A maid is a woman whose job is cleaning rooms in a house or hotel.|The maid cleans the room.|She works as a maid.|The maid came today.|A empregada limpa o quarto.|Ela trabalha como empregada.|A empregada veio hoje.
+mailbox|A mailbox is a box where letters are put to be sent or received.|Check the mailbox daily.|She opened the mailbox.|The mailbox is full.|Verifique a caixa de correio todo dia.|Ela abriu a caixa de correio.|A caixa de correio está cheia.
+mainly|You use mainly to mean most of all or for the greatest part.|The movie is mainly for kids.|I mainly work from home.|She eats mainly vegetables.|O filme é principalmente para crianças.|Trabalho principalmente de casa.|Ela come principalmente vegetais.
+major|Something that is major is very important, serious, or large.|This is a major problem.|She played a major role.|A major storm is coming.|Este é um grande problema.|Ela teve um papel importante.|Uma grande tempestade está chegando.
+male|Someone who is male is a man, a boy, or an animal of that sex.|The male bird is colorful.|He is a male teacher.|The male lion has a mane.|O pássaro macho é colorido.|Ele é um professor do sexo masculino.|O leão macho tem juba.
+mama|Mama is an informal word that young children use for their mother.|My mama cooks well.|She calls her mother mama.|Mama knows best.|Minha mamãe cozinha bem.|Ela chama a mãe de mamãe.|Mamãe sabe o que é melhor.
+manage|If you manage something, you control or run it, or you succeed despite difficulty.|She manages the store.|I manage to finish on time.|He managed the team well.|Ela gerencia a loja.|Eu consigo terminar a tempo.|Ele gerenciou bem o time.
+manager|A manager is a person who leads workers or runs a business.|The manager hired new staff.|She is the manager here.|He became manager last year.|O gerente contratou funcionários novos.|Ela é a gerente aqui.|Ele virou gerente ano passado.
+manner|A manner is the way in which something is done.|She has good manners.|The manner of speaking is polite.|He has a gentle manner.|Ela tem boas maneiras.|O jeito de falar é educado.|Ele tem um jeito gentil.
+map|A map is a drawing that shows where places, roads, and countries are.|She checked the map.|I use a map to navigate.|The map shows the city.|Ela conferiu o mapa.|Uso um mapa para me orientar.|O mapa mostra a cidade.
+marathon|A marathon is a very long running race of about 42 kilometers.|She ran a marathon.|The marathon was hard.|He trained for the marathon.|Ela correu uma maratona.|A maratona foi difícil.|Ele treinou para a maratona.
+marble|Marble is a hard beautiful stone used in buildings, or a small glass ball for games.|The table is made of marble.|Kids play with marbles.|She has a marble counter.|A mesa é feita de mármore.|Crianças brincam de bolinha de gude.|Ela tem um balcão de mármore.
+margin|The margin is the empty space at the edge of a written page.|Write in the margin.|The margin is two inches.|Leave a margin at the top.|Escreva na margem.|A margem tem duas polegadas.|Deixe uma margem no topo.
+market|A market is a place where people buy and sell things.|We go to the market on Saturdays.|She sells fruit at the market.|The market is busy today.|Vamos ao mercado aos sábados.|Ela vende frutas no mercado.|O mercado está movimentado hoje.
+married|Someone who is married has a husband or a wife.|They are married for ten years.|She is married to him.|He got married last year.|Eles são casados há dez anos.|Ela é casada com ele.|Ele se casou ano passado.
+marry|If you marry someone, you become their husband or wife.|She will marry him in June.|They married young.|He wants to marry her.|Ela vai se casar com ele em junho.|Eles se casaram jovens.|Ele quer se casar com ela.
+mass|A mass is a large amount of something, or a Christian church service.|The mass of the object is large.|She attended mass on Sunday.|The mass of people gathered.|A massa do objeto é grande.|Ela foi à missa no domingo.|A multidão de pessoas se juntou.
+mat|A mat is a small rug or a soft pad that lies on the floor.|Wipe your feet on the mat.|She bought a door mat.|The mat is by the door.|Limpe os pés no capacho.|Ela comprou um capacho.|O tapete fica perto da porta.
+mate|A mate is a friend, a partner, or an animal's partner.|He is my classmate.|She found a good mate.|They are roommates.|Ele é meu colega de turma.|Ela achou um bom parceiro.|Eles são colegas de quarto.
+math|Math is the study of numbers, shapes, and amounts of things.|She is good at math.|I have math homework.|Math is my favorite subject.|Ela é boa em matemática.|Tenho lição de matemática.|Matemática é minha matéria favorita.
+matter|A matter is something important that needs attention, or physical substance.|What is the matter with you?|It does not matter much.|This matter needs attention.|O que há com você?|Não importa muito.|Este assunto precisa de atenção.
+max|The max is the largest amount that is possible or allowed.|I reached the max level.|She pushed to the max.|The max speed is high.|Alcancei o nível máximo.|Ela se esforçou ao máximo.|A velocidade máxima é alta.
+maybe|You use maybe to say that something might happen or might be true.|Maybe we can go tomorrow.|She might come, maybe.|Maybe it will rain.|Talvez a gente possa ir amanhã.|Ela pode vir, quem sabe.|Talvez vá chover.
+me|You use me when the person speaking is the one the action happens to.|Give it to me.|She called me yesterday.|It is for me.|Me dê isso.|Ela me ligou ontem.|É para mim.
+meadow|A meadow is a field of grass and wild flowers.|Cows graze in the meadow.|The meadow is green.|We walked through the meadow.|As vacas pastam no prado.|O prado é verde.|Caminhamos pelo prado.
+mean|If a word means something, that is what it shows, and a mean person is not nice.|What does this word mean?|She is mean to her brother.|He did not mean to hurt you.|O que significa esta palavra?|Ela é má com o irmão dela.|Ele não quis te machucar.
+means|Means are the methods or resources used to do something.|By all means, go ahead.|They have the means to travel.|She has no means of transport.|Com certeza, vá em frente.|Eles têm condições de viajar.|Ela não tem meio de transporte.
+measure|If you measure something, you find out its size or amount.|Measure the table length.|She measured the flour.|He measured the temperature.|Meça o comprimento da mesa.|Ela mediu a farinha.|Ele mediu a temperatura.
+meat|Meat is the flesh of an animal that people eat as food.|We eat meat for dinner.|The meat is cooked well.|She does not eat meat.|Comemos carne no jantar.|A carne está bem cozida.|Ela não come carne.
+medal|A medal is a small round metal prize given to a winner.|She won a gold medal.|He has a medal for bravery.|The athlete got a medal.|Ela ganhou uma medalha de ouro.|Ele tem uma medalha de coragem.|O atleta ganhou uma medalha.
+medical|Something that is medical is about doctors, health, or treating sickness.|She needs medical help.|The medical team arrived fast.|He has a medical degree.|Ela precisa de ajuda médica.|A equipe médica chegou rápido.|Ele tem diploma em medicina.
+medium|Something that is medium is in the middle, between small and large.|She wears a medium size.|Cook the steak medium.|He ordered a medium drink.|Ela veste tamanho médio.|Cozinhe o bife ao ponto.|Ele pediu uma bebida média.
+meet|If you meet someone, you see them and talk, or you get to know them.|We meet at school daily.|She met her friend at the park.|Let us meet for coffee.|Nós nos encontramos na escola todo dia.|Ela encontrou a amiga no parque.|Vamos nos encontrar para um café.
+melon|A melon is a large round sweet fruit with a hard skin.|She cut the melon open.|I like watermelon and melon.|The melon is ripe and sweet.|Ela cortou o melão ao meio.|Gosto de melancia e melão.|O melão está maduro e doce.
+member|A member is a person who belongs to a group or a club.|She is a member of the club.|Every member votes.|He became a member.|Ela é membro do clube.|Todo membro vota.|Ele virou membro.
+mend|If you mend something, you repair it or fix what is broken.|She mended the torn shirt.|He mended the broken toy.|The tailor will mend it.|Ela remendou a camisa rasgada.|Ele consertou o brinquedo quebrado.|O alfaiate vai consertar.
+mental|Something that is mental is about the mind or the brain.|She has mental strength.|He suffered a mental illness.|Mental health is important.|Ela tem força mental.|Ele sofreu uma doença mental.|Saúde mental é importante.
+menu|A menu is a list of food and drinks that you can order in a restaurant.|Check the menu for prices.|She asked for the menu.|The menu has many choices.|Veja o cardápio para os preços.|Ela pediu o cardápio.|O cardápio tem muitas opções.
+mere|You use mere to mean only or not more than something small.|It is a mere five minutes.|She is a mere child.|He is a mere beginner.|São só cinco minutos.|Ela é só uma criança.|Ele é apenas um iniciante.
+mess|A mess is a state of being dirty, untidy, or confused.|Clean up this mess.|Her room is a mess.|He made a mess in the kitchen.|Limpe essa bagunça.|O quarto dela está uma bagunça.|Ele fez uma bagunça na cozinha.
+message|A message is a piece of information sent to someone.|She sent me a message.|I got your message.|Leave a message after the tone.|Ela me mandou uma mensagem.|Recebi sua mensagem.|Deixe uma mensagem depois do sinal.
+meter|A meter is a unit of length, or a device that measures something.|The room is five meters wide.|She read the gas meter.|He jumped two meters high.|O quarto tem cinco metros de largura.|Ela leu o medidor de gás.|Ele pulou dois metros de altura.
+mice|Mice is the word for more than one mouse, the plural form.|Mice eat cheese.|We saw mice in the barn.|The mice ran fast.|Camundongos comem queijo.|Vimos ratos no celeiro.|Os ratos correram rápido.
+microwave|A microwave is a machine that heats food very quickly.|Heat the food in the microwave.|She bought a new microwave.|The microwave beeped.|Esquente a comida no micro-ondas.|Ela comprou um micro-ondas novo.|O micro-ondas apitou.
+midday|Midday is the middle of the day, around twelve o'clock noon.|We met at midday.|The sun is hot at midday.|Lunch is served at midday.|Nos encontramos ao meio-dia.|O sol está quente ao meio-dia.|O almoço é servido ao meio-dia.
+midnight|Midnight is the middle of the night, at twelve o'clock.|She arrived at midnight.|The party ended at midnight.|He woke up at midnight.|Ela chegou à meia-noite.|A festa acabou à meia-noite.|Ele acordou à meia-noite.
+mild|Something that is mild is not strong, not severe, or not extreme.|The weather is mild today.|She has a mild fever.|This cheese is mild.|O tempo está ameno hoje.|Ela está com uma febre leve.|Este queijo é suave.
+military|The military is a country's army, or things related to soldiers.|He served in the military.|The military base is nearby.|She joined the military.|Ele serviu no exército.|A base militar fica perto.|Ela entrou para as forças armadas.
+mill|A mill is a building where grain is ground into flour.|The mill makes flour.|She worked in a mill.|The old mill still works.|O moinho faz farinha.|Ela trabalhava num moinho.|O moinho velho ainda funciona.
+million|A million is the number one thousand times one thousand.|A million people live here.|He won a million dollars.|She has a million followers.|Um milhão de pessoas mora aqui.|Ele ganhou um milhão de dólares.|Ela tem um milhão de seguidores.
+mine|You use mine for something that belongs to me, and the word also means a deep hole for digging minerals.|This book is mine.|The mine produces coal.|He works in a mine.|Este livro é meu.|A mina produz carvão.|Ele trabalha numa mina.
+minor|Something that is minor is small, not serious, or not important.|It is a minor problem.|She had a minor accident.|He plays a minor role.|É um problema pequeno.|Ela teve um acidente leve.|Ele tem um papel secundário.
+minus|You use minus to show that one number is taken away from another.|Ten minus two is eight.|The temperature is minus five.|She got a minus on the test.|Dez menos dois é oito.|A temperatura é de menos cinco.|Ela tirou um menos na prova.
+minute|A minute is a period of sixty seconds, or a very short time.|Wait a minute, please.|She came in a minute.|It takes five minutes.|Espere um minuto, por favor.|Ela veio em um minuto.|Leva cinco minutos.
+mirror|A mirror is a piece of glass that shows your face when you look at it.|She looked in the mirror.|The mirror broke into pieces.|He checked his hair in the mirror.|Ela olhou no espelho.|O espelho quebrou em pedaços.|Ele conferiu o cabelo no espelho.
+missing|Something that is missing is not where it should be or cannot be found.|My keys are missing.|She reported her dog missing.|The missing child was found.|Minhas chaves sumiram.|Ela avisou que o cachorro sumiu.|A criança desaparecida foi encontrada.
+mist|Mist is a thin cloud of tiny water drops that makes it hard to see far.|The mist covered the valley.|We could not see in the mist.|Morning mist is common here.|A névoa cobriu o vale.|Não conseguíamos ver na névoa.|Névoa de manhã é comum aqui.
+mistake|A mistake is something you did wrong or got wrong.|She made a mistake.|It was a big mistake.|Learn from your mistakes.|Ela cometeu um erro.|Foi um grande erro.|Aprenda com seus erros.
+mixture|A mixture is a combination of two or more different things.|The cake needs a mixture.|She stirred the mixture well.|A mixture of oil and water.|O bolo precisa de uma mistura.|Ela mexeu bem a mistura.|Uma mistura de óleo e água.
+mode|A mode is a particular way of doing something or a setting on a device.|Set the phone to silent mode.|He is in work mode.|The app has a dark mode.|Coloque o celular no modo silencioso.|Ele está em modo de trabalho.|O aplicativo tem modo escuro.
+modern|Something that is modern is new and belongs to the present time.|She lives in a modern house.|The city has modern buildings.|He likes modern art.|Ela mora numa casa moderna.|A cidade tem prédios modernos.|Ele gosta de arte moderna.
+modest|Someone modest does not show off, and the word also describes something small or plain.|She is modest about her win.|He is a modest man.|They live in a modest home.|Ela é modesta sobre a vitória dela.|Ele é um homem modesto.|Eles moram numa casa modesta.
+moment|A moment is a very short period of time, just a few seconds.|Wait a moment.|She remembered the moment.|That was a happy moment.|Espere um momento.|Ela se lembrou do momento.|Aquele foi um momento feliz.
+monitor|A monitor is a screen for a computer, or a device that checks something.|She watched the monitor.|He monitors the students.|The monitor is broken.|Ela olhou para o monitor.|Ele monitora os alunos.|O monitor está quebrado.
+monster|A monster is a big scary creature from stories and movies.|The monster scared the kids.|She drew a monster.|Monsters are not real.|O monstro assustou as crianças.|Ela desenhou um monstro.|Monstros não são reais.
+month|A month is one of the twelve parts of a year.|January is the first month.|She has a month off.|This month is busy.|Janeiro é o primeiro mês.|Ela tem um mês de folga.|Este mês está corrido.
+mood|Your mood is how you feel inside at a time, like happy or sad.|She is in a good mood.|The mood changed quickly.|He has a bad mood.|Ela está de bom humor.|O humor mudou rápido.|Ele está de mau humor.
+mop|A mop is a tool with a wet end for cleaning floors.|She mopped the kitchen floor.|I bought a new mop.|He used a mop to clean.|Ela passou o rodo no chão da cozinha.|Comprei um esfregão novo.|Ele usou um esfregão para limpar.
+more|You use more to mean a greater amount or an additional amount.|I want more food.|She has more time now.|Do you want more?|Quero mais comida.|Ela tem mais tempo agora.|Você quer mais?
+morning|The morning is the part of the day from sunrise until noon.|I wake up early in the morning.|She walks every morning.|The morning is cool.|Acordo cedo de manhã.|Ela caminha toda manhã.|A manhã está fresca.
+most|You use most to mean the greatest number or almost all.|Most people like coffee.|She has the most books.|Most days are sunny.|A maioria das pessoas gosta de café.|Ela tem o maior número de livros.|A maioria dos dias é ensolarada.
+mother|Your mother is your female parent, the woman who gave birth to you.|My mother cooks well.|She is a kind mother.|He loves his mother.|Minha mãe cozinha bem.|Ela é uma mãe gentil.|Ele ama a mãe dele.
+motor|A motor is a machine that makes things move or work.|The car has a motor.|She started the motor.|The motor is noisy.|O carro tem um motor.|Ela ligou o motor.|O motor é barulhento.
+mount|If you mount something, you climb onto it or fix it in place.|She mounted the horse.|He mounted the picture on the wall.|They mounted the TV.|Ela montou no cavalo.|Ele fixou o quadro na parede.|Eles instalaram a TV.
+mountain|A mountain is a very high hill of rock and earth.|We climbed the mountain.|The mountain is covered in snow.|She lives near a mountain.|Subimos a montanha.|A montanha está coberta de neve.|Ela mora perto de uma montanha.
+mouth|Your mouth is the opening in your face that you eat and speak with.|Open your mouth wide.|She shut her mouth.|Food goes in the mouth.|Abra bem a boca.|Ela fechou a boca.|A comida vai na boca.
+movement|A movement is the act of moving, or a change in position.|The movement was slow.|She watched the movement.|He started a movement.|O movimento foi lento.|Ela observou o movimento.|Ele começou um movimento.
+much|You use much to mean a large amount of something.|I do not have much time.|She eats too much.|Thank you very much.|Não tenho muito tempo.|Ela come demais.|Muito obrigado.
+mud|Mud is wet soft earth that you step in after rain.|The shoes are covered in mud.|He stepped in the mud.|The kids played in the mud.|Os sapatos estão cobertos de lama.|Ele pisou na lama.|As crianças brincaram na lama.
+multiply|If you multiply a number, you make it bigger by adding it to itself a number of times.|Multiply two by three.|She multiplied the numbers.|Four multiplied by five is twenty.|Multiplique dois por três.|Ela multiplicou os números.|Quatro multiplicado por cinco é vinte.
+muscle|A muscle is one of the parts of your body that makes you move.|He has strong muscles.|She pulled a muscle.|Exercise builds muscle.|Ele tem músculos fortes.|Ela distendeu um músculo.|Exercício constrói músculos.
+mushroom|A mushroom is a small plant-like thing with a round cap that some people eat.|She picked a mushroom.|Mushrooms grow in the forest.|I like mushroom soup.|Ela colheu um cogumelo.|Cogumelos crescem na floresta.|Gosto de sopa de cogumelos.
+music|Music is sounds arranged in a way that is beautiful or fun to hear.|She listens to music daily.|I play music on the piano.|Music makes me happy.|Ela ouve música todo dia.|Toco música no piano.|Música me faz feliz.
+musician|A musician is a person who plays or writes music.|She is a talented musician.|The musician played the guitar.|He is a street musician.|Ela é uma musicista talentosa.|O músico tocou violão.|Ele é um músico de rua.
+mustard|Mustard is a yellow sauce with a strong taste put on food.|She put mustard on the hot dog.|I like mustard on sandwiches.|Mustard is spicy.|Ela colocou mostarda no cachorro-quente.|Gosto de mostarda em sanduíches.|Mostarda é picante.
+myself|You use myself when the person speaking does something to themselves.|I did it myself.|She cut herself cooking.|I bought myself a gift.|Eu mesmo fiz isso.|Ela se cortou cozinhando.|Comprei um presente para mim mesmo.
+mystery|A mystery is something that cannot be explained or understood.|The mystery was solved.|It is a mystery to me.|She likes mystery books.|O mistério foi resolvido.|É um mistério para mim.|Ela gosta de livros de mistério.
+name|A name is the word that calls a person or a thing.|What is your name?|She named the cat Fluffy.|He wrote his name.|Qual é o seu nome?|Ela chamou o gato de Fluffy.|Ele escreveu o nome dele.
+napkin|A napkin is a piece of paper or cloth for wiping your mouth while eating.|Use a napkin to wipe your mouth.|She folded the napkin.|I need a napkin.|Use um guardanapo para limpar a boca.|Ela dobrou o guardanapo.|Preciso de um guardanapo.
+nation|A nation is a country and all its people together.|The nation is at peace.|She represents her nation.|The nation celebrated.|A nação está em paz.|Ela representa a nação dela.|A nação comemorou.
+national|Something that is national belongs to or covers a whole country.|She is a national hero.|The national flag waved.|He won a national award.|Ela é uma heroína nacional.|A bandeira nacional balançou.|Ele ganhou um prêmio nacional.
+natural|Something that is natural comes from nature and is not made by people.|This is a natural product.|She has natural talent.|Natural food is healthy.|Este é um produto natural.|Ela tem talento natural.|Comida natural é saudável.
+navy|The navy is the part of a country's military that fights at sea.|He served in the navy.|The navy protects the coast.|She joined the navy.|Ele serviu na marinha.|A marinha protege a costa.|Ela entrou para a marinha.
+nearby|Something that is nearby is close to where you are.|The store is nearby.|She lives nearby.|Is there a bank nearby?|A loja fica perto.|Ela mora perto.|Tem um banco por perto?
+nearly|You use nearly to mean almost or not quite something.|She is nearly eighteen.|I nearly fell down.|It is nearly time.|Ela tem quase dezoito anos.|Quase caí.|Está quase na hora.
+necessary|Something that is necessary is needed or required and cannot be skipped.|It is necessary to sleep.|She packed the necessary items.|Only take what is necessary.|É necessário dormir.|Ela arrumou os itens necessários.|Leve só o que for necessário.
+necklace|A necklace is a piece of jewelry worn around the neck.|She wore a gold necklace.|He bought a necklace for her.|The necklace is expensive.|Ela usou um colar de ouro.|Ele comprou um colar para ela.|O colar é caro.
+needle|A needle is a thin pointed tool used for sewing or giving medicine.|Thread the needle carefully.|She used a needle to sew.|The needle is sharp.|Enfie a linha na agulha com cuidado.|Ela usou uma agulha para costurar.|A agulha é pontiaguda.
+negative|Something that is negative is not positive, is bad, or says no.|The answer was negative.|She has a negative attitude.|The test was negative.|A resposta foi negativa.|Ela tem uma atitude negativa.|O exame deu negativo.
+neighborhood|A neighborhood is the area around your home where people live.|Our neighborhood is safe.|She knows the neighborhood well.|He grew up in this neighborhood.|Nosso bairro é seguro.|Ela conhece bem o bairro.|Ele cresceu neste bairro.
+nephew|A nephew is the son of your brother or sister.|My nephew is five years old.|She loves her nephew.|He took his nephew to the park.|Meu sobrinho tem cinco anos.|Ela ama o sobrinho dela.|Ele levou o sobrinho dele ao parque.
+nervous|Someone who is nervous feels worried or a little scared about something.|I am nervous about the test.|She felt nervous before the show.|He gets nervous speaking.|Estou nervoso com a prova.|Ela ficou nervosa antes do show.|Ele fica nervoso ao falar.
+net|A net is a material of crossed strings or ropes with holes, used to catch things.|The fish got caught in the net.|She kicked the ball into the net.|He made a net profit.|O peixe ficou preso na rede.|Ela chutou a bola na rede.|Ele teve lucro líquido.
+network|A network is a group of connected people or things.|She has a big network.|The network is down.|He works in network security.|Ela tem uma grande rede de contatos.|A rede está fora do ar.|Ele trabalha com segurança de redes.
+new|Something that is new has just been made, bought, or found.|She bought a new phone.|The new student is nice.|This is a new book.|Ela comprou um celular novo.|O aluno novo é legal.|Este é um livro novo.
+newspaper|A newspaper is a set of printed pages with news that comes out regularly.|He reads the newspaper daily.|She bought a newspaper.|The newspaper arrived.|Ele lê o jornal todo dia.|Ela comprou um jornal.|O jornal chegou.
+nice|Someone or something that is nice is pleasant, kind, or good.|She is a nice person.|Have a nice day.|That is a nice dress.|Ela é uma pessoa legal.|Tenha um bom dia.|Esse é um vestido bonito.
+niece|A niece is the daughter of your brother or sister.|My niece is three years old.|She loves her niece.|He visited his niece.|Minha sobrinha tem três anos.|Ela ama a sobrinha dela.|Ele visitou a sobrinha dele.
+nightmare|A nightmare is a very scary dream that can wake you up.|She had a nightmare last night.|The movie gave me nightmares.|It was a nightmare.|Ela teve um pesadelo ontem à noite.|O filme me deu pesadelos.|Foi um pesadelo.
+nineteen|Nineteen is the number that comes after eighteen and before twenty.|She is nineteen years old.|Nineteen people came.|He counted to nineteen.|Ela tem dezenove anos.|Dezenove pessoas vieram.|Ele contou até dezenove.
+no|You use no to give a negative answer or to mean not any.|No, I do not want it.|There is no milk left.|No smoking allowed.|Não, eu não quero.|Não sobrou leite.|Proibido fumar.
+nobody|Nobody means no person at all, not a single one.|Nobody came to the party.|Nobody knows the answer.|She saw nobody outside.|Ninguém veio à festa.|Ninguém sabe a resposta.|Ela não viu ninguém lá fora.
+noise|A noise is a sound, especially one that is loud or not pleasant.|The noise is too loud.|She heard a noise outside.|Stop making noise.|O barulho está alto demais.|Ela ouviu um barulho lá fora.|Pare de fazer barulho.
+none|None means not any of the things or people mentioned.|I have none left.|She ate none of it.|None of the students failed.|Não me sobrou nenhum.|Ela não comeu nada disso.|Nenhum dos alunos reprovou.
+noon|Noon is twelve o'clock in the middle of the day.|We eat lunch at noon.|The sun is high at noon.|Meet me at noon.|Almoçamos ao meio-dia.|O sol está alto ao meio-dia.|Me encontre ao meio-dia.
+nor|You use nor to add one more negative thing after a negative statement.|She does not like coffee nor tea.|He cannot read nor write.|Neither rain nor snow stopped us.|Ela não gosta de café nem de chá.|Ele não sabe ler nem escrever.|Nem chuva nem neve nos parou.
+north|North is the direction opposite to south, toward the top of a map.|They live in the north.|The wind comes from the north.|North is up on the map.|Eles moram no norte.|O vento vem do norte.|O norte fica para cima no mapa.
+nose|Your nose is the part of your face that you smell and breathe with.|She has a small nose.|He touched his nose.|My nose is stuffy.|Ela tem um nariz pequeno.|Ele tocou o nariz.|Meu nariz está entupido.
+note|A note is a short written message, or a single sound in music.|She left a note on the table.|I took a note in class.|He wrote a note.|Ela deixou um bilhete na mesa.|Fiz uma anotação na aula.|Ele escreveu um bilhete.
+notebook|A notebook is a book of empty pages for writing in.|I write in my notebook.|She bought a new notebook.|The notebook is full.|Escrevo no meu caderno.|Ela comprou um caderno novo.|O caderno está cheio.
+notice|If you notice something, you see it or become aware of it.|I noticed a change.|She noticed the mistake.|He noticed me smiling.|Notei uma mudança.|Ela percebeu o erro.|Ele notou que eu estava sorrindo.
+now|You use now to mean at this moment or in the present.|Do it now.|She is busy now.|Now is the time.|Faça agora.|Ela está ocupada agora.|Agora é a hora.
+number|A number is a word or symbol used for counting or measuring.|What is your phone number?|She knows my number.|The number is odd.|Qual é o seu número de telefone?|Ela sabe meu número.|O número é ímpar.
+nurse|A nurse is a person who cares for sick or hurt people.|She is a nurse at the hospital.|The nurse gave me medicine.|He works as a nurse.|Ela é enfermeira no hospital.|A enfermeira me deu remédio.|Ele trabalha como enfermeiro.
+oak|An oak is a large strong tree that lives for many years.|The oak tree is old.|We sat under the oak.|The table is made of oak.|O carvalho é velho.|Sentamos debaixo do carvalho.|A mesa é feita de carvalho.
+oat|An oat is a grain used as food for people and animals.|She eats oats for breakfast.|Oats are healthy.|The field has oats.|Ela come aveia no café da manhã.|Aveia é saudável.|O campo tem aveia.
+object|An object is a thing you can see or touch, and the verb means to disagree.|What is that object?|I object to the idea.|She threw an object.|O que é aquele objeto?|Eu discordo da ideia.|Ela jogou um objeto.
+obtain|If you obtain something, you get it or receive it.|She obtained a visa.|He obtained the information.|We obtained permission.|Ela obteve um visto.|Ele obteve a informação.|Obtivemos permissão.
+obvious|Something that is obvious is easy to see or understand.|It is obvious she is tired.|The answer is obvious.|He made it obvious.|É óbvio que ela está cansada.|A resposta é óbvia.|Ele deixou isso óbvio.
+ocean|An ocean is one of the very large bodies of salt water that cover most of the Earth.|The ocean is deep.|We swam in the ocean.|The ship crossed the ocean.|O oceano é fundo.|Nadamos no oceano.|O navio atravessou o oceano.
+of|You use of to show that something belongs to something else, comes from it, or is made from it.|This is a cup of tea.|She is a friend of mine.|A piece of cake.|Isto é uma xícara de chá.|Ela é uma amiga minha.|Um pedaço de bolo.
+offer|If you offer something, you give it or say it is available for someone to take.|She offered me help.|I accepted the offer.|The offer was too good.|Ela me ofereceu ajuda.|Aceitei a oferta.|A oferta era boa demais.
+office|An office is a room or building where people work at desks.|She works in an office.|The office is downtown.|I go to the office daily.|Ela trabalha num escritório.|O escritório fica no centro.|Vou ao escritório todo dia.
+official|Something that is official is approved by a person or group with authority.|She got an official letter.|The official meeting is today.|He is an official member.|Ela recebeu uma carta oficial.|A reunião oficial é hoje.|Ele é um membro oficial.
+oil|Oil is a thick liquid fat used in cooking, or the black liquid fuel from the ground.|She cooked with olive oil.|The car needs oil.|Oil is expensive.|Ela cozinhou com azeite.|O carro precisa de óleo.|O óleo é caro.
+old|Something old is not new, and the word also describes a person who has lived many years.|He is an old man.|The house is very old.|I like old music.|Ele é um homem idoso.|A casa é muito velha.|Gosto de música antiga.
+olive|An olive is a small green or black fruit with a seed, eaten or pressed for oil.|She ate an olive.|I like olives on pizza.|The olive is bitter.|Ela comeu uma azeitona.|Gosto de azeitona na pizza.|A azeitona é amarga.
+on|You use on to say that something touches the top of another thing, or that it is working.|The book is on the table.|Turn the light on.|The show is on now.|O livro está na mesa.|Acenda a luz.|O show está passando agora.
+one|One is the first number, or a single thing or person.|I have one dog.|She gave me one.|One is enough.|Tenho um cachorro.|Ela me deu um.|Um é suficiente.
+online|Something that is online is connected to the internet and can be reached there.|She works online.|I bought it online.|The class is online.|Ela trabalha online.|Comprei pela internet.|A aula é online.
+only|You use only to mean just, or no more than the thing mentioned.|I only have one dollar.|She only eats vegetables.|There is only one left.|Só tenho um dólar.|Ela só come vegetais.|Só sobrou um.
+open|To open means to make something not closed, and the word also describes it when it is not shut.|Open the door, please.|She opened the window.|The store is open.|Abra a porta, por favor.|Ela abriu a janela.|A loja está aberta.
+operate|If you operate a machine, you make it work or control it.|She operates the machine.|He operated the computer.|I cannot operate this.|Ela opera a máquina.|Ele operou o computador.|Não consigo operar isso.
+opponent|An opponent is the person or team you play or fight against.|She beat her opponent.|He faced a strong opponent.|The opponent scored first.|Ela venceu a adversária.|Ele enfrentou um adversário forte.|O adversário marcou primeiro.
+opportunity|An opportunity is a chance to do something good or useful.|This is a great opportunity.|She got an opportunity to travel.|Take the opportunity.|Esta é uma ótima oportunidade.|Ela teve uma oportunidade de viajar.|Aproveite a oportunidade.
+opposite|Something that is opposite is completely different or faces the other way.|North is the opposite of south.|She has the opposite opinion.|They live on opposite sides.|Norte é o oposto de sul.|Ela tem a opinião oposta.|Eles moram em lados opostos.
+or|You use or to give a choice between different things.|Tea or coffee?|You can go or stay.|Is it red or blue?|Chá ou café?|Você pode ir ou ficar.|É vermelho ou azul?
+orange|An orange is a round sweet fruit, and the word also names its color.|She peeled an orange.|I like orange juice.|The orange is sweet.|Ela descascou uma laranja.|Gosto de suco de laranja.|A laranja é doce.
+orbit|An orbit is the path a planet or a satellite takes around a larger body in space.|The moon orbits the earth.|The satellite is in orbit.|They launched into orbit.|A lua orbita a Terra.|O satélite está em órbita.|Eles lançaram para a órbita.
+order|An order is a request for something to be made or sent, or the way things follow each other.|She placed an order for pizza.|The order arrived on time.|Put the numbers in order.|Ela fez um pedido de pizza.|O pedido chegou na hora.|Coloque os números em ordem.
+organ|An organ is a part inside the body that does a special job, like the heart.|The heart is an organ.|The organ pumps blood.|She played the organ in church.|O coração é um órgão.|O órgão bombeia sangue.|Ela tocou o órgão na igreja.
+origin|The origin of something is where it comes from or how it started.|What is the origin of the word?|The origin is unknown.|She traced her origin.|Qual é a origem da palavra?|A origem é desconhecida.|Ela rastreou a origem dela.
+original|Something that is original is the first one, not a copy.|This is the original painting.|The original idea was better.|Keep the original copy.|Esta é a pintura original.|A ideia original era melhor.|Guarde a cópia original.
+otherwise|You use otherwise to mean if not, or in a different way.|Hurry up, otherwise we will be late.|Study hard, otherwise you fail.|She thought otherwise.|Anda logo, senão vamos nos atrasar.|Estude bastante, senão você reprova.|Ela pensava o contrário.
+our|You use our to show that something belongs to the group that includes you.|This is our house.|Our team won the game.|That is our car.|Esta é a nossa casa.|Nosso time ganhou o jogo.|Aquele é o nosso carro.
+ourselves|You use ourselves when the people speaking do something to themselves.|We did it ourselves.|We bought ourselves gifts.|We should take care of ourselves.|Fizemos isso nós mesmos.|Compramos presentes para nós mesmos.|Devemos cuidar de nós mesmos.
+outdoor|Something that is outdoor happens or is used in the open air, outside.|She loves outdoor activities.|We had an outdoor party.|Outdoor games are fun.|Ela adora atividades ao ar livre.|Fizemos uma festa ao ar livre.|Jogos ao ar livre são divertidos.
+outer|Something that is outer is on the outside, farther from the center.|The outer layer is hard.|She has an outer coat.|The outer door is locked.|A camada externa é dura.|Ela tem um sobretudo.|A porta externa está trancada.
+outline|An outline is the outer shape of something, or a short summary of main points.|Draw the outline first.|She gave an outline of the plan.|The outline is clear.|Desenhe o contorno primeiro.|Ela deu um resumo do plano.|O contorno está claro.
+outside|Something that is outside is not inside a building or a container.|Wait outside the door.|It is cold outside.|She stood outside.|Espere do lado de fora da porta.|Está frio lá fora.|Ela ficou do lado de fora.
+oven|An oven is a closed box with heat inside, used for cooking food.|Bake the cake in the oven.|The oven is hot.|She turned on the oven.|Asse o bolo no forno.|O forno está quente.|Ela ligou o forno.
+over|You use over to mean above something, across it, or finished.|The plane flew over the sea.|The game is over.|She jumped over the fence.|O avião voou sobre o mar.|O jogo acabou.|Ela pulou por cima da cerca.
+overcome|If you overcome a problem, you defeat it or get past it.|She overcame her fear.|He overcame the challenge.|They overcame the difficulty.|Ela superou o medo dela.|Ele superou o desafio.|Eles superaram a dificuldade.
+overseas|Something that is overseas is in another country across the sea.|She lives overseas.|He works overseas.|They travel overseas often.|Ela mora no exterior.|Ele trabalha no exterior.|Eles viajam para o exterior com frequência.
+owl|An owl is a bird with big eyes that hunts animals at night.|The owl hooted in the dark.|We saw an owl in the tree.|Owls have big eyes.|A coruja ululou no escuro.|Vimos uma coruja na árvore.|Corujas têm olhos grandes.
+own|If something is your own, it belongs to you and nobody else.|She has her own car.|I own this house.|He cooks his own food.|Ela tem carro próprio.|Eu sou dono desta casa.|Ele cozinha a própria comida.
+ox|An ox is a large strong animal like a cow, used for heavy work.|The ox pulled the cart.|Oxen are strong animals.|The ox is very strong.|O boi puxou o carro.|Bois são animais fortes.|O boi é muito forte.
+oyster|An oyster is a sea animal inside a hard shell that some people eat.|She ate an oyster.|Oysters are expensive.|He found a pearl in an oyster.|Ela comeu uma ostra.|Ostras são caras.|Ele achou uma pérola numa ostra.
+pack|If you pack, you put things into a bag or a box to carry or store them.|Pack your bags for the trip.|She packed a lunch box.|He packed the suitcase.|Arrume suas malas para a viagem.|Ela arrumou uma marmita.|Ele arrumou a mala.
+package|A package is a box or a wrapped thing sent by mail or carried.|I received a package today.|She sent a package by mail.|The package was heavy.|Recebi um pacote hoje.|Ela enviou um pacote pelo correio.|O pacote era pesado.
+pad|A pad is a soft flat thing, or a set of paper sheets held together.|Use a pad to write on.|She sat on a pad.|He has a mouse pad.|Use um bloco para escrever.|Ela sentou numa almofada.|Ele tem um mouse pad.
+pain|Pain is the bad feeling you have when part of your body is hurt.|I feel pain in my back.|She cried from pain.|The pain went away.|Sinto dor nas costas.|Ela chorou de dor.|A dor passou.
+paint|If you paint something, you cover it with a colored liquid that dries.|She paints the wall blue.|He paints pictures.|The paint is wet.|Ela pinta a parede de azul.|Ele pinta quadros.|A tinta está molhada.
+painter|A painter is a person who paints pictures or walls.|The painter painted the house.|She is a famous painter.|He hired a painter.|O pintor pintou a casa.|Ela é uma pintora famosa.|Ele contratou um pintor.
+pair|A pair is two things that belong together, like shoes or gloves.|I bought a pair of shoes.|They make a good pair.|The socks are a pair.|Comprei um par de sapatos.|Eles formam um bom par.|As meias são um par.
+pale|Something pale is very light in color, like a white or tired face.|She looks pale today.|The sky was pale blue.|He turned pale with fear.|Ela está pálida hoje.|O céu estava azul-pálido.|Ele ficou pálido de medo.
+pan|A pan is a metal pot with a flat bottom used for cooking.|She cooked eggs in the pan.|The pan is hot.|He washed the pan.|Ela cozinhou ovos na frigideira.|A panela está quente.|Ele lavou a panela.
+pancake|A pancake is a flat round cake cooked in a pan, often eaten for breakfast.|She made pancakes for breakfast.|I like pancakes with syrup.|He ate a stack of pancakes.|Ela fez panquecas no café da manhã.|Gosto de panqueca com calda.|Ele comeu uma pilha de panquecas.
+panel|A panel is a flat board or section, or a group of people who decide something.|The panel discussed the issue.|She sat on the panel.|The panel voted.|O painel discutiu a questão.|Ela participou do painel.|O painel votou.
+pants|Pants are a piece of clothing that covers the legs, or underpants.|She bought new pants.|My pants are too long.|He wore blue pants.|Ela comprou uma calça nova.|Minha calça está comprida demais.|Ele usou uma calça azul.
+parade|A parade is a public procession of people marching to celebrate.|We watched the parade.|The parade was colorful.|She marched in the parade.|Assistimos ao desfile.|O desfile era colorido.|Ela marchou no desfile.
+pardon|If you pardon someone, you forgive them or free them from punishment.|I beg your pardon.|He asked for pardon.|Pardon me for being late.|Peço perdão.|Ele pediu perdão.|Me perdoe pelo atraso.
+parent|A parent is a father or a mother of a child.|She is a good parent.|Parents love their children.|I respect my parents.|Ela é uma boa mãe.|Pais amam seus filhos.|Respeito meus pais.
+parking|Parking is a place where you can leave your car.|There is parking nearby.|I found a parking spot.|Parking is free here.|Tem estacionamento perto.|Achei uma vaga de estacionamento.|O estacionamento é grátis aqui.
+part|A part is one piece or section of something larger.|This is part of the book.|She played a part in the movie.|He broke a part.|Isto é parte do livro.|Ela fez um papel no filme.|Ele quebrou uma peça.
+party|A party is a celebration with friends, or a political group.|We had a birthday party.|She joined a political party.|The party was fun.|Fizemos uma festa de aniversário.|Ela entrou num partido político.|A festa foi divertida.
+pass|If you pass, you go by something, you succeed at a test, or you hand something over.|She passed the test.|He passed me the salt.|I passed the exam.|Ela passou na prova.|Ele me passou o sal.|Passei no exame.
+passenger|A passenger is a person traveling in a vehicle who is not driving it.|The passenger got off the bus.|She is a passenger.|He helped the passenger.|O passageiro desceu do ônibus.|Ela é passageira.|Ele ajudou o passageiro.
+password|A password is a secret word you enter to open an account or device.|Type your password.|She forgot her password.|The password is secret.|Digite sua senha.|Ela esqueceu a senha dela.|A senha é secreta.
+pasta|Pasta is food made from flour, like spaghetti or noodles.|I love pasta for dinner.|She cooked pasta.|He ate a bowl of pasta.|Adoro massa no jantar.|Ela cozinhou macarrão.|Ele comeu um prato de massa.
+paste|If you paste something, you stick it with glue, and the soft wet mixture has the same name.|Paste the photo here.|She made a paste of flour.|The paste is sticky.|Cole a foto aqui.|Ela fez uma pasta de farinha.|A pasta é grudenta.
+pat|If you pat something, you touch it lightly with your flat hand.|She patted the dog.|He patted me on the back.|I gave him a pat.|Ela deu tapinhas no cachorro.|Ele deu um tapinha nas minhas costas.|Dei um tapinha nele.
+path|A path is a small road or track made for walking.|Follow the path to the lake.|The path is muddy.|She walked along the path.|Siga a trilha até o lago.|A trilha está lamacenta.|Ela caminhou pela trilha.
+patient|Someone patient can wait calmly, and the word also names a person getting medical care.|Be patient with me.|The patient is recovering.|She is a patient teacher.|Tenha paciência comigo.|O paciente está se recuperando.|Ela é uma professora paciente.
+patio|A patio is a flat area outside a house where people sit.|We had coffee on the patio.|The patio has chairs.|She sat on the patio.|Tomamos café no pátio.|O pátio tem cadeiras.|Ela sentou no pátio.
+pause|If you pause, you stop doing something for a short time.|Pause the video.|She paused for a moment.|Take a pause.|Pause o vídeo.|Ela fez uma pausa por um momento.|Faça uma pausa.
+paw|A paw is the foot of an animal like a dog or cat.|The cat has soft paws.|She washed the dog's paws.|The lion has big paws.|O gato tem patas macias.|Ela lavou as patas do cachorro.|O leão tem patas grandes.
+payment|A payment is the act of paying, or the money paid.|Make the payment today.|She received payment.|The payment was late.|Faça o pagamento hoje.|Ela recebeu o pagamento.|O pagamento atrasou.
+pea|A pea is a small round green seed eaten as a vegetable.|She ate peas with dinner.|I like green peas.|The peas are fresh.|Ela comeu ervilhas no jantar.|Gosto de ervilhas verdes.|As ervilhas estão frescas.
+peaceful|A place or time that is peaceful is calm and quiet, without fighting.|The park is peaceful.|She has a peaceful life.|The night was peaceful.|O parque é tranquilo.|Ela tem uma vida tranquila.|A noite foi tranquila.
+peak|The peak is the pointed top of a mountain or the highest point of something.|We reached the peak.|The peak is high.|She stood on the peak.|Chegamos ao pico.|O pico é alto.|Ela ficou de pé no pico.
+pear|A pear is a sweet fruit, wider at the bottom than at the top.|She ate a pear.|I bought pears at the market.|The pear is juicy.|Ela comeu uma pêra.|Comprei pêras no mercado.|A pêra é suculenta.
+pearl|A pearl is a small round white jewel that grows inside an oyster.|She wore a pearl necklace.|The pearl is valuable.|He found a pearl.|Ela usou um colar de pérolas.|A pérola é valiosa.|Ele achou uma pérola.
+pedal|A pedal is a lever you push with your foot to make a machine work.|Push the pedal to go faster.|She pedals her bike.|The pedal is broken.|Pise no pedal para ir mais rápido.|Ela pedala a bicicleta dela.|O pedal está quebrado.
+peep|If you peep, you look quickly or secretly at something.|She peeped through the window.|He peeped at the paper.|I took a peep.|Ela espiou pela janela.|Ele deu uma espiada no papel.|Dei uma espiadinha.
+pencil|A pencil is a tool with a thin stick inside that makes marks you can erase.|She wrote with a pencil.|Sharpen the pencil.|The pencil is on the desk.|Ela escreveu com um lápis.|Aponte o lápis.|O lápis está na mesa.
+penny|A penny is a small coin worth one cent, one hundredth of a dollar.|I found a penny on the floor.|She saved every penny.|It costs a penny.|Achei um centavo no chão.|Ela economizou cada centavo.|Custa um centavo.
+people|People are human beings, more than one person together in a group.|Many people came to the party.|People like to travel.|She met new people.|Muitas pessoas vieram à festa.|As pessoas gostam de viajar.|Ela conheceu pessoas novas.
+per|You use per to mean for each, like ten dollars an hour.|It costs five dollars per day.|She earns twenty per hour.|Per person, it is cheap.|Custa cinco dólares por dia.|Ela ganha vinte por hora.|Por pessoa, é barato.
+perfect|Something that is perfect has no mistakes and is as good as possible.|The day was perfect.|She has perfect timing.|Practice makes perfect.|O dia foi perfeito.|Ela tem um timing perfeito.|A prática leva à perfeição.
+perfume|Perfume is a liquid that smells good that people put on their skin.|She wears perfume.|I bought perfume for her.|The perfume smells nice.|Ela usa perfume.|Comprei perfume para ela.|O perfume tem um cheiro bom.
+perhaps|You use perhaps to mean maybe, that something might be true.|Perhaps we can go tomorrow.|She will come perhaps.|Perhaps it is true.|Talvez a gente possa ir amanhã.|Ela talvez venha.|Talvez seja verdade.
+permanent|Something that is permanent lasts forever and does not change.|The change is permanent.|She has a permanent job.|The stain is permanent.|A mudança é permanente.|Ela tem um emprego permanente.|A mancha é permanente.
+permit|To permit means to allow something, and the paper that allows it has the same name.|She has a permit to drive.|The permit is valid.|They permitted entry.|Ela tem permissão para dirigir.|A permissão é válida.|Eles permitiram a entrada.
+personal|Something that is personal is about you alone or is private.|This is personal information.|She keeps personal items safe.|It is a personal matter.|Esta é informação pessoal.|Ela guarda itens pessoais em segurança.|É um assunto pessoal.
+personality|Your personality is the way you are, how you act and feel.|She has a strong personality.|His personality is friendly.|Personality matters.|Ela tem uma personalidade forte.|A personalidade dele é amigável.|Personalidade importa.
+petrol|Petrol is the fuel that makes cars run, also called gasoline.|Put petrol in the car.|Petrol is expensive here.|We need more petrol.|Coloque gasolina no carro.|Gasolina é cara aqui.|Precisamos de mais gasolina.
+phase|A phase is one stage in a process or period of time.|She is in a new phase.|The project has phases.|This phase will pass.|Ela está numa fase nova.|O projeto tem fases.|Esta fase vai passar.
+photo|A photo is a picture made with a camera, a photograph.|She took a photo of me.|I have a photo album.|The photo is beautiful.|Ela tirou uma foto minha.|Tenho um álbum de fotos.|A foto é linda.
+photograph|A photograph is a picture made with a camera, saved on paper or screen.|She took a photograph.|I keep old photographs.|The photograph is old.|Ela tirou uma fotografia.|Guardo fotografias antigas.|A fotografia é antiga.
+physical|Something that is physical is about the body or about real things you can touch.|Exercise is physical.|She has a physical job.|The physical test is hard.|Exercício é físico.|Ela tem um trabalho físico.|O teste físico é difícil.
+pick|If you pick something, you choose it or take it with your fingers.|Pick a card.|She picked the best one.|I picked flowers.|Escolha uma carta.|Ela escolheu o melhor.|Colhi flores.
+picture|A picture is a photo, a drawing, or an image.|Look at this picture.|She drew a picture.|The picture is on the wall.|Olhe esta foto.|Ela fez um desenho.|O quadro está na parede.
+pie|A pie is a baked dish with pastry on top or bottom and fruit or meat inside.|She baked an apple pie.|I like cherry pie.|The pie is hot.|Ela assou uma torta de maçã.|Gosto de torta de cereja.|A torta está quente.
+pig|A pig is a farm animal kept for meat like bacon and ham.|The pig ate the food.|She has a pet pig.|The pig is fat.|O porco comeu a comida.|Ela tem um porco de estimação.|O porco é gordo.
+pile|A pile is a heap of things lying on top of each other.|There is a pile of books.|She made a pile of clothes.|The pile is high.|Tem uma pilha de livros.|Ela fez uma pilha de roupas.|A pilha está alta.
+pillar|A pillar is a tall strong column that holds up part of a building.|The pillar holds the roof.|She leaned on the pillar.|The pillar is strong.|O pilar segura o telhado.|Ela se encostou no pilar.|O pilar é forte.
+pillow|A pillow is a soft bag you put your head on to sleep.|She slept on a soft pillow.|I bought a new pillow.|The pillow is comfortable.|Ela dormiu num travesseiro macio.|Comprei um travesseiro novo.|O travesseiro é confortável.
+pin|A pin is a small pointed piece of metal used to hold things together.|She put a pin in the map.|I found a pin on the floor.|The pin is sharp.|Ela colocou um alfinete no mapa.|Achei um alfinete no chão.|O alfinete é pontiagudo.
+pine|A pine is a tree with thin sharp leaves that stays green all year.|The pine tree is tall.|She planted a pine.|Pine smells nice.|O pinheiro é alto.|Ela plantou um pinheiro.|Pinheiro tem um cheiro bom.
+pink|Pink is a light red color, like some flowers and cotton candy.|She likes pink clothes.|The flower is pink.|Her dress is pink.|Ela gosta de roupas cor-de-rosa.|A flor é rosa.|O vestido dela é rosa.
+pint|A pint is a unit for measuring liquid, about half a liter.|She drank a pint of milk.|He bought a pint of beer.|The pint is half empty.|Ela bebeu meio litro de leite.|Ele comprou meio litro de cerveja.|O copo está meio vazio.
+pirate|A pirate is a person who attacks ships at sea and steals from them.|The pirate has a ship.|Kids dress as pirates.|Pirates hid treasure.|O pirata tem um navio.|Crianças se vestem de piratas.|Piratas esconderam tesouro.
+pitch|A pitch is the high or low level of a sound, or the act of throwing a ball.|The pitch was too high.|She pitched the ball.|He sang on pitch.|O tom estava alto demais.|Ela arremessou a bola.|Ele cantou afinado.
+pizza|A pizza is a flat round bread covered with tomato, cheese, and toppings.|We ordered pizza for dinner.|I love pizza.|She made homemade pizza.|Pedimos pizza para o jantar.|Adoro pizza.|Ela fez pizza caseira.
+plain|Something plain is simple, without decoration, and the word also names flat open land.|She wore a plain dress.|The plain is wide.|It is plain to see.|Ela usou um vestido simples.|A planície é ampla.|É fácil de perceber.
+plan|If you plan, you think about what you will do before you do it.|We have a plan for the weekend.|She made a plan.|Plan your day.|Temos um plano para o fim de semana.|Ela fez um plano.|Planeje seu dia.
+planet|A planet is a large round body in space that moves around a star.|Earth is a planet.|We live on a planet.|Mars is a planet.|A Terra é um planeta.|Vivemos num planeta.|Marte é um planeta.
+plastic|Plastic is a common material that is easy to shape and does not rot.|This bag is plastic.|She bought plastic cups.|Plastic is cheap.|Esta sacola é de plástico.|Ela comprou copos de plástico.|Plástico é barato.
+platform|A platform is a raised flat surface to stand on, or a software system.|The train is at the platform.|She stood on the platform.|The platform is new.|O trem está na plataforma.|Ela ficou de pé na plataforma.|A plataforma é nova.
+play|If you play, you do something for fun, or you perform music or a role.|Kids play outside.|She plays soccer.|He plays the guitar.|Crianças brincam lá fora.|Ela joga futebol.|Ele toca violão.
+playground|A playground is an outdoor area with equipment where children play.|The kids are at the playground.|She pushed the swing at the playground.|The playground is safe.|As crianças estão no parquinho.|Ela empurrou o balanço no parquinho.|O parquinho é seguro.
+please|You say please to be polite when you ask for something.|Pass the salt, please.|Please come in.|She said please.|Passe o sal, por favor.|Por favor, entre.|Ela disse por favor.
+pleasure|Pleasure is a feeling of happiness or enjoyment that something gives.|It was a pleasure to meet you.|She finds pleasure in reading.|The trip was a pleasure.|Foi um prazer conhecer você.|Ela encontra prazer na leitura.|A viagem foi um prazer.
+plenty|Plenty means a lot of something, more than enough for what is needed.|We have plenty of food.|She has plenty of time.|There is plenty for everyone.|Temos comida de sobra.|Ela tem tempo de sobra.|Tem bastante para todos.
+plug|A plug is the device at the end of a cord that connects to electricity.|Plug in the charger.|The plug is in the wall.|She pulled out the plug.|Ligue o carregador na tomada.|O plugue está na parede.|Ela tirou o plugue da tomada.
+plumber|A plumber is a person whose job is to fix water pipes and toilets.|Call a plumber.|The plumber fixed the sink.|She is a plumber.|Chame um encanador.|O encanador consertou a pia.|Ela é encanadora.
+pocket|A pocket is a small bag sewn into clothes for holding things.|Put the key in your pocket.|She has a pocket knife.|My pocket is empty.|Coloque a chave no bolso.|Ela tem um canivete.|Meu bolso está vazio.
+poem|A poem is a piece of writing with short rhythmic lines.|She wrote a poem.|I like this poem.|The poem is short.|Ela escreveu um poema.|Gosto deste poema.|O poema é curto.
+poetry|Poetry is poems considered as an art form of writing.|She studies poetry.|Poetry is beautiful.|He writes poetry.|Ela estuda poesia.|Poesia é bonita.|Ele escreve poesia.
+poison|Poison is a substance that can kill or badly hurt a living thing.|This is a poison.|She drank poison by accident.|Poison is dangerous.|Isto é um veneno.|Ela bebeu veneno por acidente.|Veneno é perigoso.
+polar|Something that is polar is about the North Pole or the South Pole.|Polar bears live in cold places.|The polar region is icy.|It has polar climate.|Ursos polares vivem em lugares frios.|A região polar é gelada.|Tem clima polar.
+pole|A pole is a long thin stick, or one of the two ends of the Earth.|The flag is on a pole.|He climbed the pole.|The pole is tall.|A bandeira está num mastro.|Ele subiu no mastro.|O mastro é alto.
+policy|A policy is a rule or plan that a government or company follows.|The company has a policy.|She follows the policy.|The policy changed.|A empresa tem uma política.|Ela segue a política.|A política mudou.
+polite|Someone who is polite speaks and acts in a nice respectful way.|Be polite to others.|She is very polite.|He gave a polite answer.|Seja educado com os outros.|Ela é muito educada.|Ele deu uma resposta educada.
+poll|A poll is a survey that asks many people their opinion.|The poll showed a tie.|She answered the poll.|The poll is closed.|A pesquisa mostrou um empate.|Ela respondeu à pesquisa.|A pesquisa está encerrada.
+pollution|Pollution is dirt and chemicals in the air or water that harm nature.|Pollution is a problem.|She fights pollution.|The city has pollution.|Poluição é um problema.|Ela combate a poluição.|A cidade tem poluição.
+pony|A pony is a small horse, often kept for children to ride.|She rides a pony.|The pony is cute.|He bought a pony.|Ela anda num pônei.|O pônei é fofo.|Ele comprou um pônei.
+poor|Someone who is poor has little money to live on.|They are poor.|She helps poor people.|He is a poor student.|Eles são pobres.|Ela ajuda pessoas pobres.|Ele é um aluno pobre.
+popcorn|Popcorn is corn seeds that pop open and grow big when heated.|We ate popcorn at the movies.|She made popcorn.|I like butter popcorn.|Comemos pipoca no cinema.|Ela fez pipoca.|Gosto de pipoca com manteiga.
+population|The population is the number of people living in a place.|The population is growing.|She studies the population.|The city has a large population.|A população está crescendo.|Ela estuda a população.|A cidade tem uma população grande.
+porch|A porch is a covered area at the entrance of a house.|We sat on the porch.|The porch is nice.|She read on the porch.|Sentamos na varanda.|A varanda é legal.|Ela leu na varanda.
+port|A port is a place where ships arrive and leave.|The ship arrived at the port.|She works at the port.|The port is busy.|O navio chegou ao porto.|Ela trabalha no porto.|O porto está movimentado.
+portion|A portion is a part or share of something, like food on a plate.|She ate a small portion.|Divide it into portions.|The portion is enough.|Ela comeu uma porção pequena.|Divida em porções.|A porção é suficiente.
+pose|If you pose, you stand or sit in a position for a photo or drawing.|She posed for the camera.|He posed for the picture.|The model posed.|Ela posou para a câmera.|Ele posou para a foto.|A modelo posou.
+position|A position is a place where something is, or a job, or a way of standing.|She is in a good position.|He took the position.|The position is open.|Ela está numa boa posição.|Ele aceitou o cargo.|A vaga está aberta.
+possess|If you possess something, you own it or have it.|She possesses great skill.|He possesses a car.|They possess land.|Ela possui grande habilidade.|Ele possui um carro.|Eles possuem terras.
+possibly|You use possibly to mean maybe or in any possible way.|She might possibly come.|Possibly, it is true.|He possibly forgot.|Ela talvez venha.|Possivelmente, é verdade.|Ele possivelmente esqueceu.
+postcard|A postcard is a card with a picture that you send by mail without an envelope.|She sent a postcard.|I got a postcard.|The postcard has a picture.|Ela mandou um cartão-postal.|Recebi um cartão-postal.|O cartão-postal tem uma foto.
+poster|A poster is a large printed picture or notice put on a wall.|She hung a poster of her favorite band.|The poster shows a movie ad.|He put a poster on the wall.|Ela pendurou um pôster da banda favorita dela.|O pôster mostra um anúncio de filme.|Ele colocou um pôster na parede.
+potato|A potato is a round vegetable that grows under the ground.|She boiled the potato for dinner.|I like baked potato.|The potato is cheap.|Ela cozinhou a batata para o jantar.|Gosto de batata assada.|A batata é barata.
+pour|If you pour, you make a liquid flow out of a container.|Pour the milk into the glass.|She poured water slowly.|He poured coffee into cups.|Despeje o leite no copo.|Ela despejou água devagar.|Ele serviu café nas xícaras.
+power|Power is the ability to control things or the energy that makes machines work.|He has power over people.|Electricity is a kind of power.|She wants more power.|Ele tem poder sobre as pessoas.|Eletricidade é um tipo de energia.|Ela quer mais poder.
+powerful|Something that is powerful is very strong or has a lot of control.|The king is powerful.|She has a powerful voice.|A powerful storm came.|O rei é poderoso.|Ela tem uma voz potente.|Veio uma tempestade forte.
+practice|If you practice, you do something again and again to get better at it.|Practice makes perfect.|She practices piano daily.|I need more practice.|A prática leva à perfeição.|Ela pratica piano todo dia.|Preciso de mais prática.
+pray|If you pray, you talk to God or a god.|She prays every night.|He prayed for health.|They prayed together.|Ela reza toda noite.|Ele rezou pela saúde.|Eles rezaram juntos.
+precious|Something that is precious is very valuable or loved a lot.|Gold is precious.|She keeps her precious ring safe.|Time is precious.|Ouro é precioso.|Ela guarda o anel precioso dela em segurança.|Tempo é precioso.
+predict|If you predict something, you say what you think will happen before it does.|I predict rain tomorrow.|She predicted the winner.|He predicted the storm.|Prevejo chuva amanhã.|Ela previu o vencedor.|Ele previu a tempestade.
+pregnant|A woman who is pregnant has a baby growing inside her body.|She is pregnant.|My sister is pregnant.|A pregnant woman needs rest.|Ela está grávida.|Minha irmã está grávida.|Uma mulher grávida precisa de descanso.
+present|A present is a gift, and the word also means the time now.|She gave me a present.|The present is wrapped.|He is present today.|Ela me deu um presente.|O presente está embrulhado.|Ele está presente hoje.
+president|A president is the leader of a country or an organization.|The president gave a speech.|She voted for the president.|He became president.|O presidente fez um discurso.|Ela votou no presidente.|Ele virou presidente.
+press|If you press something, you push it, and the newspapers and news media have the same name.|Press the button to start.|She pressed the clothes.|The press asked questions.|Aperte o botão para começar.|Ela passou as roupas.|A imprensa fez perguntas.
+pretend|If you pretend, you act as if something is true when it is not.|She pretended to be sick.|He pretended to sleep.|Do not pretend.|Ela fingiu estar doente.|Ele fingiu estar dormindo.|Não finja.
+prevent|If you prevent something, you stop it from happening at all.|Wash hands to prevent disease.|She prevented the accident.|He prevented the fire.|Lave as mãos para prevenir doenças.|Ela evitou o acidente.|Ele evitou o incêndio.
+price|The price of something is how much money it costs.|What is the price?|The price is high.|She checked the price.|Qual é o preço?|O preço é alto.|Ela conferiu o preço.
+pride|Pride is the good feeling you have about what you or someone you love did.|She felt pride in her work.|He took pride in his son.|Pride is important.|Ela sentiu orgulho do trabalho dela.|Ele tinha orgulho do filho.|Orgulho é importante.
+primary|Something that is primary is the first or most important.|This is the primary color.|She is in primary school.|The primary goal is clear.|Esta é a cor primária.|Ela está no ensino fundamental.|O objetivo principal está claro.
+prince|A prince is the son of a king or queen.|The prince married the princess.|He is a prince.|The prince rode a horse.|O príncipe se casou com a princesa.|Ele é um príncipe.|O príncipe montou um cavalo.
+principal|The principal is the head of a school, and the word also means most important.|The principal spoke to students.|She is the principal.|The principal reason is clear.|O diretor falou com os alunos.|Ela é a diretora.|A razão principal está clara.
+print|If you print, you put words or pictures on paper with a machine.|Print the document.|She printed the photo.|He printed the report.|Imprima o documento.|Ela imprimiu a foto.|Ele imprimiu o relatório.
+printer|A printer is a machine that puts words and pictures on paper.|The printer is out of paper.|She bought a new printer.|The printer broke.|A impressora está sem papel.|Ela comprou uma impressora nova.|A impressora quebrou.
+prisoner|A prisoner is a person kept in prison against their will.|The prisoner escaped.|He is a prisoner.|They released the prisoner.|O prisioneiro escapou.|Ele é um prisioneiro.|Eles soltaram o prisioneiro.
+prize|A prize is a reward given to someone for winning or doing well.|She won a prize.|He got a prize for writing.|The prize is a trophy.|Ela ganhou um prêmio.|Ele ganhou um prêmio por escrita.|O prêmio é um troféu.
+probably|You use probably to mean that something is likely to be true.|She will probably come.|It is probably true.|He probably forgot.|Ela provavelmente virá.|Provavelmente é verdade.|Ele provavelmente esqueceu.
+problem|A problem is a difficulty or trouble that needs to be solved.|We have a problem.|She solved the problem.|There is no problem.|Temos um problema.|Ela resolveu o problema.|Não há problema.
+produce|If you produce something, you make it or grow it.|The farm produces milk.|She produces results.|He produces videos.|A fazenda produz leite.|Ela produz resultados.|Ele produz vídeos.
+production|Production is the act of making or growing things for use or sale.|The factory increased production.|Production is slow.|She works in production.|A fábrica aumentou a produção.|A produção está lenta.|Ela trabalha na produção.
+professor|A professor is a teacher who works at a university.|She is a professor.|He became a professor.|The professor teaches math.|Ela é professora.|Ele virou professor.|O professor ensina matemática.
+profile|A profile is a short description of a person, or the side view of a face.|She updated her profile.|The profile has a photo.|His profile is public.|Ela atualizou o perfil dela.|O perfil tem uma foto.|O perfil dele é público.
+program|A program is a set of instructions for a computer, or a plan of activities.|She watched a TV program.|The program is useful.|He wrote a computer program.|Ela assistiu um programa de TV.|O programa é útil.|Ele escreveu um programa de computador.
+project|A project is a planned piece of work that takes time.|We are doing a project.|The project is due soon.|She finished the project.|Estamos fazendo um projeto.|O projeto vence em breve.|Ela terminou o projeto.
+promote|If you promote something, you advertise it, or you move someone to a higher rank.|They promoted the movie.|She was promoted to manager.|He promoted the product.|Eles promoveram o filme.|Ela foi promovida a gerente.|Ele promoveu o produto.
+pronounce|If you pronounce a word, you say its sounds correctly.|How do you pronounce it?|She pronounced the name.|He pronounced the word.|Como se pronuncia isso?|Ela pronunciou o nome.|Ele pronunciou a palavra.
+proper|Something that is proper is correct or suitable for the situation.|Use proper grammar.|She wore proper clothes.|The proper way is safe.|Use gramática correta.|Ela usou roupas adequadas.|O jeito certo é seguro.
+protect|If you protect something, you keep it safe from harm.|She protected the baby.|The police protect us.|He protects his family.|Ela protegeu o bebê.|A polícia nos protege.|Ele protege a família dele.
+protein|Protein is the part of food that builds and repairs the body.|Eat protein after exercise.|Eggs have protein.|She needs more protein.|Coma proteína depois do exercício.|Ovos têm proteína.|Ela precisa de mais proteína.
+protest|If you protest, you speak or act publicly against something.|They protested the war.|She joined the protest.|He protested loudly.|Eles protestaram contra a guerra.|Ela entrou no protesto.|Ele protestou em voz alta.
+prove|If you prove something, you show that it is true.|She proved her innocence.|He proved the theory.|Can you prove it?|Ela provou a inocência dela.|Ele provou a teoria.|Você consegue provar?
+province|A province is one of the large parts that some countries are divided into.|She lives in a province.|The province is large.|He visited the province.|Ela mora numa província.|A província é grande.|Ele visitou a província.
+publish|If you publish something, you print and sell it or make it public.|She published a book.|He published an article.|They publish newspapers.|Ela publicou um livro.|Ele publicou um artigo.|Eles publicam jornais.
+pudding|Pudding is a sweet soft dessert eaten at the end of a meal.|She made pudding.|I like chocolate pudding.|The pudding is creamy.|Ela fez pudim.|Gosto de pudim de chocolate.|O pudim é cremoso.
+pull|If you pull something, you move it toward you using your hands.|Pull the door open.|She pulled the rope.|He pulled the cart.|Puxe a porta para abrir.|Ela puxou a corda.|Ele puxou o carrinho.
+pumpkin|A pumpkin is a large round orange vegetable with a hard skin.|She carved a pumpkin.|We ate pumpkin pie.|The pumpkin is big.|Ela esculpiu uma abóbora.|Comemos torta de abóbora.|A abóbora é grande.
+punish|If you punish someone, you make them suffer for doing something wrong.|The teacher punished him.|She was punished for lying.|He punished the child.|A professora o puniu.|Ela foi punida por mentir.|Ele puniu a criança.
+puppet|A puppet is a toy figure that you move with your hand or strings.|She played with a puppet.|The puppet show was fun.|He made a puppet.|Ela brincou com um fantoche.|O show de fantoches foi divertido.|Ele fez um fantoche.
+puppy|A puppy is a baby dog that is young and playful.|The puppy is cute.|She adopted a puppy.|He played with the puppy.|O filhote de cachorro é fofo.|Ela adotou um filhote.|Ele brincou com o filhote.
+pure|Something that is pure is not mixed with anything else.|This is pure gold.|She is pure of heart.|The water is pure.|Isto é ouro puro.|Ela tem um coração puro.|A água é pura.
+purpose|The purpose of something is the reason for doing or making it.|What is the purpose?|She has a clear purpose.|The purpose is to help.|Qual é o propósito?|Ela tem um propósito claro.|O propósito é ajudar.
+push|If you push something, you move it away from you.|Push the door open.|She pushed the cart.|He pushed the button.|Empurre a porta para abrir.|Ela empurrou o carrinho.|Ele apertou o botão.
+put|If you put something somewhere, you place it there with your hands.|Put the book on the table.|She put on her coat.|He put the key away.|Coloque o livro na mesa.|Ela vestiu o casaco.|Ele guardou a chave.
+pyramid|A pyramid is a shape with a square base and sides that meet at a point.|The pyramid is ancient.|We saw a pyramid.|She built a pyramid.|A pirâmide é antiga.|Vimos uma pirâmide.|Ela construiu uma pirâmide.
+queen|A queen is a woman who rules a country or is married to a king.|The queen is powerful.|She is a queen.|The queen waved.|A rainha é poderosa.|Ela é uma rainha.|A rainha acenou.
+quick|Something that is quick is fast or takes a short time.|Take a quick shower.|She gave a quick answer.|He is quick to learn.|Tome um banho rápido.|Ela deu uma resposta rápida.|Ele aprende rápido.
+quickly|If something is done quickly, it is done fast and in a short time.|She ran quickly.|He finished quickly.|Come quickly.|Ela correu rápido.|Ele terminou rapidamente.|Venha rápido.
+quietly|If something is done quietly, it is done with little sound.|She spoke quietly.|He entered quietly.|Walk quietly.|Ela falou baixinho.|Ele entrou em silêncio.|Ande em silêncio.
+quite|You use quite to mean very or fairly, depending on the word after it.|She is quite smart.|It is quite cold.|He is quite tall.|Ela é bem esperta.|Está bem frio.|Ele é bem alto.
+rabbit|A rabbit is a small animal with long ears that hops.|The rabbit hopped away.|She has a pet rabbit.|Rabbits eat carrots.|O coelho saiu pulando.|Ela tem um coelho de estimação.|Coelhos comem cenouras.
+race|A race is a competition in which people try to be the fastest.|She won the race.|He ran a race.|The race was close.|Ela venceu a corrida.|Ele correu uma corrida.|A corrida foi disputada.
+rail|A rail is a metal bar you can hold, or the track a train runs on.|Hold the rail.|She sat on the rail.|The rail is cold.|Segure o corrimão.|Ela sentou no corrimão.|O corrimão está frio.
+railway|A railway is the track and system that trains run on.|The railway is long.|She traveled by railway.|The railway crosses the town.|A ferrovia é longa.|Ela viajou de trem.|A ferrovia atravessa a cidade.
+rainbow|A rainbow is a band of colors that appears in the sky after rain.|We saw a rainbow.|The rainbow has seven colors.|She drew a rainbow.|Vimos um arco-íris.|O arco-íris tem sete cores.|Ela desenhou um arco-íris.
+raincoat|A raincoat is a coat made to keep you dry in the rain.|Wear a raincoat.|She bought a raincoat.|The raincoat is yellow.|Use uma capa de chuva.|Ela comprou uma capa de chuva.|A capa de chuva é amarela.
+raise|If you raise something, you lift it up or make it bigger.|Raise your hand.|She raised the child.|They raised the price.|Levante a mão.|Ela criou a criança.|Eles aumentaram o preço.
+rank|A rank is a position or level in a group or an army.|She has a high rank.|He improved his rank.|The rank is important.|Ela tem uma patente alta.|Ele melhorou a classificação dele.|A patente é importante.
+rare|Something rare is not common, and meat that is barely cooked has the same name.|This is a rare bird.|She found a rare coin.|The disease is rare.|Este é um pássaro raro.|Ela achou uma moeda rara.|A doença é rara.
+rarely|If something happens rarely, it does not happen often at all.|She rarely eats out.|He rarely complains.|I rarely see him.|Ela raramente come fora.|Ele raramente reclama.|Raramente vejo ele.
+rate|A rate is a speed, a price, or a measure of how often something happens.|The rate is low.|She has a high heart rate.|Check the rate.|A taxa é baixa.|Ela tem batimento cardíaco alto.|Confira a taxa.
+raw|Something that is raw has not been cooked or heated.|Eat raw vegetables.|She ate raw fish.|The meat is raw.|Coma vegetais crus.|Ela comeu peixe cru.|A carne está crua.
+reach|If you reach a place, you get to it, or you stretch your arm to touch something.|Reach for the top shelf.|She reached the goal.|He reached the station.|Alcance a prateleira de cima.|Ela alcançou a meta.|Ele chegou à estação.
+react|If you react to something, you answer it with an action or feeling.|She reacted quickly.|He reacted to the news.|I reacted with surprise.|Ela reagiu rápido.|Ele reagiu à notícia.|Reagi com surpresa.
+reader|A reader is a person who reads books or other texts.|She is a fast reader.|The reader enjoyed the book.|He is a reader.|Ela é uma leitora rápida.|O leitor gostou do livro.|Ele é um leitor.
+ready|Someone who is ready is prepared to do something right now.|I am ready to go.|She is ready for school.|Are you ready?|Estou pronto para ir.|Ela está pronta para a escola.|Você está pronto?
+realize|If you realize something, you suddenly understand or become aware of it.|I realized the mistake.|She realized the truth.|He realized he was late.|Percebi o erro.|Ela percebeu a verdade.|Ele percebeu que estava atrasado.
+reason|A reason is why something happens or why someone does something.|What is the reason?|She gave a reason.|There is a reason.|Qual é a razão?|Ela deu uma razão.|Há uma razão.
+receive|If you receive something, you get it from someone who gives or sends it.|She received a gift.|I received an email.|He received the news.|Ela recebeu um presente.|Recebi um e-mail.|Ele recebeu a notícia.
+recently|You use recently to mean a short time ago, not long before now.|She moved here recently.|I saw him recently.|He left recently.|Ela se mudou para cá recentemente.|Vi ele recentemente.|Ele saiu recentemente.
+recipe|A recipe is a set of instructions for cooking a dish.|She followed the recipe.|I have a recipe for cake.|The recipe is easy.|Ela seguiu a receita.|Tenho uma receita de bolo.|A receita é fácil.
+recommend|If you recommend something, you say it is good and worth trying.|I recommend this book.|She recommended the restaurant.|He recommended me.|Recomendo este livro.|Ela recomendou o restaurante.|Ele me recomendou.
+record|A record is a stored fact, or a flat disc of music, or the best result.|Keep a record of expenses.|She broke the record.|He played a record.|Mantenha um registro das despesas.|Ela quebrou o recorde.|Ele tocou um disco.
+recycle|If you recycle something, you use it again instead of throwing it away.|Recycle the bottles.|She recycles paper.|We recycle waste.|Recicle as garrafas.|Ela recicla papel.|Reciclamos o lixo.
+reduce|If you reduce something, you make it smaller or less.|Reduce the speed.|She reduced the price.|He reduced the risk.|Reduza a velocidade.|Ela reduziu o preço.|Ele reduziu o risco.
+reflect|If a surface reflects light, it bounces it back, and to reflect means to think deeply.|The mirror reflects light.|She reflected on the day.|He reflected the sun.|O espelho reflete a luz.|Ela refletiu sobre o dia.|Ele refletiu o sol.
+refresh|If you refresh something, you make it fresh or new again.|Refresh the page.|She refreshed her memory.|A shower refreshes.|Atualize a página.|Ela refrescou a memória.|Um banho refresca.
+refuse|If you refuse something, you say no to it or will not do it.|She refused the offer.|He refused to help.|I refuse to go.|Ela recusou a oferta.|Ele se recusou a ajudar.|Me recuso a ir.
+register|If you register, you sign up or put your name on an official list.|Register for the class.|She registered her name.|He registered online.|Inscreva-se na aula.|Ela registrou o nome dela.|Ele se registrou online.
+regular|Something that is regular is usual, normal, or happens at even times.|She is a regular customer.|He is a regular guy.|The bus is regular.|Ela é cliente frequente.|Ele é um cara comum.|O ônibus é regular.
+relate|If you relate two things, you connect them, or you understand how someone feels.|I relate to the story.|She related the events.|He relates to music.|Me identifico com a história.|Ela relatou os eventos.|Ele se identifica com música.
+relative|A relative is a member of your family, like an aunt or a cousin.|She visited her relative.|He is a close relative.|My relative lives far.|Ela visitou o parente dela.|Ele é um parente próximo.|Meu parente mora longe.
+release|If you release something, you let it go or make it public.|She released the bird.|He released the movie.|They released the report.|Ela soltou o pássaro.|Ele lançou o filme.|Eles divulgaram o relatório.
+religion|A religion is a set of beliefs in God or gods.|She studies religion.|He has a religion.|Religion is important.|Ela estuda religião.|Ele tem uma religião.|Religião é importante.
+rely|If you rely on someone, you depend on them and trust them to help.|I rely on you.|She relies on her family.|He relies on the bus.|Conto com você.|Ela conta com a família dela.|Ele depende do ônibus.
+remark|A remark is a comment, something said about a thing.|She made a kind remark.|He remarked on the weather.|I heard a strange remark.|Ela fez um comentário gentil.|Ele comentou sobre o tempo.|Ouvi um comentário estranho.
+remind|If you remind someone, you help them remember something they might forget.|Remind me to call her.|She reminded me.|He reminded us.|Me lembre de ligar para ela.|Ela me lembrou.|Ele nos lembrou.
+remove|If you remove something, you take it away or take it off.|Remove the shoes.|She removed the stain.|He removed the lid.|Tire os sapatos.|Ela tirou a mancha.|Ele tirou a tampa.
+rent|Rent is the money paid to live in a house, and the verb means to pay to use something.|Pay the rent monthly.|She rents an apartment.|He rented a car.|Pague o aluguel todo mês.|Ela aluga um apartamento.|Ele alugou um carro.
+repeat|If you repeat something, you do it or say it again.|Repeat the word.|She repeated the song.|He repeated the question.|Repita a palavra.|Ela repetiu a música.|Ele repetiu a pergunta.
+reply|If you reply, you answer someone who spoke or wrote to you.|She replied to my email.|He replied quickly.|I waited for a reply.|Ela respondeu meu e-mail.|Ele respondeu rápido.|Esperei por uma resposta.
+reporter|A reporter is a person whose job is to find and report news.|She is a reporter.|The reporter asked questions.|He works as a reporter.|Ela é repórter.|A repórter fez perguntas.|Ele trabalha como repórter.
+request|If you request something, you ask for it in a polite way.|She made a request.|I have a request.|He sent a request.|Ela fez um pedido.|Tenho um pedido.|Ele enviou uma solicitação.
+require|If something requires a thing, it needs it and cannot work without it.|She requires help.|The job requires skill.|It requires patience.|Ela precisa de ajuda.|O trabalho exige habilidade.|Isso exige paciência.
+research|Research is careful study done to find out new facts.|She does research.|He published research.|The research is new.|Ela faz pesquisa.|Ele publicou uma pesquisa.|A pesquisa é nova.
+resident|A resident is a person who lives in a place.|She is a resident of the city.|He is a long-time resident.|The residents complained.|Ela é moradora da cidade.|Ele é morador antigo.|Os moradores reclamaram.
+resolve|If you resolve a problem, you fix it or find an answer to it.|She resolved the issue.|He resolved the conflict.|We resolved it.|Ela resolveu a questão.|Ele resolveu o conflito.|Resolvemos isso.
+resort|A resort is a place where people go on vacation, or the last thing you can use.|We stayed at a resort.|She went to a ski resort.|He resorted to tricks.|Ficamos num resort.|Ela foi a um resort de esqui.|Ele recorreu a truques.
+respect|If you respect someone, you admire them and treat them well.|She respects her parents.|He showed respect.|I have respect for you.|Ela respeita os pais dela.|Ele mostrou respeito.|Tenho respeito por você.
+response|A response is an answer to a question or an action.|She gave a quick response.|I waited for a response.|He had no response.|Ela deu uma resposta rápida.|Esperei por uma resposta.|Ele não teve resposta.
+responsible|Someone who is responsible is in charge of something and can be trusted.|She is responsible for the team.|He is responsible.|Be responsible.|Ela é responsável pelo time.|Ele é responsável.|Seja responsável.
+rest|If you rest, you relax and stop working, and the word also names what remains.|Take a rest.|She rested all day.|The rest is history.|Descanse um pouco.|Ela descansou o dia todo.|O resto é história.
+result|A result is what happens because of something else that happened before.|The result was good.|She got the result.|He waited for the result.|O resultado foi bom.|Ela recebeu o resultado.|Ele esperou pelo resultado.
+return|If you return, you come back to a place or give something back.|She returned home.|He returned the book.|I will return soon.|Ela voltou para casa.|Ele devolveu o livro.|Voltarei em breve.
+review|If you review something, you check it again, and the report judging it has the same name.|She wrote a review.|He reviewed the book.|I gave the movie a good review.|Ela escreveu uma resenha.|Ele avaliou o livro.|Dei uma boa avaliação ao filme.
+reward|A reward is something good you get for doing something well.|She got a reward.|He offered a reward.|The reward is a medal.|Ela ganhou uma recompensa.|Ele ofereceu uma recompensa.|A recompensa é uma medalha.
+ribbon|A ribbon is a thin strip of cloth used to tie or decorate things.|She tied a ribbon.|He wore a ribbon.|The ribbon is red.|Ela amarrou uma fita.|Ele usava uma fita.|A fita é vermelha.
+rich|Someone who is rich has a lot of money and valuable things.|He is very rich.|She married a rich man.|They are rich.|Ele é muito rico.|Ela se casou com um homem rico.|Eles são ricos.
+ride|If you ride, you sit on a horse or in a vehicle and travel.|She rides a bike.|He rode a horse.|I ride the bus.|Ela anda de bicicleta.|Ele montou um cavalo.|Ando de ônibus.
+right|Something that is right is correct, or the side opposite to left.|That is the right answer.|Turn right at the corner.|She is right.|Essa é a resposta certa.|Vire à direita na esquina.|Ela está certa.
+ripe|Fruit that is ripe is ready to eat, fully grown and sweet.|The fruit is ripe.|She picked a ripe mango.|The banana is ripe.|A fruta está madura.|Ela colheu uma manga madura.|A banana está madura.
+risk|A risk is the chance that something dangerous or bad might happen.|It is a risk.|She took a risk.|He avoided the risk.|É um risco.|Ela correu um risco.|Ele evitou o risco.
+road|A road is a hard path that cars and trucks travel on.|The road is long.|She crossed the road.|He drove on the road.|A estrada é longa.|Ela atravessou a rua.|Ele dirigiu na estrada.
+roar|A roar is a very loud deep sound, like a lion makes.|The lion roared loudly.|The crowd roared.|She heard a roar.|O leão rugiu alto.|A multidão rugiu.|Ela ouviu um rugido.
+rob|If someone robs you, they steal money or things from you.|They robbed the bank.|He was robbed at night.|She got robbed.|Eles assaltaram o banco.|Ele foi assaltado à noite.|Ela foi roubada.
+rock|A rock is a hard piece of stone found in the ground or on mountains.|She sat on a rock.|He threw a rock.|The rock is heavy.|Ela sentou numa pedra.|Ele jogou uma pedra.|A pedra é pesada.
+rod|A rod is a long thin stick or bar, often made of metal or wood.|The fishing rod is long.|He used a metal rod.|She held the rod.|A vara de pescar é comprida.|Ele usou uma haste de metal.|Ela segurou a haste.
+role|A role is a part in a play or a job someone has.|She played the lead role.|He has an important role.|What is your role?|Ela fez o papel principal.|Ele tem um papel importante.|Qual é o seu papel?
+roof|The roof is the top covering of a building that keeps out the rain.|The roof is red.|She climbed on the roof.|Rain fell on the roof.|O telhado é vermelho.|Ela subiu no telhado.|A chuva caiu no telhado.
+root|A root is the part of a plant that grows under the ground.|The root holds the plant.|She pulled the root.|Carrots are roots.|A raiz segura a planta.|Ela arrancou a raiz.|Cenouras são raízes.
+rose|A rose is a flower with a sweet smell and a stem that has thorns.|She gave him a rose.|The rose is red.|He bought a rose.|Ela deu uma rosa para ele.|A rosa é vermelha.|Ele comprou uma rosa.
+round|Something that is round has the shape of a circle or a ball.|The table is round.|She has a round face.|Draw a round shape.|A mesa é redonda.|Ela tem um rosto redondo.|Desenhe uma forma redonda.
+route|A route is the way you go to get somewhere.|Take this route.|She knows the route.|The route is short.|Pegue esta rota.|Ela conhece o caminho.|A rota é curta.
+row|A row is a line of things or people side by side.|Sit in the front row.|She planted a row of corn.|He is in row five.|Sente na primeira fileira.|Ela plantou uma fileira de milho.|Ele está na fileira cinco.
+rub|If you rub something, you move your hand over it many times.|She rubbed her eyes.|He rubbed the lamp.|Rub the stain away.|Ela esfregou os olhos.|Ele esfregou a lâmpada.|Esfregue para tirar a mancha.
+rubbish|Rubbish is the things people throw away because they are not wanted.|Put rubbish in the bin.|The rubbish smells.|Throw the rubbish away.|Jogue o lixo na lixeira.|O lixo está fedendo.|Jogue o lixo fora.
+rude|Someone who is rude is not polite to other people.|That was rude.|She was rude to me.|He is rude sometimes.|Isso foi grosseria.|Ela foi grossa comigo.|Ele é grosseiro às vezes.
+ruin|If you ruin something, you destroy it or spoil it completely.|She ruined the cake.|The rain ruined the picnic.|He ruined his shoes.|Ela estragou o bolo.|A chuva estragou o piquenique.|Ele estragou os sapatos dele.
+ruler|A ruler is a tool for measuring and drawing straight lines, or a country's leader.|Use a ruler to draw.|The ruler is long.|She is a ruler.|Use uma régua para desenhar.|A régua é comprida.|Ela é uma governante.
+runner|A runner is a person who runs in a race or for exercise.|She is a fast runner.|He is a marathon runner.|The runner won.|Ela é uma corredora rápida.|Ele é um corredor de maratona.|O corredor venceu.
+rural|Something that is rural is about the countryside, not the city.|She lives in a rural area.|The rural school is small.|He likes rural life.|Ela mora numa área rural.|A escola rural é pequena.|Ele gosta da vida no campo.
+rust|Rust is the red-brown coating that forms on iron when it gets wet.|The bike has rust.|Remove the rust.|Rust is on the gate.|A bicicleta tem ferrugem.|Remova a ferrugem.|Tem ferrugem no portão.
+safe|Something that is safe is not dangerous and cannot hurt you.|This place is safe.|She is safe at home.|Keep it safe.|Este lugar é seguro.|Ela está segura em casa.|Mantenha isso seguro.
+sail|If you sail, you travel on a boat moved by the wind.|They sail the boat.|She sailed across the sea.|He raised the sail.|Eles velejam no barco.|Ela velejou pelo mar.|Ele içou a vela.
+sailor|A sailor is a person who works on a ship.|The sailor is strong.|She is a sailor.|He became a sailor.|O marinheiro é forte.|Ela é marinheira.|Ele virou marinheiro.
+salary|A salary is the money you earn for work, usually paid every month.|She has a good salary.|He paid the salary.|The salary is fair.|Ela tem um bom salário.|Ele pagou o salário.|O salário é justo.
+salmon|A salmon is a large fish with pink flesh that people eat.|She cooked salmon.|I like grilled salmon.|Salmon is healthy.|Ela cozinhou salmão.|Gosto de salmão grelhado.|Salmão é saudável.
+salty|Food that is salty has a lot of salt in it.|The soup is salty.|She likes salty snacks.|This fish is salty.|A sopa está salgada.|Ela gosta de salgadinhos.|Este peixe está salgado.
+same|You use same to say that two things are not different.|We are the same age.|She wore the same dress.|It is the same thing.|Temos a mesma idade.|Ela usou o mesmo vestido.|É a mesma coisa.
+sand|Sand is tiny grains of rock found on beaches and in deserts.|She walked on the sand.|The beach has sand.|He played in the sand.|Ela andou na areia.|A praia tem areia.|Ele brincou na areia.
+sandwich|A sandwich is two pieces of bread with food between them.|She ate a sandwich.|I made a sandwich.|The sandwich is good.|Ela comeu um sanduíche.|Fiz um sanduíche.|O sanduíche é bom.
+sauce|A sauce is a liquid or soft food you add to other food for taste.|Add sauce to the pasta.|She made tomato sauce.|The sauce is hot.|Coloque molho na massa.|Ela fez molho de tomate.|O molho está quente.
+saucer|A saucer is the small plate that sits under a cup.|Put the cup on the saucer.|She dropped the saucer.|The saucer is white.|Coloque a xícara no pires.|Ela derrubou o pires.|O pires é branco.
+save|If you save something, you keep it safe, or you keep money for later.|Save the file.|She saved money.|He saved the child.|Salve o arquivo.|Ela economizou dinheiro.|Ele salvou a criança.
+say|If you say something, you speak words out loud for others to hear.|What did you say?|She said hello.|He said yes.|O que você disse?|Ela disse olá.|Ele disse sim.
+scan|If you scan something, you look at it quickly or a machine reads it.|Scan the barcode.|She scanned the document.|He scanned the page.|Escaneie o código de barras.|Ela escaneou o documento.|Ele escaneou a página.
+scared|Someone who is scared feels afraid of something that might hurt them.|I am scared of spiders.|She is scared of the dark.|He looked scared.|Tenho medo de aranhas.|Ela tem medo do escuro.|Ele parecia assustado.
+scarf|A scarf is a long piece of cloth you wear around your neck.|She wore a scarf.|The scarf is warm.|He bought a scarf.|Ela usou um cachecol.|O cachecol é quente.|Ele comprou um cachecol.
+scene|A scene is a part of a play or movie, or a view you can see.|The scene was beautiful.|She loved the scene.|He remembered the scene.|A cena era linda.|Ela adorou a cena.|Ele se lembrou da cena.
+schedule|A schedule is a plan that lists the times when things happen.|Check the schedule.|She has a busy schedule.|The schedule changed.|Confira a agenda.|Ela tem uma agenda cheia.|O cronograma mudou.
+science|Science is the study of nature and facts through experiments.|She studies science.|I like science class.|Science explains things.|Ela estuda ciências.|Gosto de aula de ciências.|A ciência explica as coisas.
+scientist|A scientist is a person who studies science and does experiments.|She is a scientist.|He became a scientist.|The scientist made a discovery.|Ela é cientista.|Ele virou cientista.|O cientista fez uma descoberta.
+score|The score is the number of points a player or team has in a game.|The score was two to one.|She scored a goal.|He checked the score.|O placar era dois a um.|Ela marcou um gol.|Ele conferiu o placar.
+scream|If you scream, you shout very loudly, usually because of fear or pain.|She screamed in fear.|He screamed for help.|The baby screamed.|Ela gritou de medo.|Ele gritou por ajuda.|O bebê gritou.
+screw|A screw is a metal pin with a spiral line that holds things together.|Tighten the screw.|She used a screw.|The screw is loose.|Aperte o parafuso.|Ela usou um parafuso.|O parafuso está solto.
+script|A script is the written text of a play or a movie.|She read the script.|He wrote the script.|The script is long.|Ela leu o roteiro.|Ele escreveu o roteiro.|O roteiro é comprido.
+seafood|Seafood is animals from the sea that people eat, like fish and shrimp.|She loves seafood.|We ate seafood.|Seafood is expensive.|Ela adora frutos do mar.|Comemos frutos do mar.|Frutos do mar são caros.
+search|If you search for something, you look carefully for it.|Search for your keys.|She searched the web.|He searched the room.|Procure suas chaves.|Ela pesquisou na internet.|Ele vasculhou o quarto.
+seat|A seat is a place where a person can sit.|Take a seat.|She sat in the front seat.|The seat is empty.|Sente-se.|Ela sentou no banco da frente.|O assento está vazio.
+second|You use second for the thing after the first, and the word also names a very short time.|She came second.|Wait a second.|He is second in line.|Ela chegou em segundo lugar.|Espere um segundo.|Ele é o segundo da fila.
+secretary|A secretary is a person who types letters and organizes an office.|The secretary answered the phone.|She is a secretary.|He hired a secretary.|A secretária atendeu o telefone.|Ela é secretária.|Ele contratou uma secretária.
+secure|Something that is secure is safe and fixed so it cannot be lost or opened.|Keep it secure.|She secured the door.|He felt secure.|Mantenha isso seguro.|Ela protegeu a porta.|Ele se sentiu seguro.
+see|If you see something, you notice it with your eyes.|I see you.|She can see clearly.|He saw the bird.|Eu vejo você.|Ela consegue ver claramente.|Ele viu o pássaro.
+seed|A seed is a small hard part of a plant that can grow into a new plant.|Plant the seed.|She bought seeds.|The seed grew.|Plante a semente.|Ela comprou sementes.|A semente cresceu.
+seem|If something seems a way, it appears to be that way.|You seem happy.|She seems tired.|It seems easy.|Você parece feliz.|Ela parece cansada.|Parece fácil.
+self|Your self is your own person, who you really are.|Believe in yourself.|She is herself.|He knows himself.|Acredite em você mesmo.|Ela é ela mesma.|Ele conhece a si mesmo.
+sell|If you sell something, you give it to someone in exchange for money.|She sells fruit.|He sold his car.|They sell cheap.|Ela vende frutas.|Ele vendeu o carro dele.|Eles vendem barato.
+semester|A semester is one half of a school year, one of two parts.|The semester is over.|She studies each semester.|It is the last semester.|O semestre acabou.|Ela estuda todo semestre.|É o último semestre.
+senior|Someone who is senior is older or higher in rank.|She is a senior manager.|He is a senior citizen.|My senior is kind.|Ela é gerente sênior.|Ele é um idoso.|O mais velho é gentil.
+sensible|Something sensible makes good sense, and the word also describes a practical person.|She is sensible.|He gave a sensible answer.|Be sensible.|Ela é sensata.|Ele deu uma resposta sensata.|Seja sensato.
+sentence|A sentence is a group of words that says a complete thought.|Write a sentence.|She gave a sentence.|The sentence is long.|Escreva uma frase.|Ela pronunciou uma sentença.|A frase é longa.
+series|A series is a number of similar things that come one after another.|She watched the series.|It is a series of books.|The series ended.|Ela assistiu à série.|É uma série de livros.|A série acabou.
+serious|Something that is serious is not a joke, is important, or is bad.|He is serious.|She has a serious problem.|Be serious.|Ele é sério.|Ela tem um problema sério.|Seja sério.
+servant|A servant is a person who works in someone else's house.|The servant brought tea.|She has a servant.|He was a servant.|A empregada trouxe chá.|Ela tem uma empregada.|Ele era empregado.
+service|A service is work done for others, or help provided.|The service is good.|She does public service.|He paid for service.|O serviço é bom.|Ela faz serviço público.|Ele pagou pelo serviço.
+set|If you set something, you put it in place or adjust it.|Set the table.|She set the alarm.|He set the goal.|Arrume a mesa.|Ela programou o alarme.|Ele definiu a meta.
+settle|If you settle, you make your home somewhere, or you fix a disagreement.|She settled in the city.|He settled the bill.|They settled the matter.|Ela se estabeleceu na cidade.|Ele acertou a conta.|Eles resolveram a questão.
+seventeen|Seventeen is the number that comes after sixteen and before eighteen.|She is seventeen.|Seventeen came.|He is seventeen years old.|Ela tem dezessete anos.|Dezessete vieram.|Ele tem dezessete anos.
+several|You use several to mean more than two but not many.|Several people came.|She read several books.|He made several calls.|Várias pessoas vieram.|Ela leu vários livros.|Ele fez várias ligações.
+sew|If you sew, you join cloth together with a needle and thread.|She sewed a dress.|He sewed a button.|I sew by hand.|Ela costurou um vestido.|Ele costurou um botão.|Costuro à mão.
+shade|Shade is a darker cooler place where the sun does not reach.|Sit in the shade.|The tree gives shade.|She found shade.|Sente na sombra.|A árvore dá sombra.|Ela achou sombra.
+shake|If you shake something, you move it quickly up and down or side to side.|Shake hands.|She shook the bottle.|He shook his head.|Aperte as mãos.|Ela sacudiu a garrafa.|Ele balançou a cabeça.
+shallow|Water or a container that is shallow is not deep.|The water is shallow.|She is shallow.|The dish is shallow.|A água é rasa.|Ela é superficial.|O prato é raso.
+shampoo|Shampoo is liquid soap for washing hair in the shower or bath.|She washed hair with shampoo.|I bought shampoo.|The shampoo smells nice.|Ela lavou o cabelo com xampu.|Comprei xampu.|O xampu tem um cheiro bom.
+shape|The shape of something is its form, how its outside lines look.|What shape is it?|It has a square shape.|She made a shape.|Que formato tem?|Tem formato quadrado.|Ela fez uma forma.
+shark|A shark is a large fish with sharp teeth that can be dangerous.|Sharks swim in the sea.|We saw a shark.|The shark is dangerous.|Tubarões nadam no mar.|Vimos um tubarão.|O tubarão é perigoso.
+shave|If you shave, you remove hair from your skin with a blade.|He shaved his beard.|She shaved her legs.|I shave daily.|Ele raspou a barba.|Ela depilou as pernas.|Eu me barbeio todo dia.
+shed|A shed is a small building for storing things, and the verb means to drop off.|The shed has tools.|She shed tears.|He shed the coat.|O galpão tem ferramentas.|Ela derramou lágrimas.|Ele tirou o casaco.
+sheep|A sheep is a farm animal with thick woolly hair.|The sheep eats grass.|She has sheep.|The sheep is white.|A ovelha come grama.|Ela tem ovelhas.|A ovelha é branca.
+shelf|A shelf is a flat board fixed to a wall for holding things.|Put the book on the shelf.|The shelf is full.|She built a shelf.|Coloque o livro na prateleira.|A prateleira está cheia.|Ela construiu uma prateleira.
+shelter|A shelter is a place that keeps you safe from weather or danger.|Find shelter from rain.|The shelter is warm.|She gave shelter.|Ache abrigo da chuva.|O abrigo é quente.|Ela deu abrigo.
+shine|If something shines, it gives or reflects bright light that you can see.|The sun shines.|She shined the shoes.|The star shines.|O sol brilha.|Ela deu brilho nos sapatos.|A estrela brilha.
+shiny|Something that is shiny reflects light and looks bright and smooth.|The coin is shiny.|She has shiny hair.|The car is shiny.|A moeda é brilhante.|Ela tem cabelo brilhante.|O carro está brilhante.
+shirt|A shirt is a piece of clothing that covers the upper body.|She wore a shirt.|He bought a shirt.|The shirt is blue.|Ela usou uma camisa.|Ele comprou uma camisa.|A camisa é azul.
+shoe|A shoe is a hard covering for the foot worn outside.|Put on your shoes.|She bought shoes.|My shoe is tight.|Coloque seus sapatos.|Ela comprou sapatos.|Meu sapato está apertado.
+shop|A shop is a place where you go to buy things.|Go to the shop.|She works in a shop.|The shop is open.|Vá à loja.|Ela trabalha numa loja.|A loja está aberta.
+shopping|Shopping is the activity of buying things from stores or online.|I went shopping.|She likes shopping.|We did shopping.|Fui às compras.|Ela gosta de fazer compras.|Fizemos compras.
+short|Something that is short is not long in size or time.|She has short hair.|The story is short.|He is short.|Ela tem cabelo curto.|A história é curta.|Ele é baixo.
+shorts|Shorts are short trousers that end above the knee, worn in hot weather.|She wore shorts.|He bought shorts.|The shorts are blue.|Ela usou um short.|Ele comprou um short.|O short é azul.
+should|You use should to give advice or say what is right to do.|You should study.|She should go.|He should try.|Você deveria estudar.|Ela deveria ir.|Ele deveria tentar.
+shout|If you shout, you say something very loudly so people hear you.|She shouted for help.|He shouted at me.|Do not shout.|Ela gritou por ajuda.|Ele gritou comigo.|Não grite.
+show|If you show something, you let someone see it or explain it.|Show me your ticket.|She showed the photo.|He showed the way.|Mostre seu ingresso.|Ela mostrou a foto.|Ele mostrou o caminho.
+shrimp|A shrimp is a small sea animal with a curved body that people eat.|She ate shrimp.|I like shrimp.|The shrimp is cooked.|Ela comeu camarão.|Gosto de camarão.|O camarão está cozido.
+shut|If you shut something, you close it so it is not open.|Shut the door.|She shut the window.|He shut the book.|Feche a porta.|Ela fechou a janela.|Ele fechou o livro.
+sick|Someone who is sick is not well or feels like vomiting.|She is sick.|He feels sick.|I am sick of it.|Ela está doente.|Ele se sente enjoado.|Estou farto disso.
+side|The side of something is its edge or one of its parts.|Come to my side.|She sat on the side.|This side is better.|Venha para o meu lado.|Ela sentou ao lado.|Este lado é melhor.
+sigh|If you sigh, you breathe out deeply, usually when tired or sad.|She sighed with relief.|He sighed loudly.|I sighed.|Ela suspirou de alívio.|Ele suspirou alto.|Eu suspirei.
+sign|A sign is a board with words or pictures, and the verb means to write your name.|Read the sign.|She signed the paper.|He gave a sign.|Leia a placa.|Ela assinou o papel.|Ele deu um sinal.
+signature|Your signature is your name written in your own hand.|Add your signature.|She has a signature.|He signed his signature.|Adicione sua assinatura.|Ela tem uma assinatura.|Ele escreveu a assinatura dele.
+silence|Silence is the state of having no sound at all.|The silence was loud.|She kept silence.|There was silence.|O silêncio era ensurdecedor.|Ela manteve silêncio.|Houve silêncio.
+silk|Silk is a soft smooth cloth made from thread produced by a worm.|She wore a silk dress.|The silk is smooth.|He bought silk.|Ela usou um vestido de seda.|A seda é macia.|Ele comprou seda.
+silver|Silver is a shiny gray metal used for jewelry and coins.|She wore a silver ring.|The silver is bright.|He has silver hair.|Ela usou um anel de prata.|A prata está brilhante.|Ele tem cabelo prateado.
+simple|Something that is simple is easy or has few parts.|The answer is simple.|She is simple.|It is a simple task.|A resposta é simples.|Ela é simples.|É uma tarefa simples.
+simply|You use simply to mean in a simple way or just.|She simply smiled.|He simply said no.|I simply love it.|Ela simplesmente sorriu.|Ele simplesmente disse não.|Eu simplesmente adoro.
+sincere|Someone who is sincere says what they really feel, honestly.|She is sincere.|He gave a sincere answer.|Be sincere.|Ela é sincera.|Ele deu uma resposta sincera.|Seja sincero.
+singer|A singer is a person who sings songs, often as a job.|She is a singer.|He is a famous singer.|The singer sang.|Ela é cantora.|Ele é um cantor famoso.|O cantor cantou.
+sink|A sink is a bowl for washing, and the verb means to go down below water.|Wash in the sink.|The ship sank.|She sank in the mud.|Lave na pia.|O navio afundou.|Ela afundou na lama.
+sir|You use sir as a polite way to speak to a man.|Yes, sir.|She called him sir.|He is a sir.|Sim, senhor.|Ela o chamou de senhor.|Ele é um senhor.
+sit|If you sit, you rest your body on a chair.|Sit down, please.|She sat on the chair.|He sat quietly.|Sente-se, por favor.|Ela sentou na cadeira.|Ele sentou quieto.
+situation|A situation is the condition or state of things at a time.|The situation is bad.|She understood the situation.|He is in a tough situation.|A situação está ruim.|Ela entendeu a situação.|Ele está numa situação difícil.
+sixteen|Sixteen is the number that comes after fifteen and before seventeen.|She is sixteen.|Sixteen people came.|He is sixteen years old.|Ela tem dezesseis anos.|Dezesseis pessoas vieram.|Ele tem dezesseis anos.
+sixty|Sixty is the number equal to ten times six, three times twenty.|He is sixty.|She earned sixty dollars.|It costs sixty.|Ele tem sessenta anos.|Ela ganhou sessenta dólares.|Custa sessenta.
+skate|If you skate, you move on ice or on wheels attached to boots.|She skated on ice.|He skated in the park.|They skate together.|Ela patinou no gelo.|Ele patinou no parque.|Eles patinam juntos.
+skill|A skill is an ability to do something well that you learned.|She has skill.|He learned a skill.|Practice improves skill.|Ela tem habilidade.|Ele aprendeu uma habilidade.|A prática melhora a habilidade.
+skip|If you skip, you jump lightly, or you leave something out.|Skip the line.|She skipped class.|He skipped a meal.|Pule a fila.|Ela matou aula.|Ele pulou uma refeição.
+sky|The sky is the space above the Earth that you see when you look up.|The sky is blue.|Look at the sky.|Birds fly in the sky.|O céu é azul.|Olhe para o céu.|Pássaros voam no céu.
+slave|A slave is a person who is owned by another person and must work for them.|He was a slave.|She freed the slave.|Slaves had no rights.|Ele era um escravo.|Ela libertou o escravo.|Escravos não tinham direitos.
+sleepy|Someone who is sleepy wants to sleep and feels tired.|I am sleepy.|She is sleepy.|He feels sleepy.|Estou com sono.|Ela está com sono.|Ele está com sono.
+slice|A slice is a thin flat piece cut from something.|Cut a slice.|She ate a slice.|He took a slice.|Corte uma fatia.|Ela comeu uma fatia.|Ele pegou uma fatia.
+slight|Something that is slight is small, thin, or not serious.|There is a slight chance.|She is slight.|He felt a slight pain.|Há uma pequena chance.|Ela é franzina.|Ele sentiu uma dor leve.
+slim|Someone or something that is slim is thin and narrow.|She is slim.|He has a slim build.|The phone is slim.|Ela é magra.|Ele tem um corpo magro.|O celular é fino.
+slipper|A slipper is a soft shoe worn only at home.|She wore slippers.|He bought slippers.|The slippers are warm.|Ela usou pantufas.|Ele comprou pantufas.|As pantufas são quentes.
+slow|Something that is slow is not fast and takes a long time.|The car is slow.|She is slow to learn.|He drives slow.|O carro é lento.|Ela demora para aprender.|Ele dirige devagar.
+small|Something that is small is little in size or amount.|She has a small dog.|The room is small.|He has a small car.|Ela tem um cachorro pequeno.|O quarto é pequeno.|Ele tem um carro pequeno.
+smart|Someone who is smart is intelligent, or dressed neatly and well.|She is smart in math.|He looks smart today.|You are smart.|Ela é esperta em matemática.|Ele está elegante hoje.|Você é esperto.
+smile|A smile is a happy expression on your face made with your mouth.|She has a big smile.|He smiled at me.|I like your smile.|Ela tem um sorrisão.|Ele sorriu para mim.|Gosto do seu sorriso.
+smooth|Something that is smooth is flat and soft, with no rough parts.|The table is smooth.|She has smooth skin.|The ride was smooth.|A mesa é lisa.|Ela tem pele lisa.|O passeio foi tranquilo.
+snail|A snail is a small slow animal that carries a shell on its back.|The snail moved slowly.|She saw a snail.|The snail left a trail.|O caracol se moveu devagar.|Ela viu um caracol.|O caracol deixou um rastro.
+snake|A snake is a long animal with no legs that slides on the ground.|She is afraid of snakes.|The snake bit the mouse.|He caught a snake.|Ela tem medo de cobras.|A cobra mordeu o rato.|Ele pegou uma cobra.
+sneaker|A sneaker is a soft comfortable shoe worn for sports or daily use.|She wore sneakers.|He bought new sneakers.|The sneakers are white.|Ela usou tênis.|Ele comprou tênis novos.|Os tênis são brancos.
+snow|Snow is frozen water that falls as soft white flakes.|The snow fell all night.|She made a snowman.|We played in snow.|A neve caiu a noite toda.|Ela fez um boneco de neve.|Brincamos na neve.
+so|You use so to mean for that reason, or very much.|I was tired so I slept.|It is so hot.|She is so nice.|Eu estava cansado, então dormi.|Está tão quente.|Ela é tão legal.
+soak|If you soak something, you make it very wet or leave it in water.|Soak the clothes.|She soaked in the tub.|The beans soaked overnight.|Deixe as roupas de molho.|Ela ficou de molho na banheira.|O feijão ficou de molho a noite toda.
+soccer|Soccer is a game in which players kick a ball to score goals.|They play soccer.|She loves soccer.|He is a soccer player.|Eles jogam futebol.|Ela adora futebol.|Ele é jogador de futebol.
+society|A society is all the people living together in a community or country.|She serves society.|Society changes fast.|He studied society.|Ela serve à sociedade.|A sociedade muda rápido.|Ele estudou a sociedade.
+soda|A soda is a sweet drink with bubbles, like cola.|She drank a soda.|I bought a soda.|He likes soda.|Ela bebeu um refrigerante.|Comprei um refrigerante.|Ele gosta de refrigerante.
+sofa|A sofa is a long soft seat for more than one person.|She sat on the sofa.|The sofa is soft.|He slept on the sofa.|Ela sentou no sofá.|O sofá é macio.|Ele dormiu no sofá.
+software|Software is the programs and apps that run on a computer.|She wrote software.|I installed software.|The software is new.|Ela escreveu software.|Instalei um software.|O software é novo.
+solar|Something that is solar comes from or uses the sun.|They use solar power.|She bought solar lights.|The solar panel works.|Eles usam energia solar.|Ela comprou luzes solares.|O painel solar funciona.
+solid|Something that is solid is hard and firm, not liquid or hollow.|The wall is solid.|It turned solid.|She has a solid plan.|A parede é sólida.|Ficou sólido.|Ela tem um plano sólido.
+solution|A solution is the answer to a problem or the way to fix it.|Find a solution.|She found a solution.|The solution is simple.|Ache uma solução.|Ela achou uma solução.|A solução é simples.
+some|You use some to mean a few of, or a part of something.|I want some water.|She has some money.|He ate some bread.|Quero um pouco de água.|Ela tem um pouco de dinheiro.|Ele comeu um pouco de pão.
+somehow|You use somehow to mean in some way that is not known.|We got there somehow.|She managed somehow.|He did it somehow.|Chegamos lá de algum jeito.|Ela conseguiu de algum jeito.|Ele fez isso de algum jeito.
+something|Something means a thing that is not named or not known.|I want something to eat.|She said something.|He gave me something.|Quero algo para comer.|Ela disse alguma coisa.|Ele me deu uma coisa.
+somewhat|You use somewhat to mean a little bit, not completely.|She is somewhat tired.|It is somewhat true.|He felt somewhat sad.|Ela está meio cansada.|É meio verdade.|Ele se sentiu meio triste.
+somewhere|Somewhere means in or to some place that is not named.|She lives somewhere near.|I lost it somewhere.|We went somewhere.|Ela mora em algum lugar perto.|Perdi em algum lugar.|Fomos a algum lugar.
+song|A song is a piece of music with words that people sing.|She sang a song.|I like this song.|He wrote a song.|Ela cantou uma música.|Gosto desta música.|Ele escreveu uma música.
+sore|A part of your body that is sore hurts when you touch or move it.|My leg is sore.|She has a sore throat.|He felt sore.|Minha perna está dolorida.|Ela está com dor de garganta.|Ele estava dolorido.
+sort|A sort is a type or kind of thing, and the verb means to arrange things.|What sort of book?|She sorted the mail.|He sorted the clothes.|Que tipo de livro?|Ela separou a correspondência.|Ele separou as roupas.
+soul|The soul is the spiritual part of a person that some believe lives on.|She has a kind soul.|He sold his soul.|The soul is eternal.|Ela tem uma alma gentil.|Ele vendeu a alma.|A alma é eterna.
+soup|Soup is a liquid food made by cooking vegetables or meat in water.|She made soup.|I like tomato soup.|The soup is hot.|Ela fez sopa.|Gosto de sopa de tomate.|A sopa está quente.
+source|The source of something is where it comes from or starts.|What is the source?|She found the source.|The source is a river.|Qual é a fonte?|Ela achou a fonte.|A fonte é um rio.
+southern|Something that is southern is in or from the south.|She lives in the southern part.|The southern sky is clear.|He has a southern accent.|Ela mora na parte sul.|O céu do sul está limpo.|Ele tem sotaque do sul.
+souvenir|A souvenir is a thing you buy to remember a place you visited.|She bought a souvenir.|I kept a souvenir.|The souvenir is small.|Ela comprou uma lembrancinha.|Guardei uma lembrancinha.|A lembrancinha é pequena.
+spade|A spade is a tool for digging, or one of the four suits in cards.|She used a spade.|He drew a spade.|The spade dug deep.|Ela usou uma pá.|Ele tirou uma carta de espadas.|A pá cavou fundo.
+spark|A spark is a tiny flash of fire or light.|A spark started the fire.|She saw a spark.|He made a spark.|Uma faísca começou o fogo.|Ela viu uma faísca.|Ele fez uma faísca.
+speaker|A speaker is a person who speaks, or a device that makes sound.|She is a good speaker.|The speaker is loud.|He is a speaker.|Ela é uma boa oradora.|A caixa de som é alta.|Ele é um palestrante.
+special|Something that is special is better or different from the usual.|Today is special.|She is special.|It is a special day.|Hoje é especial.|Ela é especial.|É um dia especial.
+specific|Something that is specific is exact or particular, not general.|Be specific.|She gave a specific answer.|He has a specific goal.|Seja específico.|Ela deu uma resposta específica.|Ele tem uma meta específica.
+speed|Speed is how fast something moves or happens, its rate of motion.|What is your speed?|She drove at high speed.|The speed limit is fifty.|Qual é a sua velocidade?|Ela dirigiu em alta velocidade.|O limite de velocidade é cinquenta.
+spend|If you spend money or time, you use it on something.|She spends money carefully.|I spend time reading.|He spent the day.|Ela gasta dinheiro com cuidado.|Passo tempo lendo.|Ele passou o dia.
+spice|A spice is a powder or seed from a plant that adds flavor to food.|She added spice.|I like spice.|The spice is strong.|Ela adicionou tempero.|Gosto de especiarias.|O tempero é forte.
+spider|A spider is a small creature with eight legs that makes webs.|The spider crawled.|She saw a spider.|A spider made a web.|A aranha rastejou.|Ela viu uma aranha.|Uma aranha fez uma teia.
+spin|If something spins, it turns around and around very fast.|Spin the wheel.|She spun around.|He spun the top.|Gire a roda.|Ela girou.|Ele girou o pião.
+spirit|A spirit is a soul or a ghost, or a lively strong feeling.|She has a good spirit.|The spirit is free.|He believed in spirits.|Ela tem um bom espírito.|O espírito é livre.|Ele acreditava em espíritos.
+spit|If you spit, you push liquid or food out of your mouth.|Do not spit.|She spat out the food.|He spat on the ground.|Não cuspa.|Ela cuspiu a comida para fora.|Ele cuspiu no chão.
+split|If you split something, you divide it into two or more parts.|Split the wood.|She split the group.|He split the cost.|Rache a lenha.|Ela dividiu o grupo.|Ele dividiu o custo.
+sponge|A sponge is a soft thing with holes that soaks up water for cleaning.|Use a sponge to clean.|She squeezed the sponge.|The sponge is wet.|Use uma esponja para limpar.|Ela apertou a esponja.|A esponja está molhada.
+sport|A sport is a physical game like soccer or tennis.|She plays a sport.|His favorite sport is tennis.|What sport do you like?|Ela pratica um esporte.|O esporte favorito dele é tênis.|De que esporte você gosta?
+spray|If you spray, you force liquid out in tiny drops.|Spray the plants.|She sprayed perfume.|He sprayed the wall.|Borrife as plantas.|Ela borrifou perfume.|Ele borrifou a parede.
+spread|If you spread something, you cover a surface with it or make it wider.|Spread butter on bread.|She spread the news.|He spread the map.|Passe manteiga no pão.|Ela espalhou a notícia.|Ele estendeu o mapa.
+square|A square is a shape with four equal sides and four right angles.|Draw a square.|The square is in the town.|She cut a square.|Desenhe um quadrado.|A praça fica na cidade.|Ela cortou um quadrado.
+squirrel|A squirrel is a small furry animal with a big tail that climbs trees.|The squirrel ate a nut.|She saw a squirrel.|A squirrel climbed the tree.|O esquilo comeu uma noz.|Ela viu um esquilo.|Um esquilo subiu na árvore.
+stack|A stack is a neat pile of things on top of each other.|A stack of books.|She stacked the plates.|He made a stack.|Uma pilha de livros.|Ela empilhou os pratos.|Ele fez uma pilha.
+stadium|A stadium is a large place with seats where people watch sports.|We went to the stadium.|The stadium is full.|She played in the stadium.|Fomos ao estádio.|O estádio está lotado.|Ela jogou no estádio.
+stage|A stage is a raised floor where actors or musicians perform.|She stood on stage.|He performed on stage.|The stage is lit.|Ela ficou de pé no palco.|Ele se apresentou no palco.|O palco está iluminado.
+stair|A stair is one step in a set of stairs.|She climbed the stair.|The stair is steep.|He fell down the stairs.|Ela subiu o degrau.|O degrau é íngreme.|Ele caiu da escada.
+stale|Food that is stale is no longer fresh and is hard or dry.|The bread is stale.|She threw the stale bread.|The cake is stale.|O pão está amanhecido.|Ela jogou fora o pão amanhecido.|O bolo está ressecado.
+stamp|A stamp is a small piece of paper you buy to send mail.|Put a stamp on the letter.|She collected stamps.|The stamp is old.|Coloque um selo na carta.|Ela colecionou selos.|O selo é antigo.
+standard|A standard is a level of quality, and the word also describes something normal.|It is the standard size.|She met the standard.|The standard is high.|É o tamanho padrão.|Ela atingiu o padrão.|O padrão é alto.
+stare|If you stare, you look at something hard for a long time.|She stared at me.|He stared at the screen.|Do not stare.|Ela me encarou.|Ele encarou a tela.|Não encare.
+starve|If you starve, you are very hungry or do not have enough food.|They starved without food.|She starved herself.|He will not starve.|Eles passaram fome sem comida.|Ela passou fome de propósito.|Ele não vai passar fome.
+state|A state is a part of a country, or the condition of something.|She lives in a state.|The state is big.|He is in a bad state.|Ela mora num estado.|O estado é grande.|Ele está num estado ruim.
+station|A station is a place where trains or buses stop for passengers.|Go to the station.|She waited at the station.|The station is near.|Vá à estação.|Ela esperou na estação.|A estação fica perto.
+stay|If you stay somewhere, you remain there and do not leave.|Stay here.|She stayed home.|He stayed overnight.|Fique aqui.|Ela ficou em casa.|Ele passou a noite.
+steak|A steak is a thick flat piece of meat, usually beef.|She cooked a steak.|I like steak rare.|The steak is tender.|Ela cozinhou um bife.|Gosto de bife malpassado.|O bife está macio.
+steal|If you steal something, you take it without permission and keep it.|He stole money.|She stole a kiss.|Do not steal.|Ele roubou dinheiro.|Ela roubou um beijo.|Não roube.
+steel|Steel is a strong hard metal made from iron, used for buildings and tools.|The bridge is made of steel.|She used steel.|Steel is strong.|A ponte é feita de aço.|Ela usou aço.|Aço é forte.
+steer|If you steer, you guide a car or boat in a direction.|She steered the car.|He steered the ship.|I steer carefully.|Ela guiou o carro.|Ele guiou o navio.|Dirijo com cuidado.
+step|A step is one movement of the foot, or one action in a process.|Take a step.|She took a step forward.|He missed a step.|Dê um passo.|Ela deu um passo à frente.|Ele errou um passo.
+stick|A stick is a thin piece of wood, or something that makes things stay together.|She picked a stick.|He used a stick.|The stick is long.|Ela pegou um graveto.|Ele usou um bastão.|O graveto é comprido.
+stiff|Something that is stiff is hard to bend or move.|My neck is stiff.|She has stiff muscles.|The door is stiff.|Meu pescoço está travado.|Ela tem músculos rígidos.|A porta está emperrada.
+sting|If an insect stings you, it hurts you with a small sharp point.|A bee stung me.|She got a sting.|The sting hurt.|Uma abelha me picou.|Ela levou uma picada.|A picada doeu.
+stitch|A stitch is one loop of thread in sewing, or a doctor's thread in a wound.|She made a stitch.|The stitch is tight.|He removed a stitch.|Ela fez um ponto.|O ponto está apertado.|Ele tirou um ponto.
+stock|A stock is a supply of things kept for use or sale.|We have stock.|She bought stock.|The stock is low.|Temos estoque.|Ela comprou ações.|O estoque está baixo.
+stone|A stone is a small piece of hard rock you can hold in your hand.|She threw a stone.|The wall is stone.|He picked up a stone.|Ela jogou uma pedra.|A parede é de pedra.|Ele pegou uma pedra.
+stop|If you stop, you do not move or you end something, and the place to wait has the same name.|Stop the car.|She stopped at the stop.|He made a stop.|Pare o carro.|Ela parou na parada.|Ele fez uma parada.
+store|A store is a place to buy things, and the verb means to keep things.|Go to the store.|She stored the food.|He stored the data.|Vá à loja.|Ela guardou a comida.|Ele armazenou os dados.
+story|A story is a tale people tell, or one floor of a building.|She told a story.|He read a story.|It is a two-story house.|Ela contou uma história.|Ele leu uma história.|É uma casa de dois andares.
+stove|A stove is a machine with hot surfaces for cooking food.|She cooks on the stove.|The stove is hot.|He turned on the stove.|Ela cozinha no fogão.|O fogão está quente.|Ele ligou o fogão.
+strain|If you strain, you pull hard or hurt a muscle, or you filter a liquid.|She strained her back.|He strained the juice.|The strain was heavy.|Ela distendeu as costas.|Ele coou o suco.|A tensão foi grande.
+stranger|A stranger is a person you do not know at all.|Do not talk to strangers.|She met a stranger.|He is a stranger.|Não fale com estranhos.|Ela conheceu um estranho.|Ele é um estranho.
+straw|A straw is a thin tube for drinking, or dry grass from wheat.|She drank through a straw.|He used a straw.|The straw is yellow.|Ela bebeu com um canudo.|Ele usou um canudo.|A palha é amarela.
+strawberry|A strawberry is a small red sweet fruit with seeds on the outside.|She ate a strawberry.|I like strawberry.|The strawberry is sweet.|Ela comeu um morango.|Gosto de morango.|O morango é doce.
+street|A street is a road in a town or city, usually with buildings along it.|She crossed the street.|He lives on this street.|The street is busy.|Ela atravessou a rua.|Ele mora nesta rua.|A rua é movimentada.
+stress|Stress is the pressure and worry you feel in hard times.|She has stress.|He is under stress.|Stress is bad.|Ela está estressada.|Ele está sob estresse.|Estresse faz mal.
+strict|Someone who is strict makes people follow rules firmly and does not accept excuses.|The teacher is strict.|She is strict with kids.|He follows strict rules.|A professora é rigorosa.|Ela é rigorosa com as crianças.|Ele segue regras rígidas.
+strike|If you strike something, you hit it, and the word also means to stop work in protest.|She struck the ball.|He went on strike.|The workers struck.|Ela bateu na bola.|Ele entrou em greve.|Os trabalhadores fizeram greve.
+strip|A strip is a long thin piece of something like paper or land.|She tore a strip.|He stripped the bed.|A strip of paper.|Ela rasgou uma tira.|Ele tirou a roupa da cama.|Uma tira de papel.
+stroke|A stroke is a gentle moving touch, or a sudden serious illness of the brain.|She gave a stroke.|He had a stroke.|She stroked the cat.|Ela deu uma pincelada.|Ele teve um derrame.|Ela fez carinho no gato.
+structure|A structure is the way something is built or organized.|The structure is strong.|She studied the structure.|He built a structure.|A estrutura é forte.|Ela estudou a estrutura.|Ele construiu uma estrutura.
+struggle|If you struggle, you try very hard to do something difficult.|She struggled to breathe.|He struggled with math.|They struggled.|Ela lutou para respirar.|Ele teve dificuldade com matemática.|Eles lutaram.
+studio|A studio is a room where an artist works or shows are filmed.|She works in a studio.|He recorded in a studio.|The studio is small.|Ela trabalha num estúdio.|Ele gravou num estúdio.|O estúdio é pequeno.
+stuff|Stuff means things or material in general, whatever they are.|Put your stuff away.|She bought stuff.|He has stuff.|Guarde suas coisas.|Ela comprou coisas.|Ele tem coisas.
+style|A style is a way of doing, dressing, or making things.|She has her own style.|He likes that style.|The style is modern.|Ela tem o estilo dela.|Ele gosta daquele estilo.|O estilo é moderno.
+subject|A subject is a topic you study or talk about, or a person in an experiment.|The subject is hard.|She is the subject.|He changed the subject.|A matéria é difícil.|Ela é o objeto de estudo.|Ele mudou de assunto.
+succeed|If you succeed, you do well at what you tried to do.|She succeeded in the test.|He succeeded in business.|They succeeded.|Ela teve sucesso na prova.|Ele teve sucesso nos negócios.|Eles tiveram sucesso.
+successful|Someone or something that is successful has good results and does well.|She is successful.|He is a successful writer.|The plan was successful.|Ela tem sucesso.|Ele é um escritor de sucesso.|O plano deu certo.
+suck|If you suck, you pull air or liquid into your mouth.|She sucked the candy.|He sucked the drink.|The baby sucked.|Ela chupou o doce.|Ele chupou a bebida.|O bebê chupou.
+sudden|Something that is sudden happens quickly and unexpectedly, without warning.|A sudden noise woke me up.|She felt a sudden fear.|It was sudden.|Um barulho repentino me acordou.|Ela sentiu um medo repentino.|Foi repentino.
+suffer|If you suffer, you feel pain or have a hard time.|She suffered a lot.|He suffered from flu.|They suffered.|Ela sofreu muito.|Ele sofreu de gripe.|Eles sofreram.
+suggest|If you suggest something, you give an idea for someone to consider.|I suggest you rest.|She suggested a movie.|He suggested we go.|Sugiro que você descanse.|Ela sugeriu um filme.|Ele sugeriu que fôssemos.
+suit|A suit is a set of formal clothes, and the verb means to fit well.|He wore a suit.|This color suits you.|She bought a suit.|Ele usou um terno.|Esta cor combina com você.|Ela comprou um terno.
+suitcase|A suitcase is a bag with a handle for carrying clothes when traveling.|She packed the suitcase.|He carried a suitcase.|The suitcase is heavy.|Ela arrumou a mala.|Ele carregou uma mala.|A mala está pesada.
+sum|A sum is a total amount, or the result of adding numbers.|The sum is ten.|She paid a sum.|Add the sum.|A soma é dez.|Ela pagou uma quantia.|Some o total.
+summer|Summer is the hot season of the year, between spring and autumn.|Summer is hot.|We swim in summer.|I love summer.|O verão é quente.|Nadamos no verão.|Adoro o verão.
+sunlight|Sunlight is the light that comes from the sun during the day.|The sunlight is bright.|She opened the curtain to sunlight.|He stood in sunlight.|A luz do sol está forte.|Ela abriu a cortina para a luz do sol.|Ele ficou na luz do sol.
+sunrise|Sunrise is the time when the sun comes up in the morning.|We watched the sunrise.|The sunrise is beautiful.|She woke at sunrise.|Vimos o nascer do sol.|O nascer do sol é lindo.|Ela acordou ao nascer do sol.
+sunset|Sunset is the time when the sun goes down in the evening.|The sunset is pretty.|We saw the sunset.|She loves sunsets.|O pôr do sol é bonito.|Vimos o pôr do sol.|Ela adora o pôr do sol.
+super|You use super to mean very good, or above in position.|That is super cool.|She is super nice.|He felt super.|Isso é super legal.|Ela é super legal.|Ele se sentiu super bem.
+supper|Supper is the evening meal, eaten at the end of the day.|We had supper.|She made supper.|Supper is ready.|Jantamos.|Ela fez o jantar.|O jantar está pronto.
+support|If you support something, you help it or hold it up.|She supports her family.|He supported the idea.|I need support.|Ela sustenta a família dela.|Ele apoiou a ideia.|Preciso de apoio.
+suppose|If you suppose something, you think it is probably true.|I suppose so.|She supposed he left.|He is supposed to be here.|Acho que sim.|Ela achou que ele tinha saído.|Ele deveria estar aqui.
+surely|You use surely to mean certainly or almost certainly true.|She will surely come.|He is surely right.|It surely is.|Ela certamente virá.|Ele certamente está certo.|Certamente é.
+surface|The surface of something is its top or outside face.|The surface is smooth.|She touched the surface.|He cleaned the surface.|A superfície é lisa.|Ela tocou a superfície.|Ele limpou a superfície.
+surgery|Surgery is a medical operation in which a doctor cuts into the body.|She had surgery.|He needs surgery.|The surgery went well.|Ela fez uma cirurgia.|Ele precisa de cirurgia.|A cirurgia correu bem.
+surprise|A surprise is something unexpected that happens or is given.|It was a surprise.|She surprised him.|He gave a surprise.|Foi uma surpresa.|Ela o surpreendeu.|Ele fez uma surpresa.
+surround|If things surround something, they are all around it on every side.|Trees surround the house.|They surrounded him.|She was surrounded.|Árvores cercam a casa.|Eles o cercaram.|Ela ficou cercada.
+survive|If you survive, you stay alive through danger or hard times.|She survived the crash.|He survived the cold.|They survived.|Ela sobreviveu ao acidente.|Ele sobreviveu ao frio.|Eles sobreviveram.
+swallow|If you swallow, you take food or drink down into your body.|Swallow the pill.|She swallowed the food.|A swallow flew by.|Engula o comprimido.|Ela engoliu a comida.|Uma andorinha voou por perto.
+swan|A swan is a large white bird with a long neck that swims on water.|The swan swam.|She saw a swan.|The swan is graceful.|O cisne nadou.|Ela viu um cisne.|O cisne é gracioso.
+swear|If you swear, you make a serious promise, or you use bad words.|I swear it is true.|He swore at her.|She swore an oath.|Juro que é verdade.|Ele xingou ela.|Ela fez um juramento.
+sweater|A sweater is a warm knitted top that covers the upper body.|She wore a sweater.|He bought a sweater.|The sweater is warm.|Ela usou um suéter.|Ele comprou um suéter.|O suéter é quente.
+sweet|Food that is sweet tastes like sugar or honey, pleasant on the tongue.|She likes sweet things.|The cake is sweet.|Honey is sweet.|Ela gosta de coisas doces.|O bolo é doce.|Mel é doce.
+swell|If something swells, it becomes bigger or fatter than it was.|Her ankle swelled up.|The balloon swelled.|It will swell.|O tornozelo dela inchou.|O balão inchou.|Vai inchar.
+swing|If something swings, it moves back and forth or side to side.|She swings on the swing.|He swung the bat.|The swing is fun.|Ela se balança no balanço.|Ele balançou o taco.|O balanço é divertido.
+sword|A sword is a long sharp blade used as a weapon.|The knight had a sword.|She drew her sword.|He held the sword.|O cavaleiro tinha uma espada.|Ela desembainhou a espada.|Ele segurou a espada.
+sympathy|Sympathy is the feeling of being sorry for someone who is sad or hurt.|She showed sympathy.|I offer my sympathy.|He needs sympathy.|Ela mostrou compaixão.|Ofereço meu pêsame.|Ele precisa de compaixão.
+symptom|A symptom is a sign that shows you have an illness, like a fever or a cough.|Fever is a symptom.|She has symptoms.|It is a symptom.|Febre é um sintoma.|Ela tem sintomas.|É um sintoma.
+table|A table is a piece of furniture with a flat top and legs, used for eating or working.|Put it on the table.|She sat at the table.|The table is wooden.|Coloque na mesa.|Ela sentou à mesa.|A mesa é de madeira.
+tail|A tail is the long back part of an animal's body.|The dog wagged its tail.|The cat has a long tail.|He pulled the tail.|O cachorro balançou o rabo.|O gato tem um rabo comprido.|Ele puxou o rabo.
+take|If you take something, you get it, hold it, or carry it somewhere.|Take your umbrella.|She took a photo.|He took the book.|Leve seu guarda-chuva.|Ela tirou uma foto.|Ele pegou o livro.
+talent|A talent is a natural ability to do something very well.|She has talent for music.|He showed talent.|She has a talent.|Ela tem talento para música.|Ele mostrou talento.|Ela tem um talento.
+talk|If you talk, you speak to someone with words that they hear.|We talked for hours.|She talked to me.|He talked loudly.|Conversamos por horas.|Ela falou comigo.|Ele falou alto.
+tame|An animal that is tame is not wild and is used to people.|The lion is tame.|She tamed the horse.|He is tame.|O leão é manso.|Ela amansou o cavalo.|Ele é manso.
+tank|A tank is a large container for liquid, or a heavy war vehicle.|Fill the tank with gas.|The tank is full.|The tank is big.|Encha o tanque de gasolina.|O tanque está cheio.|O tanque é grande.
+tape|Tape is a thin sticky strip used to fix or join things.|Use tape to fix it.|She cut the tape.|He taped the box.|Use fita para consertar.|Ela cortou a fita.|Ele selou a caixa com fita.
+target|A target is a goal you try to reach or something you aim at.|Hit the target.|She reached the target.|He aimed at the target.|Acerte o alvo.|Ela atingiu a meta.|Ele mirou no alvo.
+taste|The taste of food is its flavor in your mouth, and the verb means to try the flavor.|I like the taste.|She tasted the soup.|The taste is good.|Gosto do sabor.|Ela provou a sopa.|O sabor é bom.
+tax|A tax is money that people must pay to the government.|Pay your tax.|She paid tax.|The tax is high.|Pague seu imposto.|Ela pagou imposto.|O imposto é alto.
+tea|Tea is a hot drink made by putting dried leaves in hot water.|She drinks tea.|I made tea.|The tea is hot.|Ela bebe chá.|Fiz chá.|O chá está quente.
+teach|If you teach, you give someone knowledge or a skill.|She teaches English.|He taught me math.|I teach kids.|Ela ensina inglês.|Ele me ensinou matemática.|Eu ensino crianças.
+team|A team is a group of people who work or play together.|We are a team.|She joined the team.|The team won.|Somos um time.|Ela entrou no time.|O time venceu.
+tease|If you tease someone, you make fun of them in a joking way.|Do not tease the cat.|She teased her brother.|He teased her.|Não provoque o gato.|Ela provocou o irmão.|Ele zoou ela.
+technique|A technique is a particular way of doing something that needs skill.|She used a new technique.|He learned the technique.|The technique works.|Ela usou uma técnica nova.|Ele aprendeu a técnica.|A técnica funciona.
+technology|Technology is the machines, tools, and science people use to do things.|Technology is fast.|She works in technology.|He loves technology.|A tecnologia é rápida.|Ela trabalha com tecnologia.|Ele adora tecnologia.
+telephone|A telephone is a device for talking to someone far away.|Call me on the telephone.|She answered the telephone.|The telephone rang.|Me ligue no telefone.|Ela atendeu o telefone.|O telefone tocou.
+tell|If you tell someone something, you say it to them.|Tell me the truth.|She told a story.|He told me.|Me conte a verdade.|Ela contou uma história.|Ele me contou.
+temperature|Temperature is a measure of how hot or cold something is.|Check the temperature.|The temperature is high.|She took the temperature.|Confira a temperatura.|A temperatura está alta.|Ela mediu a temperatura.
+temple|A temple is a building where people go to worship a god.|She prayed in the temple.|The temple is old.|He visited the temple.|Ela rezou no templo.|O templo é antigo.|Ele visitou o templo.
+ten|Ten is the number that comes after nine, the count of both your hands' fingers.|She is ten years old.|Ten students came.|He counted to ten.|Ela tem dez anos.|Dez alunos vieram.|Ele contou até dez.
+tender|Something that is tender is soft, kind, or easy to chew.|The meat is tender.|She gave a tender touch.|He is tender.|A carne está macia.|Ela deu um toque carinhoso.|Ele é carinhoso.
+tense|Someone who is tense feels nervous and cannot relax, and the word also names a verb form for time.|She felt tense.|The situation was tense.|He used past tense.|Ela se sentiu tensa.|A situação estava tensa.|Ele usou o tempo passado.
+tent|A tent is a cloth shelter you sleep in when camping.|We slept in a tent.|She set up the tent.|The tent is small.|Dormimos numa barraca.|Ela montou a barraca.|A barraca é pequena.
+terrible|Something that is terrible is very bad or very serious.|The weather was terrible.|She had a terrible day.|He felt terrible.|O tempo estava péssimo.|Ela teve um dia terrível.|Ele se sentiu péssimo.
+test|A test is a check of knowledge, ability, or quality.|I passed the test.|She took a test.|The test is hard.|Passei na prova.|Ela fez uma prova.|A prova é difícil.
+textbook|A textbook is a book used for studying a subject at school.|She read the textbook.|I bought a textbook.|The textbook is thick.|Ela leu o livro didático.|Comprei um livro didático.|O livro didático é grosso.
+thank|If you thank someone, you show them that you are grateful.|Thank you very much.|She thanked me.|He thanked her.|Muito obrigado.|Ela me agradeceu.|Ele agradeceu ela.
+thankful|Someone who is thankful feels grateful for what they have or received.|I am thankful for you.|She is thankful.|We are thankful.|Sou grato por você.|Ela é grata.|Somos gratos.
+that|You use that to point to the one thing or person farther away.|That is my book.|She said that.|I want that.|Aquele é meu livro.|Ela disse aquilo.|Quero aquele.
+theater|A theater is a building where plays or movies are shown.|We went to the theater.|She acted in the theater.|The theater is old.|Fomos ao teatro.|Ela atuou no teatro.|O teatro é antigo.
+them|You use them to talk about people or things already mentioned.|I saw them.|She gave it to them.|He knows them.|Vi eles.|Ela deu para eles.|Ele conhece eles.
+theme|A theme is the main idea or subject of a story or event.|The theme is love.|She chose a theme.|The theme is dark.|O tema é amor.|Ela escolheu um tema.|O tema é sombrio.
+then|You use then to mean after that, or at that time.|We ate, then slept.|She went home then.|Then we left.|Comemos, depois dormimos.|Ela foi para casa então.|Então fomos embora.
+there|You use there to mean in or to that place.|Go there.|She is there.|Put it there.|Vá lá.|Ela está lá.|Coloque lá.
+these|You use these to point to things near you, more than one.|These are my books.|I like these.|She bought these.|Estes são meus livros.|Gosto destes.|Ela comprou estes.
+they|You use they to talk about people or things already mentioned.|They are here.|She saw them.|They left.|Eles estão aqui.|Ela viu eles.|Eles saíram.
+thief|A thief is a person who steals things that belong to others.|The thief stole my bag.|She caught the thief.|He is a thief.|O ladrão roubou minha bolsa.|Ela pegou o ladrão.|Ele é um ladrão.
+thing|A thing is an object, an idea, or a fact.|What is that thing?|She lost her things.|He bought a thing.|O que é aquela coisa?|Ela perdeu as coisas dela.|Ele comprou uma coisa.
+third|You use third for the thing that comes after the second.|She came third.|He is third.|The third book is mine.|Ela chegou em terceiro lugar.|Ele é o terceiro.|O terceiro livro é meu.
+thirst|Thirst is the need to drink water or other liquids.|I have thirst.|She quenched her thirst.|He felt thirst.|Estou com sede.|Ela matou a sede.|Ele sentiu sede.
+thirteen|Thirteen is the number that comes after twelve and before fourteen.|She is thirteen.|Thirteen came.|He is thirteen years old.|Ela tem treze anos.|Treze vieram.|Ele tem treze anos.
+this|You use this to point to the one thing or person near you.|This is my book.|I like this.|She read this.|Este é meu livro.|Gosto disto.|Ela leu isto.
+thorough|Something that is thorough is complete and very careful, checking every part.|She did a thorough check.|He is thorough.|It was thorough.|Ela fez uma verificação minuciosa.|Ele é minucioso.|Foi minucioso.
+those|You use those to point to things farther away from you.|Those are mine.|I like those.|She took those.|Aqueles são meus.|Gosto daqueles.|Ela pegou aqueles.
+thought|A thought is an idea or something you think about in your mind.|I had a thought.|She shared a thought.|He wrote a thought.|Tive um pensamento.|Ela compartilhou um pensamento.|Ele escreveu um pensamento.
+thread|Thread is a thin string used for sewing cloth together.|She used a thread.|The thread is red.|He threaded the needle.|Ela usou uma linha.|A linha é vermelha.|Ele passou a linha na agulha.
+threaten|If you threaten someone, you say you will hurt them or do something bad.|He threatened me.|She threatened to leave.|They threatened us.|Ele me ameaçou.|Ela ameaçou sair.|Eles nos ameaçaram.
+three|Three is the number that comes after two, one more than two.|She has three kids.|Three people came.|He counted to three.|Ela tem três filhos.|Três pessoas vieram.|Ele contou até três.
+throne|A throne is the special chair of a king or queen.|The king sat on the throne.|She has a throne.|He took the throne.|O rei sentou no trono.|Ela tem um trono.|Ele assumiu o trono.
+throw|If you throw something, you send it through the air with your hand.|Throw the ball.|She threw the paper.|He threw it away.|Jogue a bola.|Ela jogou o papel.|Ele jogou fora.
+thunder|Thunder is the loud sound that comes after lightning in a storm.|We heard thunder.|The thunder was loud.|She feared thunder.|Ouvimos o trovão.|O trovão foi alto.|Ela tinha medo de trovão.
+ticket|A ticket is a paper or card that lets you enter a place or ride a vehicle.|I bought a ticket.|She showed her ticket.|He lost his ticket.|Comprei um ingresso.|Ela mostrou o ingresso dela.|Ele perdeu o ingresso dele.
+tickle|If you tickle someone, you touch them lightly to make them laugh.|She tickled the baby.|He tickled her.|It tickles.|Ela fez cócegas no bebê.|Ele fez cócegas nela.|Faz cócegas.
+tidy|A place that is tidy is neat and clean, with things in order.|Keep your room tidy.|She is tidy.|He made it tidy.|Mantenha seu quarto arrumado.|Ela é organizada.|Ele deixou arrumado.
+tiger|A tiger is a big wild cat with orange fur and black stripes.|The tiger roared.|She saw a tiger.|The tiger is fierce.|O tigre rugiu.|Ela viu um tigre.|O tigre é feroz.
+tile|A tile is a flat square piece of hard material for floors or walls.|The floor has tiles.|She laid tiles.|The tile is blue.|O chão tem azulejos.|Ela colocou os azulejos.|O azulejo é azul.
+till|Till means until, and the word also names the box where a store keeps its money.|Wait till I come.|She worked till late.|The till is empty.|Espere até eu chegar.|Ela trabalhou até tarde.|O caixa está vazio.
+timber|Timber is wood that has been cut and is ready for building.|We used timber.|She bought timber.|The timber is cut.|Usamos madeira.|Ela comprou madeira.|A madeira está cortada.
+timetable|A timetable is a schedule that lists the times when things happen.|Check the timetable.|The timetable is set.|She has a timetable.|Confira o horário.|O cronograma está definido.|Ela tem um horário.
+tiny|Something that is tiny is very small, much smaller than usual.|A tiny bug crawled on the leaf.|She has a tiny room.|He is tiny.|Um inseto minúsculo rastejava na folha.|Ela tem um quarto minúsculo.|Ele é minúsculo.
+tip|A tip is the pointed end of something, a piece of advice, or extra money for service.|Give a tip.|She left a tip.|The tip is sharp.|Dê uma gorjeta.|Ela deixou uma gorjeta.|A ponta é afiada.
+tired|Someone who is tired needs to rest or sleep after effort.|I am tired.|She is tired.|He feels tired.|Estou cansado.|Ela está cansada.|Ele se sente cansado.
+title|The title of a book or movie is its name.|What is the title?|She read the title.|The title is long.|Qual é o título?|Ela leu o título.|O título é comprido.
+toast|Toast is bread made brown and crisp by heat, or a drink made to honor someone.|She ate toast.|He made a toast.|I like toast.|Ela comeu torrada.|Ele fez um brinde.|Gosto de torrada.
+tobacco|Tobacco is a plant whose dried leaves are used for smoking.|Smoking tobacco is bad.|She grew tobacco.|He uses tobacco.|Fumar tabaco faz mal.|Ela plantou tabaco.|Ele usa tabaco.
+toe|A toe is one of the five small parts at the end of your foot.|She stubbed her toe.|He has big toes.|I hurt my toe.|Ela bateu o dedo do pé.|Ele tem dedões grandes.|Machuquei meu dedo do pé.
+toilet|A toilet is a bowl with a seat used for body waste.|Go to the toilet.|She cleaned the toilet.|The toilet is broken.|Vá ao banheiro.|Ela limpou a privada.|A privada está quebrada.
+tomorrow|Tomorrow is the day that comes right after today, the next day.|See you tomorrow.|She comes tomorrow.|It is tomorrow.|Até amanhã.|Ela vem amanhã.|É amanhã.
+ton|A ton is a unit for measuring weight, equal to two thousand pounds.|It weighs a ton.|She lifted a ton.|The truck carries a ton.|Pesa uma tonelada.|Ela levantou uma tonelada.|O caminhão carrega uma tonelada.
+tongue|Your tongue is the soft muscle in your mouth used for tasting and speaking.|Stick out your tongue.|She bit her tongue.|He has a long tongue.|Mostre a língua.|Ela mordeu a língua.|Ele tem uma língua comprida.
+too|You use too to mean also, or more than is wanted or good.|I want to come too.|It is too hot.|She is too tired.|Eu também quero ir.|Está quente demais.|Ela está cansada demais.
+tooth|A tooth is one of the hard white things in your mouth for biting.|Brush your teeth.|She lost a tooth.|He has a tooth.|Escove os dentes.|Ela perdeu um dente.|Ele tem um dente.
+toothache|A toothache is a pain felt inside or around a tooth.|I have a toothache.|She has a toothache.|He cried from toothache.|Estou com dor de dente.|Ela está com dor de dente.|Ele chorou de dor de dente.
+toothpaste|Toothpaste is the paste you use with a brush to clean your teeth.|Use toothpaste.|She bought toothpaste.|The toothpaste is mint.|Use pasta de dente.|Ela comprou pasta de dente.|A pasta de dente é de menta.
+topic|A topic is a subject that people talk or write about.|Change the topic.|She chose a topic.|The topic is hard.|Mude de assunto.|Ela escolheu um assunto.|O assunto é difícil.
+tornado|A tornado is a violent storm with air spinning in a column.|A tornado hit the town.|She saw a tornado.|The tornado was strong.|Um tornado atingiu a cidade.|Ela viu um tornado.|O tornado foi forte.
+tortoise|A tortoise is a slow animal with a hard shell that lives on land.|The tortoise is slow.|She saw a tortoise.|A tortoise lives long.|O jabuti é lento.|Ela viu um jabuti.|Um jabuti vive muito.
+total|The total is the whole amount of something, everything added together.|What is the total?|The total is high.|She counted the total.|Qual é o total?|O total é alto.|Ela contou o total.
+tough|Something that is tough is hard, strong, or difficult to do or cut.|He is tough.|The meat is tough.|It was a tough day.|Ele é durão.|A carne está dura.|Foi um dia difícil.
+tourist|A tourist is a person who travels to a place for fun or to see it.|She is a tourist.|Many tourists come.|He is a tourist.|Ela é turista.|Muitos turistas vêm.|Ele é turista.
+towel|A towel is a piece of soft cloth used for drying things.|Use a towel.|She dried with a towel.|The towel is wet.|Use uma toalha.|Ela se secou com uma toalha.|A toalha está molhada.
+tower|A tower is a tall narrow building or part of a building.|The tower is high.|She climbed the tower.|He saw the tower.|A torre é alta.|Ela subiu na torre.|Ele viu a torre.
+toy|A toy is a thing made for children to play with.|She has a toy.|He bought a toy.|The toy is fun.|Ela tem um brinquedo.|Ele comprou um brinquedo.|O brinquedo é divertido.
+track|A track is a path, a set of marks, or a course for running or trains.|Follow the track.|She ran on the track.|He lost the track.|Siga a trilha.|Ela correu na pista.|Ele perdeu o rastro.
+trade|If you trade, you buy and sell things or exchange one thing for another.|They trade goods.|She trades stocks.|He made a trade.|Eles trocam mercadorias.|Ela negocia ações.|Ele fez uma troca.
+tradition|A tradition is a custom or way of doing things passed down over time.|It is a tradition.|She follows tradition.|He respects tradition.|É uma tradição.|Ela segue a tradição.|Ele respeita a tradição.
+traffic|Traffic is all the cars and vehicles moving on the roads.|The traffic is heavy.|She hates traffic.|He got stuck in traffic.|O trânsito está pesado.|Ela odeia trânsito.|Ele ficou preso no trânsito.
+trail|A trail is a path through nature, or marks left by something.|She walked the trail.|He followed the trail.|The trail is long.|Ela caminhou pela trilha.|Ele seguiu a trilha.|A trilha é longa.
+trainer|A trainer is a person who teaches skills or helps people exercise.|The trainer helped her.|She is a trainer.|He hired a trainer.|O treinador ajudou ela.|Ela é treinadora.|Ele contratou um treinador.
+training|Training is the activity of learning and practicing a skill.|She has training.|He is in training.|The training is hard.|Ela tem treinamento.|Ele está em treinamento.|O treinamento é difícil.
+transfer|If you transfer something, you move it from one place or person to another.|She transferred to a new school.|He transferred money.|I transferred files.|Ela se transferiu para uma escola nova.|Ele transferiu dinheiro.|Transferi arquivos.
+translate|If you translate, you change words from one language into another.|She translated the book.|He translated the text.|I translate English.|Ela traduziu o livro.|Ele traduziu o texto.|Eu traduzo inglês.
+transport|To transport means to carry something, and the word also names vehicles in general.|She used public transport.|He transported goods.|The transport is late.|Ela usou transporte público.|Ele transportou mercadorias.|O transporte está atrasado.
+trap|A trap is a device for catching animals, and the verb means to catch or hold something.|She set a trap.|He trapped the mouse.|The trap is empty.|Ela armou uma armadilha.|Ele pegou o rato na armadilha.|A armadilha está vazia.
+travel|If you travel, you go from one place to another, often far away.|She loves to travel.|He traveled abroad.|We travel often.|Ela adora viajar.|Ele viajou para fora.|Viajamos muito.
+tray|A tray is a flat thing with raised edges for carrying food and drinks.|She carried a tray.|He put the tray down.|The tray is full.|Ela carregou uma bandeja.|Ele pôs a bandeja.|A bandeja está cheia.
+treat|If you treat someone, you care for them or act toward them in a way.|She treated me well.|He treated the dog.|It is a treat.|Ela me tratou bem.|Ele tratou o cachorro.|É um mimo.
+treatment|Treatment is the medical care given to a sick or hurt person.|She needs treatment.|He got treatment.|The treatment worked.|Ela precisa de tratamento.|Ele recebeu tratamento.|O tratamento funcionou.
+tree|A tree is a tall plant with a hard trunk, branches, and leaves.|The tree is tall.|She climbed the tree.|He planted a tree.|A árvore é alta.|Ela subiu na árvore.|Ele plantou uma árvore.
+trend|A trend is a popular style or a general direction of change.|It is a trend.|She follows trends.|He set a trend.|É uma tendência.|Ela segue tendências.|Ele lançou uma tendência.
+triangle|A triangle is a flat shape with three straight sides and three angles.|Draw a triangle.|The triangle is red.|She made a triangle.|Desenhe um triângulo.|O triângulo é vermelho.|Ela fez um triângulo.
+tribe|A tribe is a group of people who share the same customs and leader.|The tribe lives in the forest.|She met the tribe.|He is part of a tribe.|A tribo vive na floresta.|Ela conheceu a tribo.|Ele faz parte de uma tribo.
+trip|A trip is a journey to a place and back, or the act of falling.|We took a trip.|She tripped over.|He planned a trip.|Fizemos uma viagem.|Ela tropeçou.|Ele planejou uma viagem.
+trolley|A trolley is a small cart on wheels, or an electric bus.|She pushed the trolley.|He rode the trolley.|The trolley is full.|Ela empurrou o carrinho.|Ele andou no trólebus.|O carrinho está cheio.
+trophy|A trophy is a prize, like a cup, given to a winner.|She won a trophy.|He held the trophy.|The trophy is gold.|Ela ganhou um troféu.|Ele segurou o troféu.|O troféu é de ouro.
+trouble|Trouble is a problem or difficulty that needs attention or fixing.|She is in trouble.|He caused trouble.|I have trouble.|Ela está encrencada.|Ele causou confusão.|Tenho problemas.
+trousers|Trousers are a piece of clothing that covers the body and legs.|She wore trousers.|He bought trousers.|The trousers are long.|Ela usou calça.|Ele comprou uma calça.|A calça é comprida.
+true|Something that is true is correct or real, not false.|It is true.|She told the truth.|He is true.|É verdade.|Ela disse a verdade.|Ele é verdadeiro.
+trumpet|A trumpet is a brass musical instrument you blow into.|She plays the trumpet.|He blew the trumpet.|The trumpet is loud.|Ela toca trompete.|Ele soprou o trompete.|O trompete é alto.
+trust|If you trust someone, you believe they are honest and will not harm you.|I trust you.|She trusts him.|He earned trust.|Confio em você.|Ela confia nele.|Ele conquistou confiança.
+truth|The truth is what is real or what really happened, not a lie.|Tell the truth.|She knows the truth.|He spoke the truth.|Diga a verdade.|Ela sabe a verdade.|Ele disse a verdade.
+tub|A tub is a large round container for water or other liquids.|She filled the tub.|He sat in the tub.|The tub is full.|Ela encheu a banheira.|Ele sentou na banheira.|A banheira está cheia.
+tuck|If you tuck something, you fold it or push it into a narrow space.|She tucked the shirt in.|He tucked the blanket.|I tucked the note.|Ela enfiou a camisa para dentro.|Ele ajustou o cobertor.|Guardei o bilhete.
+tulip|A tulip is a colorful flower that opens in spring.|She planted a tulip.|The tulip is red.|He gave her a tulip.|Ela plantou uma tulipa.|A tulipa é vermelha.|Ele deu uma tulipa para ela.
+tumble|If you tumble, you fall over and roll, losing your balance.|She tumbled down the hill.|He tumbled over.|The blocks tumbled.|Ela rolou morro abaixo.|Ele caiu rolando.|Os blocos despencaram.
+tune|A tune is a melody, a series of musical notes.|She sang a tune.|He hummed a tune.|The tune is catchy.|Ela cantou uma melodia.|Ele cantarolou uma melodia.|A melodia gruda.
+turkey|A turkey is a large bird that people eat at holidays.|We ate turkey for dinner.|She cooked a turkey.|The turkey is big.|Comemos peru no jantar.|Ela cozinhou um peru.|O peru é grande.
+turtle|A turtle is a slow animal with a hard shell that can live in water or on land.|The turtle hid in its shell.|She saw a turtle.|A turtle lives long.|A tartaruga se escondeu no casco.|Ela viu uma tartaruga.|Uma tartaruga vive muito.
+tutor|A tutor is a private teacher who teaches one person or a small group.|She hired a tutor.|He is a tutor.|The tutor helps her.|Ela contratou um professor particular.|Ele é professor particular.|O professor particular ajuda ela.
+twenty|Twenty is the number that comes after nineteen, two times ten.|She is twenty.|Twenty people came.|He is twenty years old.|Ela tem vinte anos.|Vinte pessoas vieram.|Ele tem vinte anos.
+twig|A twig is a small thin branch of a tree or bush.|She picked a twig.|He broke a twig.|The twig is dry.|Ela pegou um graveto.|Ele quebrou um galhinho.|O galhinho está seco.
+twist|If you twist something, you turn it around or bend it.|Twist the cap off.|She twisted the rope.|He twisted his ankle.|Gire a tampa para tirar.|Ela torceu a corda.|Ele torceu o tornozelo.
+two|Two is the number that comes after one, a pair.|She has two cats.|Two people came.|He counted to two.|Ela tem dois gatos.|Duas pessoas vieram.|Ele contou até dois.
+typical|Something that is typical is normal or usual for its kind.|It is a typical day.|She is a typical student.|He is typical.|É um dia típico.|Ela é uma aluna típica.|Ele é típico.
+umbrella|An umbrella is a cover on a stick you hold over your head to stay dry in the rain.|Open your umbrella.|She forgot her umbrella.|The umbrella is big.|Abra seu guarda-chuva.|Ela esqueceu o guarda-chuva dela.|O guarda-chuva é grande.
+uncle|Your uncle is your parent's brother, or your aunt's husband.|My uncle lives far.|She has an uncle.|He is my uncle.|Meu tio mora longe.|Ela tem um tio.|Ele é meu tio.
+under|You use under to say that something is below something else.|The cat is under the table.|She hid under the bed.|He went under.|O gato está embaixo da mesa.|Ela se escondeu embaixo da cama.|Ele afundou.
+underline|If you underline a word, you draw a line under it to show it is important.|Underline the word.|She underlined the title.|He underlined it.|Sublinhe a palavra.|Ela sublinhou o título.|Ele sublinhou.
+underwear|Underwear is the clothes worn under other clothes, next to the skin.|She bought underwear.|He packed underwear.|The underwear is clean.|Ela comprou roupa íntima.|Ele pôs roupa íntima na mala.|A roupa íntima está limpa.
+unemployed|Someone who is unemployed does not have a job to earn money.|He is unemployed.|She became unemployed.|He is unemployed now.|Ele está desempregado.|Ela ficou desempregada.|Ele está desempregado agora.
+unfair|Something that is unfair is not fair and treats people differently.|That is unfair.|She was unfair.|He treated me unfair.|Isso é injusto.|Ela foi injusta.|Ele me tratou de forma injusta.
+uniform|A uniform is a set of clothes that all members of a group wear to look the same.|She wore a uniform.|The school has a uniform.|He is in uniform.|Ela usou um uniforme.|A escola tem uniforme.|Ele está de uniforme.
+unique|Something that is unique is the only one of its kind.|She is unique.|It is a unique style.|He is unique.|Ela é única.|É um estilo único.|Ele é único.
+unite|If people unite, they join together as one group for a purpose.|They united to fight.|She united the team.|We united.|Eles se uniram para lutar.|Ela uniu o time.|Nós nos unimos.
+university|A university is a school where people study after high school for a degree.|She goes to university.|He studies at university.|The university is big.|Ela vai à universidade.|Ele estuda na universidade.|A universidade é grande.
+unknown|Something that is unknown is not known or not famous.|The answer is unknown.|She is unknown.|He went to an unknown place.|A resposta é desconhecida.|Ela é desconhecida.|Ele foi a um lugar desconhecido.
+unlike|You use unlike to say that two things are different from each other.|Unlike me, she is tall.|He is unlike his brother.|Unlike you, I am quiet.|Diferente de mim, ela é alta.|Ele é diferente do irmão.|Diferente de você, eu sou quieto.
+unload|If you unload something, you take the things it carries out of it.|Unload the truck.|She unloaded the groceries.|He unloaded the bags.|Descarregue o caminhão.|Ela descarregou as compras.|Ele descarregou as sacolas.
+unlucky|Someone who is unlucky has bad luck when things happen to them.|He is unlucky.|She felt unlucky.|I am unlucky today.|Ele tem azar.|Ela se sentiu azarada.|Estou com azar hoje.
+unpack|If you unpack, you take your things out of bags and suitcases.|Unpack your bag.|She unpacked the boxes.|He unpacked the suitcase.|Desfaça sua mala.|Ela desempacotou as caixas.|Ele desfez a mala.
+until|You use until to mean up to a time or an event.|Wait until tomorrow.|She stayed until night.|He worked until five.|Espere até amanhã.|Ela ficou até a noite.|Ele trabalhou até as cinco.
+up|You use up to mean toward a higher place or a higher level.|Look up.|She went up.|He jumped up.|Olhe para cima.|Ela subiu.|Ele pulou para cima.
+upgrade|If you upgrade something, you make it better or newer.|She upgraded the phone.|He upgraded the app.|I upgraded my laptop.|Ela fez upgrade do celular.|Ele atualizou o aplicativo.|Fiz upgrade no meu notebook.
+upon|You use upon to mean on top of something, or when something happens.|Sit upon the chair.|She acted upon advice.|He leaned upon the wall.|Sente na cadeira.|Ela agiu seguindo o conselho.|Ele se encostou na parede.
+upset|Someone who is upset feels sad or angry, and the verb means to disturb or knock over.|She is upset.|He upset her.|I am upset.|Ela está chateada.|Ele chateou ela.|Estou chateado.
+urban|Something that is urban is about a city or town.|She lives in an urban area.|Urban life is busy.|He likes urban art.|Ela mora numa área urbana.|A vida urbana é corrida.|Ele gosta de arte urbana.
+urgent|Something that is urgent needs quick action or attention right away.|It is urgent.|She had an urgent call.|He sent an urgent message.|É urgente.|Ela teve uma ligação urgente.|Ele mandou uma mensagem urgente.
+us|You use us to talk about the group that includes yourself when it receives the action.|She gave it to us.|He saw us.|They invited us.|Ela deu para nós.|Ele viu a gente.|Eles nos convidaram.
+used|Something used is not new, and to be accustomed to something means it feels normal to you.|It is used.|She is used to it.|He bought a used car.|É usado.|Ela está acostumada com isso.|Ele comprou um carro usado.
+useless|Something that is useless is not useful and cannot help you.|This is useless.|She found it useless.|He felt useless.|Isso é inútil.|Ela achou inútil.|Ele se sentiu inútil.
+usual|Something that is usual is normal and happens often in the same way.|It is usual.|She came at the usual time.|He is usual.|É comum.|Ela veio no horário de sempre.|Ele é normal.
+usually|You use usually to mean most of the time or normally.|She usually walks.|He usually eats lunch.|I usually sleep early.|Ela costuma caminhar.|Ele costuma almoçar.|Eu costumo dormir cedo.
+vaccine|A vaccine is a medicine given as a shot to prevent sickness.|She got a vaccine.|He took the vaccine.|The vaccine works.|Ela tomou uma vacina.|Ele tomou a vacina.|A vacina funciona.
+vague|Something that is vague is not clear or has few details.|The answer was vague.|She is vague.|He gave a vague idea.|A resposta foi vaga.|Ela é vaga.|Ele deu uma ideia vaga.
+valid|Something that is valid is accepted as good, true, or still usable.|The ticket is valid.|She has a valid reason.|It is valid.|O ingresso é válido.|Ela tem uma razão válida.|É válido.
+valley|A valley is a low area of land between hills or mountains.|They walked in the valley.|The valley is green.|She lives in a valley.|Eles caminharam no vale.|O vale é verde.|Ela mora num vale.
+value|The value of something is how much it is worth.|What is the value?|She knows its value.|He added value.|Qual é o valor?|Ela sabe o valor dele.|Ele agregou valor.
+vanilla|Vanilla is a sweet flavor from a plant, used in ice cream and cakes.|She likes vanilla.|I bought vanilla ice cream.|The vanilla is sweet.|Ela gosta de baunilha.|Comprei sorvete de baunilha.|A baunilha é doce.
+vapor|Vapor is the gas that rises from a liquid, like steam.|Steam is vapor.|She saw vapor.|He breathed vapor.|O vapor d'água é gás.|Ela viu vapor.|Ele respirou vapor.
+various|You use various to mean many different kinds or many different ones.|She has various books.|He visited various places.|They are various.|Ela tem vários livros.|Ele visitou vários lugares.|São vários.
+vary|If things vary, they are different from each other or they change.|Prices vary.|She varies her work.|The results vary.|Os preços variam.|Ela varia o trabalho dela.|Os resultados variam.
+vast|Something that is vast is very big or covers a huge area.|The desert is vast.|She saw a vast ocean.|It is a vast field.|O deserto é vasto.|Ela viu um oceano imenso.|É um campo imenso.
+vehicle|A vehicle is a machine like a car or truck that carries people or things.|The vehicle is fast.|She drove a vehicle.|He bought a vehicle.|O veículo é rápido.|Ela dirigiu um veículo.|Ele comprou um veículo.
+velvet|Velvet is a soft smooth cloth with a furry surface.|She wore velvet.|The dress is velvet.|He touched velvet.|Ela usou veludo.|O vestido é de veludo.|Ele tocou o veludo.
+vendor|A vendor is a person or company that sells things.|She is a street vendor.|The vendor sold food.|He bought from a vendor.|Ela é vendedora ambulante.|O vendedor vendeu comida.|Ele comprou de um vendedor.
+verb|A verb is a word that names an action or a state, like run or be.|Learn the verb.|She used a verb.|The verb is to go.|Aprenda o verbo.|Ela usou um verbo.|O verbo é ir.
+versus|You use versus to mean against, when two sides compete.|It is us versus them.|Brazil versus Argentina.|She fought versus him.|É a gente contra eles.|Brasil contra Argentina.|Ela lutou contra ele.
+very|You use very to make a word stronger, to a high degree.|It is very hot.|She is very kind.|He is very fast.|Está muito quente.|Ela é muito gentil.|Ele é muito rápido.
+vessel|A vessel is a ship or a container that holds liquid.|The vessel sailed.|She used a vessel.|The vessel is big.|A embarcação navegou.|Ela usou um recipiente.|A embarcação é grande.
+vet|A vet is a doctor who treats sick or hurt animals.|Take the dog to the vet.|She is a vet.|He called the vet.|Leve o cachorro ao veterinário.|Ela é veterinária.|Ele chamou o veterinário.
+via|You use via to mean by way of or through a place.|She sent it via email.|He came via train.|I went via road.|Ela mandou por e-mail.|Ele veio de trem.|Fui pela estrada.
+vice|A vice is a bad habit, or the second leader of an organization.|He has a vice.|She is vice president.|The vice is bad.|Ele tem um vício.|Ela é vice-presidente.|O vício é ruim.
+victim|A victim is a person who is hurt by a crime or an accident.|She is a victim.|He helped the victim.|The victim cried.|Ela é uma vítima.|Ele ajudou a vítima.|A vítima chorou.
+video|A video is a moving picture recorded by a camera.|She watched a video.|He made a video.|The video is funny.|Ela assistiu a um vídeo.|Ele fez um vídeo.|O vídeo é engraçado.
+viewer|A viewer is a person who watches something on a screen.|She is a viewer.|The viewers liked it.|He is a viewer.|Ela é espectadora.|Os espectadores gostaram.|Ele é espectador.
+villain|A villain is the bad person in a story who fights the hero.|The villain lost.|She played the villain.|He is the villain.|O vilão perdeu.|Ela fez a vilã.|Ele é o vilão.
+vine|A vine is a plant with a long stem that climbs or lies on the ground.|The vine grew on the wall.|She planted a vine.|He cut the vine.|A trepadeira cresceu na parede.|Ela plantou uma trepadeira.|Ele cortou a trepadeira.
+violate|If you violate a rule or a law, you break it.|He violated the law.|She violated the contract.|They violated the peace.|Ele violou a lei.|Ela violou o contrato.|Eles violaram a paz.
+violent|Someone who is violent uses physical force to hurt other people.|He is violent.|She was violent.|The movie was violent.|Ele é violento.|Ela foi violenta.|O filme era violento.
+violin|A violin is a musical instrument with strings that you play with a bow.|She plays violin.|He bought a violin.|The violin is old.|Ela toca violino.|Ele comprou um violino.|O violino é antigo.
+virtual|Something that is virtual is not physically real but exists on a computer.|They met in a virtual world.|She took a virtual class.|He works virtual.|Eles se encontraram num mundo virtual.|Ela fez uma aula virtual.|Ele trabalha virtualmente.
+virus|A virus is a tiny germ that makes people sick, or a harmful computer program.|She caught a virus.|He has a virus.|The virus spread.|Ela pegou um vírus.|Ele tem um vírus.|O vírus se espalhou.
+visible|Something that is visible can be seen by the eyes.|The star is visible.|She is visible.|It is visible.|A estrela está visível.|Ela está visível.|É visível.
+visit|If you visit someone or a place, you go there to see them.|She visited her grandma.|I visited my friend.|He visited me.|Ela visitou a avó dela.|Visitei meu amigo.|Ele me visitou.
+visitor|A visitor is a person who comes to see a place or someone.|We had a visitor.|She is a visitor.|He welcomed the visitor.|Tivemos uma visita.|Ela é visitante.|Ele recebeu o visitante.
+vital|Something that is vital is very important and completely necessary.|This is vital.|She has a vital role.|He played a vital part.|Isso é vital.|Ela tem um papel vital.|Ele teve um papel vital.
+vivid|Something that is vivid is bright, clear, and full of life.|She has a vivid dream.|He gave a vivid description.|The colors are vivid.|Ela teve um sonho vívido.|Ele deu uma descrição vívida.|As cores são vibrantes.
+vocal|Something that is vocal is about the voice, or spoken freely.|She has vocal talent.|He is vocal.|She took vocal lessons.|Ela tem talento vocal.|Ele fala o que pensa.|Ela fez aulas de canto.
+volcano|A volcano is a mountain that erupts with fire and melted rock.|The volcano erupted.|She saw a volcano.|The volcano is active.|O vulcão entrou em erupção.|Ela viu um vulcão.|O vulcão está ativo.
+volleyball|Volleyball is a game in which players hit a ball over a net with their hands.|They play volleyball.|She loves volleyball.|He hit the volleyball.|Eles jogam vôlei.|Ela adora vôlei.|Ele bateu na bola de vôlei.
+volume|Volume is the amount of sound, or the space something fills, or one book in a set.|Turn up the volume.|The volume is high.|She measured the volume.|Aumente o volume.|O volume está alto.|Ela mediu o volume.
+vote|If you vote, you choose a person or option in an election.|She voted for him.|He cast a vote.|We voted.|Ela votou nele.|Ele votou.|Nós votamos.
+vow|A vow is a serious promise that someone makes, like at a wedding.|She made a vow.|He took a vow.|They kept the vow.|Ela fez um voto.|Ele fez um voto.|Eles cumpriram o voto.
+vowel|A vowel is one of the letters a, e, i, o, u.|Learn the vowels.|She wrote a vowel.|The vowel is a.|Aprenda as vogais.|Ela escreveu uma vogal.|A vogal é a.
+wage|A wage is the money a worker is paid for their work.|She earns a good wage.|He raised the wage.|The wage is fair.|Ela ganha um bom salário.|Ele aumentou o salário.|O salário é justo.
+waist|Your waist is the middle part of your body, where it bends.|She has a small waist.|He measured his waist.|The belt fits the waist.|Ela tem cintura fina.|Ele mediu a cintura dele.|O cinto serve na cintura.
+waiter|A waiter is a man whose job is to serve food in a restaurant.|The waiter brought food.|She called the waiter.|He is a waiter.|O garçom trouxe a comida.|Ela chamou o garçom.|Ele é garçom.
+waitress|A waitress is a woman whose job is to serve food in a restaurant.|The waitress smiled.|She is a waitress.|He thanked the waitress.|A garçonete sorriu.|Ela é garçonete.|Ele agradeceu a garçonete.
+walk|If you walk, you move on foot at a normal speed.|We walk to school.|She walks daily.|He took a walk.|Vamos a pé para a escola.|Ela caminha todo dia.|Ele deu uma caminhada.
+wallet|A wallet is a small flat case for money and cards.|She put money in the wallet.|He lost his wallet.|The wallet is leather.|Ela pôs dinheiro na carteira.|Ele perdeu a carteira dele.|A carteira é de couro.
+wander|If you wander, you walk around slowly without a clear goal.|She wandered the streets.|He wandered in the park.|They wandered.|Ela andou pelas ruas.|Ele passeou pelo parque.|Eles perambularam.
+want|If you want something, you wish to have it or to do it.|I want water.|She wants a gift.|He wants to go.|Quero água.|Ela quer um presente.|Ele quer ir.
+wardrobe|A wardrobe is a large piece of furniture or place for keeping clothes.|She opened the wardrobe.|He bought a wardrobe.|The wardrobe is full.|Ela abriu o guarda-roupa.|Ele comprou um guarda-roupa.|O guarda-roupa está cheio.
+warm|Something that is warm is a little hot, between hot and cold.|She is warm.|The soup is warm.|He wore warm clothes.|Ela está aquecida.|A sopa está morna.|Ele usou roupas quentes.
+warn|If you warn someone, you tell them that something bad may happen.|She warned me.|He warned of danger.|I warned them.|Ela me avisou.|Ele avisou do perigo.|Eu avisei eles.
+warning|A warning is a notice or a statement that tells about a danger ahead.|It is a warning.|She gave a warning.|He saw the warning.|É um aviso.|Ela deu um aviso.|Ele viu o aviso.
+wasp|A wasp is a thin flying insect that can sting you.|A wasp stung me.|She saw a wasp.|The wasp flew away.|Uma vespa me picou.|Ela viu uma vespa.|A vespa voou para longe.
+watch|If you watch something, you look at it for some time, and the small clock has the same name.|She watched TV.|He checked his watch.|I watched the movie.|Ela assistiu TV.|Ele olhou o relógio dele.|Assisti ao filme.
+waterfall|A waterfall is a place where water falls down from a high rock.|We saw a waterfall.|The waterfall is tall.|She loves the waterfall.|Vimos uma cachoeira.|A cachoeira é alta.|Ela adora a cachoeira.
+watermelon|A watermelon is a very large round fruit with green skin and red sweet inside.|She ate watermelon.|I bought watermelon.|The watermelon is sweet.|Ela comeu melancia.|Comprei melancia.|A melancia é doce.
+wax|Wax is a soft material used for candles, polish, or sealing.|She used wax.|He melted wax.|The wax is soft.|Ela usou cera.|Ele derreteu cera.|A cera é macia.
+we|You use we to talk about the group that includes yourself when it does the action.|We are friends.|We go together.|We did it.|Nós somos amigos.|Vamos juntos.|Nós fizemos isso.
+weakness|A weakness is a lack of strength, or a weak point in something.|She has a weakness.|He showed weakness.|It is a weakness.|Ela tem um ponto fraco.|Ele mostrou fraqueza.|É uma fraqueza.
+wealthy|Someone who is wealthy has a lot of money and valuable things.|He is wealthy.|She is wealthy.|They are wealthy.|Ele é rico.|Ela é rica.|Eles são ricos.
+weapon|A weapon is a thing used to fight or hurt, like a gun or a knife.|He has a weapon.|She used a weapon.|The weapon is old.|Ele tem uma arma.|Ela usou uma arma.|A arma é velha.
+weather|The weather is the sun, rain, wind, and temperature outside.|How is the weather?|The weather is nice.|She checked the weather.|Como está o tempo?|O tempo está bom.|Ela conferiu a previsão do tempo.
+web|A web is a net that a spider makes, or the internet.|The spider made a web.|She surfed the web.|He searched the web.|A aranha fez uma teia.|Ela navegou na internet.|Ele pesquisou na internet.
+wedding|A wedding is the ceremony when two people get married.|They had a wedding.|She attended the wedding.|He went to the wedding.|Eles fizeram um casamento.|Ela foi ao casamento.|Ele foi ao casamento.
+weed|A weed is a wild plant that grows where it is not wanted.|Pull the weed.|She pulled weeds.|The weed grew.|Arranque a erva daninha.|Ela arrancou as ervas daninhas.|A erva daninha cresceu.
+weekday|A weekday is any day of the week that is not Saturday or Sunday.|She works on weekdays.|He is busy on weekdays.|I study on weekdays.|Ela trabalha durante a semana.|Ele está ocupado nos dias de semana.|Estudo nos dias de semana.
+weekly|Something that is weekly happens every week or once a week.|She has a weekly meeting.|He gets a weekly report.|It is weekly.|Ela tem uma reunião semanal.|Ele recebe um relatório semanal.|É semanal.
+weigh|If you weigh something, you measure how heavy it is.|Weigh the bag.|She weighed herself.|He weighed the fruit.|Pese a mala.|Ela se pesou.|Ele pesou a fruta.
+weight|The weight of something is how heavy it is, measured on a scale.|What is the weight?|She lost weight.|He lifted the weight.|Qual é o peso?|Ela perdeu peso.|Ele levantou o peso.
+welcome|If you welcome someone, you greet them warmly when they arrive.|Welcome to my home.|She felt welcome.|He gave a welcome.|Bem-vindo à minha casa.|Ela se sentiu bem-vinda.|Ele deu as boas-vindas.
+well|If something is done well, it is done in a good way, and the word also means healthy.|She did well.|He sings well.|I feel well.|Ela foi bem.|Ele canta bem.|Eu me sinto bem.
+western|Something that is western is in or from the west.|She lives in the western part.|He has a western accent.|It is western.|Ela mora na parte oeste.|Ele tem sotaque do oeste.|É do oeste.
+wet|Something that is wet has water on or in it.|The clothes are wet.|She got wet.|He is wet.|As roupas estão molhadas.|Ela se molhou.|Ele está molhado.
+what|You use what to ask about a thing or to name a thing.|What is your name?|What did you say?|What happened?|Qual é o seu nome?|O que você disse?|O que aconteceu?
+wheat|Wheat is a grain plant used to make flour and bread.|She ate wheat.|He grows wheat.|Wheat is in bread.|Ela comeu trigo.|Ele cultiva trigo.|O pão leva trigo.
+wheelchair|A wheelchair is a chair with wheels for people who cannot walk.|She uses a wheelchair.|He helped the wheelchair.|The wheelchair is new.|Ela usa cadeira de rodas.|Ele ajudou com a cadeira de rodas.|A cadeira de rodas é nova.
+when|You use when to ask or say at what time something happens.|When are you coming?|She asked when.|He knows when.|Quando você vem?|Ela perguntou quando.|Ele sabe quando.
+where|You use where to ask or say in what place something is.|Where is the bank?|Where are you?|She knows where.|Onde fica o banco?|Onde você está?|Ela sabe onde.
+wherever|You use wherever to mean in or to any place at all.|I will go wherever you go.|She sits wherever she wants.|He followed her wherever.|Eu vou aonde você for.|Ela senta onde quer.|Ele a seguiu por onde ela foi.
+which|You use which to ask or say what one of a group you mean.|Which book do you want?|She asked which.|Which is better?|Qual livro você quer?|Ela perguntou qual.|Qual é melhor?
+while|You use while to mean during the time that something happens.|I read while eating.|She slept while I worked.|Wait a while.|Eu leio enquanto como.|Ela dormiu enquanto eu trabalhava.|Espere um pouco.
+whistle|If you whistle, you make a high sound with your lips or a small device.|She whistled a tune.|He blew the whistle.|I heard a whistle.|Ela assobiou uma melodia.|Ele soprou o apito.|Ouvi um apito.
+whirl|If something whirls, it spins around and around very fast.|She whirled around.|He whirled the stick.|The leaves whirled.|Ela girou de repente.|Ele girou o bastão.|As folhas giraram.
+who|You use who to ask or say what person you mean.|Who is there?|Who called you?|She asked who.|Quem está aí?|Quem te ligou?|Ela perguntou quem.
+whoever|You use whoever to mean any person who, when it does not matter who.|Whoever comes is welcome.|She will help whoever.|Give it to whoever.|Quem vier é bem-vindo.|Ela ajudará quem precisar.|Dê para quem quiser.
+whom|You use whom as the object form to ask or say what person.|To whom did you give it?|She asked to whom.|Whom did you see?|Para quem você deu?|Ela perguntou para quem.|Quem você viu?
+why|You use why to ask or say for what reason something happens.|Why are you late?|I do not know why.|She asked why.|Por que você está atrasado?|Não sei por quê.|Ela perguntou por quê.
+wide|Something that is wide is large from one side to the other.|The road is wide.|She has wide eyes.|The door is wide.|A estrada é larga.|Ela tem olhos arregalados.|A porta é larga.
+widen|If you widen something, you make it wider, broader from side to side.|They widened the road.|She widened the hole.|He widened the gap.|Eles alargaram a estrada.|Ela alargou o buraco.|Ele ampliou a abertura.
+widow|A widow is a woman whose husband has died and who has not married again.|She is a widow.|The widow lives alone.|He helped the widow.|Ela é viúva.|A viúva mora sozinha.|Ele ajudou a viúva.
+wife|A wife is a woman who is married to a man.|He loves his wife.|She is his wife.|My wife cooks well.|Ele ama a esposa dele.|Ela é a esposa dele.|Minha esposa cozinha bem.
+wild|Something that is wild is not tame and lives in nature.|A wild animal ran past us.|She saw a wild bird.|The plant is wild.|Um animal selvagem passou correndo por nós.|Ela viu um pássaro selvagem.|A planta é selvagem.
+will|You use will to talk about the future, and the word also names the paper saying who gets your things.|I will go tomorrow.|She will help you.|He has a strong will.|Eu vou amanhã.|Ela vai ajudar você.|Ele tem uma vontade forte.
+willing|Someone who is willing is ready and happy to do something.|She is willing to help.|He is willing to try.|I am willing.|Ela está disposta a ajudar.|Ele está disposto a tentar.|Eu estou disposto.
+wind|Wind is moving air that can push things and make you feel cool.|The wind is strong.|She felt the wind.|He wound the clock.|O vento está forte.|Ela sentiu o vento.|Ele deu corda no relógio.
+windy|When it is windy, a lot of air is moving and blowing things.|It is windy today.|The day is windy.|She hates windy weather.|Está ventando hoje.|O dia está com vento.|Ela odeia tempo de vento.
+wing|A wing is the part of a bird, insect, or plane that is used to fly.|The bird has a wing.|She broke her wing.|He drew a wing.|O pássaro tem uma asa.|Ela quebrou a asa.|Ele desenhou uma asa.
+wink|If you wink, you close one eye quickly, often as a friendly signal.|She winked at me.|He gave a wink.|I winked back.|Ela piscou para mim.|Ele deu uma piscadela.|Pisquei de volta.
+winter|Winter is the cold season of the year, when snow may fall.|Winter is cold.|We ski in winter.|She loves winter.|O inverno é frio.|Esquiamos no inverno.|Ela adora o inverno.
+wire|A wire is a thin line of metal used to carry electricity or tie things.|Cut the wire.|She tied the wire.|The wire is thin.|Corte o fio.|Ela amarrou o arame.|O fio é fino.
+wise|Someone who is wise is smart and has a lot of experience.|He is wise.|She gave wise advice.|A wise old man.|Ele é sábio.|Ela deu um conselho sábio.|Um velho sábio.
+wish|If you wish for something, you want it to happen or be true.|I wish you luck.|She made a wish.|He wished for peace.|Desejo sorte a você.|Ela fez um pedido.|Ele desejou paz.
+witch|A witch is a woman in stories who uses magic.|The witch cast a spell.|She dressed as a witch.|He feared the witch.|A bruxa lançou um feitiço.|Ela se vestiu de bruxa.|Ele tinha medo da bruxa.
+withdraw|If you withdraw something, you take it out or take it back.|She withdrew money.|He withdrew from the game.|I withdrew my hand.|Ela sacou dinheiro.|Ele desistiu do jogo.|Tirei a mão.
+without|You use without to mean not having or not with something.|I went without him.|She came without a coat.|He is without a job.|Fui sem ele.|Ela veio sem casaco.|Ele está sem emprego.
+witness|A witness is a person who saw a crime or an accident happen.|She is a witness.|He witnessed the crime.|I witnessed it.|Ela é testemunha.|Ele testemunhou o crime.|Eu testemunhei.
+woman|A woman is an adult female person, no longer a girl.|She is a woman.|He met a woman.|The woman is kind.|Ela é uma mulher.|Ele conheceu uma mulher.|A mulher é gentil.
+wonderful|Something that is wonderful is very good and makes you happy.|It was wonderful.|She is wonderful.|He felt wonderful.|Foi maravilhoso.|Ela é maravilhosa.|Ele se sentiu ótimo.
+wooden|Something that is wooden is made of wood, the material from trees.|The chair is wooden.|She has a wooden box.|He built a wooden house.|A cadeira é de madeira.|Ela tem uma caixa de madeira.|Ele construiu uma casa de madeira.
+wool|Wool is the soft thick hair of a sheep, used to make warm clothes.|The sweater is wool.|She spun wool.|He wore wool.|O suéter é de lã.|Ela fiou lã.|Ele usou lã.
+work|If you work, you do a job or a task to make or fix things.|She works hard.|He works at a bank.|I work from home.|Ela trabalha duro.|Ele trabalha num banco.|Eu trabalho de casa.
+workout|A workout is a period of exercise for your body.|She did a workout.|He had a workout.|The workout was hard.|Ela fez um treino.|Ele fez um treino.|O treino foi pesado.
+world|The world is the Earth, the planet, and everything on it.|Travel the world.|She loves the world.|He saw the world.|Viaje pelo mundo.|Ela ama o mundo.|Ele viu o mundo.
+worm|A worm is a small soft animal that lives in the soil.|The bird ate a worm.|She saw a worm.|A worm dug in soil.|O pássaro comeu uma minhoca.|Ela viu uma minhoca.|Uma minhoca cavou na terra.
+worry|If you worry, you feel anxious or nervous about something.|Do not worry.|She worries a lot.|He worried about her.|Não se preocupe.|Ela se preocupa muito.|Ele se preocupou com ela.
+worship|If you worship, you pray to and honor God or a god.|They worship in church.|She worships daily.|He worships God.|Eles rezam na igreja.|Ela reza todo dia.|Ele adora Deus.
+worth|Something that is worth an amount has that much value.|It is worth it.|She is worth it.|The book is worth reading.|Vale a pena.|Ela vale a pena.|O livro vale a pena ler.
+wound|A wound is a cut or hurt on the body from an injury.|He has a wound.|She cleaned the wound.|The wound healed.|Ele tem um ferimento.|Ela limpou o ferimento.|O ferimento sarou.
+wrap|If you wrap something, you cover it with paper or cloth.|Wrap the gift.|She wrapped the baby.|He wrapped the box.|Embrulhe o presente.|Ela enrolou o bebê.|Ele embrulhou a caixa.
+wrist|Your wrist is the joint between your hand and your arm.|She hurt her wrist.|He wore a watch on his wrist.|My wrist hurts.|Ela machucou o pulso.|Ele usava um relógio no pulso.|Meu pulso dói.
+writer|A writer is a person who writes books or texts.|She is a writer.|He is a famous writer.|The writer wrote a book.|Ela é escritora.|Ele é um escritor famoso.|O escritor escreveu um livro.
+wrong|Something that is wrong is not right, not correct, or bad.|That is wrong.|She was wrong.|He did wrong.|Isso está errado.|Ela estava errada.|Ele fez errado.
+yard|A yard is the open area of ground around a house, or a unit of length.|Play in the yard.|She has a yard.|He mowed the yard.|Brinque no quintal.|Ela tem um quintal.|Ele cortou a grama do quintal.
+yawn|If you yawn, you open your mouth wide because you are tired.|She yawned loudly.|He yawned because he was tired.|I yawned.|Ela bocejou alto.|Ele bocejou porque estava cansado.|Eu bocejei.
+year|A year is a period of twelve months, three hundred sixty-five days.|A year has twelve months.|She is ten years old.|This year is good.|Um ano tem doze meses.|Ela tem dez anos.|Este ano está bom.
+yeast|Yeast is a tiny living thing used to make bread rise.|Add yeast to bread.|She used yeast.|The yeast rose.|Adicione fermento ao pão.|Ela usou fermento.|O fermento cresceu.
+yell|If you yell, you shout very loudly, often in anger or excitement.|She yelled at me.|He yelled for help.|Do not yell.|Ela gritou comigo.|Ele gritou por ajuda.|Não grite.
+yes|You say yes to agree or to answer that something is true.|Yes, I agree.|She said yes.|He answered yes.|Sim, concordo.|Ela disse sim.|Ele respondeu sim.
+yet|You use yet to mean up to now, or but.|Not yet.|She has not come yet.|Yet, he tried.|Ainda não.|Ela ainda não veio.|Mesmo assim, ele tentou.
+yoga|Yoga is a set of body exercises and breathing for health and calm.|She does yoga.|He practices yoga.|Yoga relaxes me.|Ela faz ioga.|Ele pratica ioga.|Ioga me relaxa.
+yogurt|Yogurt is a soft food made from milk, often with fruit flavor.|She ate yogurt.|I like yogurt.|He bought yogurt.|Ela comeu iogurte.|Gosto de iogurte.|Ele comprou iogurte.
+you|You use this word to talk about the person or people being spoken to.|You are nice.|I like you.|You did it.|Você é legal.|Eu gosto de você.|Você conseguiu.
+your|You use your to show that something belongs to the person spoken to.|This is your book.|Your bag is here.|Is it your car?|Este é o seu livro.|Sua bolsa está aqui.|É seu carro?
+yourself|You use yourself when the person spoken to does something to themselves.|Do it yourself.|Take care of yourself.|You know yourself.|Faça você mesmo.|Cuide-se.|Você se conhece.
+youth|Youth is the time of being young, or a young person.|She is in her youth.|He wasted his youth.|Youth is short.|Ela está na juventude.|Ele desperdiçou a juventude dele.|A juventude é curta.
+zero|Zero is the number 0, meaning nothing at all, an empty amount.|It is zero degrees.|She has zero money.|The count is zero.|Está zero grau.|Ela tem zero dinheiro.|A contagem é zero.
+zipper|A zipper is a fastener with teeth used on clothes and bags.|Close the zipper.|She opened the zipper.|The zipper is stuck.|Feche o zíper.|Ela abriu o zíper.|O zíper está travado.
+zoo|A zoo is a place where animals are kept for people to see.|We went to the zoo.|She loves the zoo.|He works at the zoo.|Fomos ao zoológico.|Ela adora o zoológico.|Ele trabalha no zoológico.
+acorn|An acorn is the nut-like seed of an oak tree.|The squirrel ate an acorn.|She found an acorn.|Acorns fall in autumn.|O esquilo comeu uma bolota.|Ela achou uma bolota.|As bolotas caem no outono.
+add|If you add something, you put it together with something else or include it.|Add two and three.|She added sugar.|He added a comment.|Some dois e três.|Ela adicionou açúcar.|Ele acrescentou um comentário.
+age|Your age is how many years old you are, and the word also names a long period of time.|What is your age?|She is of age.|The Stone Age was long ago.|Qual é a sua idade?|Ela é maior de idade.|A Idade da Pedra foi há muito tempo.
+agree|If you agree with someone, you have the same opinion as them.|I agree with you.|She agreed to help.|They agreed.|Concordo com você.|Ela concordou em ajudar.|Eles concordaram.
+aim|An aim is a goal you try to reach, and the verb means to point at a target.|What is your aim?|She aimed at the target.|He has an aim.|Qual é o seu objetivo?|Ela mirou no alvo.|Ele tem um objetivo.
+aisle|An aisle is a passage between rows of seats or shelves.|Walk down the aisle.|She sat by the aisle.|The aisle is clear.|Ande pelo corredor.|Ela sentou no corredor.|O corredor está livre.
+alike|Two things that are alike are similar or look the same.|They look alike.|Twins are alike.|We think alike.|Eles se parecem.|Gêmeos são parecidos.|Pensamos parecido.
+alive|Someone or something that is alive is living and not dead.|He is alive.|She kept the plant alive.|Stay alive.|Ele está vivo.|Ela manteve a planta viva.|Sobreviva.
+almond|An almond is a light brown nut that people eat.|She ate an almond.|Almonds are healthy.|He bought almonds.|Ela comeu uma amêndoa.|Amêndoas são saudáveis.|Ele comprou amêndoas.
+almost|You use almost to mean nearly but not quite something.|It is almost done.|She almost fell.|He is almost home.|Está quase pronto.|Ela quase caiu.|Ele está quase em casa.
+alphabet|The alphabet is the set of letters used in a language.|Learn the alphabet.|She knows the alphabet.|The alphabet has 26 letters.|Aprenda o alfabeto.|Ela sabe o alfabeto.|O alfabeto tem 26 letras.
+always|You use always to mean all the time or every time.|She always comes on time.|He is always happy.|I always brush my teeth.|Ela sempre chega na hora.|Ele está sempre feliz.|Eu sempre escovo os dentes.
+angel|An angel is a good spirit that some believe serves God.|The angel has wings.|She is an angel.|He saw an angel.|O anjo tem asas.|Ela é um anjo.|Ele viu um anjo.
+anger|Anger is the strong feeling of being mad at someone.|He felt anger.|She showed anger.|Anger is bad.|Ele sentiu raiva.|Ela mostrou raiva.|Raiva faz mal.
+angry|Someone who is angry feels mad or upset about something.|She is angry.|He got angry.|Why are you angry?|Ela está com raiva.|Ele ficou com raiva.|Por que você está com raiva?
+annoy|If you annoy someone, you make them a little mad or uncomfortable.|Do not annoy me.|She annoyed him.|He annoyed the cat.|Não me irrite.|Ela irritou ele.|Ele irritou o gato.
+ant|An ant is a very small insect that lives in large groups.|The ant carried a leaf.|She saw an ant.|Ants work hard.|A formiga carregou uma folha.|Ela viu uma formiga.|As formigas trabalham muito.
+anybody|Anybody means any person at all, when it does not matter who.|Can anybody help?|Anybody can come.|She asked anybody.|Alguém pode ajudar?|Qualquer um pode vir.|Ela perguntou a qualquer um.
+anything|Anything means any thing at all, no matter which one.|Do you want anything?|She can do anything.|He did not say anything.|Você quer alguma coisa?|Ela pode fazer qualquer coisa.|Ele não disse nada.
+ape|An ape is a large animal like a monkey but without a tail.|An ape climbed the tree.|She saw an ape.|The ape is strong.|Um macaco subiu na árvore.|Ela viu um macaco.|O macaco é forte.
+appear|If something appears, it comes into view or seems to be a way.|She appeared suddenly.|He appeared on TV.|It appeared.|Ela apareceu de repente.|Ele apareceu na TV.|Apareceu.
+apricot|An apricot is a small orange fruit with soft flesh and a stone.|She ate an apricot.|I like apricots.|The apricot is soft.|Ela comeu um damasco.|Gosto de damasco.|O damasco é macio.
+apron|An apron is a cloth you wear over your clothes to keep them clean while cooking.|She wore an apron.|He put on an apron.|The apron is white.|Ela usou um avental.|Ele pôs um avental.|O avental é branco.
+arm|Your arm is the part of your body from your shoulder to your hand.|She broke her arm.|He held my arm.|I raised my arm.|Ela quebrou o braço.|Ele segurou meu braço.|Levantei o braço.
+armchair|An armchair is a soft comfortable chair with arms to rest on.|She sat in the armchair.|He slept in the armchair.|The armchair is old.|Ela sentou na poltrona.|Ele dormiu na poltrona.|A poltrona é velha.
+arrive|If you arrive, you come to a place at the end of a trip.|She arrived home.|He arrived late.|They arrived.|Ela chegou em casa.|Ele chegou atrasado.|Eles chegaram.
+arrow|An arrow is a thin pointed stick shot from a bow, or a symbol that points.|She shot an arrow.|He followed the arrow.|The arrow is sharp.|Ela atirou uma flecha.|Ele seguiu a seta.|A flecha é afiada.
+asleep|Someone who is asleep is sleeping, not awake, resting with eyes closed.|She is asleep.|He fell asleep.|I am asleep.|Ela está dormindo.|Ele pegou no sono.|Estou dormindo.
+attic|An attic is the room or space under the roof of a house.|She stored things in the attic.|He climbed to the attic.|The attic is dusty.|Ela guardou coisas no sótão.|Ele subiu no sótão.|O sótão está empoeirado.
+auto|An auto is an informal American word for a car.|She bought an auto.|He drove an auto.|The auto is fast.|Ela comprou um carro.|Ele dirigiu um carro.|O carro é rápido.
+avocado|An avocado is a green fruit with soft flesh and a large seed.|She ate an avocado.|I like avocado.|The avocado is ripe.|Ela comeu um abacate.|Gosto de abacate.|O abacate está maduro.
+aware|If you are aware of something, you know about it or notice it.|She is aware of the risk.|He became aware.|I am aware.|Ela está ciente do risco.|Ele percebeu.|Estou ciente.
+away|You use away to mean not here, to a different place, or removed.|Go away.|She is away.|He went away.|Vá embora.|Ela está fora.|Ele foi embora.
+backpack|A backpack is a bag that you carry on your back.|She carried a backpack.|He packed a backpack.|The backpack is heavy.|Ela carregou uma mochila.|Ele arrumou a mochila.|A mochila está pesada.
+bacon|Bacon is thin pieces of fried or smoked meat from a pig.|She cooked bacon.|I like bacon.|He ate bacon.|Ela fritou bacon.|Gosto de bacon.|Ele comeu bacon.
+badge|A badge is a small sign or pin that shows a role or an honor.|She wore a badge.|He earned a badge.|The badge is gold.|Ela usou um distintivo.|Ele ganhou uma insígnia.|O distintivo é de ouro.
+bake|If you bake, you cook food in an oven without liquid.|She baked a cake.|He baked bread.|I baked cookies.|Ela assou um bolo.|Ele assou pão.|Assei biscoitos.
+baker|A baker is a person who bakes bread and cakes for sale.|She is a baker.|He works as a baker.|The baker made bread.|Ela é padeira.|Ele trabalha como padeiro.|O padeiro fez pão.
+balcony|A balcony is a platform outside a room on an upper floor.|She stood on the balcony.|He sat on the balcony.|The balcony is small.|Ela ficou na varanda.|Ele sentou na varanda.|A varanda é pequena.
+balloon|A balloon is a thin rubber bag filled with air or gas, used for fun.|She blew up a balloon.|He held a balloon.|The balloon popped.|Ela encheu um balão.|Ele segurou um balão.|O balão estourou.
+bandage|A bandage is a strip of cloth used to cover a wound.|She put on a bandage.|He wrapped a bandage.|The bandage is white.|Ela pôs um curativo.|Ele enrolou a atadura.|O curativo é branco.
+banjo|A banjo is a round stringed musical instrument you play with your fingers.|She plays the banjo.|He bought a banjo.|The banjo is loud.|Ela toca banjo.|Ele comprou um banjo.|O banjo é alto.
+barbecue|A barbecue is a meal cooked outdoors on a grill over fire.|We had a barbecue.|She made barbecue.|He cooked barbecue.|Fizemos um churrasco.|Ela fez churrasco.|Ele assou churrasco.
+bare|Something that is bare is not covered, not clothed, or empty.|He walked bare foot.|The tree is bare.|She has bare hands.|Ele andou descalço.|A árvore está pelada.|Ela está de mãos nuas.
+bargain|A bargain is something bought at a good low price, or the act of negotiating.|It was a bargain.|She bargained for it.|He got a bargain.|Foi uma pechincha.|Ela pechinchou por isso.|Ele fez um bom negócio.
+barn|A barn is a large farm building for storing crops or keeping animals.|The cow is in the barn.|She stored hay in the barn.|The barn is red.|A vaca está no celeiro.|Ela guardou feno no celeiro.|O celeiro é vermelho.
+base|The base is the bottom part of something, or a starting point.|The base is strong.|She built a base.|He touched the base.|A base é forte.|Ela construiu uma base.|Ele tocou a base.
+basement|A basement is a room or floor under a house.|She stored boxes in the basement.|He went to the basement.|The basement is dark.|Ela guardou caixas no porão.|Ele foi ao porão.|O porão é escuro.
+basin|A basin is a round bowl that holds water for washing.|She washed in the basin.|He filled the basin.|The basin is clean.|Ela lavou na bacia.|Ele encheu a bacia.|A bacia está limpa.
+bat|A bat is a flying animal active at night, or a club used in sports.|The bat flew at night.|She swung the bat.|He hit with a bat.|O morcego voou à noite.|Ela balançou o taco.|Ele bateu com o taco.
+bathe|If you bathe, you wash your body in water, in a tub or the sea.|She bathed the baby.|He bathed daily.|I bathed in the river.|Ela deu banho no bebê.|Ele tomava banho todo dia.|Tomei banho no rio.
+bathtub|A bathtub is a large container you fill with water to bathe in.|She filled the bathtub.|He sat in the bathtub.|The bathtub is white.|Ela encheu a banheira.|Ele sentou na banheira.|A banheira é branca.
+bay|A bay is a part of the sea where the coast curves inward.|The boat is in the bay.|She sailed into the bay.|The bay is calm.|O barco está na baía.|Ela velejou para dentro da baía.|A baía está calma.
+bead|A bead is a small ball with a hole through it, used for jewelry.|She wore beads.|He strung a bead.|The bead is red.|Ela usou contas.|Ele enfiou uma conta no fio.|A conta é vermelha.
+beak|A beak is the hard pointed mouth of a bird.|The bird has a beak.|She saw a beak.|The beak is sharp.|O pássaro tem um bico.|Ela viu um bico.|O bico é pontudo.
+bear|A bear is a large strong furry animal, and the verb means to carry or stand.|The bear is big.|She saw a bear.|He cannot bear it.|O urso é grande.|Ela viu um urso.|Ele não aguenta isso.
+beast|A beast is a wild or frightening animal, often big and strong.|The beast roared.|She fought the beast.|He is a beast.|A fera rugiu.|Ela lutou com a fera.|Ele é uma fera.
+beaver|A beaver is a furry animal that builds dams in rivers.|The beaver built a dam.|She saw a beaver.|The beaver has a flat tail.|O castor construiu uma represa.|Ela viu um castor.|O castor tem rabo achatado.
+because|You use because to give the reason why something happened.|I stayed because of rain.|She left because she was tired.|He came because of you.|Fiquei por causa da chuva.|Ela saiu porque estava cansada.|Ele veio por sua causa.
+bedsheet|A bedsheet is the large cloth that covers a bed and its mattress.|She changed the bedsheet.|He washed the bedsheet.|The bedsheet is clean.|Ela trocou o lençol.|Ele lavou o lençol.|O lençol está limpo.
+bedtime|Bedtime is the time when you go to sleep at night.|It is bedtime.|She read at bedtime.|He went to bedtime.|É hora de dormir.|Ela leu na hora de dormir.|Ele foi dormir.
+beet|A beet is a dark red root vegetable that people eat.|She cooked beet.|I like beet salad.|The beet is red.|Ela cozinhou beterraba.|Gosto de salada de beterraba.|A beterraba é vermelha.
+beetle|A beetle is an insect with a hard shell on its back.|The beetle crawled.|She saw a beetle.|A beetle is small.|O besouro rastejou.|Ela viu um besouro.|Um besouro é pequeno.
+beg|If you beg, you ask for something very strongly or with feeling.|She begged for help.|He begged for food.|They begged.|Ela implorou por ajuda.|Ele implorou por comida.|Eles imploraram.
+beggar|A beggar is a person who asks people on the street for money or food.|The beggar sat on the street.|She gave money to the beggar.|He is a beggar.|O mendigo sentou na rua.|Ela deu dinheiro ao mendigo.|Ele é mendigo.
+believe|If you believe something, you think that it is true.|I believe you.|She believes in God.|He believes me.|Acredito em você.|Ela acredita em Deus.|Ele acredita em mim.
+belly|Your belly is the front part of your body where your stomach is.|My belly is full.|She rubbed her belly.|He has a big belly.|Minha barriga está cheia.|Ela esfregou a barriga.|Ele tem uma barriga grande.
+bench|A bench is a long seat for more than one person.|She sat on a bench.|He slept on a bench.|The bench is old.|Ela sentou num banco.|Ele dormiu num banco.|O banco é velho.
+bend|If you bend something, you curve it, and the curve has the same name.|Bend the wire.|She bent down.|The road bends.|Dobre o fio.|Ela se abaixou.|A estrada faz uma curva.
+best|Something that is best is better than all the others.|She is the best.|He is the best player.|This is the best.|Ela é a melhor.|Ele é o melhor jogador.|Este é o melhor.
+bib|A bib is a cloth tied around a baby's neck to keep it clean.|She put on a bib.|The baby wore a bib.|He bought a bib.|Ela pôs um babador.|O bebê usou um babador.|Ele comprou um babador.
+bible|The Bible is the holy book of the Christian religion.|She read the bible.|He opened the bible.|The bible is old.|Ela leu a Bíblia.|Ele abriu a Bíblia.|A Bíblia é antiga.
+bind|If you bind things, you tie them together tightly so they stay.|She bound the books.|He bound the sticks.|They bound the pages.|Ela encadernou os livros.|Ele amarrou os gravetos.|Eles encadernaram as páginas.
+bird|A bird is an animal with wings and feathers that can usually fly.|The bird sang.|She saw a bird.|He has a pet bird.|O pássaro cantou.|Ela viu um pássaro.|Ele tem um pássaro de estimação.
+biscuit|A biscuit is a small round bread, or a flat sweet baked food.|She ate a biscuit.|He bought biscuits.|The biscuit is hard.|Ela comeu um biscoito.|Ele comprou biscoitos.|O biscoito está duro.
+bitter|Something that is bitter has a sharp taste that is not sweet or sour.|Coffee is bitter.|She felt bitter.|The medicine is bitter.|Café é amargo.|Ela se sentiu amarga.|O remédio é amargo.
+blackberry|A blackberry is a small dark purple fruit that grows on bushes.|She ate a blackberry.|I like blackberries.|The blackberry is sweet.|Ela comeu uma amora.|Gosto de amoras.|A amora é doce.
+blackboard|A blackboard is a dark board that a teacher writes on with chalk.|Write on the blackboard.|She erased the blackboard.|The blackboard is green.|Escreva no quadro negro.|Ela apagou o quadro.|O quadro é verde.
+blame|If you blame someone, you say that they did something wrong.|Do not blame me.|She blamed him.|He took the blame.|Não me culpe.|Ela culpou ele.|Ele assumiu a culpa.
+blank|Something that is blank is empty, with nothing written on it.|The page is blank.|She gave a blank look.|He stared at the blank page.|A página está em branco.|Ela deu um olhar vazio.|Ele encarou a página em branco.
+blend|If you blend things, you mix them together until they are smooth.|Blend the fruits.|She blended the soup.|He blended colors.|Bata as frutas no liquidificador.|Ela bateu a sopa.|Ele misturou cores.
+blind|Someone who is blind cannot see anything at all, has no sight.|He is blind.|She helped the blind man.|The blind dog is old.|Ele é cego.|Ela ajudou o homem cego.|O cachorro cego é velho.
+blond|Someone who is blond has light yellow hair naturally, pale golden hair.|She has blond hair.|He is blond.|The blond girl smiled.|Ela tem cabelo loiro.|Ele é loiro.|A menina loira sorriu.
+blood|Blood is the red liquid that moves through your body.|She donated blood.|He lost blood.|Blood is red.|Ela doou sangue.|Ele perdeu sangue.|Sangue é vermelho.
+blue|Blue is the color of the sky on a clear day.|The sky is blue.|She wore blue.|He likes blue.|O céu é azul.|Ela usou azul.|Ele gosta de azul.
+blueberry|A blueberry is a small round blue fruit that people eat.|She ate blueberries.|I like blueberries.|The blueberry is small.|Ela comeu mirtilos.|Gosto de mirtilo.|O mirtilo é pequeno.
+boat|A boat is a vehicle that moves on water, from small to large.|We rode a boat.|She owns a boat.|The boat is fast.|Andamos de barco.|Ela tem um barco.|O barco é rápido.
+bolt|A bolt is a metal pin that holds things together, or a flash of lightning.|Tighten the bolt.|A bolt of lightning.|She threw a bolt.|Aperte o parafuso.|Um relâmpago.|Ela jogou um parafuso.
+bomb|A bomb is a thing that explodes and destroys what is around it.|The bomb exploded.|She heard a bomb.|He dropped a bomb.|A bomba explodiu.|Ela ouviu uma bomba.|Ele soltou uma bomba.
+bookcase|A bookcase is a piece of furniture with shelves for books.|Put the book on the bookcase.|She bought a bookcase.|The bookcase is full.|Coloque o livro na estante.|Ela comprou uma estante.|A estante está cheia.
+bookmark|A bookmark is a thing you put in a book to mark your page.|Use a bookmark.|She made a bookmark.|He lost the bookmark.|Use um marcador de página.|Ela fez um marcador.|Ele perdeu o marcador.
+boot|A boot is a strong shoe that covers the ankle, or the storage space of a car.|She wore boots.|He opened the boot.|The boot is black.|Ela usou botas.|Ele abriu o porta-malas.|A bota é preta.
+booth|A booth is a small closed space for one purpose, like a phone box or a market stall.|She sat in a booth.|He called from a booth.|The booth is private.|Ela sentou numa cabine.|Ele ligou de uma cabine telefônica.|A cabine é privada.
+boring|Something that is boring is not interesting at all and makes you tired.|The movie is boring.|She is bored.|He finds it boring.|O filme é chato.|Ela está entediada.|Ele acha chato.
+boss|The boss is the person in charge of workers at a job.|She is the boss.|He is my boss.|The boss called.|Ela é a chefe.|Ele é meu chefe.|O chefe ligou.
+bounce|If something bounces, it jumps back up after hitting a surface.|The ball bounced.|She bounced the ball.|He bounced high.|A bola quicou.|Ela quicou a bola.|Ele saltou alto.
+bound|Something that is bound is tied, or going in a certain direction.|She is bound to win.|He is bound for home.|The book is bound.|Ela vai vencer com certeza.|Ele está a caminho de casa.|O livro é encadernado.
+bowl|A bowl is a round deep dish for food like soup.|She ate from a bowl.|He filled the bowl.|The bowl is empty.|Ela comeu numa tigela.|Ele encheu a tigela.|A tigela está vazia.
+boyfriend|A boyfriend is a boy or man that someone loves romantically.|She has a boyfriend.|He is her boyfriend.|She met her boyfriend.|Ela tem um namorado.|Ele é o namorado dela.|Ela conheceu o namorado.
+braid|A braid is hair or rope woven together into a rope shape.|She braided her hair.|He made a braid.|The braid is long.|Ela trançou o cabelo.|Ele fez uma trança.|A trança é comprida.
+branch|A branch is a part of a tree that grows from the trunk, or a local office.|The branch broke.|She climbed a branch.|He opened a branch.|O galho quebrou.|Ela subiu num galho.|Ele abriu uma filial.
+brass|Brass is a yellow metal used for instruments and decorations.|The trumpet is brass.|She polished brass.|He has brass.|O trompete é de latão.|Ela poliu latão.|Ele tem latão.
+bread|Bread is a common food made from flour, baked into a loaf.|She baked bread.|I eat bread.|He bought bread.|Ela assou pão.|Eu como pão.|Ele comprou pão.
+breeze|A breeze is a soft gentle wind that feels nice on the skin.|A breeze blew.|She felt a breeze.|The breeze is cool.|Uma brisa soprou.|Ela sentiu uma brisa.|A brisa é fresca.
+brick|A brick is a hard rectangular block used for building walls.|The wall is made of brick.|She laid a brick.|He carried a brick.|A parede é de tijolo.|Ela assentou um tijolo.|Ele carregou um tijolo.
+bridge|A bridge is a structure built over a river or road to cross it.|Cross the bridge.|She built a bridge.|The bridge is long.|Atravesse a ponte.|Ela construiu uma ponte.|A ponte é longa.
+bring|If you bring something, you carry it to the place where the speaker is.|Bring me a glass.|She brought food.|He brought a friend.|Traga um copo para mim.|Ela trouxe comida.|Ele trouxe um amigo.
+broccoli|Broccoli is a green vegetable with a head of small flower-like parts.|She ate broccoli.|I like broccoli.|He cooked broccoli.|Ela comeu brócolis.|Gosto de brócolis.|Ele cozinhou brócolis.
+broken|Something that is broken is not working or has split into pieces.|The chair is broken.|She has a broken arm.|He is broken.|A cadeira está quebrada.|Ela está com o braço quebrado.|Ele está arrasado.
+brook|A brook is a small stream of fresh water running through land.|We sat by the brook.|She crossed the brook.|The brook is clear.|Sentamos à beira do riacho.|Ela atravessou o riacho.|O riacho é limpo.
+brow|Your brow is your forehead or the part above your eyes.|She wiped her brow.|He has a heavy brow.|She raised her brow.|Ela enxugou a testa.|Ele tem sobrancelha grossa.|Ela levantou a sobrancelha.
+brown|Brown is the color of wood, earth, or coffee with no milk.|She has brown eyes.|He wore a brown coat.|The bear is brown.|Ela tem olhos castanhos.|Ele usou um casaco marrom.|O urso é marrom.
+bubble|A bubble is a ball of air inside liquid or a thin round film of soap.|The bubble popped.|She blew a bubble.|He saw a bubble.|A bolha estourou.|Ela soprou uma bolha.|Ele viu uma bolha.
+buckle|A buckle is the fastener that joins the ends of a belt or strap.|Fasten the buckle.|She buckled her belt.|The buckle is metal.|Aperte a fivela.|Ela afivelou o cinto.|A fivela é de metal.
+buddy|A buddy is an informal friendly word for a friend.|He is my buddy.|She has a buddy.|My buddy called.|Ele é meu parceiro.|Ela tem um parceiro.|Meu parceiro ligou.
+bug|A bug is an insect, or a problem in a computer program.|She saw a bug.|He fixed a bug.|The bug flew away.|Ela viu um inseto.|Ele corrigiu um bug.|O inseto voou para longe.
+builder|A builder is a person whose job is to build houses and structures.|She is a builder.|He hired a builder.|The builder finished.|Ela é construtora.|Ele contratou um construtor.|O construtor terminou.
+bulb|A bulb is the glass part of a light, or a round plant seed planted in soil.|Change the bulb.|She planted a bulb.|The bulb is bright.|Troque a lâmpada.|Ela plantou um bulbo.|A lâmpada é forte.
+bun|A bun is a small round bread, or hair tied in a round knot.|She ate a bun.|He tied his hair in a bun.|The bun is soft.|Ela comeu um pãozinho.|Ele prendeu o cabelo num coque.|O pãozinho é macio.
+bunch|A bunch is a group of things held or growing together, like grapes.|She bought a bunch of flowers.|He has a bunch of keys.|A bunch came.|Ela comprou um buquê de flores.|Ele tem um molho de chaves.|Veio um monte.
+bunny|A bunny is a child's word for a rabbit, often a pet.|The bunny hopped away.|She petted the bunny.|The bunny ate a carrot.|O coelhinho pulou para longe.|Ela fez carinho no coelhinho.|O coelhinho comeu uma cenoura.
+burden|A burden is a heavy load to carry, or a worry that weighs on someone.|She carries a burden.|He felt the burden.|The burden is heavy.|Ela carrega um fardo.|Ele sentiu o fardo.|O fardo é pesado.
+burn|If something burns, it is on fire, or fire or heat injures it.|She burned the toast.|He got a burn.|The fire burned.|Ela queimou a torrada.|Ele levou uma queimadura.|O fogo queimou.
+burrow|A burrow is a hole in the ground where an animal lives.|The rabbit dug a burrow.|She found a burrow.|He dug a burrow.|O coelho cavou uma toca.|Ela achou uma toca.|Ele cavou uma toca.
+burst|If something bursts, it breaks open suddenly with force, like a balloon.|The balloon burst.|She burst into tears.|He burst out laughing.|O balão estourou.|Ela desatou a chorar.|Ele desatou a rir.
+but|You use but to show a difference between two things.|I like it but it is expensive.|She came but late.|He is tall but thin.|Gosto, mas é caro.|Ela veio, mas atrasada.|Ele é alto, mas magro.
+butcher|A butcher is a person whose job is to cut and sell meat.|The butcher cut the meat.|She bought from a butcher.|He is a butcher.|O açougueiro cortou a carne.|Ela comprou de um açougueiro.|Ele é açougueiro.
+button|A button is a small thing you push to make something work, or to fasten clothes.|Press the button.|She sewed a button.|The button is red.|Aperte o botão.|Ela costurou um botão.|O botão é vermelho.
+buyer|A buyer is a person who buys things, like in a store.|She is a buyer.|The buyer paid cash.|He found a buyer.|Ela é compradora.|O comprador pagou à vista.|Ele achou um comprador.
+cab|A cab is another word for a taxi, a car you pay to ride in.|She took a cab.|He called a cab.|The cab is yellow.|Ela pegou um táxi.|Ele chamou um táxi.|O táxi é amarelo.
+cabbage|A cabbage is a large round vegetable with tight green leaves.|She cooked cabbage.|I like cabbage.|He bought a cabbage.|Ela cozinhou repolho.|Gosto de repolho.|Ele comprou um repolho.
+cactus|A cactus is a plant with sharp spines that grows in the desert.|The cactus has spines.|She has a cactus.|He watered the cactus.|O cacto tem espinhos.|Ela tem um cacto.|Ele regou o cacto.
+cage|A cage is a box with bars used to keep an animal inside.|The bird is in a cage.|She opened the cage.|He built a cage.|O pássaro está na gaiola.|Ela abriu a gaiola.|Ele construiu uma gaiola.
+calf|A calf is a baby cow, or the back part of your lower leg.|The calf drank milk.|She has a sore calf.|He saw a calf.|O bezerro bebeu leite.|Ela está com a panturrilha dolorida.|Ele viu um bezerro.
+calm|Someone or something that is calm is quiet and peaceful.|Stay calm.|She is calm.|The sea is calm.|Fique calmo.|Ela está calma.|O mar está calmo.
+camper|A camper is a person who sleeps outdoors in a tent, or a van for camping.|The camper set a tent.|She is a camper.|He drove a camper.|O campista montou uma barraca.|Ela é campista.|Ele dirigiu um trailer.
+can|A can is a metal container for food or drink, and the word also means to be able.|Open the can.|I can swim.|She can help.|Abra a lata.|Eu sei nadar.|Ela pode ajudar.
+canary|A canary is a small yellow bird that sings beautifully.|The canary sings.|She has a canary.|He heard a canary.|O canário canta.|Ela tem um canário.|Ele ouviu um canário.
+cancel|If you cancel something, you stop a plan or order from happening.|Cancel the meeting.|She cancelled the flight.|He cancelled the order.|Cancele a reunião.|Ela cancelou o voo.|Ele cancelou o pedido.
+cane|A cane is a walking stick for support, or a tall grass plant from which sugar comes.|He used a cane.|She walked with a cane.|The cane is wooden.|Ele usou uma bengala.|Ela andou de bengala.|A bengala é de madeira.
+capital|The capital is the main city of a country, or money used for business.|Brasilia is the capital.|She has capital.|He raised capital.|Brasília é a capital.|Ela tem capital.|Ele levantou capital.
+card|A card is a piece of stiff paper with a message, or one of the pieces used in games.|Send a card.|She played a card.|He drew a card.|Mande um cartão.|Ela jogou uma carta.|Ele tirou uma carta.
+careful|Someone who is careful pays attention and avoids making mistakes.|Be careful.|She is careful.|He drives careful.|Tenha cuidado.|Ela é cuidadosa.|Ele dirige com cuidado.
+careless|Someone who is careless does not pay attention and makes mistakes.|He is careless.|She made a careless error.|Do not be careless.|Ele é descuidado.|Ela cometeu um erro por descuido.|Não seja descuidado.
+carpenter|A carpenter is a person whose job is to build things from wood.|She is a carpenter.|He hired a carpenter.|The carpenter built it.|Ela é carpinteira.|Ele contratou um carpinteiro.|O carpinteiro construiu.
+carpet|A carpet is a thick soft covering for a floor.|The carpet is soft.|She cleaned the carpet.|He bought a carpet.|O carpete é macio.|Ela limpou o carpete.|Ele comprou um carpete.
+carry|If you carry something, you hold it and move it from one place to another.|Carry the bag.|She carried a baby.|He carried water.|Carregue a bolsa.|Ela carregou um bebê.|Ele carregou água.
+carton|A carton is a box made of thick paper for holding food or drink.|She bought a carton of milk.|He opened the carton.|The carton is empty.|Ela comprou uma caixa de leite.|Ele abriu a caixa.|A caixa está vazia.
+carve|If you carve something, you cut a shape into wood, stone, or meat.|She carved a pumpkin.|He carved the meat.|They carved a figure.|Ela esculpiu uma abóbora.|Ele talhou a carne.|Eles esculpiram uma figura.
+cash|Cash is money in the form of coins and paper notes.|Pay in cash.|She has cash.|He withdrew cash.|Pague em dinheiro.|Ela tem dinheiro.|Ele sacou dinheiro.
+cask|A cask is a large round container for storing drink like wine.|The wine is in a cask.|She opened a cask.|He rolled a cask.|O vinho está num barril.|Ela abriu um barril.|Ele rolou um barril.
+cast|If you cast something, you throw it, and the group of actors has the same name.|She cast a line.|He was cast in the play.|The cast is good.|Ela lançou a linha.|Ele foi escalado para a peça.|O elenco é bom.
+caterpillar|A caterpillar is a long soft insect that becomes a butterfly.|The caterpillar crawled.|She saw a caterpillar.|It became a butterfly.|A lagarta rastejou.|Ela viu uma lagarta.|Virou borboleta.
+catfish|A catfish is a fish with long whisker-like parts around its mouth.|She caught a catfish.|He cooked catfish.|The catfish is big.|Ela pescou um bagre.|Ele cozinhou bagre.|O bagre é grande.
+cauliflower|A cauliflower is a white vegetable with a head of small flower-like parts.|She cooked cauliflower.|I like cauliflower.|He bought cauliflower.|Ela cozinhou couve-flor.|Gosto de couve-flor.|Ele comprou couve-flor.
+cause|The cause of something is what makes it happen, the reason.|What is the cause?|She caused a problem.|He fought for a cause.|Qual é a causa?|Ela causou um problema.|Ele lutou por uma causa.
+cell|A cell is a small room in a prison, or a tiny unit of the body.|He is in a cell.|The cell is small.|She studied cells.|Ele está numa cela.|A cela é pequena.|Ela estudou células.
+cement|Cement is a gray powder that becomes hard like stone when mixed with water.|They used cement.|She mixed cement.|The cement dried.|Eles usaram cimento.|Ela misturou cimento.|O cimento secou.
+center|The center is the middle part or point of something.|She stood in the center.|The center is busy.|He marked the center.|Ela ficou no centro.|O centro é movimentado.|Ele marcou o centro.
+chain|A chain is a line of metal rings joined together.|She wore a chain.|He pulled the chain.|The chain is strong.|Ela usou uma corrente.|Ele puxou a corrente.|A corrente é forte.
+chalk|Chalk is a soft white stick used for writing on boards.|She wrote with chalk.|He picked up chalk.|The chalk is white.|Ela escreveu com giz.|Ele pegou o giz.|O giz é branco.
+champ|A champ is an informal word for a champion, a winner.|She is a champ.|He is a true champ.|The champ won.|Ela é campeã.|Ele é um campeão de verdade.|O campeão venceu.
+change|If you change something, you make it different, and the word also means coins or money back.|She changed her mind.|He gave change.|I changed clothes.|Ela mudou de ideia.|Ele deu troco.|Troquei de roupa.
+chapter|A chapter is one of the main parts that a book is divided into.|Read the next chapter.|She wrote a chapter.|The chapter is long.|Leia o próximo capítulo.|Ela escreveu um capítulo.|O capítulo é longo.
+charcoal|Charcoal is black fuel made from wood that burns for cooking.|She used charcoal.|He grilled on charcoal.|The charcoal is hot.|Ela usou carvão.|Ele grelhou no carvão.|O carvão está quente.
+chat|If you chat, you talk in a friendly informal way.|We chatted for hours.|She chatted with me.|He chatted online.|Conversamos por horas.|Ela bateu papo comigo.|Ele conversou online.
+cheap|Something that is cheap does not cost much money to buy.|The shoes are cheap.|She bought cheap food.|It is cheap.|Os sapatos são baratos.|Ela comprou comida barata.|É barato.
+cheer|If you cheer, you shout with joy to support someone.|She cheered for the team.|He cheered loudly.|We cheered.|Ela torceu pelo time.|Ele vibrou alto.|Nós vibramos.
+cheerful|Someone who is cheerful is happy, bright, and smiles a lot.|She is cheerful.|He has a cheerful face.|They are cheerful.|Ela é alegre.|Ele tem um rosto alegre.|Eles são alegres.
+chef|A chef is a person whose job is to cook in a restaurant.|She is a chef.|He is a chef.|The chef cooked.|Ela é chef.|Ele é chef.|O chef cozinhou.
+chess|Chess is a board game for two players with kings, queens, and other pieces.|She plays chess.|He won at chess.|Chess is hard.|Ela joga xadrez.|Ele venceu no xadrez.|Xadrez é difícil.
+chick|A chick is a baby chicken or a baby bird, small and fluffy.|The chick peeped.|She has a chick.|He saw a chick.|O pintinho piou.|Ela tem um pintinho.|Ele viu um pintinho.
+chicken|A chicken is a farm bird that lays eggs, or its meat.|She cooked chicken.|He ate chicken.|The chicken is big.|Ela cozinhou frango.|Ele comeu frango.|O frango é grande.
+childhood|Childhood is the time of life when a person is a child.|She had a happy childhood.|He remembers childhood.|It was childhood.|Ela teve uma infância feliz.|Ele lembra da infância.|Era infância.
+chill|A chill is a cold feeling, and the verb means to cool something or to relax.|I feel a chill.|She chilled the drink.|He felt a chill.|Sinto um frio.|Ela gelou a bebida.|Ele sentiu um frio.
+chime|A chime is the ringing sound of a bell or small bells.|The chime rang.|She heard a chime.|He rang a chime.|O carrilhão tocou.|Ela ouviu um sino.|Ele tocou um sino.
+chip|A chip is a small piece broken off something, or a thin fried potato piece.|She ate a chip.|He broke a chip.|The chip is small.|Ela comeu um chips.|Ele quebrou um chip.|O chip é pequeno.
+chirp|A chirp is the short high sound that a bird or insect makes.|The bird chirped.|She heard a chirp.|He chirped.|O pássaro piou.|Ela ouviu um pio.|Ele piou.
+chive|A chive is a thin green herb that tastes like a mild onion.|She added chives.|I like chives.|He cut chives.|Ela adicionou cebolinha.|Gosto de cebolinha.|Ele cortou cebolinha.
+choke|If you choke, food or something blocks your throat so you cannot breathe.|She choked on water.|He choked him.|I choked.|Ela se engasgou com água.|Ele o estrangulou.|Eu me engasguei.
+chop|If you chop something, you cut it into pieces with strong hits of a knife or an ax.|Chop the wood.|She chopped the onion.|He chopped a tree.|Pique a lenha.|Ela picou a cebola.|Ele cortou uma árvore.
+chopstick|A chopstick is one of a pair of thin sticks used to pick up food.|She used chopsticks.|He ate with chopsticks.|I have chopsticks.|Ela usou hashi.|Ele comeu com hashi.|Tenho hashi.
+chorus|A chorus is the part of a song that repeats, or a group that sings together.|Sing the chorus.|She sang the chorus.|He joined the chorus.|Cante o refrão.|Ela cantou o refrão.|Ele entrou no coral.
+chunk|A chunk is a big thick piece cut or broken from something.|She cut a chunk.|He ate a chunk.|The chunk is big.|Ela cortou um pedaço grande.|Ele comeu um pedaço.|O pedaço é grande.
+cinema|A cinema is a building where people go to watch movies.|We went to the cinema.|She likes cinema.|He works in cinema.|Fomos ao cinema.|Ela gosta de cinema.|Ele trabalha no cinema.
+cinnamon|Cinnamon is a sweet brown spice made from tree bark, used in cooking.|She added cinnamon.|I like cinnamon.|The cinnamon is sweet.|Ela adicionou canela.|Gosto de canela.|A canela é doce.
+city|A city is a very large town with many buildings and people.|She lives in the city.|He visited the city.|The city is big.|Ela mora na cidade.|Ele visitou a cidade.|A cidade é grande.
+clamp|A clamp is a tool that holds things tightly together.|She used a clamp.|He tightened the clamp.|The clamp holds.|Ela usou um grampo.|Ele apertou o grampo.|O grampo segura.
+classroom|A classroom is a room in a school where lessons are taught.|The students are in the classroom.|She taught in the classroom.|He entered the classroom.|Os alunos estão na sala de aula.|Ela deu aula na sala de aula.|Ele entrou na sala de aula.
+claw|A claw is a sharp curved nail on an animal's foot.|The cat has claws.|She showed her claws.|He scratched with claws.|O gato tem garras.|Ela mostrou as garras.|Ele arranhou com as garras.
+clear|Something that is clear is easy to see, easy to understand, or has nothing in the way.|It is clear.|She made it clear.|He is clear.|Está claro.|Ela deixou claro.|Ele é claro.
+clerk|A clerk is a person who works in an office or a store, keeping records or serving customers.|She is a clerk.|He asked the clerk.|The clerk helped.|Ela é funcionária.|Ele perguntou ao funcionário.|O funcionário ajudou.
+cliff|A cliff is a high rock face, often by the sea.|She stood on the cliff.|He fell off the cliff.|The cliff is high.|Ela ficou no penhasco.|Ele caiu do penhasco.|O penhasco é alto.
+cling|If you cling to something, you hold on to it tightly.|She clung to him.|He clung to the rope.|They clung together.|Ela se agarrou nele.|Ele se agarrou na corda.|Eles se agarraram juntos.
+clip|A clip is a small fastener that holds things, and the verb means to cut or attach.|She used a clip.|He clipped the nail.|The clip is small.|Ela usou um clipe.|Ele aparou a unha.|O clipe é pequeno.
+clog|If something clogs a pipe, it blocks it so nothing can pass through.|The sink is clogged.|She clogged the drain.|He wore clogs.|A pia está entupida.|Ela entupiu o ralo.|Ele usou tamancos.
+cloth|Cloth is material woven from thread, used for making clothes.|She bought cloth.|He cut the cloth.|The cloth is soft.|Ela comprou tecido.|Ele cortou o tecido.|O tecido é macio.
+cloud|A cloud is a white or gray mass in the sky made of tiny water drops.|A cloud covered the sun.|She saw a cloud.|He flew through clouds.|Uma nuvem cobriu o sol.|Ela viu uma nuvem.|Ele voou pelas nuvens.
+clove|A clove is a small dried flower used as a spice, or one part of a garlic bulb.|She added a clove.|He used a clove.|The clove is small.|Ela adicionou um cravo.|Ele usou um dente de alho.|O cravo é pequeno.
+clown|A clown is a funny person in a circus who wears a painted face and silly clothes.|The clown made us laugh.|She dressed as a clown.|He is a clown.|O palhaço nos fez rir.|Ela se vestiu de palhaço.|Ele é palhaço.
+clump|A clump is a small group of things growing or lying together, like grass or hair.|A clump of grass.|She saw a clump.|He dug a clump.|Um tufo de grama.|Ela viu um tufo.|Ele cavou um torrão.
+coach|A coach is a person who teaches a sports team, or a comfortable bus for long trips.|She is the coach.|He hired a coach.|The coach trained them.|Ela é a treinadora.|Ele contratou um treinador.|A treinadora treinou eles.
+coal|Coal is a black rock that is burned as fuel.|They burned coal.|She has coal.|He dug coal.|Eles queimaram carvão.|Ela tem carvão.|Ele cavou carvão.
+cob|A cob is the hard middle part of an ear of corn.|Eat the corn cob.|She has a cob.|He ate the cob.|Coma a espiga de milho.|Ela tem uma espiga.|Ele comeu a espiga.
+cobweb|A cobweb is the thin sticky net that a spider makes to catch insects.|The cobweb is in the corner.|She cleaned the cobweb.|He saw a cobweb.|A teia de aranha está no canto.|Ela limpou a teia.|Ele viu uma teia.
+cockroach|A cockroach is a large dark insect that lives in dirty or warm places.|The cockroach ran.|She killed a cockroach.|He hates cockroaches.|A barata correu.|Ela matou uma barata.|Ele odeia baratas.
+cocoa|Cocoa is a brown powder made from cacao beans, used to make chocolate and drinks.|She made cocoa.|I like hot cocoa.|He drank cocoa.|Ela fez chocolate quente.|Gosto de chocolate quente.|Ele bebeu chocolate quente.
+code|A code is a set of rules or a system of symbols, or instructions for a computer.|Enter the code.|She cracked the code.|He wrote code.|Digite o código.|Ela decifrou o código.|Ele escreveu código.
+coffee|Coffee is a hot brown drink made from roasted beans.|She drank coffee.|I need coffee.|He made coffee.|Ela bebeu café.|Preciso de café.|Ele fez café.
+coil|A coil is a series of circles or a spiral, like a wound rope or wire.|She wound the coil.|He saw a coil.|The coil is tight.|Ela enrolou a bobina.|Ele viu uma espiral.|A bobina está apertada.
+college|A college is a school where people study after high school.|She goes to college.|He finished college.|I study at college.|Ela vai à faculdade.|Ele terminou a faculdade.|Estudo na faculdade.
+colt|A colt is a young male horse, not yet fully grown.|The colt ran.|She has a colt.|He trained the colt.|O potro correu.|Ela tem um potro.|Ele treinou o potro.
+comet|A comet is a bright object that moves through space with a tail of light.|She saw a comet.|He watched the comet.|A comet flew.|Ela viu um cometa.|Ele observou o cometa.|Um cometa passou voando.
+comfort|Comfort is a feeling of ease, when nothing hurts or worries you.|She gave comfort.|He found comfort.|I need comfort.|Ela deu conforto.|Ele achou consolo.|Preciso de conforto.
+compare|If you compare things, you look at them to see how they are alike or different.|Compare the two.|She compared prices.|He compared results.|Compare os dois.|Ela comparou preços.|Ele comparou resultados.
+compass|A compass is a tool with a needle that always points north.|She used a compass.|He followed the compass.|The compass points north.|Ela usou uma bússola.|Ele seguiu a bússola.|A bússola aponta para o norte.
+cone|A cone is a shape with a round flat bottom that rises to a point.|She bought an ice cream cone.|He made a cone.|The cone is red.|Ela comprou um sorvete na casquinha.|Ele fez um cone.|O cone é vermelho.
+control|If you control something, you are in charge of it and make it do what you want.|She controls the group.|He lost control.|I have control.|Ela controla o grupo.|Ele perdeu o controle.|Tenho o controle.
+cooker|A cooker is a stove or a machine for cooking food.|She bought a cooker.|He used a cooker.|The cooker is hot.|Ela comprou um fogão.|Ele usou o fogão.|O fogão está quente.
+cool|Something that is cool is a little cold, or nice and fashionable.|It is cool tonight.|She is cool.|He looks cool.|Está fresco hoje à noite.|Ela é legal.|Ele parece legal.
+copper|Copper is a red-brown metal used for wires, coins, and pots.|The wire is copper.|She wore copper.|He used copper.|O fio é de cobre.|Ela usou cobre.|Ele usou cobre.
+coral|Coral is a hard colorful substance formed by sea animals, like underwater rock.|She saw coral.|The coral is red.|He touched coral.|Ela viu coral.|O coral é vermelho.|Ele tocou o coral.
+cork|A cork is a round plug that closes a bottle, or the soft material it is made of.|She pulled the cork.|He opened the cork.|The cork is tight.|Ela puxou a rolha.|Ele tirou a rolha.|A rolha está apertada.
+corner|A corner is the place where two walls, roads, or edges meet.|Stand in the corner.|She hid in the corner.|He turned the corner.|Fique no canto.|Ela se escondeu no canto.|Ele dobrou a esquina.
+costume|A costume is special clothes worn for a role, a play, or a party.|She wore a costume.|He bought a costume.|The costume is funny.|Ela usou uma fantasia.|Ele comprou uma fantasia.|A fantasia é engraçada.
+cot|A cot is a small bed, often one that folds.|She slept on a cot.|He set up a cot.|The cot is small.|Ela dormiu numa cama de campanha.|Ele montou uma cama de campanha.|A cama de campanha é pequena.
+could|You use could as the past form of can, or to ask politely.|I could not go.|She could help.|He could do it.|Eu não pude ir.|Ela poderia ajudar.|Ele poderia fazer isso.
+county|A county is a part of a state or country, smaller than the whole.|She lives in the county.|He works for the county.|The county is large.|Ela mora no condado.|Ele trabalha para o condado.|O condado é grande.
+couple|A couple is two people or things together, especially two people in love.|They are a couple.|She has a couple.|He saw a couple.|Eles são um casal.|Ela tem um casal.|Ele viu um casal.
+courage|Courage is the brave feeling that lets you face danger.|She has courage.|He showed courage.|It takes courage.|Ela tem coragem.|Ele mostrou coragem.|Precisa de coragem.
+court|A court is a place for games like tennis, or where a judge decides legal cases.|They played on the court.|She went to court.|He is in court.|Eles jogaram na quadra.|Ela foi ao tribunal.|Ele está no tribunal.
+cove|A cove is a small bay, a curved place where the sea meets land.|She swam in the cove.|He found a cove.|The cove is safe.|Ela nadou na enseada.|Ele achou uma enseada.|A enseada é segura.
+cow|A cow is a large farm animal that gives milk.|The cow gives milk.|She milked the cow.|He has a cow.|A vaca dá leite.|Ela ordenhou a vaca.|Ele tem uma vaca.
+crab|A crab is a sea animal with a hard shell, eight legs, and two claws.|She caught a crab.|He ate a crab.|The crab is red.|Ela pegou um caranguejo.|Ele comeu caranguejo.|O caranguejo é vermelho.
+cracker|A cracker is a thin crisp dry bread often eaten with cheese.|She ate a cracker.|He bought crackers.|The cracker is salty.|Ela comeu uma bolacha de água e sal.|Ele comprou bolachas.|A bolacha é salgada.
+cramp|A cramp is a sudden painful tightening of a muscle.|She had a cramp.|He got a cramp.|The cramp hurt.|Ela teve uma cãibra.|Ele teve uma cãibra.|A cãibra doeu.
+cranberry|A cranberry is a small sour red berry used in sauces and juices.|She drank cranberry juice.|He ate cranberries.|The cranberry is sour.|Ela bebeu suco de cranberry.|Ele comeu cranberries.|A cranberry é azeda.
+crate|A crate is a large box made of wood or plastic for carrying things.|She put it in a crate.|He shipped a crate.|The crate is heavy.|Ela pôs num caixote.|Ele despachou um caixote.|O caixote está pesado.
+crawl|If you crawl, you move slowly on your hands and knees.|The baby crawled.|She crawled under.|He crawled slowly.|O bebê engatinhou.|Ela rastejou por baixo.|Ele rastejou devagar.
+crazy|Something that is crazy is very strange, wild, or mad.|He is crazy.|She went crazy.|That is crazy.|Ele é louco.|Ela ficou louca.|Isso é loucura.
+creak|If something creaks, it makes a long low noise when it moves, like an old door.|The door creaked.|She heard a creak.|The floor creaked.|A porta rangeu.|Ela ouviu um rangido.|O chão rangeu.
+creature|A creature is a living thing, an animal of any kind.|The creature moved.|She saw a creature.|A strange creature came.|A criatura se moveu.|Ela viu uma criatura.|Uma criatura estranha veio.
+creek|A creek is a small narrow stream of fresh water.|We crossed the creek.|She fished in the creek.|The creek is shallow.|Atravessamos o riacho.|Ela pescou no riacho.|O riacho é raso.
+crew|A crew is a team of people who work together, like on a ship.|The crew worked hard.|She joined the crew.|He leads the crew.|A equipe trabalhou duro.|Ela entrou na equipe.|Ele lidera a equipe.
+cricket|A cricket is a small jumping insect that sings, or a game played with a bat and ball.|The cricket chirped.|She heard a cricket.|He plays cricket.|O grilo piou.|Ela ouviu um grilo.|Ele joga críquete.
+croak|A croak is the low rough sound that a frog makes.|The frog croaked.|She heard a croak.|He croaked.|O sapo coaxou.|Ela ouviu um coaxo.|Ele coaxou.
+crocodile|A crocodile is a large dangerous reptile with a long mouth and sharp teeth.|The crocodile is dangerous.|She saw a crocodile.|He feared the crocodile.|O crocodilo é perigoso.|Ela viu um crocodilo.|Ele tinha medo do crocodilo.
+crook|A crook is an informal word for a criminal, or a bend or hook shape.|He is a crook.|She has a crook in her arm.|The crook stole money.|Ele é um vigarista.|Ela tem o braço dobrado.|O vigarista roubou dinheiro.
+crosswalk|A crosswalk is a marked place where people can cross the street safely.|Use the crosswalk.|She walked on the crosswalk.|He stopped at the crosswalk.|Use a faixa de pedestres.|Ela andou na faixa de pedestres.|Ele parou na faixa de pedestres.
+crow|A crow is a large black bird with a loud harsh voice.|The crow flew.|She saw a crow.|He heard a crow.|O corvo voou.|Ela viu um corvo.|Ele ouviu um corvo.
+crown|A crown is the special jeweled hat of a king or queen, or the top of something.|The queen wears a crown.|She won the crown.|He has a crown.|A rainha usa uma coroa.|Ela ganhou a coroa.|Ele tem uma coroa.
+cruise|A cruise is a vacation trip taken on a ship over the sea.|They went on a cruise.|She took a cruise.|He loves cruises.|Eles fizeram um cruzeiro.|Ela fez um cruzeiro.|Ele adora cruzeiros.
+crunch|If you crunch something, you crush it loudly, like biting hard food.|She crunched the chips.|He heard a crunch.|I crunched it.|Ela mastigou os chips.|Ele ouviu um barulho crocante.|Eu mastiguei fazendo barulho.
+crush|If you crush something, you press it hard until it breaks, and the word also names a strong liking for someone.|She crushed the can.|He has a crush.|I crushed it.|Ela amassou a lata.|Ele tem uma quedinha.|Eu amassei.
+crystal|A crystal is a clear shiny rock or glass with a regular shape.|She wore a crystal.|He saw a crystal.|The crystal is clear.|Ela usou um cristal.|Ele viu um cristal.|O cristal é transparente.
+cub|A cub is a baby bear, lion, or similar wild animal.|The cub played.|She saw a cub.|He fed the cub.|O filhote brincou.|Ela viu um filhote.|Ele alimentou o filhote.
+cuddle|If you cuddle someone, you hold them close and gently.|She cuddled the baby.|He cuddled with her.|I cuddle my dog.|Ela abraçou o bebê com carinho.|Ele se aninhou com ela.|Faço carinho no meu cachorro.
+cue|A cue is a signal that tells someone when to act, or a stick used in pool.|She gave a cue.|He used a cue.|I missed the cue.|Ela deu o sinal.|Ele usou um taco.|Perdi o sinal.
+cupcake|A cupcake is a small cake baked in a cup shape for one person.|She baked a cupcake.|He ate a cupcake.|I like cupcakes.|Ela assou um cupcake.|Ele comeu um cupcake.|Gosto de cupcakes.
+curb|A curb is the raised edge of a street next to the sidewalk.|Step off the curb.|She parked at the curb.|He hit the curb.|Desça do meio-fio.|Ela estacionou no meio-fio.|Ele bateu no meio-fio.
+curly|Hair that is curly forms round curls instead of lying straight.|She has curly hair.|He has curly hair.|The dog has curly fur.|Ela tem cabelo cacheado.|Ele tem cabelo cacheado.|O cachorro tem pelo enrolado.
+current|Something that is current exists now, and the word also names a flow of water or electricity.|The current is strong.|She is current.|He checked the current.|A corrente é forte.|Ela está atualizada.|Ele conferiu a corrente.
+curry|Curry is a spicy dish with sauce, common in Indian cooking.|She made curry.|I like curry.|He ate curry.|Ela fez curry.|Gosto de curry.|Ele comeu curry.
+custard|Custard is a sweet soft dessert made from milk and eggs.|She made custard.|I like custard.|He ate custard.|Ela fez creme de ovos.|Gosto de creme de ovos.|Ele comeu creme de ovos.
+custom|A custom is a usual way of doing things in a place or group.|It is a custom.|She follows custom.|He has a custom.|É um costume.|Ela segue o costume.|Ele tem um costume.
+cute|Someone or something that is cute is pretty and lovable.|The puppy is cute.|She is cute.|He found it cute.|O filhote é fofo.|Ela é fofa.|Ele achou fofo.
+cyclist|A cyclist is a person who rides a bicycle for sport or travel.|She is a cyclist.|He rides as a cyclist.|The cyclist won.|Ela é ciclista.|Ele pedala como ciclista.|O ciclista venceu.
+daffodil|A daffodil is a yellow spring flower with a trumpet shape.|She picked a daffodil.|He planted daffodils.|The daffodil is yellow.|Ela colheu um narciso.|Ele plantou narcisos.|O narciso é amarelo.
+dagger|A dagger is a short sharp knife used as a weapon.|She held a dagger.|He found a dagger.|The dagger is sharp.|Ela segurou uma adaga.|Ele achou uma adaga.|A adaga é afiada.
+dairy|Dairy means foods made from milk, like cheese and yogurt, or the farm that makes them.|She bought dairy.|He works in dairy.|I like dairy.|Ela comprou laticínios.|Ele trabalha com laticínios.|Gosto de laticínios.
+daisy|A daisy is a small white flower with a yellow center.|She picked a daisy.|He gave her a daisy.|The daisy is white.|Ela colheu uma margarida.|Ele deu uma margarida para ela.|A margarida é branca.
+damp|Something that is damp is a little wet, not fully dry.|The cloth is damp.|She felt damp.|He wiped the damp.|O pano está úmido.|Ela se sentiu úmida.|Ele enxugou a umidade.
+dancer|A dancer is a person who dances, for fun or as a job.|She is a dancer.|He is a good dancer.|The dancer moved.|Ela é dançarina.|Ele é um bom dançarino.|A dançarina se moveu.
+dangerous|Something that is dangerous can hurt you or cause harm.|It is dangerous.|She is dangerous.|He felt dangerous.|É perigoso.|Ela é perigosa.|Ele se sentia perigoso.
+dare|If you dare someone, you challenge them to do something risky, or you are brave enough.|I dare you.|She dared to try.|He took a dare.|Eu te desafio.|Ela ousou tentar.|Ele aceitou o desafio.
+darn|If you darn a sock, you mend it with thread, and the word is also a mild way to show anger.|Darn it.|She darned the sock.|He said darn.|Droga.|Ela remendou a meia.|Ele disse droga.
+dart|A dart is a small pointed thing thrown at a target in a game.|She threw a dart.|He dodged a dart.|A dart flew.|Ela jogou um dardo.|Ele desviou de um dardo.|Um dardo voou.
+daughter|A daughter is a female child of her parents, a girl in the family.|She is my daughter.|He has a daughter.|My daughter is five.|Ela é minha filha.|Ele tem uma filha.|Minha filha tem cinco anos.
+daytime|Daytime is the time when the sun is up, the light part of the day.|She works in daytime.|He sleeps in daytime.|It is daytime.|Ela trabalha de dia.|Ele dorme de dia.|É dia.
+daze|A daze is a confused state where you cannot think clearly.|She was in a daze.|He walked in a daze.|I felt a daze.|Ela estava atordoada.|Ele andou atordoado.|Eu me senti atordoado.
+deal|A deal is an agreement between people, and the verb means to handle something or give out cards.|We made a deal.|She dealt the cards.|He has a deal.|Fechamos um acordo.|Ela distribuiu as cartas.|Ele tem um acordo.
+decade|A decade is a period of ten years in a row.|She lived there a decade.|He waited a decade.|It was a decade ago.|Ela morou lá uma década.|Ele esperou uma década.|Foi uma década atrás.
+decide|If you decide, you make a choice between the options you have.|I decided to go.|She decided yes.|He decided fast.|Decidi ir.|Ela decidiu que sim.|Ele decidiu rápido.
+deck|A deck is the floor of a ship, or a set of playing cards, or a wooden platform.|She stood on deck.|He shuffled the deck.|The deck is clean.|Ela ficou no convés.|Ele embaralhou as cartas.|O deque está limpo.
+deed|A deed is an act someone does, or a legal paper for owning property.|She did a good deed.|He signed the deed.|It was a brave deed.|Ela fez uma boa ação.|Ele assinou a escritura.|Foi um ato corajoso.
+deer|A deer is a graceful wild animal with thin legs, sometimes with antlers.|The deer ran.|She saw a deer.|He hunted deer.|O veado correu.|Ela viu um cervo.|Ele caçou cervos.
+delay|If you delay something, you make it happen later than planned.|Rain delayed the flight.|She delayed the meeting.|He caused a delay.|A chuva atrasou o voo.|Ela adiou a reunião.|Ele causou um atraso.
+delete|If you delete something, you remove it from a document or computer.|Delete the file.|She deleted the email.|He deleted it.|Apague o arquivo.|Ela apagou o e-mail.|Ele apagou.
+deliver|If you deliver something, you bring it to the person or place it is for.|She delivered the package.|He delivered food.|They delivered it.|Ela entregou a encomenda.|Ele entregou comida.|Eles entregaram.
+den|A den is a quiet room for relaxing, or the hidden home of a wild animal.|The lion has a den.|She went to her den.|He found a den.|O leão tem uma toca.|Ela foi para a toca dela.|Ele achou uma toca.
+deny|If you deny something, you say it is not true or you refuse to allow it.|She denied the claim.|He denied it.|I deny it.|Ela negou a alegação.|Ele negou.|Eu nego.
+depend|If you depend on someone or something, you need or trust them.|It depends on you.|She depends on him.|He depends on luck.|Depende de você.|Ela depende dele.|Ele depende da sorte.
+desert|A desert is a very dry sandy place with little rain, and the verb means to leave someone.|The desert is hot.|She crossed the desert.|He deserted the army.|O deserto é quente.|Ela atravessou o deserto.|Ele desertou do exército.
+deserve|If you deserve something, you have earned it and it is right for you to have it.|You deserve it.|She deserved the win.|He deserved it.|Você merece.|Ela merecia a vitória.|Ele merecia.
+desk|A desk is a table for working, writing, or using a computer.|She sat at the desk.|He bought a desk.|The desk is clean.|Ela sentou na escrivaninha.|Ele comprou uma escrivaninha.|A escrivaninha está limpa.
+destroy|If you destroy something, you break it so completely that it cannot be used.|They destroyed the building.|She destroyed the file.|He destroyed it.|Eles destruíram o prédio.|Ela destruiu o arquivo.|Ele destruiu.
+develop|If something develops, it grows or changes, or you make something new.|She developed the app.|He developed a plan.|It developed slowly.|Ela desenvolveu o aplicativo.|Ele desenvolveu um plano.|Desenvolveu devagar.
+dew|Dew is the tiny drops of water that form on grass in the morning.|The grass has dew.|She saw dew.|He touched the dew.|A grama tem orvalho.|Ela viu orvalho.|Ele tocou o orvalho.
+dial|If you dial a number, you press the numbers to make a phone call.|Dial the number.|She dialed 911.|He dialed.|Disque o número.|Ela discou 911.|Ele discou.
+dice|Dice are small cubes with dots used in games of chance.|Roll the dice.|She threw dice.|He has dice.|Jogue os dados.|Ela jogou os dados.|Ele tem dados.
+diet|A diet is the food a person or animal regularly eats, or a plan to eat less.|She is on a diet.|He eats a healthy diet.|I changed my diet.|Ela está de dieta.|Ele tem uma alimentação saudável.|Mudei minha dieta.
+difficult|Something that is difficult is not easy to do or understand.|The test is difficult.|She found it difficult.|He is difficult.|A prova é difícil.|Ela achou difícil.|Ele é difícil.
+dill|Dill is a green herb with thin leaves used to flavor food.|She added dill.|I like dill.|He grew dill.|Ela adicionou endro.|Gosto de endro.|Ele plantou endro.
+dime|A dime is a coin worth ten cents, one tenth of a dollar.|She gave me a dime.|He found a dime.|I have a dime.|Ela me deu uma moeda de dez centavos.|Ele achou uma moeda de dez centavos.|Tenho uma moeda de dez centavos.
+dimple|A dimple is a small hollow in the skin of the face, seen when someone smiles.|She has a dimple.|He smiled with a dimple.|The dimple is cute.|Ela tem uma covinha.|Ele sorriu com uma covinha.|A covinha é fofa.
+diner|A diner is a small informal restaurant, or a person eating a meal.|We ate at a diner.|She is a diner.|He opened a diner.|Comemos numa lanchonete.|Ela é freguesa.|Ele abriu uma lanchonete.
+ding|A ding is the short ringing sound of a bell.|She heard a ding.|He rang a ding.|The ding was loud.|Ela ouviu um tinido.|Ele fez um tinido.|O tinido foi alto.
+dip|If you dip something, you put it into liquid and take it out, and the soft sauce has the same name.|She dipped the chip.|He dipped his toe.|I like dip.|Ela molhou o chips.|Ele molhou o dedo do pé.|Gosto do molho.
+direct|Something that is direct is straight or goes to the point, and the verb means to guide people.|Go direct.|She directed the play.|He is direct.|Vá direto.|Ela dirigiu a peça.|Ele é direto.
+disagree|If you disagree with someone, you do not share their opinion.|I disagree with you.|She disagreed.|He disagreed politely.|Discordo de você.|Ela discordou.|Ele discordou educadamente.
+disappear|If something disappears, it goes away or cannot be seen anymore.|The sun disappeared.|She disappeared.|He disappeared.|O sol sumiu.|Ela sumiu.|Ele sumiu.
+discuss|If you discuss something, you talk about it with other people.|We discussed the plan.|She discussed it.|He discussed with me.|Discutimos o plano.|Ela discutiu isso.|Ele discutiu comigo.
+dish|A dish is a plate for food, or a kind of food prepared to eat.|Wash the dish.|She cooked a dish.|He ate a dish.|Lave o prato.|Ela cozinhou um prato.|Ele comeu um prato.
+disk|A disk is a flat round thing, or a device for storing computer data.|She saved to a disk.|He inserted the disk.|The disk is full.|Ela salvou num disco.|Ele inseriu o disco.|O disco está cheio.
+display|If you display something, you show it, and the screen or exhibition has the same name.|She displayed the work.|He saw the display.|The display is big.|Ela exibiu o trabalho.|Ele viu a exibição.|A tela é grande.
+dive|If you dive, you jump head first into water from above it.|She dove into the pool.|He dived deep.|I dive often.|Ela mergulhou na piscina.|Ele mergulhou fundo.|Mergulho muito.
+dizzy|Someone who is dizzy feels as if everything is spinning.|I feel dizzy.|She is dizzy.|He felt dizzy.|Estou tonto.|Ela está tonta.|Ele ficou tonto.
+do|You use do to perform an action or to ask a question.|What do you do?|She did the work.|He did it.|O que você faz?|Ela fez o trabalho.|Ele fez.
+dodge|If you dodge something, you move quickly away so it does not hit you.|She dodged the ball.|He dodged the car.|I dodged.|Ela desviou da bola.|Ele desviou do carro.|Eu desviei.
+doe|A doe is a female deer or rabbit, an adult female.|She saw a doe.|He has a doe.|The doe ran.|Ela viu uma fêmea de veado.|Ele tem uma fêmea.|A fêmea correu.
+dollar|A dollar is the main unit of money in the United States and other countries.|It costs a dollar.|She has a dollar.|He earned a dollar.|Custa um dólar.|Ela tem um dólar.|Ele ganhou um dólar.
+dome|A dome is a round roof shaped like half a ball.|The dome is high.|She saw a dome.|He built a dome.|A cúpula é alta.|Ela viu uma cúpula.|Ele construiu uma cúpula.
+donkey|A donkey is an animal like a small horse with long ears.|The donkey carried goods.|She rode a donkey.|He has a donkey.|O burro carregou mercadorias.|Ela montou um burro.|Ele tem um burro.
+donut|A donut is a sweet round fried cake, often with a hole in the middle.|She ate a donut.|I like donuts.|He bought a donut.|Ela comeu uma rosquinha.|Gosto de rosquinha.|Ele comprou uma rosquinha.
+doorbell|A doorbell is a bell or button by a door that visitors press.|Ring the doorbell.|She heard the doorbell.|He pressed the doorbell.|Toque a campainha.|Ela ouviu a campainha.|Ele apertou a campainha.
+doormat|A doormat is a small mat placed at a door for wiping your feet.|Wipe feet on the doormat.|She shook the doormat.|He left shoes on the doormat.|Limpe os pés no capacho.|Ela sacudiu o capacho.|Ele deixou os sapatos no capacho.
+dot|A dot is a small round mark or spot on a surface.|Connect the dots.|She made a dot.|He saw a dot.|Ligue os pontos.|Ela fez um pontinho.|Ele viu um ponto.
+dough|Dough is a soft wet mixture of flour and water used to make bread.|She kneaded dough.|He rolled the dough.|The dough rose.|Ela amassou a massa.|Ele abriu a massa.|A massa cresceu.
+down|You use down to mean to a lower place, or to a lower level.|Sit down.|She went down.|He fell down.|Sente-se.|Ela desceu.|Ele caiu.
+downhill|Something that is downhill goes toward a lower place, down a slope.|Walk downhill.|She ran downhill.|It is downhill.|Ande ladeira abaixo.|Ela correu ladeira abaixo.|É ladeira abaixo.
+downtown|Downtown is the center of a city where the main shops and offices are.|She lives downtown.|He works downtown.|We went downtown.|Ela mora no centro.|Ele trabalha no centro.|Fomos ao centro.
+draft|A draft is a first version of a piece of writing, or a flow of cold air.|She wrote a draft.|He felt a draft.|I finished the draft.|Ela escreveu um rascunho.|Ele sentiu uma corrente de ar.|Terminei o rascunho.
+drag|If you drag something, you pull it along the ground or behind you.|She dragged the bag.|He dragged it.|I dragged the chair.|Ela arrastou a bolsa.|Ele arrastou.|Arrastei a cadeira.
+drain|A drain is a pipe that carries water away, and the verb means to remove the liquid.|The drain is clogged.|She drained the water.|He cleaned the drain.|O ralo está entupido.|Ela escoou a água.|Ele limpou o ralo.
+drake|A drake is a male duck, the adult male bird.|She saw a drake.|He has a drake.|The drake swam.|Ela viu um pato macho.|Ele tem um pato macho.|O pato macho nadou.
+drawer|A drawer is a box that slides in and out of a piece of furniture.|Open the drawer.|She put it in the drawer.|He closed the drawer.|Abra a gaveta.|Ela pôs na gaveta.|Ele fechou a gaveta.
+dream|A dream is the thoughts you see while sleeping, or a goal you hope for.|She had a dream.|He dreams big.|I dreamt of you.|Ela teve um sonho.|Ele sonha alto.|Sonhei com você.
+drift|If something drifts, it floats slowly along without direction or control.|The boat drifted.|She drifted away.|He let it drift.|O barco foi à deriva.|Ela foi levada pela correnteza.|Ele deixou flutuar.
+drill|A drill is a tool for making holes, or a repeated exercise.|She used a drill.|He drilled a hole.|I practiced a drill.|Ela usou uma furadeira.|Ele fez um furo.|Pratiquei um exercício.
+driveway|A driveway is the private road from the street to a house for a car.|She parked in the driveway.|He washed the driveway.|The driveway is long.|Ela estacionou na entrada da garagem.|Ele lavou a entrada da garagem.|A entrada da garagem é comprida.
+drizzle|Drizzle is very light rain made of tiny drops falling slowly.|It drizzled all day.|She felt a drizzle.|A drizzle fell.|Chuviscou o dia todo.|Ela sentiu um chuvisco.|Caiu um chuvisco.
+drool|If you drool, saliva falls out of your mouth without control.|The baby drooled.|She wiped the drool.|He drooled.|O bebê babou.|Ela limpou a baba.|Ele babou.
+drop|A drop is a very small amount of liquid, and the verb means to fall or let fall.|A drop of water.|She dropped the cup.|He dropped it.|Uma gota de água.|Ela derrubou o copo.|Ele derrubou.
+drown|If someone drowns, they die because water fills their lungs.|She almost drowned.|He drowned in the pool.|Do not drown.|Ela quase se afogou.|Ele se afogou na piscina.|Não se afogue.
+drum|A drum is a musical instrument you hit to make loud sounds.|She played the drum.|He hit the drum.|The drum is loud.|Ela tocou tambor.|Ele bateu no tambor.|O tambor é alto.
+drunk|Someone who is drunk has had too much alcohol and cannot think or walk well.|He is drunk.|She got drunk.|Do not drive drunk.|Ele está bêbado.|Ela ficou bêbada.|Não dirija bêbado.
+dryer|A dryer is a machine that dries clothes with warm air.|She used the dryer.|He bought a dryer.|The dryer is hot.|Ela usou a secadora.|Ele comprou uma secadora.|A secadora está quente.
+duckling|A duckling is a baby duck, small and covered in soft down.|The duckling followed mom.|She saw a duckling.|He has a duckling.|O patinho seguiu a mãe.|Ela viu um patinho.|Ele tem um patinho.
+dude|Dude is an informal word for a man or a guy.|He is a cool dude.|Hey dude.|She saw a dude.|Ele é um cara legal.|E aí, cara.|Ela viu um cara.
+duet|A duet is a song or piece of music for two performers.|They sang a duet.|She performed a duet.|He joined the duet.|Eles cantaram um dueto.|Ela apresentou um dueto.|Ele entrou no dueto.
+dumb|Someone who is dumb is not smart, or unable to speak.|That was dumb.|He felt dumb.|She is not dumb.|Isso foi burrice.|Ele se sentiu burro.|Ela não é burra.
+dumpling|A dumpling is a small piece of cooked dough, often filled with meat or vegetables.|She ate a dumpling.|I like dumplings.|He made dumplings.|Ela comeu um dumpling.|Gosto de dumplings.|Ele fez dumplings.
+dung|Dung is solid waste from animals, used on fields as fertilizer.|The field has dung.|She stepped in dung.|He cleaned the dung.|O campo tem esterco.|Ela pisou no esterco.|Ele limpou o esterco.
+dunk|If you dunk something, you dip it quickly into liquid, and in basketball it means slamming the ball down.|Dunk the cookie.|She dunked the ball.|He dunked it.|Mergulhe o biscoito.|Ela fez uma enterrada.|Ele mergulhou.
+dustpan|A dustpan is a flat pan used with a brush to pick up dust.|She used a dustpan.|He swept into the dustpan.|I need a dustpan.|Ela usou uma pá de lixo.|Ele varreu para a pá de lixo.|Preciso de uma pá de lixo.
+dusty|Something that is dusty is covered with a thin layer of dust.|The shelf is dusty.|She cleaned the dusty room.|It is dusty.|A prateleira está empoeirada.|Ela limpou o quarto empoeirado.|Está empoeirado.
+dwell|If you dwell somewhere, you live or stay in that place for a time.|They dwell in the forest.|She dwells in town.|He dwells there.|Eles moram na floresta.|Ela mora na cidade.|Ele mora lá.
+dye|If you dye something, you change its color with a colored liquid.|She dyed her hair.|He dyed the cloth.|I dyed it red.|Ela tingiu o cabelo.|Ele tingiu o tecido.|Tingi de vermelho.
+earache|An earache is a pain felt inside the ear, often from sickness.|I have an earache.|She has an earache.|He complained of earache.|Estou com dor de ouvido.|Ela está com dor de ouvido.|Ele reclamou de dor de ouvido.
+early|Something that is early happens before the usual or expected time.|She came early.|I woke up early.|He left early.|Ela veio cedo.|Acordei cedo.|Ele saiu cedo.
+earth|The earth is the planet we live on, or the soil and ground.|Earth is round.|We live on earth.|The earth moves.|A Terra é redonda.|Moramos na Terra.|A terra se move.
+earthquake|An earthquake is a sudden shaking of the ground that can damage buildings.|An earthquake hit.|She felt the earthquake.|The earthquake was strong.|Um terremoto atingiu.|Ela sentiu o terremoto.|O terremoto foi forte.
+ease|Ease means no difficulty, and the verb means to make something less painful or easier.|She did it with ease.|He felt at ease.|It was ease.|Ela fez isso com facilidade.|Ele se sentiu à vontade.|Foi moleza.
+eastern|Something that is eastern is in or from the east.|She lives in the eastern part.|They live in the eastern region.|The eastern sky turned pink.|Ela mora na parte leste.|Eles moram na região leste.|O céu do leste ficou rosa.
+eaves|The eaves are the lower edges of a roof that hang over the walls.|Birds sit on the eaves.|She cleaned the eaves.|The eaves dripped.|Pássaros ficam na beira do telhado.|Ela limpou a beira do telhado.|A beira do telhado pingou.
+eclipse|An eclipse is when the sun or moon is blocked and goes dark.|We saw an eclipse.|The eclipse was dark.|She watched the eclipse.|Vimos um eclipse.|O eclipse foi escuro.|Ela assistiu ao eclipse.
+eel|An eel is a long thin fish that looks like a snake.|She caught an eel.|He ate an eel.|The eel is slippery.|Ela pescou uma enguia.|Ele comeu enguia.|A enguia é escorregadia.
+eggplant|An eggplant is a large purple vegetable with soft white flesh.|She cooked eggplant.|I like eggplant.|He bought an eggplant.|Ela cozinhou berinjela.|Gosto de berinjela.|Ele comprou uma berinjela.
+eggshell|An eggshell is the hard thin outside of an egg.|She broke the eggshell.|He peeled the eggshell.|The eggshell is thin.|Ela quebrou a casca do ovo.|Ele tirou a casca do ovo.|A casca do ovo é fina.
+eighth|You use eighth for the thing that comes after the seventh.|She came eighth.|He is eighth.|The eighth day was Monday.|Ela chegou em oitavo lugar.|Ele é o oitavo.|O oitavo dia foi segunda-feira.
+either|You use either to mean one or the other of two, or also not.|I do not like either.|She chose either.|He did not either.|Não gosto de nenhum dos dois.|Ela escolheu um dos dois.|Ele também não fez.
+elect|If you elect someone, you choose them by voting in an election.|They elected a leader.|She was elected.|He elected to go.|Eles elegeram um líder.|Ela foi eleita.|Ele optou por ir.
+elephant|An elephant is a very large gray animal with a long nose called a trunk.|The elephant is big.|She saw an elephant.|He rode an elephant.|O elefante é grande.|Ela viu um elefante.|Ele montou um elefante.
+elf|An elf is a small magical person in stories and fairy tales.|An elf helped Santa.|She dressed as an elf.|He saw an elf.|Um duende ajudou o Papai Noel.|Ela se vestiu de duende.|Ele viu um duende.
+elm|An elm is a tall tree with broad leaves that loses them in autumn.|She sat under an elm.|He planted an elm.|The elm is tall.|Ela sentou embaixo de um olmo.|Ele plantou um olmo.|O olmo é alto.
+empty|Something that is empty has nothing at all inside it.|The glass is empty.|She emptied the bag.|He made it empty.|O copo está vazio.|Ela esvaziou a bolsa.|Ele esvaziou.
+ending|The ending is the last part of a story or event.|The ending was sad.|She liked the ending.|He saw the ending.|O final foi triste.|Ela gostou do final.|Ele viu o final.
+enemy|An enemy is a person or group that fights or hates you.|He is my enemy.|She faced the enemy.|The enemy lost.|Ele é meu inimigo.|Ela encarou o inimigo.|O inimigo perdeu.
+engine|An engine is a machine that makes power to move vehicles or run machines.|Start the engine.|She fixed the engine.|The engine is loud.|Ligue o motor.|Ela consertou o motor.|O motor é barulhento.
+enough|Enough means as much as is needed, not more and not less.|I have enough.|She ate enough.|He slept enough.|Tenho o suficiente.|Ela comeu o suficiente.|Ele dormiu o suficiente.
+entire|The entire thing is the whole thing, all of it.|She read the entire book.|He ate the entire cake.|It rained the entire day.|Ela leu o livro inteiro.|Ele comeu o bolo inteiro.|Choveu o dia inteiro.
+entry|An entry is the act of going in, or one written record in a list.|She made an entry.|He blocked the entry.|The entry is free.|Ela fez uma entrada.|Ele bloqueou a entrada.|A entrada é gratuita.
+eraser|An eraser is a thing that removes pencil marks from paper.|Use an eraser.|She has an eraser.|He bought an eraser.|Use uma borracha.|Ela tem uma borracha.|Ele comprou uma borracha.
+escape|If you escape, you get away from a place or a danger.|She escaped the room.|He escaped from jail.|They escaped.|Ela escapou do quarto.|Ele fugiu da cadeia.|Eles escaparam.
+essay|An essay is a short piece of writing about a subject.|She wrote an essay.|He read the essay.|The essay is long.|Ela escreveu uma redação.|Ele leu a redação.|A redação é longa.
+event|An event is something that happens, especially something planned like a party.|The event is tomorrow.|She went to the event.|He planned an event.|O evento é amanhã.|Ela foi ao evento.|Ele planejou um evento.
+everyday|Something that is everyday is normal and happens on ordinary days.|This is an everyday task.|She uses everyday words.|He does everyday chores.|Esta é uma tarefa do dia a dia.|Ela usa palavras do dia a dia.|Ele faz as tarefas do dia a dia.
+everywhere|Everywhere means in all places, not limited to one spot.|She looked everywhere.|He went everywhere.|I searched everywhere.|Ela procurou em todo lugar.|Ele foi a todo lugar.|Procurei em todo lugar.
+example|An example is a thing that shows how something works or what it is like.|Give me an example.|She gave an example.|For example, this.|Me dê um exemplo.|Ela deu um exemplo.|Por exemplo, isso.
+exchange|If you exchange something, you give it and get something else in return.|They exchanged gifts.|She exchanged money.|He exchanged seats.|Eles trocaram presentes.|Ela trocou dinheiro.|Ele trocou de lugar.
+exciting|Something that is exciting makes you feel eager and happy.|The game was exciting.|She is exciting.|He found it exciting.|O jogo foi empolgante.|Ela é empolgante.|Ele achou empolgante.
+exercise|Exercise is physical activity that keeps your body strong and healthy.|She does exercise.|He exercised daily.|Exercise is good.|Ela faz exercício.|Ele se exercitava todo dia.|Exercício faz bem.
+expect|If you expect something, you think it will happen or come.|I expect a call.|She expected rain.|He expected it.|Espero uma ligação.|Ela esperava chuva.|Ele esperava isso.
+expert|An expert is a person who knows a lot about one subject.|She is an expert.|He is an expert in math.|Ask an expert.|Ela é especialista.|Ele é especialista em matemática.|Pergunte a um especialista.
+express|If you express something, you show or say it clearly, and the word also means fast.|She expressed her feelings.|He sent it express.|I expressed myself.|Ela expressou os sentimentos dela.|Ele mandou por expresso.|Eu me expressei.
+eye|Your eye is the part of your head that you see with.|She has blue eyes.|He opened his eye.|My eye hurts.|Ela tem olhos azuis.|Ele abriu o olho.|Meu olho dói.
+eyelid|Your eyelid is the piece of skin that covers your eye.|She closed her eyelid.|He has a heavy eyelid.|The eyelid twitched.|Ela fechou a pálpebra.|Ele tem a pálpebra pesada.|A pálpebra tremiou.
+fable|A fable is a short story that teaches a lesson, often with animals as characters.|She read a fable.|He wrote a fable.|The fable is old.|Ela leu uma fábula.|Ele escreveu uma fábula.|A fábula é antiga.
+fact|A fact is something that is true and can be proved.|It is a fact.|She knows the fact.|He told a fact.|É um fato.|Ela sabe o fato.|Ele contou um fato.
+fade|If something fades, it slowly loses color, strength, or sound.|The color faded.|She faded away.|He faded slowly.|A cor desbotou.|Ela desapareceu aos poucos.|Ele foi enfraquecendo.
+faint|Someone who is faint feels weak and may fall, and the verb means to fall down.|She felt faint.|He gave a faint smile.|I fainted.|Ela se sentiu fraca.|Ele deu um sorriso fraco.|Eu desmaiei.
+fake|Something that is fake is not real, made to look like the true thing.|It is fake.|She has a fake bag.|He wore a fake beard.|É falso.|Ela tem uma bolsa falsa.|Ele usou uma barba falsa.
+falcon|A falcon is a fast hunting bird with pointed wings.|The falcon flew fast.|She saw a falcon.|He trained a falcon.|O falcão voou rápido.|Ela viu um falcão.|Ele treinou um falcão.
+family|A family is parents and their children, or all your relatives.|I love my family.|She has a family.|He is family.|Amo minha família.|Ela tem uma família.|Ele é da família.
+fan|A fan is a device that moves air to cool you, or a strong supporter of a team.|She used a fan.|He is a fan.|The fan blows.|Ela usou um ventilador.|Ele é fã.|O ventilador ventila.
+far|Something that is far is a long way away from where you are.|Is it far?|She lives far.|He went far.|É longe?|Ela mora longe.|Ele foi longe.
+farmer|A farmer is a person who owns or works on a farm.|He is a farmer.|She married a farmer.|The farmer worked.|Ele é fazendeiro.|Ela se casou com um fazendeiro.|O fazendeiro trabalhou.
+fast|Something that is fast is quick, and the verb means to not eat for a time.|He is fast.|She ran fast.|He fasted.|Ele é rápido.|Ela correu rápido.|Ele jejuou.
+fatal|Something that is fatal causes death, like a deadly accident.|It was fatal.|She had a fatal wound.|He made a fatal error.|Foi fatal.|Ela teve um ferimento fatal.|Ele cometeu um erro fatal.
+father|Your father is your male parent, the man who made you.|He is my father.|She loves her father.|My father is kind.|Ele é meu pai.|Ela ama o pai dela.|Meu pai é gentil.
+faucet|A faucet is the device you turn to make water flow from a pipe.|Turn on the faucet.|She opened the faucet.|The faucet leaks.|Abra a torneira.|Ela abriu a torneira.|A torneira vaza.
+fawn|A fawn is a baby deer, young with spotted fur.|She saw a fawn.|He has a fawn.|The fawn is small.|Ela viu um filhote de cervo.|Ele tem um filhote de cervo.|O filhote de cervo é pequeno.
+feast|A feast is a very large special meal with many dishes.|We had a feast.|She made a feast.|He enjoyed the feast.|Fizemos um banquete.|Ela fez um banquete.|Ele aproveitou o banquete.
+fee|A fee is money you pay for a service or to enter a place.|Pay the fee.|She charged a fee.|The fee is low.|Pague a taxa.|Ela cobrou uma taxa.|A taxa é baixa.
+feed|If you feed someone or an animal, you give them food.|She fed the baby.|He fed the dog.|I feed the birds.|Ela alimentou o bebê.|Ele alimentou o cachorro.|Eu alimento os pássaros.
+fell|Fell is the past form of fall, and the verb also means to cut a tree down.|She fell down.|He fell off.|It fell.|Ela caiu.|Ele caiu no chão.|Caiu.
+felt|Felt is a soft thick cloth made by pressing fibers, or the past form of feel.|She felt the pain.|He wore felt.|I felt cold.|Ela sentiu a dor.|Ele usou feltro.|Senti frio.
+fence|A fence is a wall-like structure around a yard or field.|She climbed the fence.|He built a fence.|The fence is white.|Ela pulou a cerca.|Ele construiu uma cerca.|A cerca é branca.
+fern|A fern is a green plant with feathery leaves that grows in shady places.|She has a fern.|He planted a fern.|The fern is green.|Ela tem uma samambaia.|Ele plantou uma samambaia.|A samambaia é verde.
+ferret|A ferret is a small furry animal with a long thin body, kept as a pet or for hunting.|She has a ferret.|He saw a ferret.|The ferret ran.|Ela tem um furão.|Ele viu um furão.|O furão correu.
+fetch|If you fetch something, you go get it and bring it back.|She fetched water.|He fetched the ball.|I fetched it.|Ela foi buscar água.|Ele foi buscar a bola.|Fui buscar.
+fever|A fever is when your body is too hot because you are sick.|She has a fever.|He got a fever.|The fever broke.|Ela está com febre.|Ele ficou com febre.|A febre baixou.
+fiber|Fiber is a thin thread of material, or the part of food the body cannot digest.|Eat more fiber.|She has fiber.|The fiber is strong.|Coma mais fibra.|Ela tem fibra.|A fibra é forte.
+fiction|Fiction is stories that are made up, not about real events.|She reads fiction.|He writes fiction.|It is fiction.|Ela lê ficção.|Ele escreve ficção.|É ficção.
+fierce|Something that is fierce is very strong, wild, or violent.|The tiger is fierce.|She is fierce.|He looked fierce.|O tigre é feroz.|Ela é feroz.|Ele parecia feroz.
+fifth|You use fifth for the thing that comes after the fourth.|She came fifth.|He is fifth.|The fifth day was Friday.|Ela chegou em quinto lugar.|Ele é o quinto.|O quinto dia foi sexta-feira.
+fighter|A fighter is a person who fights, like a boxer or a soldier.|She is a fighter.|He is a good fighter.|The fighter won.|Ela é lutadora.|Ele é um bom lutador.|O lutador venceu.
+figure|A figure is a shape, a number, or a drawing of a person.|She saw a figure.|He drew a figure.|The figure is eight.|Ela viu uma figura.|Ele desenhou uma figura.|A figura é oito.
+filter|A filter is a thing that cleans by removing unwanted parts from liquid or air.|Change the filter.|She used a filter.|He filtered the water.|Troque o filtro.|Ela usou um filtro.|Ele filtrou a água.
+fin|A fin is the thin flat part on a fish's body that helps it swim.|The shark has a fin.|She saw a fin.|He has a fin.|O tubarão tem uma nadadeira.|Ela viu uma nadadeira.|Ele tem uma nadadeira.
+fine|Something that is fine is good, healthy, or very thin, and the word also names money paid as a penalty.|I am fine.|She paid a fine.|He is fine.|Estou bem.|Ela pagou uma multa.|Ele está bem.
+fingernail|A fingernail is the hard flat part at the end of your finger.|She broke a fingernail.|He cut his fingernail.|My fingernail is long.|Ela quebrou uma unha.|Ele cortou a unha.|Minha unha está comprida.
+fir|A fir is an evergreen tree like a pine, with needles and cones.|She planted a fir.|He cut a fir.|The fir is green.|Ela plantou um abeto.|Ele cortou um abeto.|O abeto é verde.
+firefly|A firefly is a small flying insect that makes light in the dark.|We saw a firefly.|She caught a firefly.|He watched a firefly.|Vimos um vaga-lume.|Ela pegou um vaga-lume.|Ele observou um vaga-lume.
+firewood|Firewood is wood that is cut and kept for burning in a fire.|She chopped firewood.|He carried firewood.|The firewood is dry.|Ela cortou lenha.|Ele carregou lenha.|A lenha está seca.
+fisherman|A fisherman is a person who catches fish for a living or for sport.|He is a fisherman.|She met a fisherman.|The fisherman fished.|Ele é pescador.|Ela conheceu um pescador.|O pescador pescou.
+fist|A fist is a hand closed tightly with the fingers curled in.|She made a fist.|He hit with a fist.|My fist is tight.|Ela fechou o punho.|Ele bateu com o punho.|Meu punho está apertado.
+fizz|Fizz is the bubbles in a drink, or the sound they make.|The soda has fizz.|She heard a fizz.|It fizzed.|O refrigerante tem gás.|Ela ouviu um borbulhar.|Borbulhou.
+flag|A flag is a piece of colored cloth that stands for a country, a team, or a signal.|She raised the flag.|He waved a flag.|The flag is red.|Ela içou a bandeira.|Ele acenou com uma bandeira.|A bandeira é vermelha.
+flannel|Flannel is a soft warm cloth used for shirts and pajamas.|She wore flannel.|He bought flannel.|The flannel is soft.|Ela usou flanela.|Ele comprou flanela.|A flanela é macia.
+flare|A flare is a sudden bright light, or a light shot up as a signal.|She saw a flare.|He lit a flare.|The flare was bright.|Ela viu um sinalizador.|Ele acendeu um sinalizador.|O sinalizador era forte.
+flask|A flask is a small bottle for carrying liquids, like water or medicine.|She drank from a flask.|He filled the flask.|The flask is silver.|Ela bebeu do frasco.|Ele encheu a cantil.|A cantil é de prata.
+flat|Something that is flat is smooth, level, and not curved.|The floor is flat.|She has a flat tire.|He lives in a flat.|O chão é plano.|Ela está com o pneu furado.|Ele mora num apartamento.
+flea|A flea is a very small jumping insect that bites animals and people.|The dog has a flea.|She saw a flea.|He killed a flea.|O cachorro tem uma pulga.|Ela viu uma pulga.|Ele matou uma pulga.
+fleece|Fleece is the soft wool coat of a sheep, or a soft warm cloth like it.|The jacket is fleece.|She wore fleece.|He bought fleece.|A jaqueta é de fleece.|Ela usou fleece.|Ele comprou fleece.
+flesh|Flesh is the soft part of the body between the skin and the bones.|She cut her flesh.|He ate the flesh.|The flesh is tender.|Ela cortou a carne dela.|Ele comeu a carne.|A polpa é macia.
+flick|A flick is a quick light hit or movement, like a snap of the fingers.|She flicked the light.|He gave a flick.|I flicked it.|Ela deu um peteleco na luz.|Ele deu um peteleco.|Dei um peteleco nele.
+flight|A flight is a trip through the air, in a plane or by a bird.|The flight was long.|She caught a flight.|He missed his flight.|O voo foi longo.|Ela pegou um voo.|Ele perdeu o voo dele.
+flimsy|Something that is flimsy is thin, weak, and easy to break.|The paper is flimsy.|She is flimsy.|He made a flimsy excuse.|O papel é frágil.|Ela é frágil.|Ele deu uma desculpa esfarrapada.
+flip|If you flip something, you turn it over quickly with a light move.|Flip the coin.|She flipped the page.|He flipped it.|Jogue a moeda.|Ela virou a página.|Ele virou.
+flipper|A flipper is a flat fin on a sea animal, or a rubber shoe for swimming.|She wore flippers.|He has a flipper.|The flipper is blue.|Ela usou nadadeiras.|Ele tem uma nadadeira.|A nadadeira é azul.
+flood|A flood is when too much water covers land that is usually dry.|The flood came.|She saw a flood.|He flooded the field.|A enchente veio.|Ela viu uma enchente.|Ele inundou o campo.
+florist|A florist is a person who sells flowers in a shop.|She is a florist.|He bought from a florist.|The florist arranged flowers.|Ela é florista.|Ele comprou de uma florista.|A florista arrumou as flores.
+floss|Floss is thin thread used to clean between the teeth.|Use floss daily.|She flossed her teeth.|He bought floss.|Use fio dental todo dia.|Ela passou fio dental.|Ele comprou fio dental.
+flu|The flu is a sickness with fever, headache, and body aches.|She has the flu.|He caught the flu.|I had the flu.|Ela está com gripe.|Ele pegou gripe.|Eu tive gripe.
+fluff|Fluff is soft light material like soft feathers or fur.|The pillow has fluff.|She patted the fluff.|He removed the fluff.|O travesseiro tem penugem.|Ela ajeitou a penugem.|Ele tirou a penugem.
+fluke|A fluke is a lucky accident, something good that happened by chance.|It was a fluke.|She had a fluke.|He won by fluke.|Foi sorte.|Ela teve sorte.|Ele venceu por sorte.
+flunk|If you flunk a test or a class, you fail it.|She flunked the exam.|He flunked math.|I flunked.|Ela reprovou na prova.|Ele reprovou em matemática.|Eu reprovei.
+flutter|If something flutters, it moves or flies lightly and quickly, like a butterfly.|The butterfly fluttered.|She fluttered her eyelashes.|He felt a flutter.|A borboleta esvoaçou.|Ela piscou os cílios.|Ele sentiu um tremor.
+foal|A foal is a very young horse, still small and unsteady.|She saw a foal.|He has a foal.|The foal is small.|Ela viu um potrinho.|Ele tem um potrinho.|O potrinho é pequeno.
+fob|A fob is a small chain or ornament attached to keys or a watch.|She used a fob.|He pressed the fob.|The fob opened the door.|Ela usou o chaveiro.|Ele apertou o controle.|O controle abriu a porta.
+fodder|Fodder is dry food like hay that is given to farm animals.|She fed the fodder.|He bought fodder.|The fodder is hay.|Ela deu a forragem.|Ele comprou forragem.|A forragem é feno.
+fog|Fog is a thick cloud of tiny water drops close to the ground.|The fog is thick.|She drove in fog.|He saw fog.|A névoa está densa.|Ela dirigiu na névoa.|Ele viu névoa.
+foggy|When it is foggy, thick fog makes it hard to see.|It is foggy.|She drove in foggy weather.|He is foggy.|Está com névoa.|Ela dirigiu no tempo de névoa.|Ele está com a cabeça confusa.
+follow|If you follow something, you go after it or do what it says.|Follow me.|She followed the car.|He followed the rules.|Me siga.|Ela seguiu o carro.|Ele seguiu as regras.
+font|A font is a style or design of letters in writing or printing.|Change the font.|She chose a font.|The font is small.|Mude a fonte.|Ela escolheu uma fonte.|A fonte é pequena.
+foolish|Someone who is foolish is not smart and acts without thinking.|He is foolish.|She was foolish.|It is foolish.|Ele é bobo.|Ela foi tola.|É bobagem.
+foot|Your foot is the end of your leg that you stand on.|My foot hurts.|She has a small foot.|He stepped on my foot.|Meu pé dói.|Ela tem o pé pequeno.|Ele pisou no meu pé.
+footstep|A footstep is the sound or mark of a step.|I heard a footstep.|She followed a footstep.|He made a footstep.|Ouvi um passo.|Ela seguiu uma pegada.|Ele fez uma pegada.
+forbid|If you forbid something, you do not allow it and order it not to happen.|I forbid you.|She forbade him.|He forbade it.|Eu te proíbo.|Ela proibiu ele.|Ele proibiu isso.
+ford|If you ford a river, you cross it on foot or in a vehicle through the water.|We forded the river.|She drove through the ford.|He crossed the ford.|Atravessamos o rio raso.|Ela passou pelo rio raso.|Ele cruzou o rio raso.
+forecast|A forecast is a report that says what the weather will be like.|Check the forecast.|She watched the forecast.|He gave a forecast.|Confira a previsão do tempo.|Ela assistiu à previsão do tempo.|Ele deu a previsão.
+foreign|Something that is foreign comes from another country, not your own.|She speaks a foreign language.|He has a foreign accent.|It is foreign.|Ela fala uma língua estrangeira.|Ele tem sotaque estrangeiro.|É estrangeiro.
+forgive|If you forgive someone, you stop being mad at them for what they did.|I forgive you.|She forgave him.|He forgave me.|Perdoo você.|Ela perdoou ele.|Ele me perdoou.
+formal|Something that is formal is official, serious, and follows rules.|Wear formal clothes.|She is formal.|He gave a formal speech.|Use roupas formais.|Ela é formal.|Ele fez um discurso formal.
+forth|You use forth to mean forward or out, often after the word back.|Back and forth.|She went forth.|He came forth.|Para frente e para trás.|Ela foi adiante.|Ele veio adiante.
+fortress|A fortress is a strong building made to protect against attack.|They entered the fortress.|She saw a fortress.|He built a fortress.|Eles entraram na fortaleza.|Ela viu uma fortaleza.|Ele construiu uma fortaleza.
+forty|Forty is the number that comes after thirty-nine, four times ten.|She is forty.|He has forty dollars.|It costs forty.|Ela tem quarenta anos.|Ele tem quarenta dólares.|Custa quarenta.
+foster|If you foster a child, you care for them in your home when they are not your own.|They fostered a child.|She fostered a kitten.|He was fostered.|Eles acolheram uma criança.|Ela acolheu um gatinho.|Ele foi criado por outros.
+found|Found is the past form of find, and the verb also means to start a company or a city.|I found it.|She founded a company.|He found the key.|Eu achei.|Ela fundou uma empresa.|Ele achou a chave.
+fountain|A fountain is a decoration where water shoots up and falls into a pool.|We saw a fountain.|She threw a coin in the fountain.|The fountain is beautiful.|Vimos uma fonte.|Ela jogou uma moeda na fonte.|A fonte é linda.
+fowl|A fowl is a bird kept for eggs or meat, like a chicken.|She cooked fowl.|He has fowl.|The fowl is in the yard.|Ela cozinhou ave.|Ele tem aves.|A ave está no quintal.
+fox|A fox is a wild animal like a small dog with a thick red-brown coat and bushy tail.|The fox ran fast.|She saw a fox.|He has a fox.|A raposa correu rápido.|Ela viu uma raposa.|Ele tem uma raposa.
+frank|Someone who is frank is honest and says what they think directly.|Be frank with me.|She is frank.|He gave a frank answer.|Seja franco comigo.|Ela é franca.|Ele deu uma resposta franca.
+fray|If something frays, its threads wear out at the edge, and a fray is a fight.|The rope frayed.|She frayed the edge.|He saw a fray.|A corda desfiou.|Ela desfiou a borda.|Ele viu uma briga.
+free|Something that is free costs no money, or is not trapped or controlled.|It is free.|She is free.|He set it free.|É de graça.|Ela está livre.|Ele soltou.
+freeway|A freeway is a big fast road for cars, with no traffic lights.|We drove on the freeway.|She took the freeway.|The freeway is busy.|Dirigimos na rodovia.|Ela pegou a rodovia.|A rodovia é movimentada.
+freezer|A freezer is a cold box that keeps food frozen.|Put it in the freezer.|She opened the freezer.|He bought a freezer.|Coloque no congelador.|Ela abriu o congelador.|Ele comprou um freezer.
+freshman|A freshman is a student in their first year of high school or college.|She is a freshman.|He is a freshman.|The freshman came.|Ela é caloura.|Ele é calouro.|O calouro veio.
+friar|A friar is a religious man who lives simply and helps people.|The friar prayed.|She met a friar.|He is a friar.|O frade rezou.|Ela conheceu um frade.|Ele é frade.
+friendship|Friendship is the close relationship between two friends who like each other.|Our friendship is strong.|She values friendship.|He built a friendship.|Nossa amizade é forte.|Ela valoriza a amizade.|Ele construiu uma amizade.
+fright|A fright is a sudden strong fear that shocks you.|She got a fright.|He felt a fright.|I had a fright.|Ela levou um susto.|Ele sentiu um susto.|Levei um susto.
+fringe|A fringe is the edge of something, or hair hanging over the forehead.|She cut her fringe.|He has a fringe.|The fringe is short.|Ela cortou a franja.|Ele tem franja.|A franja está curta.
+fritter|A fritter is a small fried cake with fruit or vegetables inside, and the verb means to waste.|She made a fritter.|He frittered away time.|I ate a fritter.|Ela fez um bolinho frito.|Ele desperdiçou tempo.|Comi um bolinho frito.
+frost|Frost is the thin ice that forms on things on cold mornings.|The frost is on the grass.|She put frost on the cake.|He saw frost.|A grama está com geada.|Ela pôs cobertura no bolo.|Ele viu geada.
+frosting|Frosting is the sweet creamy covering spread on top of a cake.|She added frosting.|He ate the frosting.|The frosting is white.|Ela pôs cobertura.|Ele comeu a cobertura.|A cobertura é branca.
+frozen|Something that is frozen is hard and very cold, turned to ice.|The pond is frozen.|She ate frozen food.|He is frozen.|A lagoa está congelada.|Ela comeu comida congelada.|Ele está congelado.
+fry|If you fry food, you cook it in hot oil or fat.|She fried an egg.|He fried chicken.|I fry fish.|Ela fritou um ovo.|Ele fritou frango.|Eu frito peixe.
+full|Something that is full has everything it can hold, nothing missing.|My glass is full.|She is full.|The room is full.|Meu copo está cheio.|Ela está cheia.|O quarto está cheio.
+fumble|If you fumble, you feel around clumsily with your hands, or you drop the ball.|She fumbled for keys.|He fumbled the ball.|I fumbled.|Ela tateou procurando as chaves.|Ele derrubou a bola.|Eu me atrapalhei.
+fund|A fund is money collected and kept for a special purpose.|She started a fund.|He gave to the fund.|The fund is big.|Ela criou um fundo.|Ele doou ao fundo.|O fundo é grande.
+funeral|A funeral is the ceremony held when someone dies and is buried.|We went to the funeral.|She attended a funeral.|He planned the funeral.|Fomos ao funeral.|Ela foi a um velório.|Ele organizou o funeral.
+fur|Fur is the soft thick hair that covers the body of an animal.|The cat has fur.|She wore fur.|He touched the fur.|O gato tem pelo.|Ela usou pele.|Ele tocou o pelo.
+furious|Someone who is furious is very angry, full of rage.|She is furious.|He was furious.|They are furious.|Ela está furiosa.|Ele estava furioso.|Eles estão furiosos.
+furrow|A furrow is a long narrow groove cut in the ground, or a deep line on a face.|She made a furrow.|He planted in a furrow.|The furrow is deep.|Ela abriu um sulco.|Ele plantou no sulco.|O sulco é fundo.
+further|You use further to mean more, or to a greater distance.|Go further.|She walked further.|He has further plans.|Vá mais longe.|Ela andou mais.|Ele tem mais planos.
+fury|Fury is very strong anger, violent and wild rage inside.|She felt fury.|He showed fury.|The fury was strong.|Ela sentiu fúria.|Ele mostrou fúria.|A fúria foi forte.
+fuzz|Fuzz is soft light hair or fine fibers on a surface.|She has fuzz on her face.|He felt fuzz.|The fuzz is soft.|Ela tem penugem no rosto.|Ele sentiu a penugem.|A penugem é macia.
+gadget|A gadget is a small useful device or tool for a job.|She bought a gadget.|He used a gadget.|The gadget is new.|Ela comprou um gadget.|Ele usou um aparelhinho.|O gadget é novo.
+gamble|If you gamble, you play games or bet money, risking a loss for a win.|He gambled money.|She gambled on it.|They gambled.|Ele apostou dinheiro.|Ela apostou nisso.|Eles jogaram.
+gang|A gang is a group of people, often one that does bad things together.|The gang met.|She joined a gang.|He ran with a gang.|A gangue se encontrou.|Ela entrou numa gangue.|Ele andava com uma gangue.
+garage|A garage is a building or room where a car is kept, or where cars are repaired.|Park in the garage.|She opened the garage.|He built a garage.|Estacione na garagem.|Ela abriu a garagem.|Ele construiu uma garagem.
+garden|A garden is a piece of land where flowers or vegetables are grown.|She works in the garden.|He planted a garden.|The garden is big.|Ela trabalha no jardim.|Ele plantou uma horta.|O jardim é grande.
+garment|A garment is a piece of clothing, like a shirt or a dress.|She washed the garment.|He bought a garment.|The garment is new.|Ela lavou a peça de roupa.|Ele comprou uma peça de roupa.|A peça de roupa é nova.
+gas|Gas is fuel for cars, or a substance like air that has no fixed shape.|The car needs gas.|She smelled gas.|He bought gas.|O carro precisa de gasolina.|Ela sentiu cheiro de gás.|Ele comprou gasolina.
+gasp|A gasp is a quick deep breath, usually from surprise or pain.|She gasped in surprise.|He gave a gasp.|I gasped.|Ela arfou de surpresa.|Ele deu um suspiro.|Eu arfei.
+gather|If you gather, you come together in one place or bring things together.|They gathered for the party.|She gathered flowers.|He gathered them.|Eles se reuniram para a festa.|Ela colheu flores.|Ele reuniu eles.
+gear|Gear is the equipment you need for an activity, or a toothed wheel in a machine.|She packed her gear.|He shifted gear.|The gear is ready.|Ela arrumou o equipamento dela.|Ele trocou de marcha.|O equipamento está pronto.
+gecko|A gecko is a small lizard that can climb walls.|She saw a gecko.|He has a gecko.|The gecko climbed.|Ela viu uma lagartixa.|Ele tem uma lagartixa.|A lagartixa subiu.
+gel|Gel is a soft jelly-like substance, like the product for hair or hands.|She used hair gel.|He applied gel.|The gel is clear.|Ela usou gel de cabelo.|Ele aplicou gel.|O gel é transparente.
+gem|A gem is a precious stone like a diamond or ruby.|She wore a gem.|He found a gem.|The gem is blue.|Ela usou uma gema.|Ele achou uma gema.|A gema é azul.
+gentleman|A gentleman is a polite well-mannered man who acts with respect.|He is a gentleman.|She met a gentleman.|He acts like a gentleman.|Ele é um cavalheiro.|Ela conheceu um cavalheiro.|Ele age como um cavalheiro.
+germ|A germ is a tiny living thing that can make you sick.|Wash to kill germs.|She caught a germ.|He spread germs.|Lave para matar germes.|Ela pegou um germe.|Ele espalhou germes.
+gesture|A gesture is a movement of the hand or body that expresses a feeling.|She made a gesture.|He gave a gesture.|I saw a gesture.|Ela fez um gesto.|Ele fez um gesto.|Vi um gesto.
+giant|Something that is giant is very big, much larger than normal.|The giant is tall.|She saw a giant.|He is a giant.|O gigante é alto.|Ela viu um gigante.|Ele é um gigante.
+giggle|If you giggle, you laugh in a light silly way.|She giggled.|He giggled.|I heard a giggle.|Ela deu risadinhas.|Ele deu risadinhas.|Ouvi uma risadinha.
+ginger|Ginger is a spicy root used to flavor food and drinks.|She added ginger.|I like ginger.|He cooked with ginger.|Ela adicionou gengibre.|Gosto de gengibre.|Ele cozinhou com gengibre.
+girl|A girl is a female child or a young woman.|She is a girl.|He has a girl.|The girl is happy.|Ela é uma menina.|Ele tem uma menina.|A menina está feliz.
+glacier|A glacier is a large slow-moving mass of ice in the mountains or polar areas.|We saw a glacier.|She visited a glacier.|The glacier is cold.|Vimos uma geleira.|Ela visitou uma geleira.|A geleira é fria.
+glade|A glade is a small open space in a forest.|We rested in a glade.|She found a glade.|He walked through the glade.|Descansamos numa clareira.|Ela achou uma clareira.|Ele passou pela clareira.
+glare|A glare is a strong blinding light, or an angry look.|She saw a glare.|He had a glare.|The glare of the sun hurt her eyes.|Ela viu um brilho ofuscante.|Ele tinha um olhar zangado.|O brilho do sol machucou os olhos dela.
+glass|Glass is a hard clear material used for windows, or a cup for drinking.|The window is glass.|She drank a glass.|He broke the glass.|A janela é de vidro.|Ela bebeu um copo.|Ele quebrou o vidro.
+gleam|If something gleams, it shines softly, and a gleam is a soft light.|She gleamed with joy.|He had a gleam.|The metal gleamed.|Ela brilhou de alegria.|Ele tinha um brilho.|O metal brilhou.
+glide|If something glides, it moves smoothly and quietly, like a bird on the wind.|She glided on ice.|He glided down.|The bird glided.|Ela deslizou no gelo.|Ele deslizou para baixo.|O pássaro planou.
+glimmer|A glimmer is a small weak light or a small sign of something.|She saw a glimmer.|He had a glimmer of hope.|A glimmer appeared.|Ela viu um brilho fraco.|Ele tinha um fio de esperança.|Um brilho fraco apareceu.
+glimpse|A glimpse is a very quick look at something, just a moment.|I caught a glimpse.|She gave a glimpse.|He saw a glimpse.|Dei uma olhada rápida.|Ela deu uma espiada.|Ele viu de relance.
+glitter|Glitter is tiny shiny pieces that sparkle and reflect light.|She added glitter.|He wore glitter.|The glitter sparkled.|Ela pôs glitter.|Ele usou glitter.|O glitter brilhou.
+globe|A globe is the Earth, or a round model of it.|She spun the globe.|He bought a globe.|The globe is round.|Ela girou o globo.|Ele comprou um globo.|O globo é redondo.
+gloss|Gloss is a shine on a smooth surface, or a shiny coating.|She added gloss.|He has gloss.|The gloss is shiny.|Ela passou gloss.|Ele tem brilho.|O brilho é intenso.
+glue|Glue is a sticky substance used to join things together.|Use glue to stick.|She applied glue.|He bought glue.|Use cola para grudar.|Ela passou cola.|Ele comprou cola.
+gnarled|Something that is gnarled is twisted, knotted, and old, like a tree trunk.|The tree is gnarled.|He has gnarled hands.|It is gnarled.|A árvore é retorcida.|Ele tem mãos nodosas.|É retorcido.
+gnaw|If an animal gnaws something, it bites it again and again to wear it down.|The dog gnawed the bone.|She gnawed the nail.|He gnawed.|O cachorro roeu o osso.|Ela roeu a unha.|Ele roeu.
+gnome|A gnome is a small figure of a little man placed in a garden.|She has a gnome.|He saw a gnome.|The gnome is cute.|Ela tem um gnomo.|Ele viu um gnomo.|O gnomo é fofo.
+goalkeeper|A goalkeeper is the player who guards the goal and tries to stop the ball.|She is the goalkeeper.|He is a goalkeeper.|The goalkeeper saved.|Ela é a goleira.|Ele é goleiro.|O goleiro defendeu.
+goatee|A goatee is a small beard on the chin only.|He has a goatee.|She shaved the goatee.|He grew a goatee.|Ele tem um cavanhaque.|Ela raspou o cavanhaque.|Ele deixou crescer um cavanhaque.
+goblet|A goblet is a drinking cup with a stem and a base.|She drank from a goblet.|He raised a goblet.|The goblet is gold.|Ela bebeu de uma taça.|Ele ergueu uma taça.|A taça é de ouro.
+goggles|Goggles are special glasses that protect the eyes from water or dust.|She wore goggles.|He bought goggles.|The goggles are clear.|Ela usou óculos de proteção.|Ele comprou óculos de proteção.|Os óculos de proteção são transparentes.
+gong|A gong is a round metal disc that rings when you hit it.|She hit the gong.|He heard a gong.|The gong sounded.|Ela bateu no gongo.|Ele ouviu um gongo.|O gongo tocou.
+goodness|Goodness is the quality of being good, kind, and honest.|She has goodness.|He showed goodness.|Goodness matters.|Ela tem bondade.|Ele mostrou bondade.|Bondade importa.
+goof|A goof is a silly mistake that someone makes without meaning to.|I made a goof.|She is a goof.|He goofed up.|Cometi um deslize.|Ela é boba.|Ele pisou na bola.
+goofy|Someone or something that is goofy is silly in a funny way.|He is goofy.|She has a goofy smile.|It is goofy.|Ele é bobão.|Ela tem um sorriso bobo.|É bobo.
+gorge|A gorge is a deep narrow valley with steep sides, and the verb means to eat too much.|She gorged on food.|We saw a gorge.|He walked through the gorge.|Ela se empanturrou de comida.|Vimos um desfiladeiro.|Ele passou pelo desfiladeiro.
+gorilla|A gorilla is a very large strong ape that lives in African forests.|The gorilla is strong.|She saw a gorilla.|He feared the gorilla.|O gorila é forte.|Ela viu um gorila.|Ele tinha medo do gorila.
+gossip|Gossip is talk about other people's private lives, often unkind.|She likes gossip.|He heard gossip.|They gossiped.|Ela gosta de fofoca.|Ele ouviu uma fofoca.|Eles fofocaram.
+gourd|A gourd is a fruit with a hard shell, like a small pumpkin.|She grew a gourd.|He carved a gourd.|The gourd is dry.|Ela plantou uma cabaça.|Ele esculpiu uma cabaça.|A cabaça está seca.
+gout|Gout is a sickness that makes joints, often in the foot, swell and hurt.|He has gout.|She treats gout.|Gout hurts.|Ele tem gota.|Ela trata gota.|Gota dói.
+graceful|Someone or something that is graceful moves in a smooth beautiful way.|She is graceful.|He danced graceful.|She is a graceful dancer.|Ela é graciosa.|Ele dançou com graça.|Ela é uma dançarina graciosa.
+grade|A grade is a mark showing how well you did at school, or a school year level.|She got a good grade.|He is in grade five.|What grade?|Ela tirou uma nota boa.|Ele está no quinto ano.|Que nota?
+graft|If you graft part of a plant, you join it to another plant so they grow together.|She grafted the tree.|He took a graft.|The graft worked.|Ela enxertou a árvore.|Ele fez um enxerto.|O enxerto funcionou.
+gram|A gram is a small unit for measuring weight, one thousandth of a kilogram.|It weighs a gram.|She measured a gram.|He bought a gram.|Pesa um grama.|Ela mediu um grama.|Ele comprou um grama.
+granddad|Granddad is an informal family word for grandfather, the father of a parent.|My granddad is old.|She loves her granddad.|He is my granddad.|Meu vô é velho.|Ela ama o vô dela.|Ele é meu vô.
+grandma|Grandma is an informal family word for grandmother, the mother of a parent.|My grandma is kind.|She is my grandma.|He visited grandma.|Minha vó é gentil.|Ela é minha vó.|Ele visitou a vó.
+granny|Granny is an informal family word for grandmother, the mother of a parent.|My granny bakes cookies.|She is a granny.|He saw granny.|Minha vovó faz biscoitos.|Ela é uma vovó.|Ele viu a vovó.
+granola|Granola is a breakfast mix of oats, nuts, and dried fruit.|She ate granola.|I like granola.|He bought granola.|Ela comeu granola.|Gosto de granola.|Ele comprou granola.
+grape|A grape is a small round fruit that grows in bunches on vines.|She ate a grape.|He picked a grape.|The grape is sweet.|Ela comeu uma uva.|Ele colheu uma uva.|A uva é doce.
+grapefruit|A grapefruit is a large round sour fruit like a big orange.|She ate grapefruit.|I like grapefruit.|He squeezed grapefruit.|Ela comeu toranja.|Gosto de toranja.|Ele espremeu uma toranja.
+graph|A graph is a drawing that shows how numbers change or compare.|She drew a graph.|He studied the graph.|The graph shows data.|Ela desenhou um gráfico.|Ele estudou o gráfico.|O gráfico mostra dados.
+grasshopper|A grasshopper is a jumping insect that lives in grass.|The grasshopper jumped.|She saw a grasshopper.|He caught a grasshopper.|O gafanhoto pulou.|Ela viu um gafanhoto.|Ele pegou um gafanhoto.
+grate|If you grate cheese or vegetables, you rub them into small pieces on a rough tool.|Grate the cheese.|She grated carrot.|He grated cheese over the pasta.|Rale o queijo.|Ela ralou cenoura.|Ele ralou queijo sobre a massa.
+grateful|Someone who is grateful feels thanks for what was done for them.|I am grateful.|She is grateful.|He felt grateful.|Sou grato.|Ela é grata.|Ele se sentiu grato.
+grave|A grave is the place in the ground where a dead body is buried.|She visited the grave.|He dug a grave.|The grave is old.|Ela visitou o túmulo.|Ele cavou uma cova.|O túmulo é antigo.
+gravel|Gravel is small loose stones used for paths and roads.|The road has gravel.|She walked on gravel.|He bought gravel.|A estrada tem cascalho.|Ela andou no cascalho.|Ele comprou cascalho.
+gravity|Gravity is the force that pulls things down toward the Earth.|Gravity pulls things.|She studied gravity.|He felt gravity.|A gravidade puxa as coisas.|Ela estudou a gravidade.|Ele sentiu a gravidade.
+gravy|Gravy is a warm sauce made from meat juices, poured over food.|She made gravy.|I like gravy.|He poured gravy.|Ela fez molho de carne.|Gosto de molho de carne.|Ele derramou o molho.
+greasy|Something that is greasy has too much oil or fat on it.|The food is greasy.|She has greasy hands.|He wiped greasy hands.|A comida está gordurosa.|Ela tem as mãos gordurosas.|Ele enxugou as mãos gordurosas.
+greenhouse|A greenhouse is a glass building where plants are grown in warmth.|She grows plants in a greenhouse.|He built a greenhouse.|The greenhouse is warm.|Ela cultiva plantas na estufa.|Ele construiu uma estufa.|A estufa é quente.
+greeting|A greeting is a friendly hello when you meet someone.|She gave a greeting.|He sent a greeting.|I received a greeting.|Ela deu um cumprimento.|Ele mandou uma saudação.|Recebi um cumprimento.
+grid|A grid is a pattern of straight lines that cross each other.|Draw on the grid.|She used a grid.|The grid is square.|Desenhe na grade.|Ela usou uma grade.|A grade é quadrada.
+griddle|A griddle is a flat pan or hot plate for cooking pancakes and similar food.|She cooked on a griddle.|He heated the griddle.|The griddle is hot.|Ela cozinhou na chapa.|Ele esquentou a chapa.|A chapa está quente.
+grieve|If you grieve, you feel deep sadness because someone died or something was lost.|She grieved for him.|He grieved deeply.|They grieved.|Ela lamentou por ele.|Ele sofreu profundamente.|Eles choraram a perda.
+grill|If you grill food, you cook it over or under strong heat, and the device has the same name.|She grilled chicken.|He used the grill.|I grill meat.|Ela grelhou frango.|Ele usou a grelha.|Eu grelho carne.
+grimace|A grimace is a twisted face showing pain or disgust.|She made a grimace.|He saw a grimace.|I grimaced.|Ela fez uma careta.|Ele viu uma careta.|Eu fiz uma careta.
+grin|A grin is a big wide smile showing happiness or amusement.|She grinned at me.|He gave a grin.|I grinned.|Ela deu um sorrisão para mim.|Ele deu um sorrisão.|Eu sorri abertamente.
+grinder|A grinder is a tool that crushes things into small pieces or powder.|She used a grinder.|He bought a grinder.|The grinder works.|Ela usou um moedor.|Ele comprou um moedor.|O moedor funciona.
+grip|A grip is a tight hold on something, and the verb means to hold tightly.|She held a grip.|He lost his grip.|I gripped it.|Ela segurou firme.|Ele perdeu a pegada.|Segurei firme.
+grizzly|A grizzly is a large brown bear that lives in North America.|The grizzly is big.|She saw a grizzly.|He feared the grizzly.|O urso-pardo é grande.|Ela viu um urso-pardo.|Ele tinha medo do urso-pardo.
+groan|A groan is a low sound made when someone is in pain or unhappy.|He groaned in pain.|She groaned.|I heard a groan.|Ele gemeu de dor.|Ela gemeu.|Ouvi um gemido.
+groom|A groom is a man getting married, and the verb means to clean and care for an animal.|She is the groom.|He groomed the horse.|The groom smiled.|Ela é a noiva.|Ele escovou o cavalo.|O noivo sorriu.
+groove|A groove is a narrow channel cut in a surface, or a good musical beat.|The record has a groove.|She found a groove.|He made a groove.|O disco tem um sulco.|Ela achou um ritmo.|Ele fez um sulco.
+grouch|A grouch is a person who always complains and is never happy.|He is a grouch.|She is a grouch.|Do not be a grouch.|Ele é um reclamão.|Ela é uma reclamona.|Não seja reclamão.
+ground|The ground is the solid earth under your feet when you stand.|Sit on the ground.|She fell to the ground.|He dug the ground.|Sente no chão.|Ela caiu no chão.|Ele cavou a terra.
+grove|A grove is a small group of trees, often fruit trees.|We walked in a grove.|She has a grove.|He planted a grove.|Andamos num bosque.|Ela tem um pomar.|Ele plantou um bosque.
+growl|A growl is the low angry sound that a dog or other animal makes.|The dog growled.|She heard a growl.|He growled.|O cachorro rosnou.|Ela ouviu um rosnado.|Ele rosnou.
+grownup|A grownup is an adult, a fully grown person like a parent.|I am a grownup.|She is a grownup.|He is grownup.|Eu sou adulto.|Ela é adulta.|Ele é adulto.
+grub|Grub is informal word for food, or the soft young form of an insect.|She cooked grub.|He ate grub.|The grub is good.|Ela fez a comida.|Ele comeu a comida.|A comida é boa.
+gruel|Gruel is a thin watery food like soup or thin porridge.|She ate gruel.|He made gruel.|The gruel is thin.|Ela comeu mingau ralo.|Ele fez mingau ralo.|O mingau está ralo.
+gruesome|Something that is gruesome is horrible and shocking to see.|The scene was gruesome.|She saw a gruesome thing.|It was gruesome.|A cena era horripilante.|Ela viu uma coisa horripilante.|Foi horripilante.
+grumble|If you grumble, you complain in a quiet unhappy way.|He grumbled about work.|She grumbled.|I heard a grumble.|Ele resmungou do trabalho.|Ela resmungou.|Ouvi um resmungo.
+grunt|A grunt is a short low sound made by a person or a pig.|The pig grunted.|He gave a grunt.|She grunted.|O porco grunhiu.|Ele grunhiu.|Ela grunhiu.
+guacamole|Guacamole is a green dip made of crushed avocado with lime and salt.|She made guacamole.|I like guacamole.|He ate guacamole.|Ela fez guacamole.|Gosto de guacamole.|Ele comeu guacamole.
+guava|A guava is a sweet tropical fruit with a thin skin and soft inside.|She ate a guava.|I like guava.|The guava is pink inside.|Ela comeu uma goiaba.|Gosto de goiaba.|A goiaba é rosa por dentro.
+guest|A guest is a person you invite to your home or event.|We had a guest.|She is a guest.|He welcomed the guest.|Tivemos uma visita.|Ela é convidada.|Ele recebeu o convidado.
+guidebook|A guidebook is a book for tourists that describes places.|She bought a guidebook.|He read the guidebook.|The guidebook helped.|Ela comprou um guia.|Ele leu o guia.|O guia ajudou.
+guild|A guild is a group of workers or professionals with the same craft or interest.|She joined the guild.|He is in a guild.|The guild met.|Ela entrou na guilda.|Ele está numa guilda.|A guilda se reuniu.
+guitar|A guitar is a stringed musical instrument you play with your fingers or a pick.|She plays guitar.|He has a guitar.|The guitar is loud.|Ela toca violão.|Ele tem um violão.|O violão é alto.
+guitarist|A guitarist is a person who plays the guitar as a job or hobby.|She is a guitarist.|He is a good guitarist.|The guitarist played.|Ela é violonista.|Ele é um bom guitarrista.|O guitarrista tocou.
+gulf|A gulf is a very large area of sea that pushes into the land.|The gulf is wide.|She crossed the gulf.|He sailed the gulf.|O golfo é largo.|Ela atravessou o golfo.|Ele navegou pelo golfo.
+gull|A gull is a gray and white bird that lives near the sea.|The gull flew.|She saw a gull.|He fed the gull.|A gaivota voou.|Ela viu uma gaivota.|Ele alimentou a gaivota.
+gully|A gully is a small narrow valley or channel cut by running water.|The water ran in the gully.|She crossed the gully.|He fell in the gully.|A água correu no rego.|Ela atravessou a ravina.|Ele caiu na ravina.
+gumdrop|A gumdrop is a soft chewy candy covered with sugar.|She ate a gumdrop.|He bought gumdrops.|The gumdrop is sweet.|Ela comeu uma bala de goma.|Ele comprou balas de goma.|A bala de goma é doce.
+gummy|Something that is gummy is sticky like glue or soft candy.|The candy is gummy.|She has gummy bears.|He felt gummy.|O doce é grudento.|Ela tem ursinhos de goma.|Ele se sentiu pegajoso.
+gunner|A gunner is a soldier who operates a large gun.|The gunner aimed.|She is a gunner.|He is a gunner.|O artilheiro mirou.|Ela é artilheira.|Ele é artilheiro.
+gunpowder|Gunpowder is a powder that explodes, used in guns and fireworks.|They used gunpowder.|She smelled gunpowder.|He bought gunpowder.|Eles usaram pólvora.|Ela sentiu cheiro de pólvora.|Ele comprou pólvora.
+guppy|A guppy is a small colorful fish often kept in aquariums.|She has a guppy.|He saw a guppy.|The guppy swims.|Ela tem um guppy.|Ele viu um guppy.|O guppy nada.
+gurgle|A gurgle is the bubbling sound that water makes when it flows.|The water gurgled.|She heard a gurgle.|He gurgled.|A água gorgolejou.|Ela ouviu um gorgolejo.|Ele gorgolejou.
+gush|If liquid gushes, it flows out fast and in a large amount.|Water gushed out.|She gushed praise.|He felt blood gush.|A água jorrou.|Ela despejou elogios.|Ele sentiu o sangue jorrar.
+gusto|If you do something with gusto, you do it with great energy and enjoyment.|She sang with gusto.|He ate with gusto.|They worked with gusto.|Ela cantou com vontade.|Ele comeu com vontade.|Eles trabalharam com gana.
+gutter|A gutter is a channel at the edge of a road or roof that carries water away.|Clean the gutter.|She saw the gutter.|He fell in the gutter.|Limpe a calha.|Ela viu a sarjeta.|Ele caiu na sarjeta.
+gymnast|A gymnast is a person who does gymnastics, skilled in body movements.|She is a gymnast.|He is a gymnast.|The gymnast flipped.|Ela é ginasta.|Ele é ginasta.|O ginasta deu um salto.
+habit|A habit is something you do often without thinking about it.|Biting nails is a habit.|She has a habit.|He broke the habit.|Roer unhas é um hábito.|Ela tem um hábito.|Ele largou o hábito.
+hack|If you hack something, you cut it roughly, or you break into a computer system.|He hacked the site.|She hacked the code.|They hacked.|Ele hackeou o site.|Ela hackeou o código.|Eles hackearam.
+hacksaw|A hacksaw is a saw with a thin blade for cutting metal.|She used a hacksaw.|He bought a hacksaw.|The hacksaw cut.|Ela usou um arco de serra.|Ele comprou um arco de serra.|O arco de serra cortou.
+haddock|A haddock is a fish from the sea that people eat, similar to cod.|She ate haddock.|He caught haddock.|The haddock is white.|Ela comeu haddock.|Ele pescou haddock.|O haddock é branco.
+haggle|If you haggle, you argue about the price of something before buying.|She haggled the price.|He haggled with them.|I haggled.|Ela pechinchou o preço.|Ele pechinchou com eles.|Eu pechinchei.
+hail|Hail is ice balls that fall from the sky like rain, and the verb means to call out to someone.|It hailed yesterday.|She hailed a taxi.|He hailed me.|Caiu granizo ontem.|Ela chamou um táxi.|Ele me saudou.
+haircut|A haircut is the act of cutting someone's hair to a new shape.|She got a haircut.|He needs a haircut.|The haircut is short.|Ela cortou o cabelo.|Ele precisa cortar o cabelo.|O corte é curto.
+hairline|Your hairline is the line where your hair starts on your forehead.|He has a thin hairline.|She checked her hairline.|The hairline is fine.|Ele tem entradas.|Ela conferiu a linha do cabelo.|A linha do cabelo é boa.
+hairpin|A hairpin is a small bent pin used to hold hair in place.|She used a hairpin.|He found a hairpin.|The hairpin is gold.|Ela usou um grampo de cabelo.|Ele achou um grampo de cabelo.|O grampo de cabelo é de ouro.
+halcyon|Something that is halcyon is peaceful, calm, and happy, often about the past.|Those were halcyon days.|She remembers halcyon times.|It was halcyon.|Aqueles eram dias tranquilos.|Ela lembra de tempos tranquilos.|Era tranquilo.
+halfway|Something that is halfway is in the middle between two points.|We stopped halfway.|She is halfway done.|He met me halfway.|Paramos no meio do caminho.|Ela está na metade.|Ele me encontrou no meio do caminho.
+hall|A hall is a large room for events, or a long passage in a building.|She walked in the hall.|He is in the hall.|The hall is big.|Ela andou pelo corredor.|Ele está no salão.|O salão é grande.
+hallmark|A hallmark is a special sign that shows quality or authenticity.|It is a hallmark.|She has a hallmark.|The hallmark is clear.|É um selo de qualidade.|Ela tem uma marca registrada.|O selo está claro.
+halt|If something halts, it stops moving or stops happening completely.|Halt!|She halted the car.|He came to a halt.|Pare!|Ela parou o carro.|Ele parou de vez.
+halter|A halter is a rope or strap put around a horse's head to lead it.|She put on a halter.|He led with a halter.|The halter is leather.|Ela pôs o cabresto.|Ele conduziu com o cabresto.|O cabresto é de couro.
+hamlet|A hamlet is a very small village with few houses.|She lives in a hamlet.|He visited a hamlet.|The hamlet is small.|Ela mora num vilarejo.|Ele visitou um vilarejo.|O vilarejo é pequeno.
+hammer|A hammer is a tool with a heavy head used to hit nails into things.|She used a hammer.|He hit with a hammer.|The hammer is heavy.|Ela usou um martelo.|Ele bateu com um martelo.|O martelo é pesado.
+hamster|A hamster is a small furry pet kept in a cage.|She has a hamster.|He bought a hamster.|The hamster ran.|Ela tem um hamster.|Ele comprou um hamster.|O hamster correu.
+handbag|A handbag is a bag carried by women to hold money and personal things.|She carried a handbag.|He bought a handbag.|The handbag is red.|Ela carregou uma bolsa.|Ele comprou uma bolsa.|A bolsa é vermelha.
+handful|A handful is the amount that fits in one hand, or a small number.|She took a handful.|He had a handful.|A handful of nuts.|Ela pegou um punhado.|Ele tinha um punhado.|Um punhado de castanhas.
+handicap|A handicap is a disadvantage or difficulty that makes something harder.|He has a handicap.|She overcame the handicap.|The handicap is small.|Ele tem uma desvantagem.|Ela venceu a limitação.|A limitação é pequena.
+handlebar|The handlebar is the bar on a bicycle that you hold to steer.|Hold the handlebar.|She gripped the handlebar.|He adjusted the handlebar.|Segure o guidão.|Ela segurou o guidão.|Ele ajustou o guidão.
+handler|A handler is a person who trains or manages animals or workers.|She is a dog handler.|He is a handler.|The handler trained.|Ela é adestradora.|Ele é treinador de animais.|O adestrador treinou.
+handout|A handout is a free paper given with information, or free help for the poor.|She gave a handout.|He took a handout.|I read the handout.|Ela deu um folheto.|Ele pegou um folheto.|Li o folheto.
+handshake|A handshake is a greeting in which two people hold and shake hands.|They shook hands.|She gave a handshake.|He had a handshake.|Eles apertaram as mãos.|Ela deu um aperto de mão.|Ele deu um aperto de mão.
+handsome|A man who is handsome is good-looking and attractive in appearance.|He is handsome.|She thinks he is handsome.|He is a handsome man.|Ele é bonito.|Ela acha ele bonito.|Ele é um homem bonito.
+handwriting|Your handwriting is the particular way your written letters look.|Her handwriting is neat.|He has bad handwriting.|I cannot read his handwriting.|A letra dela é caprichada.|Ele tem letra feia.|Não consigo ler a letra dele.
+handy|Something that is handy is useful and easy to use.|This tool is handy.|She is handy.|He is handy.|Esta ferramenta é útil.|Ela é habilidosa.|Ele é habilidoso.
+hanger|A hanger is the thing you hang clothes on in a closet.|Put it on a hanger.|She used a hanger.|He bought hangers.|Pendure num cabide.|Ela usou um cabide.|Ele comprou cabides.
+hangnail|A hangnail is a small piece of loose skin at the edge of a fingernail.|She has a hangnail.|He pulled a hangnail.|It is a hangnail.|Ela tem uma pele levantada na unha.|Ele puxou a pele da unha.|É uma pele solta na unha.
+hangover|A hangover is the sick feeling you have the morning after drinking too much.|He has a hangover.|She has a hangover.|I feel a hangover.|Ele está de ressaca.|Ela está de ressaca.|Sinto uma ressaca.
+hanker|If you hanker for something, you want it very much.|She hankered for home.|He hankered for food.|I hanker for it.|Ela morria de saudade de casa.|Ele estava morrendo de vontade de comer.|Estou morrendo de vontade.
+happiness|Happiness is the feeling of being happy, glad, and content.|She spread happiness.|He found happiness.|Happiness is good.|Ela espalhou felicidade.|Ele achou felicidade.|Felicidade é bom.
+happy|Someone who is happy feels good, glad, and often smiles.|I am happy.|She is happy.|He is a happy man.|Estou feliz.|Ela está feliz.|Ele é um homem feliz.
+hard|Something that is hard is not easy, or firm and not soft.|The rock is hard.|She works hard.|It is hard.|A pedra é dura.|Ela trabalha muito.|É difícil.
+harden|If something hardens, it becomes hard, or you make it harder.|The cement hardened.|She hardened her heart.|He hardened the steel.|O cimento endureceu.|Ela endureceu o coração.|Ele endureceu o aço.
+hardware|Hardware is tools and metal things for building, or the physical parts of a computer.|She bought hardware.|He works with hardware.|The hardware is new.|Ela comprou ferragens.|Ele trabalha com hardware.|O hardware é novo.
+hardwood|Hardwood is strong heavy wood from trees like oak or maple.|The floor is hardwood.|She used hardwood.|He cut hardwood.|O chão é de madeira dura.|Ela usou madeira nobre.|Ele cortou madeira dura.
+harm|Harm is damage or hurt to a person or thing.|Do not harm it.|She did harm.|He meant no harm.|Não machuque.|Ela fez mal.|Ele não quis fazer mal.
+harmful|Something that is harmful causes damage or hurt to people or things.|Smoking is harmful.|It is harmful.|She avoided harmful things.|Fumar faz mal.|É nocivo.|Ela evitou coisas nocivas.
+harmonica|A harmonica is a small musical instrument you play by blowing into it.|She played the harmonica.|He has a harmonica.|The harmonica is small.|Ela tocou gaita.|Ele tem uma gaita.|A gaita é pequena.
+harness|A harness is a set of straps put on an animal or person to control or protect them.|She put on a harness.|He used a harness.|The harness is tight.|Ela pôs o arnês.|Ele usou o arnês.|O arnês está apertado.
+harpoon|A harpoon is a spear with a rope, shot to catch a large fish or whale.|He threw a harpoon.|She saw a harpoon.|The harpoon hit.|Ele atirou um arpão.|Ela viu um arpão.|O arpão acertou.
+harvest|If you harvest, you gather the crops that have grown, and the amount gathered has the same name.|They harvested corn.|She helped harvest.|He worked the harvest.|Eles colheram milho.|Ela ajudou na colheita.|Ele trabalhou na colheita.
+hash|Hash is chopped food, or the # mark on a keyboard.|She made hash.|He ate hash.|Use a hash tag.|Ela fez um refogado picado.|Ele comeu o refogado.|Use uma hashtag.
+haste|Haste is speed or hurry, often too much of it.|She acted in haste.|He left in haste.|I did it in haste.|Ela agiu com pressa.|Ele saiu às pressas.|Fiz às pressas.
+hasty|Something that is hasty is done too fast, without enough thought.|That was hasty.|She made a hasty choice.|He was hasty.|Isso foi precipitado.|Ela fez uma escolha precipitada.|Ele foi precipitado.
+hatchback|A hatchback is a car with a back door that opens upward.|She drives a hatchback.|He bought a hatchback.|The hatchback is small.|Ela dirige um hatch.|Ele comprou um hatch.|O hatch é pequeno.
+hateful|Someone or something that is hateful is full of hate.|He is hateful.|She heard hateful words.|It was hateful.|Ele é odioso.|Ela ouviu palavras de ódio.|Foi odioso.
+haughty|Someone who is haughty is too proud and looks down on others.|She is haughty.|He gave a haughty look.|They were haughty.|Ela é arrogante.|Ele deu um olhar arrogante.|Eles foram arrogantes.
+haul|If you haul something, you pull or carry it with effort.|She hauled the load.|He hauled the boat.|I hauled it.|Ela arrastou a carga.|Ele puxou o barco.|Eu arrastei.
+haven|A haven is a safe peaceful place to hide or rest.|It is a haven.|She found a haven.|He made a haven.|É um refúgio.|Ela achou um refúgio.|Ele fez um refúgio.
+havoc|Havoc is great disorder, confusion, and widespread damage everywhere at once.|The storm caused havoc.|She caused havoc.|It was havoc.|A tempestade causou estragos.|Ela causou caos.|Foi um caos.
+haystack|A haystack is a large pile of hay gathered in a field.|She hid in the haystack.|He climbed the haystack.|The haystack is big.|Ela se escondeu na pilha de feno.|Ele subiu na pilha de feno.|A pilha de feno é grande.
+hazard|A hazard is something dangerous that can hurt or harm you.|It is a hazard.|She saw a hazard.|He avoided the hazard.|É um perigo.|Ela viu um perigo.|Ele evitou o perigo.
+hazelnut|A hazelnut is a small round sweet nut from a hazel tree.|She ate a hazelnut.|He bought hazelnuts.|The hazelnut is brown.|Ela comeu uma avelã.|Ele comprou avelãs.|A avelã é marrom.
+hazy|Something that is hazy is not clear, like air with mist or an unclear memory.|The sky is hazy.|She is hazy.|He has hazy memory.|O céu está nebuloso.|Ela está confusa.|Ele tem a memória vaga.
+headdress|A headdress is a decorative covering worn on the head.|She wore a headdress.|He made a headdress.|The headdress is colorful.|Ela usou um adorno de cabeça.|Ele fez um cocar.|O cocar é colorido.
+header|A header is text that appears at the top of a page or file.|She wrote a header.|He read the header.|The header is bold.|Ela escreveu um cabeçalho.|Ele leu o cabeçalho.|O cabeçalho está em negrito.
+headgear|Headgear is something worn on the head, like a hat or helmet.|She wore headgear.|He bought headgear.|The headgear is protective.|Ela usou um capacete.|Ele comprou um equipamento de cabeça.|O equipamento de cabeça protege.
+headland|A headland is a piece of high land that sticks out into the sea.|We stood on the headland.|She saw the headland.|He climbed the headland.|Ficamos na ponta de terra.|Ela viu a ponta de terra.|Ele subiu a ponta de terra.
+headlight|A headlight is the bright light on the front of a car.|Turn on the headlight.|She checked the headlight.|The headlight is bright.|Ligue o farol.|Ela conferiu o farol.|O farol é forte.
+headphone|A headphone is a device worn on the ear to hear sound privately.|She wore headphones.|He bought headphones.|The headphones are loud.|Ela usou fones de ouvido.|Ele comprou fones de ouvido.|Os fones de ouvido estão altos.
+headquarters|Headquarters is the main office of a company or organization.|She went to headquarters.|He works at headquarters.|The headquarters is big.|Ela foi à sede.|Ele trabalha na sede.|A sede é grande.
+headset|A headset is headphones together with a microphone for talking.|She wore a headset.|He used a headset.|The headset is clear.|Ela usou um headset.|Ele usou um headset.|O som do headset é claro.
+headstone|A headstone is the stone placed on a grave with the dead person's name.|She saw the headstone.|He read the headstone.|The headstone is old.|Ela viu a lápide.|Ele leu a lápide.|A lápide é antiga.
+headwind|A headwind is wind that blows against the direction you are going.|The headwind slowed us.|She fought the headwind.|He felt the headwind.|O vento contra nos atrasou.|Ela enfrentou o vento contra.|Ele sentiu o vento de frente.
+heal|If a wound or sick person heals, it gets better.|The cut healed.|She healed him.|It will heal.|O corte sarou.|Ela curou ele.|Vai sarar.
+health|Health is the condition of being well and not sick, a strong body.|She has good health.|He lost his health.|Health is important.|Ela tem boa saúde.|Ele perdeu a saúde.|Saúde é importante.
+heap|A heap is an untidy pile of things thrown together.|She made a heap.|He dug through the heap.|The heap is big.|Ela fez uma pilha.|Ele vasculhou a pilha.|A pilha é grande.
+hearse|A hearse is the car that carries a coffin to a funeral.|The hearse drove slowly.|She saw a hearse.|He drove a hearse.|O carro funerário foi devagar.|Ela viu um carro funerário.|Ele dirigiu um carro funerário.
+heart|Your heart is the organ in your chest that pumps blood.|She has a good heart.|He listened to his heart.|The heart beats.|Ela tem um bom coração.|Ele ouviu o coração dele.|O coração bate.
+heartbeat|A heartbeat is one beat or pulse of the heart.|She heard her heartbeat.|He felt a heartbeat.|The heartbeat is fast.|Ela ouviu o batimento cardíaco dela.|Ele sentiu um batimento.|O batimento está rápido.
+heartbreak|Heartbreak is great sadness, especially from losing someone's love forever.|She felt heartbreak.|He had heartbreak.|It was heartbreak.|Ela sentiu o coração partido.|Ele teve o coração partido.|Foi de partir o coração.
+hearten|If you hearten someone, you encourage them and make them feel better.|She heartened him.|He was heartened.|It heartened us.|Ela animou ele.|Ele ficou animado.|Isso nos animou.
+hearth|A hearth is the floor area in front of a fireplace.|They sat by the hearth.|She lit the hearth.|He warmed by the hearth.|Eles sentaram perto da lareira.|Ela acendeu a lareira.|Ele se esquentou na lareira.
+heartless|Someone who is heartless has no pity or kindness for others.|He is heartless.|She is heartless.|It was heartless.|Ele é sem coração.|Ela é cruel.|Foi cruel.
+heath|A heath is open wild land covered with low plants.|They walked on the heath.|She saw a heath.|He crossed the heath.|Eles andaram na campina.|Ela viu a campina.|Ele cruzou a campina.
+heave|If you heave something, you lift or pull it with a lot of effort.|She heaved the box.|He gave a heave.|We heaved it.|Ela levantou a caixa com esforço.|Ele deu um puxão.|Puxamos com força.
+heavy|Something that is heavy has a lot of weight and is hard to lift.|The box is heavy.|She is heavy.|He lifted the heavy box.|A caixa é pesada.|Ela é pesada.|Ele levantou a caixa pesada.
+heavyweight|A heavyweight is a very heavy person, or the heaviest class in boxing.|He is a heavyweight.|She fought a heavyweight.|The heavyweight won.|Ele é peso-pesado.|Ela lutou com um peso-pesado.|O peso-pesado venceu.
+hedge|A hedge is a wall made of bushes, often around a garden.|She trimmed the hedge.|He hid behind the hedge.|The hedge is green.|Ela aparou a cerca viva.|Ele se escondeu atrás da cerca viva.|A cerca viva é verde.
+hedgehog|A hedgehog is a small animal covered with spines that rolls into a ball.|She saw a hedgehog.|He has a hedgehog.|The hedgehog rolled.|Ela viu um ouriço.|Ele tem um ouriço.|O ouriço se enrolou.
+heft|Heft is the weight or heaviness of something, felt by lifting.|She felt the heft.|He lifted with heft.|It has heft.|Ela sentiu o peso.|Ele levantou com força.|É pesado.
+heifer|A heifer is a young cow that has not had a calf yet.|She has a heifer.|He bought a heifer.|The heifer ate.|Ela tem uma novilha.|Ele comprou uma novilha.|A novilha comeu.
+heighten|If you heighten something, you make it higher or stronger.|She heightened the wall.|He heightened the fear.|It heightened.|Ela ergueu o muro mais alto.|Ele aumentou o medo.|Ficou mais alto.
+heir|An heir is a person who will get money or property when someone dies.|She is the heir.|He is the heir.|The heir got it.|Ela é a herdeira.|Ele é o herdeiro.|O herdeiro recebeu.
+held|Held is the past form of hold, meaning gripped or kept.|She held the baby.|He held my hand.|I held it.|Ela segurou o bebê.|Ele segurou minha mão.|Eu segurei.
+helix|A helix is a three-dimensional spiral shape, like a spring coil.|The DNA is a helix.|She saw a helix.|It is a helix.|O DNA é uma hélice.|Ela viu uma hélice.|É uma hélice.
+helm|The helm is the wheel or controls used to steer a ship.|She took the helm.|He stood at the helm.|The helm turned.|Ela assumiu o leme.|Ele ficou no leme.|O leme virou.
+helmet|A helmet is a hard hat that protects the head.|She wore a helmet.|He bought a helmet.|The helmet is strong.|Ela usou um capacete.|Ele comprou um capacete.|O capacete é resistente.
+helpful|Someone or something that is helpful gives useful help to others.|She is helpful.|He was helpful.|That is helpful.|Ela é prestativa.|Ele foi prestativo.|Isso ajuda.
+hem|The hem is the folded and sewn edge of a piece of clothing.|She sewed the hem.|He folded the hem.|The hem is short.|Ela costurou a bainha.|Ele dobrou a bainha.|A bainha está curta.
+hemp|Hemp is a plant whose strong fiber is used for rope and cloth.|She used hemp.|He grew hemp.|The hemp is strong.|Ela usou cânhamo.|Ele cultivou cânhamo.|O cânhamo é forte.
+henna|Henna is a red-brown dye made from a plant, used on skin or hair.|She used henna.|He applied henna.|The henna is red.|Ela usou hena.|Ele aplicou hena.|A hena é avermelhada.
+herd|A herd is a group of animals like cows or horses kept together.|She saw a herd.|He led the herd.|The herd moved.|Ela viu uma manada.|Ele guiou a manada.|A manada se moveu.
+hereby|You use hereby to mean by this act or statement, in formal writing.|I hereby declare.|She hereby agrees.|He hereby orders.|Por meio desta, declaro.|Por meio desta, ela concorda.|Por meio desta, ele ordena.
+hereditary|Something that is hereditary is passed from parents to children.|It is hereditary.|She has a hereditary condition.|He is hereditary.|É hereditário.|Ela tem uma condição hereditária.|Ele é hereditário.
+hermit|A hermit is a person who lives alone, away from other people.|He is a hermit.|She met a hermit.|The hermit lives alone.|Ele é um eremita.|Ela conheceu um eremita.|O eremita mora sozinho.
+hernia|A hernia is a condition where part of the body pushes through a weak muscle.|He has a hernia.|She fixed the hernia.|The hernia hurt.|Ele tem uma hérnia.|Ela operou a hérnia.|A hérnia doeu.
+heroic|Someone who is heroic is very brave, like a hero.|She did a heroic act.|He is heroic.|It was heroic.|Ela fez um ato heroico.|Ele é heroico.|Foi heroico.
+heron|A heron is a large bird with long legs and a long neck that stands in water.|The heron stood in water.|She saw a heron.|He watched a heron.|A garça ficou na água.|Ela viu uma garça.|Ele observou uma garça.
+hew|If you hew wood, you cut or shape it with an ax.|He hewed the wood.|She hewed a stone.|They hewed trees.|Ele talhou a madeira.|Ela talhou a pedra.|Eles cortaram árvores.
+hexagon|A hexagon is a flat shape with six straight sides.|Draw a hexagon.|She saw a hexagon.|It is a hexagon.|Desenhe um hexágono.|Ela viu um hexágono.|É um hexágono.
+hibernate|If an animal hibernates, it sleeps all winter to save energy.|The bear hibernates.|She studied hibernation.|He hibernated.|O urso hiberna.|Ela estudou a hibernação.|Ele hibernou.
+hibiscus|A hibiscus is a large colorful flower that grows in warm places.|She has a hibiscus.|He planted a hibiscus.|The hibiscus is red.|Ela tem um hibisco.|Ele plantou um hibisco.|O hibisco é vermelho.
+hickory|Hickory is a strong hard wood from a North American tree.|She used hickory.|He cut hickory.|The hickory is hard.|Ela usou hickory.|Ele cortou hickory.|O hickory é duro.
+hideaway|A hideaway is a secret quiet place to hide or rest.|She has a hideaway.|He found a hideaway.|It is a hideaway.|Ela tem um esconderijo.|Ele achou um refúgio.|É um esconderijo.
+hideout|A hideout is a secret place where someone hides, like a criminal.|The thief has a hideout.|She found a hideout.|He hid in a hideout.|O ladrão tem um esconderijo.|Ela achou um esconderijo.|Ele se escondeu num esconderijo.
+highbrow|Something that is highbrow is very intellectual, for educated tastes.|She is highbrow.|He likes highbrow books.|It is highbrow.|Ela é intelectual.|Ele gosta de livros intelectuais.|É intelectual.
+highland|Highland is high land, an area of hills or mountains.|They live in the highland.|She visited the highland.|The highland is cold.|Eles moram nas terras altas.|Ela visitou as terras altas.|As terras altas são frias.
+highly|You use highly to mean very much or to a high degree.|She is highly skilled.|He is highly paid.|It is highly important.|Ela é muito habilidosa.|Ele é muito bem pago.|É muito importante.
+highness|Highness is a title used for a prince or princess.|He bowed before Your Highness.|She is known as Her Royal Highness.|They greeted His Highness at the door.|Ele se curvou diante de Vossa Alteza.|Ela é conhecida como Sua Alteza Real.|Eles cumprimentaram Sua Alteza na porta.
+hike|A hike is a long walk in nature, like in the mountains or forest.|We went on a hike.|She hiked the trail.|He took a hike.|Fizemos uma trilha.|Ela fez a trilha.|Ele fez uma caminhada.
+hiker|A hiker is a person who takes long walks in nature.|She is a hiker.|He is a hiker.|The hiker rested.|Ela é trilheira.|Ele é trilheiro.|O trilheiro descansou.
+hillbilly|A hillbilly is an informal word for a person from a poor mountain area.|He is a hillbilly.|She met a hillbilly.|The hillbilly lived there.|Ele é caipira.|Ela conheceu um caipira.|O caipira morava lá.
+hillside|A hillside is the sloping side of a hill, between top and bottom.|She climbed the hillside.|He built on the hillside.|The hillside is steep.|Ela subiu a encosta.|Ele construiu na encosta.|A encosta é íngreme.
+hind|Something that is hind is at the back, like the back legs of an animal.|The hind legs are strong.|She touched the hind part.|It is hind.|As patas traseiras são fortes.|Ela tocou a parte de trás.|É traseiro.
+hinder|If you hinder something, you make it slower or harder.|Do not hinder me.|She hindered the plan.|He hindered progress.|Não me atrapalhe.|Ela atrapalhou o plano.|Ele atrapalhou o progresso.
+hindsight|Hindsight is the understanding you get from looking back at the past.|In hindsight, it was wrong.|She had hindsight.|He used hindsight.|Olhando para trás, estava errado.|Ela entendeu depois.|Ele aprendeu com o passado.
+hint|A hint is a small suggestion that helps without saying directly.|Give me a hint.|She dropped a hint.|He took the hint.|Me dê uma dica.|Ela deu uma dica.|Ele entendeu a dica.
+hippo|A hippo is a very large heavy animal that lives in and near rivers.|The hippo is big.|She saw a hippo.|He has a hippo.|O hipopótamo é grande.|Ela viu um hipopótamo.|Ele tem um hipopótamo.
+hiss|A hiss is a long low sound like a snake makes.|The cat hissed.|She heard a hiss.|He hissed.|O gato chiou.|Ela ouviu um chiado.|Ele chiou.
+historic|Something that is historic is famous or important in history.|It is a historic day.|She visited a historic site.|He made a historic speech.|É um dia histórico.|Ela visitou um lugar histórico.|Ele fez um discurso histórico.
+history|History is the study of past events, people, and countries.|She studies history.|He loves history.|History is interesting.|Ela estuda história.|Ele adora história.|História é interessante.
+hitchhike|If you hitchhike, you travel by asking drivers for free rides.|He hitchhiked home.|She hitchhiked.|I hitchhiked.|Ele pegou carona para casa.|Ela pegou carona.|Peguei carona.
+hither|You use hither to mean to this place, to here.|Come hither.|She went hither.|He came hither.|Venha para cá.|Ela foi para lá.|Ele veio para cá.
+hoard|If you hoard things, you collect and hide them, keeping more than you need.|She hoarded food.|He hoarded coins.|They hoarded.|Ela estocou comida.|Ele acumulou moedas.|Eles estocaram.
+hoarse|A voice that is hoarse sounds rough and weak, like from a sore throat.|I am hoarse.|She is hoarse.|He has a hoarse voice.|Estou rouco.|Ela está rouca.|Ele tem a voz rouca.
+hobby|A hobby is something you do for fun in your free time.|She has a hobby.|He likes his hobby.|My hobby is reading.|Ela tem um hobby.|Ele gosta do hobby dele.|Meu hobby é ler.
+hobnob|If you hobnob with people, you mix with them socially.|She hobnobbed with them.|He hobnobbed.|They hobnobbed.|Ela conviveu com eles.|Ele socializou.|Eles socializaram.
+hobo|A hobo is a poor person who travels and has no home.|He is a hobo.|She met a hobo.|The hobo walked.|Ele é um andarilho.|Ela conheceu um andarilho.|O andarilho caminhou.
+hog|A hog is a large pig, or a selfish person who takes too much.|The hog ate a lot.|She has a hog.|He raised a hog.|O porco comeu muito.|Ela tem um porco.|Ele criou um porco.
+hoist|If you hoist something, you lift it up, often with a rope or machine.|She hoisted the flag.|He hoisted the box.|I hoisted it.|Ela içou a bandeira.|Ele ergueu a caixa.|Eu ergui.
+holder|A holder is a thing made to hold something, like a cup stand or a phone mount.|She is the holder.|He is a card holder.|The holder is empty.|Ela é a titular.|Ele é portador de cartão.|O suporte está vazio.
+holdup|A holdup is a delay, or a robbery with weapons.|There was a holdup.|She caused a holdup.|He saw a holdup.|Houve um assalto.|Ela causou um atraso.|Ele viu um assalto.
+hollow|Something that is hollow is empty inside, like a pipe or a log.|The tree is hollow.|She has a hollow sound.|He felt hollow.|A árvore é oca.|Ela tem um som oco.|Ele se sentiu vazio.
+holly|Holly is a plant with sharp leaves and red berries, used at Christmas.|She picked holly.|He decorated with holly.|The holly is red.|Ela colheu azevinho.|Ele decorou com azevinho.|O azevinho é vermelho.
+holy|Something that is holy is religious, sacred, and worthy of respect.|This is a holy place.|She is holy.|He said holy words.|Este é um lugar sagrado.|Ela é santa.|Ele disse palavras sagradas.
+homeland|Your homeland is the country where you were born or where you feel you belong.|She loves her homeland.|He returned to his homeland.|They fought for homeland.|Ela ama a pátria dela.|Ele voltou para a terra natal dele.|Eles lutaram pela pátria.
+homemade|Something that is homemade is made at home, not bought in a store.|She made homemade bread.|I like homemade food.|He gave homemade gifts.|Ela fez pão caseiro.|Gosto de comida caseira.|Ele deu presentes caseiros.
+homer|A homer is a score in baseball when the batter runs around all the bases.|He hit a homer.|She saw a homer.|He scored a homer.|Ele fez um home run.|Ela viu um home run.|Ele fez um home run.
+hometown|Your hometown is the town where you were born or grew up.|She is from my hometown.|He visited his hometown.|I miss my hometown.|Ela é da minha cidade natal.|Ele visitou a cidade natal dele.|Sinto falta da minha cidade natal.
+homework|Homework is the school work that students do at home.|She did homework.|He finished homework.|I have homework.|Ela fez a lição de casa.|Ele terminou a lição de casa.|Tenho lição de casa.
+homily|A homily is a short talk about religion or morals.|The priest gave a homily.|She heard a homily.|He listened to the homily.|O padre fez uma homilia.|Ela ouviu uma homilia.|Ele ouviu a homilia.
+hominy|Hominy is a dish made from corn kernels soaked until soft.|She cooked hominy.|I like hominy.|He ate hominy.|Ela fez canjica.|Gosto de canjica.|Ele comeu canjica.
+honey|Honey is the sweet thick golden food that bees make from flowers.|She ate honey.|He bought honey.|I like honey.|Ela comeu mel.|Ele comprou mel.|Gosto de mel.
+honeycomb|A honeycomb is the wax structure with six-sided cells that bees fill with honey.|She saw a honeycomb.|He cut a honeycomb.|The honeycomb is sweet.|Ela viu um favo de mel.|Ele cortou um favo de mel.|O favo de mel é doce.
+honeydew|A honeydew is a round melon with green skin and sweet green flesh.|She ate honeydew.|I like honeydew.|He bought honeydew.|Ela comeu melão verde.|Gosto de melão verde.|Ele comprou melão verde.
+honeysuckle|Honeysuckle is a sweet-smelling flower that climbs on walls and fences.|She smelled honeysuckle.|He planted honeysuckle.|The honeysuckle is sweet.|Ela cheirou madressilva.|Ele plantou madressilva.|A madressilva é doce.
+honorable|Someone who is honorable is honest, fair, and worthy of respect.|He is honorable.|She is honorable.|It was honorable.|Ele é honrado.|Ela é honrada.|Foi honroso.
+hoodwink|If you hoodwink someone, you trick them or cheat them completely.|He hoodwinked her.|She was hoodwinked.|They hoodwinked.|Ele enganou ela.|Ela foi enganada.|Eles enganaram.
+hoof|A hoof is the hard foot of a horse or similar animal.|The horse has a hoof.|She cleaned the hoof.|He heard the hoof.|O cavalo tem um casco.|Ela limpou o casco.|Ele ouviu o casco.
+hoot|A hoot is the sound an owl makes, or something very funny.|The owl hooted.|She heard a hoot.|He hooted.|A coruja ululou.|Ela ouviu um grito de coruja.|Ele gritou.
+hop|If you hop, you jump on one foot or make small jumps.|The frog hopped.|She hopped over.|He hopped.|O sapo pulou.|Ela pulou por cima.|Ele pulou num pé só.
+hopper|A hopper is a container that drops things from the bottom, or a jumping insect.|The hopper is full.|She is a hopper.|He filled the hopper.|A tremonha está cheia.|Ela pula muito.|Ele encheu a tremonha.
+hopscotch|Hopscotch is a children's game of hopping between squares drawn on the ground.|She played hopscotch.|He drew hopscotch.|They played hopscotch.|Ela brincou de amarelinha.|Ele desenhou a amarelinha.|Eles brincaram de amarelinha.
+horizon|The horizon is the line where the sky seems to meet the earth or sea.|The sun set on the horizon.|She watched the horizon.|He saw the horizon.|O sol se pôs no horizonte.|Ela observou o horizonte.|Ele viu o horizonte.
+horizontal|Something that is horizontal is flat and level, side to side not up and down.|Draw a horizontal line.|She laid it horizontal.|He is horizontal.|Desenhe uma linha horizontal.|Ela deitou na horizontal.|Ele está deitado.
+horoscope|A horoscope is a prediction about your life made from the stars.|She read her horoscope.|He checks his horoscope.|Her horoscope says she will travel.|Ela leu o horóscopo dela.|Ele confere o horóscopo dele.|O horóscopo dela diz que ela vai viajar.
+horrendous|Something that is horrendous is very bad, shocking, or unpleasant.|The weather was horrendous.|She had a horrendous day.|It is horrendous.|O tempo estava horrível.|Ela teve um dia horrível.|É horrível.
+horrid|Something that is horrid is very unpleasant and nasty to experience.|She is horrid.|He felt horrid.|It was horrid.|Ela é horrível.|Ele se sentiu péssimo.|Foi horrível.
+horror|Horror is great fear, or a very frightening thing or story.|She felt horror.|He saw the horror.|It was horror.|Ela sentiu horror.|Ele viu o horror.|Foi um horror.
+horsefly|A horsefly is a large fly that bites horses and people.|The horsefly bit.|She saw a horsefly.|He swatted a horsefly.|A mutuca picou.|Ela viu uma mutuca.|Ele matou uma mutuca.
+horseradish|Horseradish is a plant root with a very strong spicy taste.|She ate horseradish.|He grated horseradish.|The horseradish is hot.|Ela comeu raiz-forte.|Ele ralou raiz-forte.|A raiz-forte é ardida.
+horseshoe|A horseshoe is the metal shoe nailed to a horse's hoof.|She nailed the horseshoe.|He found a horseshoe.|The horseshoe is iron.|Ela pregou a ferradura.|Ele achou uma ferradura.|A ferradura é de ferro.
+hospice|A hospice is a place or service that cares for people who are dying.|She went to hospice.|He is in hospice.|The hospice is quiet.|Ela foi para a casa de cuidados paliativos.|Ele está em cuidados paliativos.|A casa de cuidados paliativos é tranquila.
+host|A host is a person who receives and takes care of guests.|She is the host.|He is a good host.|The host welcomed us.|Ela é a anfitriã.|Ele é um bom anfitrião.|O anfitrião nos recebeu.
+hostel|A hostel is a cheap place to sleep, often for young travelers.|She stayed in a hostel.|He booked a hostel.|The hostel is cheap.|Ela ficou num albergue.|Ele reservou um albergue.|O albergue é barato.
+hostile|Someone who is hostile is unfriendly and shows hate or anger.|He is hostile.|She faced a hostile crowd.|It was hostile.|Ele é hostil.|Ela enfrentou uma multidão hostil.|Foi hostil.
+hotdog|A hotdog is a cooked sausage served inside a long soft bread.|She ate a hotdog.|He bought a hotdog.|I like hotdogs.|Ela comeu um cachorro-quente.|Ele comprou um cachorro-quente.|Gosto de cachorro-quente.
+hotel|A hotel is a place where travelers pay to sleep in rooms.|She stayed at a hotel.|He booked a hotel.|The hotel is big.|Ela ficou num hotel.|Ele reservou um hotel.|O hotel é grande.
+hothouse|A hothouse is a warm glass building for growing plants, a greenhouse.|She has a hothouse.|He grew plants in a hothouse.|The hothouse is warm.|Ela tem uma estufa.|Ele cultivou plantas na estufa.|A estufa é quente.
+hourglass|An hourglass is a timer with sand that runs from top to bottom.|She turned the hourglass.|He watched the hourglass.|The hourglass is old.|Ela virou a ampulheta.|Ele observou a ampulheta.|A ampulheta é antiga.
+house|A house is a building where a person or family lives.|She lives in a house.|He bought a house.|The house is big.|Ela mora numa casa.|Ele comprou uma casa.|A casa é grande.
+houseboat|A houseboat is a boat made so people can live on it.|She lives on a houseboat.|He saw a houseboat.|The houseboat is on the lake.|Ela mora num barco-casa.|Ele viu um barco-casa.|O barco-casa está no lago.
+houseplant|A houseplant is a plant kept and grown inside a home.|She has a houseplant.|He watered the houseplant.|The houseplant is green.|Ela tem uma planta de casa.|Ele regou a planta de casa.|A planta de casa é verde.
+housewife|A housewife is a woman whose work is managing the home and family.|She is a housewife.|He married a housewife.|She is a happy housewife.|Ela é dona de casa.|Ele se casou com uma dona de casa.|Ela é uma dona de casa feliz.
+housing|Housing is the houses and apartments where people live in a place.|They need housing.|She works in housing.|He found housing.|Eles precisam de moradia.|Ela trabalha com moradia.|Ele achou moradia.
+hovel|A hovel is a small poor dirty house, not pleasant to live in.|He lives in a hovel.|She saw a hovel.|The hovel is dirty.|Ele mora num casebre.|Ela viu um casebre.|O casebre é sujo.
+howdy|Howdy is an informal friendly way to say hello, common in some regions.|Howdy, partner.|She said howdy.|He greeted with howdy.|E aí, parceiro.|Ela disse e aí.|Ele cumprimentou com um e aí.
+hub|A hub is the center of a wheel, or the central busy point of an activity.|The hub of the wheel.|She is the hub.|He is at the hub.|O cubo da roda.|Ela é o centro.|Ele está no centro.
+hubcap|A hubcap is the round cover over the center of a car's wheel.|The hubcap fell off.|She lost a hubcap.|He polished the hubcap.|A calota caiu.|Ela perdeu uma calota.|Ele poliu a calota.
+huddle|If people huddle, they crowd close together for warmth or to talk quietly.|They huddled for warmth.|She huddled with them.|He huddled close.|Eles se apertaram para se aquecer.|Ela se juntou a eles.|Ele se aconchegou perto.
+hue|A hue is a color or a shade of a color.|It is a nice hue.|She chose a hue.|He saw a hue.|É um tom bonito.|Ela escolheu um tom.|Ele viu um tom.
+hug|If you hug someone, you hold them close in your arms.|She gave a hug.|He hugged me.|I need a hug.|Ela deu um abraço.|Ele me abraçou.|Preciso de um abraço.
+hula|The hula is a Hawaiian dance with slow graceful movements.|She danced the hula.|He saw a hula.|The hula is fun.|Ela dançou a dança havaiana.|Ele viu uma dança havaiana.|A dança havaiana é divertida.
+hullabaloo|A hullabaloo is a lot of loud noise and excitement.|What a hullabaloo.|She caused a hullabaloo.|He heard a hullabaloo.|Que barulhada.|Ela causou uma confusão.|Ele ouviu uma barulhada.
+hum|A hum is a low steady sound, and the verb means to sing with closed lips.|She hummed a tune.|He heard a hum.|I hummed.|Ela cantarolou uma melodia.|Ele ouviu um zumbido.|Eu cantarolei.
+humane|Something that is humane is kind to people or animals and avoids suffering.|Be humane.|She is humane.|He was humane.|Seja humano.|Ela é humana.|Ele foi humano.
+humanity|Humanity is all the people in the world, or the quality of being kind.|She served humanity.|He studied humanity.|Humanity needs peace.|Ela serviu à humanidade.|Ele estudou a humanidade.|A humanidade precisa de paz.
+humbug|Humbug is nonsense or a trick, something said to cheat people.|That is humbug.|She called it humbug.|He said humbug.|Isso é besteira.|Ela chamou de besteira.|Ele disse besteira.
+humdrum|Something that is humdrum is boring, normal, and never changes.|Life is humdrum.|She is humdrum.|He had a humdrum day.|A vida é monótona.|Ela é monótona.|Ele teve um dia monótono.
+humidifier|A humidifier is a machine that adds moisture to the air.|She bought a humidifier.|He used a humidifier.|The humidifier is on.|Ela comprou um umidificador.|Ele usou um umidificador.|O umidificador está ligado.
+humiliate|If you humiliate someone, you make them feel deep shame in front of others.|He humiliated her.|She felt humiliated.|They humiliated him.|Ele humilhou ela.|Ela se sentiu humilhada.|Eles o humilharam.
+hummingbird|A hummingbird is a very small bird that hovers while its wings beat fast.|She saw a hummingbird.|He has a hummingbird.|The hummingbird is fast.|Ela viu um beija-flor.|Ele tem um beija-flor.|O beija-flor é rápido.
+hummus|Hummus is a smooth paste made from chickpeas, eaten as a dip.|She ate hummus.|I like hummus.|He made hummus.|Ela comeu homus.|Gosto de homus.|Ele fez homus.
+hunch|A hunch is a feeling that something is true, without proof.|I have a hunch.|She had a hunch.|He followed his hunch.|Tenho um palpite.|Ela tinha um palpite.|Ele seguiu o palpite dele.
+hundred|A hundred is the number 100, equal to ten times ten.|She has a hundred.|He counted to a hundred.|It is a hundred.|Ela tem cem.|Ele contou até cem.|É cem.
+hung|Hung is the past form of hang, meaning placed on a hook or on the wall.|She hung the picture.|He hung up.|I hung the coat.|Ela pendurou o quadro.|Ele desligou.|Pendurei o casaco.
+hunter|A hunter is a person who chases and kills animals for food or sport.|He is a hunter.|She is a hunter.|The hunter shot.|Ele é caçador.|Ela é caçadora.|O caçador atirou.
+hurdle|A hurdle is a barrier that runners jump over in a race.|She cleared the hurdle.|He jumped a hurdle.|The hurdle is high.|Ela passou por cima do obstáculo.|Ele pulou uma barreira.|A barreira é alta.
+hurrah|Hurrah is a shout of joy and celebration, like a cheer.|Hurrah!|She shouted hurrah.|They cheered hurrah.|Viva!|Ela gritou viva.|Eles gritaram viva.
+hurry|If you hurry, you go or do something fast because time is short.|Hurry up.|She is in a hurry.|He hurried.|Se apresse.|Ela está com pressa.|Ele se apressou.
+hurtle|If something hurtles, it moves very fast, almost out of control.|The car hurtled.|She hurtled down.|He hurtled past.|O carro disparou.|Ela despencou.|Ele passou voando.
+husband|A husband is a man who is married to a woman.|She loves her husband.|He is my husband.|Her husband is kind.|Ela ama o marido dela.|Ele é meu marido.|O marido dela é gentil.
+husky|A husky is a strong dog that pulls sleds, or a low rough voice.|She has a husky.|He has a husky voice.|The husky is strong.|Ela tem um husky.|Ele tem uma voz rouca.|O husky é forte.
+hustle|If you hustle, you move fast or work hard, or you push people.|She hustled to work.|He hustled.|They hustled.|Ela correu para o trabalho.|Ele se esforçou muito.|Eles correram.
+hyacinth|A hyacinth is a sweet-smelling spring flower with a thick spike of blooms.|She planted a hyacinth.|He saw a hyacinth.|The hyacinth is purple.|Ela plantou um jacinto.|Ele viu um jacinto.|O jacinto é roxo.
+hydrant|A hydrant is a water pipe in the street that firefighters connect to.|Open the hydrant.|She found a hydrant.|He used the hydrant.|Abra o hidrante.|Ela achou um hidrante.|Ele usou o hidrante.
+hydraulic|Something that is hydraulic works using water or liquid pressure.|The lift is hydraulic.|She studied hydraulic.|He used hydraulic.|O elevador é hidráulico.|Ela estudou hidráulica.|Ele usou hidráulica.
+hyena|A hyena is a wild animal like a dog that makes laughing sounds.|The hyena laughed.|She saw a hyena.|He heard a hyena.|A hiena riu.|Ela viu uma hiena.|Ele ouviu uma hiena.
+hype|Hype is too much excited talk that makes something sound better than it is.|The hype was big.|She fell for the hype.|He made hype.|O hype foi grande.|Ela caiu no hype.|Ele fez propaganda.
+hyper|Someone who is hyper is too active and cannot stay still.|She is hyper.|He is hyper.|The kid is hyper.|Ela é hiperativa.|Ele é hiperativo.|A criança é hiperativa.
+hypnotize|If you hypnotize someone, you put them in a trance so they do what you say.|She hypnotized him.|He tried to hypnotize.|I am hypnotized.|Ela hipnotizou ele.|Ele tentou hipnotizar.|Estou hipnotizado.
+a|You use this word before a noun to mean one single thing or person.|I have a dog.|She ate a sandwich.|He saw a car.|Eu tenho um cachorro.|Ela comeu um sanduíche.|Ele viu um carro.
+again|You use again to mean one more time, a second time.|Do it again.|She came again.|He called again.|Faça de novo.|Ela veio de novo.|Ele ligou de novo.
+all|You use all to mean every thing or every person in a group.|All the kids played.|She ate all the food.|All is well.|Todas as crianças brincaram.|Ela comeu toda a comida.|Está tudo bem.
+and|You use and to join two words, things, or ideas.|I like tea and coffee.|She and I went.|He and she are friends.|Eu gosto de chá e café.|Ela e eu fomos.|Ele e ela são amigos.
+as|You use as to mean in the same way, or while something happens.|As I said, come.|She works as a nurse.|He came as a guest.|Como eu disse, venha.|Ela trabalha como enfermeira.|Ele veio como convidado.
+be|This verb means to exist or to be in a state or a place.|I want to be happy.|She will be there.|Let it be.|Quero ser feliz.|Ela vai estar lá.|Deixe estar.
+by|You use by to mean near something, or the way something is done.|Come by car.|She sat by me.|He passed by.|Venha de carro.|Ela sentou ao meu lado.|Ele passou por aqui.
+every|You use every to mean each one of a group, without missing any.|Every day I read.|Every person left.|She comes every week.|Todo dia eu leio.|Toda pessoa saiu.|Ela vem toda semana.
+have|If you have something, you own it, hold it, or it is part of you.|I have a car.|She has a dog.|He has money.|Eu tenho um carro.|Ela tem um cachorro.|Ele tem dinheiro.
+her|You use her to show that something belongs to a woman or girl already mentioned.|That is her book.|I saw her.|She gave her a gift.|Aquele é o livro dela.|Eu vi ela.|Ela deu um presente para ela.
+him|You use him to talk about a man or boy already mentioned when he receives the action.|I saw him.|She gave it to him.|He helped him.|Eu vi ele.|Ela deu para ele.|Ele ajudou ele.
+must|You use must to say that someone has to do something.|I must go now.|She must study.|He must eat.|Preciso ir agora.|Ela precisa estudar.|Ele precisa comer.
+my|You use my to show that something belongs to you.|This is my book.|My name is Ana.|It is my car.|Este é meu livro.|Meu nome é Ana.|É meu carro.
+not|You use not to make a word or sentence say no.|I do not know.|She is not here.|He is not tall.|Eu não sei.|Ela não está aqui.|Ele não é alto.
+once|You use once to mean one time, or at a time in the past.|I went once.|She came once.|He saw it once.|Eu fui uma vez.|Ela veio uma vez.|Ele viu uma vez.
+other|You use other to mean a different one, or the rest of a group.|She has other plans.|He took the other.|I want another one.|Ela tem outros planos.|Ele pegou o outro.|Quero outro.
+out|You use out to mean not inside a place or a container.|Go out.|She is out.|He went out.|Saia.|Ela está fora.|Ele saiu.
+she|You use she to talk about a woman or girl already mentioned as the one doing the action.|She is my sister.|She is nice.|She came.|Ela é minha irmã.|Ela é legal.|Ela veio.
+than|You use than to compare two things, as in bigger or smaller.|He is taller than me.|She is better than you.|I am faster than him.|Ele é mais alto que eu.|Ela é melhor que você.|Eu sou mais rápido que ele.
+the|You use the before a noun to talk about a particular thing or person.|The sun is bright.|I saw the dog.|She has the key.|O sol é forte.|Eu vi o cachorro.|Ela tem a chave.
+their|You use their to show that something belongs to people or things mentioned.|It is their house.|She took their books.|Their car is red.|É a casa deles.|Ela pegou os livros deles.|O carro deles é vermelho.
+to|You use this word to show direction toward a place, a person, or a result.|Go to school.|She gave it to me.|He went to work.|Vá para a escola.|Ela deu para mim.|Ele foi trabalhar.
+with|You use this word to mean joined to someone, or by means of a thing.|Come with me.|She is with him.|He is with us.|Venha comigo.|Ela está com ele.|Ele está com a gente.
+would|You use would to talk about a possible or imagined action.|I would go.|She would help.|He would like it.|Eu iria.|Ela ajudaria.|Ele iria gostar.
+across|You use across to mean from one side of something to the other.|Walk across the road.|She swam across.|He came across the street.|Atravesse a rua.|Ela nadou até o outro lado.|Ele atravessou a rua.
+activity|An activity is something that you do, often for fun or a purpose.|Swimming is an activity.|She does an activity.|He likes activity.|Natação é uma atividade.|Ela faz uma atividade.|Ele gosta de atividade.
+adult|An adult is a fully grown person or animal, no longer a child.|She is an adult.|He is an adult.|Only adults enter.|Ela é adulta.|Ele é adulto.|Só entram adultos.
+afraid|Someone who is afraid feels fear about something that might happen.|I am afraid of dogs.|She is afraid.|He was afraid.|Tenho medo de cachorros.|Ela está com medo.|Ele estava com medo.
+answer|An answer is what you say or write as a reply to a question.|Give me an answer.|She answered me.|He knows the answer.|Me dê uma resposta.|Ela me respondeu.|Ele sabe a resposta.
+apple|An apple is a round red, green, or yellow fruit with a crisp inside.|She ate an apple.|I like apples.|He picked an apple.|Ela comeu uma maçã.|Gosto de maçã.|Ele colheu uma maçã.
+aunt|Your aunt is your parent's sister, or your uncle's wife.|She is my aunt.|I visited my aunt.|My aunt lives far.|Ela é minha tia.|Visitei minha tia.|Minha tia mora longe.
+baby|A baby is a very young child who cannot walk or talk yet.|She has a baby.|The baby cried.|He held the baby.|Ela tem um bebê.|O bebê chorou.|Ele segurou o bebê.
+bad|Something that is bad is not good, wrong, or of poor quality.|It is bad.|She feels bad.|He is a bad man.|É ruim.|Ela se sente mal.|Ele é um homem mau.
+band|A band is a group of musicians who play together, or a thin strip of material.|The band played.|She joined a band.|He is in a band.|A banda tocou.|Ela entrou numa banda.|Ele está numa banda.
+bath|A bath is the act of washing your body in water, or the tub of water.|She took a bath.|He had a bath.|I need a bath.|Ela tomou banho.|Ele tomou um banho.|Preciso de um banho.
+beach|A beach is the sandy land next to the sea or a lake.|We went to the beach.|She walked on the beach.|He lay on the beach.|Fomos à praia.|Ela caminhou na praia.|Ele deitou na praia.
+bed|A bed is the piece of furniture where you sleep.|Go to bed.|She made the bed.|He lay in bed.|Vá para a cama.|Ela arrumou a cama.|Ele deitou na cama.
+before|You use before to say that something happens earlier than something else.|Come before eight.|She left before me.|He ate before.|Venha antes das oito.|Ela saiu antes de mim.|Ele comeu antes.
+beginning|The beginning is the part where something starts or begins.|At the beginning, it was hard.|She read the beginning.|He saw the beginning.|No começo, foi difícil.|Ela leu o começo.|Ele viu o começo.
+between|You use between to say that something is in the middle of two things.|Sit between us.|She is between them.|He stood between his parents.|Sente entre nós.|Ela está entre eles.|Ele ficou de pé entre os pais dele.
+bike|A bike is an informal word for a bicycle with two wheels.|She rode a bike.|He has a bike.|The bike is new.|Ela andou de bicicleta.|Ele tem uma bicicleta.|A bicicleta é nova.
+birthday|Your birthday is the day each year on which you were born.|We sang happy birthday to her.|She had a birthday.|It is my birthday.|Cantamos parabéns para ela.|Ela fez aniversário.|É meu aniversário.
+black|Black is the darkest color, like the night sky without light.|The cat is black.|She wore black.|He has black hair.|O gato é preto.|Ela usou preto.|Ele tem cabelo preto.
+blonde|A person who is blonde has light yellow hair naturally.|She is blonde.|He has blonde hair.|The blonde girl smiled.|Ela é loira.|Ele tem cabelo loiro.|A menina loira sorriu.
+bottle|A bottle is a container for liquid with a narrow neck.|Open the bottle.|She drank from the bottle.|He bought a bottle.|Abra a garrafa.|Ela bebeu da garrafa.|Ele comprou uma garrafa.
+breakfast|Breakfast is the first meal of the day, eaten in the morning.|I eat breakfast.|She made breakfast.|He skipped breakfast.|Eu tomo café da manhã.|Ela fez o café da manhã.|Ele pulou o café da manhã.
+build|If you build something, you make it by putting parts or materials together.|They built a house.|She built a wall.|He builds things.|Eles construíram uma casa.|Ela construiu um muro.|Ele constrói coisas.
+bye|You say bye when you leave someone or end a conversation.|Bye, see you.|She said bye.|He waved bye.|Tchau, até mais.|Ela disse tchau.|Ele acenou dizendo tchau.
+cannot|Cannot means not able to do something at all, no possibility.|I cannot go.|She cannot swim.|He cannot see.|Eu não posso ir.|Ela não sabe nadar.|Ele não consegue ver.
+career|Your career is the work you do over your working life.|She has a career.|He started a career.|It is her career.|Ela tem uma carreira.|Ele começou uma carreira.|É a carreira dela.
+chart|A chart is a drawing or table that shows facts and numbers.|Look at the chart.|She made a chart.|He read the chart.|Olhe o gráfico.|Ela fez um gráfico.|Ele leu o gráfico.
+choose|If you choose, you pick one thing from the options you have.|Choose a color.|She chose a book.|He chose wisely.|Escolha uma cor.|Ela escolheu um livro.|Ele escolheu bem.
+climb|If you climb, you go up something like a ladder or a mountain.|Climb the tree.|She climbed the hill.|He climbed up.|Suba na árvore.|Ela subiu no morro.|Ele subiu.
+cold|Something that is cold is not warm, has a low temperature.|It is cold today.|She feels cold.|He has a cold.|Está frio hoje.|Ela está com frio.|Ele está resfriado.
+computer|A computer is a machine that stores information and runs programs.|She uses a computer.|He bought a computer.|The computer is on.|Ela usa um computador.|Ele comprou um computador.|O computador está ligado.
+cook|If you cook, you make food ready to eat by heating it, and the person who does it has the same name.|She cooks dinner.|He cooked a meal.|I cook daily.|Ela cozinha o jantar.|Ele cozinhou uma refeição.|Eu cozinho todo dia.
+cooking|Cooking is the activity of making food ready to eat.|She loves cooking.|He is cooking.|Cooking is fun.|Ela adora cozinhar.|Ele está cozinhando.|Cozinhar é divertido.
+cost|The cost of something is its price, and the verb means to be priced at an amount.|What does it cost?|It costs a lot.|She paid the cost.|Quanto custa?|Custa muito.|Ela pagou o custo.
+cousin|Your cousin is the child of your aunt or uncle.|She is my cousin.|He is my cousin.|I saw my cousin.|Ela é minha prima.|Ele é meu primo.|Vi meu primo.
+create|If you create something, you make something new exist that was not there before.|She created a game.|He created art.|They created it.|Ela criou um jogo.|Ele criou arte.|Eles criaram.
+culture|The culture of a people is their way of life, art, and beliefs.|She studied culture.|He loves culture.|It is our culture.|Ela estudou cultura.|Ele adora cultura.|É a nossa cultura.
+cup|A cup is a small container for drinking, with or without a handle.|She drank a cup.|He filled the cup.|The cup is hot.|Ela bebeu uma xícara.|Ele encheu a xícara.|A xícara está quente.
+customer|A customer is a person who buys things or services.|She is a customer.|He served the customer.|The customer paid.|Ela é cliente.|Ele atendeu o cliente.|O cliente pagou.
+dancing|Dancing is the activity of moving your body to music.|She loves dancing.|He is dancing.|They went dancing.|Ela adora dançar.|Ele está dançando.|Eles foram dançar.
+description|A description is words that tell what a thing or person is like.|She gave a description.|He read the description.|The description is clear.|Ela deu uma descrição.|Ele leu a descrição.|A descrição é clara.
+dialogue|A dialogue is a talk between two or more people, in real life or in a story.|Read the dialogue.|She wrote a dialogue.|He heard the dialogue.|Leia o diálogo.|Ela escreveu um diálogo.|Ele ouviu o diálogo.
+dictionary|A dictionary is a book that lists words and explains what they mean.|Check the dictionary.|She used a dictionary.|He bought a dictionary.|Consulte o dicionário.|Ela usou um dicionário.|Ele comprou um dicionário.
+dog|A dog is a common animal that people keep as a pet or for work.|The dog barked.|She has a dog.|He walked the dog.|O cachorro latiu.|Ela tem um cachorro.|Ele passeou com o cachorro.
+drink|A drink is a liquid for swallowing, and the verb means to take liquid into your body.|Drink water.|She had a drink.|He bought a drink.|Beba água.|Ela tomou uma bebida.|Ele comprou uma bebida.
+during|You use during to mean at the same time as an event or period.|She slept during class.|He worked during the day.|I ate during lunch.|Ela dormiu durante a aula.|Ele trabalhou durante o dia.|Comi durante o almoço.
+easy|Something that is easy is not hard to do or understand.|The test is easy.|She found it easy.|It is easy.|A prova é fácil.|Ela achou fácil.|É fácil.
+eleven|Eleven is the number that comes after ten, one more than ten.|She is eleven.|He counted to eleven.|Eleven people came.|Ela tem onze anos.|Ele contou até onze.|Onze pessoas vieram.
+euro|The euro is the money used in many countries in Europe.|It costs a euro.|She paid in euros.|He has euros.|Custa um euro.|Ela pagou em euros.|Ele tem euros.
+explain|If you explain something, you make it clear so other people understand it.|Explain it to me.|She explained the rule.|He explained it.|Explique para mim.|Ela explicou a regra.|Ele explicou.
+fall|If something falls, it drops down to a lower place or to the ground.|Leaves fall in autumn.|She fell down.|He will fall.|As folhas caem no outono.|Ela caiu.|Ele vai cair.
+favourite|Your favourite is the one you like most of all.|It is my favourite.|She has a favourite.|He is her favourite.|É o meu favorito.|Ela tem um favorito.|Ele é o favorito dela.
+fill|If you fill something, you make it full with a substance.|Fill the glass.|She filled the bag.|He filled it.|Encha o copo.|Ela encheu a sacola.|Ele encheu.
+final|Something that is final is the last one, with nothing after it.|This is the final test.|She won the final.|He took the final.|Esta é a prova final.|Ela venceu a final.|Ele fez a prova final.
+finish|If you finish something, you end it or complete it.|She finished the work.|He finished early.|I finished it.|Ela terminou o trabalho.|Ele terminou cedo.|Eu terminei.
+fish|A fish is an animal that lives and swims in water.|She caught a fish.|He ate fish.|The fish swam.|Ela pescou um peixe.|Ele comeu peixe.|O peixe nadou.
+five|Five is the number that comes after four, the count of one hand's fingers.|She has five kids.|He counted to five.|Five came.|Ela tem cinco filhos.|Ele contou até cinco.|Cinco vieram.
+food|Food is the things that people and animals eat to live.|I like food.|She bought food.|He cooked food.|Gosto de comida.|Ela comprou comida.|Ele cozinhou comida.
+friend|A friend is a person you like and who likes you.|She is my friend.|He is a good friend.|I have a friend.|Ela é minha amiga.|Ele é um bom amigo.|Tenho um amigo.
+get|If you get something, you receive it, buy it, or become a certain way.|Get a book.|She got a gift.|He got it.|Pegue um livro.|Ela ganhou um presente.|Ele conseguiu.
+give|If you give something, you hand it to someone so it becomes theirs.|Give me the book.|She gave a gift.|He gave it.|Me dê o livro.|Ela deu um presente.|Ele deu.
+good|Something that is good is not bad, is nice, or is well done.|She is good.|He is a good man.|It is good.|Ela é boa.|Ele é um homem bom.|É bom.
+grandmother|Your grandmother is the mother of your father or mother.|My grandmother is kind.|She visited grandmother.|He loves grandmother.|Minha avó é gentil.|Ela visitou a avó.|Ele ama a avó.
+green|Green is the color of grass and most leaves on trees.|The grass is green.|She wore green.|He likes green.|A grama é verde.|Ela usou verde.|Ele gosta de verde.
+grow|If something grows, it gets bigger or taller over time.|Plants grow.|She grew tall.|He grew up.|As plantas crescem.|Ela ficou alta.|Ele cresceu.
+head|Your head is the top part of your body, with your brain, eyes, and mouth.|My head hurts.|She turned her head.|He has a big head.|Minha cabeça dói.|Ela virou a cabeça.|Ele tem a cabeça grande.
+hi|You say hi as an informal way to greet someone.|Hi, how are you?|She said hi.|He waved hi.|Oi, tudo bem?|Ela disse oi.|Ele acenou dizendo oi.
+ice|Ice is frozen water, hard, cold, and smooth to touch.|The ice is cold.|She put ice in the drink.|He slipped on ice.|O gelo é gelado.|Ela pôs gelo na bebida.|Ele escorregou no gelo.
+important|Something that is important matters a lot and needs attention.|This is important.|She is important.|He has important work.|Isso é importante.|Ela é importante.|Ele tem um trabalho importante.
+improve|If you improve something, you make it better than it was.|She improved her English.|He improved his game.|I improved it.|Ela melhorou o inglês dela.|Ele melhorou o jogo dele.|Eu melhorei.
+include|If you include something, you put it in as part of the group.|The list includes you.|She included me.|He included it.|A lista inclui você.|Ela me incluiu.|Ele incluiu.
+interest|An interest is something you like or want to learn about, or money paid on a loan.|She has an interest.|He showed interest.|It interests me.|Ela tem um interesse.|Ele mostrou interesse.|Isso me interessa.
+interview|An interview is a formal talk for a job, or questions asked for the news.|She had an interview.|He gave an interview.|I watched the interview.|Ela fez uma entrevista.|Ele deu uma entrevista.|Assisti à entrevista.
+introduce|If you introduce someone, you present them to others by name.|Introduce me.|She introduced herself.|He introduced us.|Me apresente.|Ela se apresentou.|Ele nos apresentou.
+island|An island is a piece of land with water all around it.|We went to an island.|She lives on an island.|He saw an island.|Fomos a uma ilha.|Ela mora numa ilha.|Ele viu uma ilha.
+jeans|Jeans are strong blue trousers made of thick cotton cloth.|She wore jeans.|He bought jeans.|The jeans are tight.|Ela usou jeans.|Ele comprou jeans.|O jeans está apertado.
+join|If you join, you come together with others or connect two things.|Join us.|She joined the club.|He joined them.|Junte-se a nós.|Ela entrou no clube.|Ele se juntou a eles.
+journey|A journey is a trip from one place to another, often a long one.|It was a long journey.|She took a journey.|He made a journey.|Foi uma longa jornada.|Ela fez uma viagem.|Ele fez uma jornada.
+keep|If you keep something, you hold it and do not lose it, or you continue doing.|Keep the book.|She kept the key.|He kept going.|Fique com o livro.|Ela ficou com a chave.|Ele continuou.
+know|If you know something, you have the information or skill in your mind.|I know her.|She knows the answer.|He knows me.|Eu conheço ela.|Ela sabe a resposta.|Ele me conhece.
+large|Something that is large is big in size or amount.|She has a large house.|They live in a large city.|This shirt is too large.|Ela tem uma casa grande.|Eles moram numa cidade grande.|Esta camisa é grande demais.
+later|You use later to mean after now or after the time mentioned.|See you later.|She came later.|He left later.|Até mais tarde.|Ela veio mais tarde.|Ele saiu mais tarde.
+laugh|If you laugh, you make the happy sound people make at something funny.|She laughed.|He made me laugh.|I laugh a lot.|Ela riu.|Ele me fez rir.|Eu rio muito.
+leg|Your leg is the limb of your body that you stand and walk on.|She broke her leg.|He has a sore leg.|My leg hurts.|Ela quebrou a perna.|Ele está com a perna dolorida.|Minha perna dói.
+let|If you let someone do something, you allow them to do it.|Let me go.|She let him in.|He let it happen.|Deixe-me ir.|Ela deixou ele entrar.|Ele deixou acontecer.
+life|Life is the state of being alive, or the time you live.|Life is short.|She loves life.|He gave his life.|A vida é curta.|Ela ama a vida.|Ele deu a vida dele.
+list|A list is things written down in order, one after another.|Make a list.|She read the list.|He made a list.|Faça uma lista.|Ela leu a lista.|Ele fez uma lista.
+live|If you live, you are alive, or you make your home in a place.|She lives here.|He lives alone.|They live together.|Ela mora aqui.|Ele mora sozinho.|Eles moram juntos.
+local|Something that is local is from or near the area where you are.|She is local.|He bought local food.|It is local.|Ela é local.|Ele comprou comida local.|É local.
+long|Something that is long is not short in size or time.|The road is long.|She has long hair.|He waited long.|A estrada é longa.|Ela tem cabelo comprido.|Ele esperou muito.
+lot|A lot is a large amount or number of something.|I have a lot of work.|She ate a lot.|He has a lot.|Tenho muito trabalho.|Ela comeu muito.|Ele tem muito.
+lunch|Lunch is the meal eaten in the middle of the day.|We had lunch.|She made lunch.|He ate lunch.|Nós almoçamos.|Ela fez o almoço.|Ele almoçou.
+main|Something that is main is the most important or the biggest.|The main road is closed.|She is the main person.|He has a main role.|A estrada principal está fechada.|Ela é a pessoa principal.|Ele tem um papel principal.
+make|If you make something, you create it or produce it.|Make a cake.|She made a dress.|He made it.|Faça um bolo.|Ela fez um vestido.|Ele fez.
+man|A man is an adult male person, grown and male.|He is a man.|She saw a man.|The man is tall.|Ele é um homem.|Ela viu um homem.|O homem é alto.
+many|You use many to mean a large number of things.|Many people came.|She has many friends.|He made many calls.|Muitas pessoas vieram.|Ela tem muitos amigos.|Ele fez muitas ligações.
+match|A match is a game between two teams, or things that go well together.|They played a match.|She matched the colors.|He watched the match.|Eles jogaram uma partida.|Ela combinou as cores.|Ele assistiu à partida.
+meal|A meal is the food eaten at one time, like breakfast or dinner.|We had a meal.|She cooked a meal.|He ate a meal.|Fizemos uma refeição.|Ela cozinhou uma refeição.|Ele comeu uma refeição.
+meaning|The meaning of a word or thing is what it shows or stands for.|What is the meaning?|She understood the meaning.|He asked the meaning.|Qual é o significado?|Ela entendeu o significado.|Ele perguntou o significado.
+meeting|A meeting is when people come together to talk about something.|We had a meeting.|She went to a meeting.|He called a meeting.|Tivemos uma reunião.|Ela foi a uma reunião.|Ele convocou uma reunião.
+mile|A mile is a unit for measuring distance, about 1.6 kilometers.|It is a mile away.|She ran a mile.|He walked a mile.|Fica a uma milha.|Ela correu uma milha.|Ele caminhou uma milha.
+milk|Milk is the white drink that comes from cows or other animals.|She drank milk.|He bought milk.|The milk is cold.|Ela bebeu leite.|Ele comprou leite.|O leite está gelado.
+miss|If you miss something, you fail to hit or catch it, or you feel sad it is gone.|I miss you.|She missed the bus.|He missed the shot.|Sinto sua falta.|Ela perdeu o ônibus.|Ele errou o arremesso.
+model|A model is a small copy of something, or a person who shows clothes, or an example.|She is a model.|He built a model.|The model is good.|Ela é modelo.|Ele construiu uma maquete.|O modelo é bom.
+money|Money is what you use to buy things, coins and paper notes.|She has money.|He earned money.|I need money.|Ela tem dinheiro.|Ele ganhou dinheiro.|Preciso de dinheiro.
+mouse|A mouse is a small animal with a long tail, or the device that moves a computer pointer.|She saw a mouse.|He clicked the mouse.|The mouse is small.|Ela viu um rato.|Ele clicou no mouse.|O rato é pequeno.
+move|If you move, you change your place or the position of something.|Move the chair.|She moved quickly.|He made a move.|Mova a cadeira.|Ela se moveu rápido.|Ele fez um movimento.
+movie|A movie is a film shown in a theater or on a screen.|We watched a movie.|She likes the movie.|He saw a movie.|Assistimos a um filme.|Ela gosta do filme.|Ele viu um filme.
+mum|Mum is an informal word that children use for their mother.|My mum is kind.|She called her mum.|He loves his mum.|Minha mãe é gentil.|Ela ligou para a mãe dela.|Ele ama a mãe dele.
+museum|A museum is a building where interesting old things are kept and shown.|We visited a museum.|She works at a museum.|He saw the museum.|Visitamos um museu.|Ela trabalha num museu.|Ele viu o museu.
+near|Something that is near is not far away, close to where you are.|She lives near.|He is near.|The store is near.|Ela mora perto.|Ele está perto.|A loja fica perto.
+need|If you need something, you require it and cannot do without it.|I need help.|She needs water.|He needs rest.|Preciso de ajuda.|Ela precisa de água.|Ele precisa descansar.
+neighbour|A neighbour is a person who lives next door or near you.|She is my neighbour.|He met the neighbour.|I have a neighbour.|Ela é minha vizinha.|Ele conheceu o vizinho.|Tenho um vizinho.
+never|You use never to mean not ever, at no time.|I never lie.|She never came.|He never eats meat.|Eu nunca minto.|Ela nunca veio.|Ele nunca come carne.
+news|News is new information about recent events in the world.|I heard the news.|She watched the news.|He read the news.|Ouvi a notícia.|Ela assistiu ao jornal.|Ele leu as notícias.
+next|You use next for the thing coming after this one.|What is next?|She is next.|He came next.|O que vem a seguir?|Ela é a próxima.|Ele veio depois.
+night|Night is the dark time of day between evening and morning.|It is night.|She slept at night.|He works at night.|É noite.|Ela dormiu à noite.|Ele trabalha à noite.
+nine|Nine is the number that comes after eight, one less than ten.|She is nine.|He has nine.|Nine came.|Ela tem nove anos.|Ele tem nove.|Nove vieram.
+ninety|Ninety is the number equal to ten times nine, thirty times three.|She is ninety.|He has ninety.|It costs ninety.|Ela tem noventa anos.|Ele tem noventa.|Custa noventa.
+nothing|Nothing means not anything, not a single thing at all.|I have nothing.|She saw nothing.|He said nothing.|Não tenho nada.|Ela não viu nada.|Ele não disse nada.
+o'clock|You use o'clock after a number to say the exact hour of the time.|It is three o'clock.|Come at five o'clock.|She left at eight o'clock.|São três horas.|Venha às cinco horas.|Ela saiu às oito horas.
+off|You use off to mean not on, not working, or away from something.|Turn it off.|She is off.|He went off.|Desligue.|Ela está de folga.|Ele saiu.
+often|You use often to mean many times or frequently, not rarely.|She comes often.|He calls often.|I see her often.|Ela vem sempre.|Ele liga com frequência.|Vejo ela com frequência.
+oh|You say oh to show surprise, sudden understanding, or a feeling.|Oh, I see.|Oh, that is nice.|Oh, I forgot my bag.|Ah, entendi.|Ah, que legal.|Ah, esqueci minha bolsa.
+onion|An onion is a round vegetable with a strong smell that makes you cry when cut.|She cut an onion.|I like onions.|He bought an onion.|Ela cortou uma cebola.|Gosto de cebola.|Ele comprou uma cebola.
+opinion|An opinion is what you think or believe about something.|What is your opinion?|She gave an opinion.|He has an opinion.|Qual é a sua opinião?|Ela deu uma opinião.|Ele tem uma opinião.
+page|A page is one side of a sheet of paper in a book.|Turn the page.|She read a page.|He wrote a page.|Vire a página.|Ela leu uma página.|Ele escreveu uma página.
+painting|A painting is a picture made with paint on a surface.|She saw a painting.|He made a painting.|The painting is old.|Ela viu uma pintura.|Ele fez uma pintura.|A pintura é antiga.
+paper|Paper is the thin material used for writing, printing, and wrapping.|She wrote on paper.|He bought paper.|The paper is white.|Ela escreveu no papel.|Ele comprou papel.|O papel é branco.
+paragraph|A paragraph is a group of sentences about one idea.|Read the paragraph.|She wrote a paragraph.|He saw the paragraph.|Leia o parágrafo.|Ela escreveu um parágrafo.|Ele viu o parágrafo.
+park|A park is a green public place for walking and playing, and the verb means to leave a car somewhere.|We went to the park.|She parked the car.|He walked in the park.|Fomos ao parque.|Ela estacionou o carro.|Ele caminhou no parque.
+partner|A partner is a person you work, live, or play together with.|She is my partner.|He has a partner.|I trust my partner.|Ela é minha parceira.|Ele tem um parceiro.|Confio no meu parceiro.
+passport|A passport is the official document that lets you travel to other countries.|Show your passport.|She lost her passport.|He has a passport.|Mostre seu passaporte.|Ela perdeu o passaporte dela.|Ele tem um passaporte.
+past|The past is the time that came before now, already gone.|That is in the past.|She lived in the past.|He talked about the past.|Isso ficou no passado.|Ela viveu no passado.|Ele falou do passado.
+pay|If you pay, you give money for something you buy or owe.|Pay the bill.|She paid for food.|He paid me.|Pague a conta.|Ela pagou pela comida.|Ele me pagou.
+pen|A pen is a tool for writing that uses ink.|Use a pen.|She has a pen.|He lost his pen.|Use uma caneta.|Ela tem uma caneta.|Ele perdeu a caneta dele.
+pepper|A pepper is a spicy plant or the spice made from it.|She added pepper.|He ate pepper.|The pepper is hot.|Ela adicionou pimenta.|Ele comeu pimenta.|A pimenta é ardida.
+period|A period is a length of time, or the dot at the end of a sentence.|Wait a period.|She had a period.|He ended a period.|Espere um período.|Ela teve um período.|Ele terminou um período.
+person|A person is a human being, a man, woman, or child.|She is a good person.|He is a person.|One person came.|Ela é uma boa pessoa.|Ele é uma pessoa.|Uma pessoa veio.
+phone|A phone is a device used to call and talk to people far away.|Answer the phone.|She called on the phone.|He bought a phone.|Atenda o telefone.|Ela ligou pelo telefone.|Ele comprou um celular.
+phrase|A phrase is a small group of words that go together.|Learn this phrase.|She used a phrase.|He wrote a phrase.|Aprenda esta frase.|Ela usou uma frase.|Ele escreveu uma frase.
+piano|A piano is a large musical instrument with black and white keys.|She plays the piano.|He bought a piano.|The piano is big.|Ela toca piano.|Ele comprou um piano.|O piano é grande.
+piece|A piece is one part of something larger, broken or cut off.|Take a piece.|She cut a piece.|He ate a piece.|Pegue um pedaço.|Ela cortou um pedaço.|Ele comeu um pedaço.
+place|A place is a location, a spot, or an area.|This is a nice place.|She has a place.|He found a place.|Este é um lugar legal.|Ela tem um lugar.|Ele achou um lugar.
+plane|A plane is an airplane, a machine that flies with wings.|She took a plane.|He flew a plane.|The plane is fast.|Ela pegou um avião.|Ele pilotou um avião.|O avião é rápido.
+plant|A plant is a living thing like a flower or tree that grows from the soil.|Water the plant.|She bought a plant.|He planted a tree.|Regue a planta.|Ela comprou uma planta.|Ele plantou uma árvore.
+player|A player is a person who plays a game or an instrument.|She is a player.|He is a good player.|The player scored.|Ela é jogadora.|Ele é um bom jogador.|O jogador marcou.
+point|A point is a sharp end or an idea, and the verb means to show something with your finger.|What is your point?|She pointed at it.|He made a point.|Qual é o seu ponto?|Ela apontou para isso.|Ele levantou um ponto.
+police|The police are the people whose job is to protect the public and catch criminals.|Call the police.|She is a police officer.|He saw the police.|Chame a polícia.|Ela é policial.|Ele viu a polícia.
+policeman|A policeman is a man who works for the police.|The policeman helped.|She saw a policeman.|He is a policeman.|O policial ajudou.|Ela viu um policial.|Ele é policial.
+pool|A pool is a place filled with water where people swim.|We swam in the pool.|She has a pool.|He cleaned the pool.|Nadamos na piscina.|Ela tem uma piscina.|Ele limpou a piscina.
+popular|Someone or something that is popular is liked by many people.|She is popular.|He is popular.|It is popular.|Ela é popular.|Ele é popular.|É popular.
+positive|Something that is positive is good, hopeful, or completely certain.|She is positive.|He gave a positive answer.|Be positive.|Ela é positiva.|Ele deu uma resposta positiva.|Seja positivo.
+possible|Something that is possible can happen or can be done.|It is possible.|She made it possible.|He thinks it is possible.|É possível.|Ela tornou possível.|Ele acha que é possível.
+post|A post is mail sent, a job position, or a pole in the ground, and the verb means to send or publish.|She sent a post.|He got the post.|I posted a letter.|Ela mandou um post.|Ele conseguiu o cargo.|Eu postei uma carta.
+pound|A pound is a unit of weight, or the money of the United Kingdom.|It weighs a pound.|She lost a pound.|He paid a pound.|Pesa uma libra.|Ela perdeu uma libra.|Ele pagou uma libra.
+prefer|If you prefer something, you like it more than another thing.|I prefer tea.|She prefers coffee.|He prefers it.|Eu prefiro chá.|Ela prefere café.|Ele prefere isso.
+prepare|If you prepare, you get ready for something before it happens.|Prepare the food.|She prepared the room.|He prepared for the test.|Prepare a comida.|Ela preparou o quarto.|Ele se preparou para a prova.
+pretty|Something that is pretty is nice to look at, and the word also means fairly or quite.|She is pretty.|It is a pretty day.|He has a pretty face.|Ela é bonita.|É um dia bonito.|Ele tem um rosto bonito.
+product|A product is something that is made or grown to be sold.|She bought a product.|He made a product.|The product is good.|Ela comprou um produto.|Ele fez um produto.|O produto é bom.
+purple|Purple is the color made by mixing red and blue.|She wore purple.|He has purple hair.|The sky is purple.|Ela usou roxo.|Ele tem cabelo roxo.|O céu está roxo.
+quarter|A quarter is one of four equal parts, or a coin worth twenty-five cents.|A quarter is left.|She paid a quarter.|He gave a quarter.|Sobrou um quarto.|Ela pagou um quarto de dólar.|Ele deu uma moeda de vinte e cinco.
+question|A question is something you ask to get an answer.|Ask a question.|She answered the question.|He has a question.|Faça uma pergunta.|Ela respondeu a pergunta.|Ele tem uma pergunta.
+quiet|Something that is quiet makes no sound or very little sound.|Be quiet.|She is quiet.|The room is quiet.|Fique quieto.|Ela é quieta.|O quarto está quieto.
+radio|A radio is a device that plays sound and news sent through the air.|She listened to the radio.|He bought a radio.|The radio is on.|Ela ouviu o rádio.|Ele comprou um rádio.|O rádio está ligado.
+rain|Rain is the water that falls from clouds, and the verb means it is falling.|It will rain.|She likes rain.|He walked in rain.|Vai chover.|Ela gosta de chuva.|Ele andou na chuva.
+read|If you read, you look at written words and understand them.|Read the book.|She read a story.|He reads daily.|Leia o livro.|Ela leu uma história.|Ele lê todo dia.
+reading|Reading is the activity of looking at and understanding written words.|She loves reading.|He is reading.|I finished reading.|Ela adora ler.|Ele está lendo.|Terminei de ler.
+real|Something that is real is not fake, it truly exists.|It is real.|She is real.|He has a real diamond.|É real.|Ela é de verdade.|Ele tem um diamante de verdade.
+really|You use really to mean truly, or very much, or to show surprise.|I really like it.|She is really nice.|He is really tall.|Eu gosto muito.|Ela é muito legal.|Ele é muito alto.
+red|Red is the color of blood, a tomato, or a stop sign.|She wore red.|He has a red car.|The apple is red.|Ela usou vermelho.|Ele tem um carro vermelho.|A maçã é vermelha.
+relax|If you relax, you rest and stop feeling tense or worried.|She relaxed.|He relaxed at home.|I relaxed.|Ela relaxou.|Ele relaxou em casa.|Eu relaxei.
+remember|If you remember something, you keep it in your mind or call it back.|I remember you.|She remembered it.|He remembered me.|Eu lembro de você.|Ela lembrou.|Ele lembrou de mim.
+report|A report is a written or spoken account of what happened.|She wrote a report.|He read the report.|I filed a report.|Ela escreveu um relatório.|Ele leu o relatório.|Eu registrei um relatório.
+restaurant|A restaurant is a place where you pay to eat a cooked meal.|We ate at a restaurant.|She works at a restaurant.|He opened a restaurant.|Comemos num restaurante.|Ela trabalha num restaurante.|Ele abriu um restaurante.
+rice|Rice is a white grain eaten as food with many meals.|She cooked rice.|I like rice.|He ate rice.|Ela cozinhou arroz.|Gosto de arroz.|Ele comeu arroz.
+river|A river is a long flow of water that runs to the sea or a lake.|We crossed the river.|She swam in the river.|He fished in the river.|Atravessamos o rio.|Ela nadou no rio.|Ele pescou no rio.
+room|A room is a space inside a building separated by walls.|She is in the room.|He cleaned the room.|The room is big.|Ela está no quarto.|Ele limpou o quarto.|O quarto é grande.
+routine|A routine is the normal way of doing things, repeated the same way.|It is my routine.|She has a routine.|He follows routine.|É a minha rotina.|Ela tem uma rotina.|Ele segue a rotina.
+rule|A rule is something you must follow, or the act of leading a country.|Follow the rule.|She made a rule.|He broke the rule.|Siga a regra.|Ela criou uma regra.|Ele quebrou a regra.
+run|If you run, you move fast on foot, faster than walking.|She ran home.|He ran a race.|I run daily.|Ela correu para casa.|Ele correu uma corrida.|Eu corro todo dia.
+sad|Someone who is sad is not happy and may want to cry.|She is sad.|He felt sad.|I am sad.|Ela está triste.|Ele ficou triste.|Estou triste.
+salad|A salad is a dish of raw vegetables, often with a dressing.|She made a salad.|I like salad.|He ate salad.|Ela fez uma salada.|Gosto de salada.|Ele comeu salada.
+salt|Salt is the white mineral used to add taste to food.|Add salt.|She put salt.|He needs salt.|Adicione sal.|Ela pôs sal.|Ele precisa de sal.
+school|A school is a place where children and students go to learn.|Go to school.|She is at school.|He goes to school.|Vá para a escola.|Ela está na escola.|Ele vai para a escola.
+sea|A sea is a large body of salt water, smaller than an ocean or part of it.|We went to the sea.|She swam in the sea.|He saw the sea.|Fomos ao mar.|Ela nadou no mar.|Ele viu o mar.
+section|A section is a part of something larger, like a piece of a book.|Read this section.|She made a section.|He is in the section.|Leia esta seção.|Ela fez uma seção.|Ele está na seção.
+send|If you send something, you make it go to a person or place.|Send me a letter.|She sent an email.|He sent it.|Mande-me uma carta.|Ela mandou um e-mail.|Ele mandou.
+seven|Seven is the number that comes after six, a lucky number for many.|She is seven.|He has seven.|Seven came.|Ela tem sete anos.|Ele tem sete.|Sete vieram.
+share|If you share something, you give part of it to others or use it together.|Share the food.|She shared her book.|He shared it.|Compartilhe a comida.|Ela compartilhou o livro dela.|Ele compartilhou.
+shower|A shower is water falling for washing your body, or a short light rain.|Take a shower.|She had a shower.|He took a shower.|Tome um banho.|Ela tomou um banho.|Ele tomou um banho.
+similar|Two things that are similar are almost the same but not exactly.|They are similar.|She is similar to me.|He has a similar car.|Eles são parecidos.|Ela é parecida comigo.|Ele tem um carro parecido.
+sing|If you sing, you make musical sounds with your voice.|She sang a song.|He sang loudly.|I sing in the shower.|Ela cantou uma música.|Ele cantou alto.|Eu canto no chuveiro.
+sister|Your sister is a girl or woman who has the same parents as you.|She is my sister.|He has a sister.|My sister is kind.|Ela é minha irmã.|Ele tem uma irmã.|Minha irmã é gentil.
+six|Six is the number that comes after five, half a dozen.|She is six.|He has six.|Six came.|Ela tem seis anos.|Ele tem seis.|Seis vieram.
+skirt|A skirt is a piece of clothing that hangs from the waist down.|She wore a skirt.|He bought a skirt.|The skirt is short.|Ela usou uma saia.|Ele comprou uma saia.|A saia é curta.
+sleep|If you sleep, you rest with your eyes closed and your mind off.|Go to sleep.|She slept well.|He slept early.|Vá dormir.|Ela dormiu bem.|Ele dormiu cedo.
+somebody|Somebody means some person who is not named or known.|Somebody came.|She saw somebody.|He called somebody.|Alguém veio.|Ela viu alguém.|Ele chamou alguém.
+someone|Someone means some person who is not named or known.|Someone is at the door.|She met someone.|He saw someone.|Tem alguém na porta.|Ela conheceu alguém.|Ele viu alguém.
+sometimes|You use sometimes to mean at some times but not always.|She sometimes comes.|He sometimes calls.|I sometimes eat out.|Ela vem às vezes.|Ele liga às vezes.|Eu como fora às vezes.
+son|A son is a male child of his parents, a boy of the family.|She has a son.|He is my son.|My son is young.|Ela tem um filho.|Ele é meu filho.|Meu filho é jovem.
+soon|You use soon to mean in a short time from now.|See you soon.|She comes soon.|He will arrive soon.|Até logo.|Ela vem logo.|Ele vai chegar logo.
+sorry|You say sorry when you feel bad about something you did or that happened.|I am sorry.|She is sorry.|He said sorry.|Sinto muito.|Ela sente muito.|Ele pediu desculpas.
+sound|A sound is something you can hear with your ears.|I heard a sound.|She made a sound.|He listened to the sound.|Ouvi um som.|Ela fez um som.|Ele ouviu o som.
+south|South is the direction opposite to north, toward the bottom of a map.|They live in the south.|The wind is south.|He went south.|Eles moram no sul.|O vento vem do sul.|Ele foi para o sul.
+space|Space is an empty area, or the area beyond the sky with the stars.|There is space.|She needs space.|He saw space.|Tem espaço.|Ela precisa de espaço.|Ele viu o espaço.
+speak|If you speak, you use words to say things to people.|Speak English.|She spoke to me.|He spoke softly.|Fale inglês.|Ela falou comigo.|Ele falou baixo.
+spell|If you spell a word, you say or write its letters in order.|Spell your name.|She spelled it wrong.|He spelled the word.|Soletrê seu nome.|Ela soletrou errado.|Ele soletrou a palavra.
+spelling|Spelling is writing or saying the letters of words correctly.|Her spelling is good.|He checked the spelling.|Spelling matters.|A ortografia dela é boa.|Ele conferiu a ortografia.|Ortografia importa.
+spring|Spring is the season after winter, when plants start to grow.|Flowers bloom in spring.|She likes spring.|He walks in spring.|As flores desabrocham na primavera.|Ela gosta da primavera.|Ele caminha na primavera.
+stand|If you stand, you are on your feet, not sitting.|Stand up.|She stood by the door.|He stood still.|Fique de pé.|Ela ficou perto da porta.|Ele ficou parado.
+star|A star is a bright point of light in the night sky, or a famous person.|She saw a star.|He is a star.|I wish on a star.|Ela viu uma estrela.|Ele é uma estrela.|Faço um pedido para a estrela.
+start|If something starts, it begins, or you make it begin.|Start the car.|She started the book.|He made a start.|Ligue o carro.|Ela começou o livro.|Ele deu o primeiro passo.
+statement|A statement is a thing you say or write clearly.|She made a statement.|He read the statement.|I heard a statement.|Ela fez uma declaração.|Ele leu a declaração.|Ouvi uma declaração.
+still|Something that is still is not moving, and the word also means up to now.|Sit still.|She is still here.|He is still working.|Fique parado.|Ela ainda está aqui.|Ele ainda está trabalhando.
+strong|Someone or something that is strong has a lot of power or force.|He is strong.|She is strong.|He is strong enough to lift the box.|Ele é forte.|Ela é forte.|Ele é forte o suficiente para levantar a caixa.
+student|A student is a person who learns at a school or university.|She is a student.|He is a good student.|The student studied.|Ela é estudante.|Ele é um bom aluno.|O estudante estudou.
+study|If you study, you learn by reading or practicing, and the word also names a room for that.|She studied hard.|He studied English.|I study daily.|Ela estudou muito.|Ele estudou inglês.|Eu estudo todo dia.
+success|Success is doing well at what you wanted to do.|She had success.|He tasted success.|Success is sweet.|Ela teve sucesso.|Ele provou o sucesso.|Sucesso é doce.
+sugar|Sugar is the sweet white powder added to food and drinks.|Add sugar.|She put sugar.|He likes sugar.|Adicione açúcar.|Ela pôs açúcar.|Ele gosta de açúcar.
+sun|The sun is the star in the sky that gives us light and heat.|The sun is bright.|She loves the sun.|He felt the sun.|O sol é forte.|Ela adora o sol.|Ele sentiu o sol.
+supermarket|A supermarket is a large store that sells food and home goods.|She went to the supermarket.|He bought at the supermarket.|The supermarket is big.|Ela foi ao supermercado.|Ele comprou no supermercado.|O supermercado é grande.
+sure|If you are sure, you are certain and have no doubt.|I am sure.|She is sure.|He made sure.|Tenho certeza.|Ela tem certeza.|Ele se certificou.
+swim|If you swim, you move through water with your arms and legs.|She swam in the pool.|He swims daily.|I learned to swim.|Ela nadou na piscina.|Ele nada todo dia.|Aprendi a nadar.
+swimming|Swimming is the sport or activity of moving through water.|She likes swimming.|He is swimming.|Swimming is fun.|Ela gosta de nadar.|Ele está nadando.|Nadar é divertido.
+tall|Someone or something that is tall is high, reaching far up.|The man is tall.|She is tall.|The tree is tall.|O homem é alto.|Ela é alta.|A árvore é alta.
+taxi|A taxi is a car you pay someone to drive you in.|Take a taxi.|She called a taxi.|He is in a taxi.|Pegue um táxi.|Ela chamou um táxi.|Ele está num táxi.
+teacher|A teacher is a person whose job is to teach students.|She is a teacher.|He is my teacher.|The teacher taught.|Ela é professora.|Ele é meu professor.|O professor ensinou.
+teenager|A teenager is a young person aged thirteen to nineteen.|She is a teenager.|He is a teenager.|The teenager is tall.|Ela é adolescente.|Ele é adolescente.|O adolescente é alto.
+television|A television is a device for watching shows and news.|She watched television.|He bought a television.|The television is on.|Ela assistiu televisão.|Ele comprou uma televisão.|A televisão está ligada.
+tennis|Tennis is a game in which players hit a ball over a net with rackets.|She plays tennis.|He likes tennis.|Tennis is fun.|Ela joga tênis.|Ele gosta de tênis.|Tênis é divertido.
+text|Text is written or printed words, or a message sent by phone.|Read the text.|She sent a text.|He wrote a text.|Leia o texto.|Ela mandou uma mensagem.|Ele escreveu um texto.
+thanks|You say thanks to show that you are grateful for something.|We said thanks for the meal.|She gave thanks.|He said thanks.|Agradecemos pela refeição.|Ela agradeceu.|Ele disse obrigado.
+think|If you think, you use your mind to consider things.|I think so.|She thought about it.|He thinks fast.|Acho que sim.|Ela pensou nisso.|Ele pensa rápido.
+thirsty|Someone who is thirsty wants to drink water or other liquids.|I am thirsty.|She is thirsty.|He was thirsty.|Estou com sede.|Ela está com sede.|Ele estava com sede.
+thousand|A thousand is the number ten times one hundred, written 1000.|She has a thousand.|He counted to a thousand.|It costs a thousand.|Ela tem mil.|Ele contou até mil.|Custa mil.
+through|You use through to mean from one side or end of something to the other.|Walk through the door.|She went through.|He passed through.|Passe pela porta.|Ela passou.|Ele atravessou.
+time|Time is what is measured in hours and minutes, or an occasion.|What time is it?|She has time.|He wasted time.|Que horas são?|Ela tem tempo.|Ele perdeu tempo.
+today|Today is this day, the day that is happening now.|Today is Monday.|She came today.|He is here today.|Hoje é segunda-feira.|Ela veio hoje.|Ele está aqui hoje.
+together|You use together to mean with each other, in the same place or activity.|We are together.|She came together.|They worked together.|Estamos juntos.|Ela veio junto.|Eles trabalharam juntos.
+tomato|A tomato is a soft red fruit eaten as a vegetable.|She ate a tomato.|I like tomatoes.|He cut a tomato.|Ela comeu um tomate.|Gosto de tomate.|Ele cortou um tomate.
+tonight|Tonight is this night, the night that comes at the end of today.|See you tonight.|She comes tonight.|He is free tonight.|Até hoje à noite.|Ela vem hoje à noite.|Ele está livre hoje à noite.
+town|A town is a place smaller than a city where people live and work.|She lives in a town.|He visited a town.|The town is small.|Ela mora numa cidade pequena.|Ele visitou uma cidade.|A cidade é pequena.
+train|A train is a line of connected cars that runs on rails, and the verb means to teach a skill.|She took a train.|He trained the dog.|I rode a train.|Ela pegou um trem.|Ele treinou o cachorro.|Andei de trem.
+try|If you try, you attempt to do something, making an effort.|Try again.|She tried hard.|He tried it.|Tente de novo.|Ela tentou muito.|Ele tentou.
+turn|A turn is a chance to act or a change of direction, and the verb means to move around.|It is your turn.|She turned left.|He turned it.|É a sua vez.|Ela virou à esquerda.|Ele virou.
+twelve|Twelve is the number that comes after eleven, a dozen.|She is twelve.|He has twelve.|Twelve came.|Ela tem doze anos.|Ele tem doze.|Doze vieram.
+twice|Twice means two times, happening once and then once more.|I called twice.|She came twice.|He did it twice.|Liguei duas vezes.|Ela veio duas vezes.|Ele fez duas vezes.
+type|A type is a kind of thing, and the verb means to use a keyboard.|What type is it?|She typed a letter.|He typed fast.|Que tipo é?|Ela digitou uma carta.|Ele digitou rápido.
+understand|If you understand something, you know what it means or how it works.|I understand you.|She understood it.|He understood.|Eu entendo você.|Ela entendeu.|Ele entendeu.
+upstairs|You use upstairs to mean to or on a higher floor of a building.|Go upstairs.|She ran upstairs.|He is upstairs.|Suba as escadas.|Ela subiu correndo.|Ele está lá em cima.
+use|If you use something, you put it to work for a purpose.|Use a pen.|She used it.|He found a use.|Use uma caneta.|Ela usou.|Ele achou uma utilidade.
+useful|Something that is useful helps you do a job or reach a goal.|This is useful.|She is useful.|He found it useful.|Isso é útil.|Ela é útil.|Ele achou útil.
+vacation|A vacation is a time away from work or school for rest or travel.|We went on vacation.|She took a vacation.|He planned a vacation.|Saímos de férias.|Ela tirou férias.|Ele planejou as férias.
+vegetable|A vegetable is a plant you eat, like a carrot or a potato.|Eat your vegetable.|She cooked vegetables.|He bought vegetables.|Coma seu legume.|Ela cozinhou legumes.|Ele comprou legumes.
+village|A village is a very small town in the country.|She lives in a village.|He visited a village.|The village is quiet.|Ela mora num vilarejo.|Ele visitou um vilarejo.|O vilarejo é tranquilo.
+wait|If you wait, you stay where you are until something comes or happens.|Wait for me.|She waited patiently.|He waited.|Espere por mim.|Ela esperou pacientemente.|Ele esperou.
+wake|If you wake, you stop sleeping, or you make someone stop sleeping.|Wake up.|She woke early.|He woke me.|Acorde.|Ela acordou cedo.|Ele me acordou.
+wall|A wall is the flat side of a room or a building, or a long structure of brick.|Hang it on the wall.|She painted the wall.|He hit the wall.|Pendure na parede.|Ela pintou a parede.|Ele bateu na parede.
+wash|If you wash something, you clean it with water and soap.|Wash your hands.|She washed the car.|He washed up.|Lave as mãos.|Ela lavou o carro.|Ele lavou a louça.
+water|Water is the clear liquid you drink and that falls as rain.|Drink water.|She gave the dog water.|He drank water.|Beba água.|Ela deu água ao cachorro.|Ele bebeu água.
+way|A way is a road or path, or a method of doing something.|This is the way.|She knows the way.|He found a way.|Este é o caminho.|Ela sabe o caminho.|Ele achou um jeito.
+wear|If you wear something, you have it on your body, like clothes or glasses.|Wear a coat.|She wore a dress.|He wears jeans.|Use um casaco.|Ela usou um vestido.|Ele usa jeans.
+website|A website is a place on the internet with pages you can visit.|Visit the website.|She has a website.|He made a website.|Visite o site.|Ela tem um site.|Ele fez um site.
+week|A week is a period of seven days, from Monday to Sunday.|A week has seven days.|She worked all week.|He came last week.|Uma semana tem sete dias.|Ela trabalhou a semana toda.|Ele veio semana passada.
+weekend|The weekend is Saturday and Sunday, when most people do not work.|We rested on the weekend.|She went away for the weekend.|He worked on the weekend.|Descansamos no fim de semana.|Ela viajou no fim de semana.|Ele trabalhou no fim de semana.
+west|West is the direction where the sun sets, opposite to east.|They live in the west.|The sun sets in the west.|He went west.|Eles moram no oeste.|O sol se põe no oeste.|Ele foi para o oeste.
+white|White is the color of snow, milk, or fresh paper.|She wore white.|He has a white shirt.|The cloud is white.|Ela usou branco.|Ele tem uma camisa branca.|A nuvem é branca.
+win|If you win, you beat the others in a game or a competition.|She won the game.|He will win.|I want to win.|Ela venceu o jogo.|Ele vai vencer.|Quero vencer.
+window|A window is a glass opening in a wall that lets in light.|Open the window.|She looked out the window.|He broke the window.|Abra a janela.|Ela olhou pela janela.|Ele quebrou a janela.
+wine|Wine is an alcoholic drink made from the juice of grapes.|She drank wine.|He bought wine.|The wine is red.|Ela bebeu vinho.|Ele comprou vinho.|O vinho é tinto.
+word|A word is a single unit of language with a meaning.|Learn the word.|She wrote a word.|He knows the word.|Aprenda a palavra.|Ela escreveu uma palavra.|Ele sabe a palavra.
+worker|A worker is a person who works, often for pay.|She is a worker.|He is a hard worker.|The worker came.|Ela é trabalhadora.|Ele é um trabalhador esforçado.|O trabalhador veio.
+write|If you write, you put words on paper or on a screen.|Write your name.|She wrote a letter.|He writes daily.|Escreva seu nome.|Ela escreveu uma carta.|Ele escreve todo dia.
+writing|Writing is the activity of putting words on paper or on a screen.|She loves writing.|He is writing.|I finished writing.|Ela adora escrever.|Ele está escrevendo.|Terminei de escrever.
+yellow|Yellow is the color of the sun or a lemon.|She wore yellow.|He has a yellow car.|The flower is yellow.|Ela usou amarelo.|Ele tem um carro amarelo.|A flor é amarela.
+yesterday|Yesterday is the day that came before today, the day just past.|She came yesterday.|I saw him yesterday.|He left yesterday.|Ela veio ontem.|Vi ele ontem.|Ele saiu ontem.
+young|Someone or something that is young is not old, is early in life.|She is young.|He is a young man.|They are young.|Ela é jovem.|Ele é um homem jovem.|Eles são jovens.
+April|April is the fourth month of the year, between March and May.|April is warm.|She was born in April.|He came in April.|Abril é quente.|Ela nasceu em abril.|Ele veio em abril.
+CD|A CD is a round flat disc that stores music or computer data.|She played a CD.|He bought a CD.|The CD is old.|Ela tocou um CD.|Ele comprou um CD.|O CD é velho.
+December|December is the twelfth and last month of the year.|December is cold.|She was born in December.|He came in December.|Dezembro é frio.|Ela nasceu em dezembro.|Ele veio em dezembro.
+DVD|A DVD is a round flat disc that stores movies or computer data.|She watched a DVD.|He bought a DVD.|The DVD is scratched.|Ela assistiu a um DVD.|Ele comprou um DVD.|O DVD está arranhado.
+February|February is the second month of the year, the shortest one.|February is short.|She was born in February.|He came in February.|Fevereiro é curto.|Ela nasceu em fevereiro.|Ele veio em fevereiro.
+Friday|Friday is the day of the week that comes after Thursday.|Friday is a workday.|She came on Friday.|He left on Friday.|Sexta-feira é dia de trabalho.|Ela veio na sexta-feira.|Ele saiu na sexta-feira.
+I|You use I to talk about yourself when you are the one doing the action.|I am happy.|I like you.|I did it.|Eu estou feliz.|Eu gosto de você.|Eu fiz.
+it|You use it to talk about a thing or animal already mentioned.|It is a cat.|I want it.|She saw it.|É um gato.|Eu quero.|Ela viu.
+January|January is the first month of the year, when the year begins.|January is cold.|She was born in January.|He came in January.|Janeiro é frio.|Ela nasceu em janeiro.|Ele veio em janeiro.
+July|July is the seventh month of the year, often hot.|July is hot.|She was born in July.|He came in July.|Julho é quente.|Ela nasceu em julho.|Ele veio em julho.
+June|June is the sixth month of the year, when summer starts.|June is warm.|She was born in June.|He came in June.|Junho é quente.|Ela nasceu em junho.|Ele veio em junho.
+March|March is the third month of the year, when spring begins.|March is windy.|She was born in March.|He came in March.|Março é ventoso.|Ela nasceu em março.|Ele veio em março.
+May|May is the fifth month of the year, when flowers bloom.|May is nice.|She was born in May.|He came in May.|Maio é agradável.|Ela nasceu em maio.|Ele veio em maio.
+may-modal|You use this modal to say that something is possible or might happen.|It may rain.|She may come.|He may be late.|Pode chover.|Ela pode vir.|Ele pode se atrasar.
+Monday|Monday is the day of the week that comes after Sunday.|Monday is a workday.|She came on Monday.|He left on Monday.|Segunda-feira é dia de trabalho.|Ela veio na segunda-feira.|Ele saiu na segunda-feira.
+November|November is the eleventh month of the year, late in autumn.|November is cool.|She was born in November.|He came in November.|Novembro é fresco.|Ela nasceu em novembro.|Ele veio em novembro.
+October|October is the tenth month of the year, when leaves fall.|October is colorful.|She was born in October.|He came in October.|Outubro é colorido.|Ela nasceu em outubro.|Ele veio em outubro.
+OK|You say or write OK to mean all right or to agree.|It is OK.|She is OK.|That is OK.|Está tudo bem.|Ela está bem.|Está tudo bem.
+Saturday|Saturday is the day of the week that comes after Friday.|Saturday is free.|She came on Saturday.|He left on Saturday.|Sábado é livre.|Ela veio no sábado.|Ele saiu no sábado.
+September|September is the ninth month of the year, when school starts.|September is cool.|She was born in September.|He came in September.|Setembro é fresco.|Ela nasceu em setembro.|Ele veio em setembro.
+Sunday|Sunday is the first day of the week for many people, or the day after Saturday.|Sunday is rest day.|She came on Sunday.|He left on Sunday.|Domingo é dia de descanso.|Ela veio no domingo.|Ele saiu no domingo.
+T-shirt|A T-shirt is a casual shirt with short sleeves and no collar.|She wore a T-shirt.|He bought a T-shirt.|The T-shirt is white.|Ela usou uma camiseta.|Ele comprou uma camiseta.|A camiseta é branca.
+Thursday|Thursday is the day of the week that comes after Wednesday.|Thursday is busy.|She came on Thursday.|He left on Thursday.|Quinta-feira é corrida.|Ela veio na quinta-feira.|Ele saiu na quinta-feira.
+Tuesday|Tuesday is the day of the week that comes after Monday.|Tuesday is normal.|She came on Tuesday.|He left on Tuesday.|Terça-feira é normal.|Ela veio na terça-feira.|Ele saiu na terça-feira.
+TV|A TV is a device for watching shows and news at home.|She watched TV.|He bought a TV.|The TV is big.|Ela assistiu TV.|Ele comprou uma TV.|A TV é grande.
+Wednesday|Wednesday is the day of the week that comes after Tuesday.|Wednesday is midweek.|She came on Wednesday.|He left on Wednesday.|Quarta-feira é meio de semana.|Ela veio na quarta-feira.|Ele saiu na quarta-feira.
+have to|You use have to to say that someone must do something.|I have to go.|She has to study.|He has to work.|Tenho que ir.|Ela tem que estudar.|Ele tem que trabalhar.
+ice cream|Ice cream is a frozen sweet food made from milk or cream.|She ate ice cream.|I like ice cream.|He bought ice cream.|Ela comeu sorvete.|Gosto de sorvete.|Ele comprou sorvete.
+next to|You use next to to mean beside, at the side of something.|Sit next to me.|She lives next to him.|He is next to her.|Sente ao meu lado.|Ela mora ao lado dele.|Ele está ao lado dela.
+no one|No one means nobody, not a single person at all.|No one came.|She saw no one.|He is no one special.|Ninguém veio.|Ela não viu ninguém.|Ele não é ninguém especial.
+might|You use might to say that something will possibly happen.|It might rain.|She might come.|He might help.|Pode chover.|Ela pode vir.|Ele pode ajudar.
+shall|You use shall to offer or suggest something, or to talk about the future.|Shall we go?|I shall return.|We shall see.|Vamos?|Eu voltarei.|Veremos.
+such|You use such to mean of that kind or so much.|It was such a nice day.|She is such a person.|It was such fun.|Foi um dia tão bom.|Ela é uma pessoa assim.|Foi tão divertido.
+whose|You use whose to ask or show what person something belongs to.|Whose is this?|She asked whose.|Whose book is it?|De quem é isso?|Ela perguntou de quem.|De quem é o livro?
+able|Someone who is able has the power, skill, or chance to do something.|I am able to go.|She is able.|He is able.|Eu consigo ir.|Ela é capaz.|Ele é capaz.
+abroad|You use abroad to mean in or to another country.|She lives abroad.|He traveled abroad.|They went abroad.|Ela mora no exterior.|Ele viajou para o exterior.|Eles foram para o exterior.
+accident|An accident is something bad that happens suddenly, without anyone planning it.|It was an accident.|She had an accident.|He saw an accident.|Foi um acidente.|Ela teve um acidente.|Ele viu um acidente.
+achieve|If you achieve something, you reach a goal after working for it.|She achieved her goal.|He achieved success.|I achieved it.|Ela alcançou a meta dela.|Ele alcançou o sucesso.|Eu consegui.
+actually|You use actually to mean really, in fact, or in truth.|I actually like it.|She actually came.|He actually is.|Na verdade, eu gosto.|Ela realmente veio.|Ele realmente é.
+advertise|If you advertise something, you tell people about it so they will buy it.|They advertised the product.|She advertised online.|He advertised it.|Eles anunciaram o produto.|Ela anunciou online.|Ele anunciou.
+advertisement|An advertisement is a notice or message that tries to sell something.|I saw an advertisement.|She made an advertisement.|He read the advertisement.|Vi um anúncio.|Ela fez um anúncio.|Ele leu o anúncio.
+advertising|Advertising is the work or business of selling things by telling people about them.|She works in advertising.|He likes advertising.|Advertising is big.|Ela trabalha com publicidade.|Ele gosta de publicidade.|Publicidade é grande.
+ah|You say ah to show surprise, pleasure, or sudden understanding.|Ah, I see.|Ah, that is nice.|Ah, now I know.|Ah, entendi.|Ah, que legal.|Ah, agora eu sei.
+along|You use along to mean from one end of something to the other, or with someone.|Walk along the road.|She came along.|He went along.|Caminhe pela estrada.|Ela veio junto.|Ele foi junto.
+among|You use among to mean in the middle of a group of things or people.|She is among friends.|He found it among them.|I sat among them.|Ela está entre amigos.|Ele achou entre eles.|Sentei entre eles.
+app|An app is a computer program that runs on a phone or computer.|She downloaded an app.|He made an app.|The app is free.|Ela baixou um aplicativo.|Ele fez um aplicativo.|O aplicativo é grátis.
+appearance|An appearance is how someone or something looks to the eye.|Her appearance changed.|He has a nice appearance.|She checked her appearance.|A aparência dela mudou.|Ele tem uma boa aparência.|Ela conferiu a aparência dela.
+architect|An architect is a person whose job is to design buildings.|She is an architect.|He hired an architect.|The architect drew.|Ela é arquiteta.|Ele contratou um arquiteto.|O arquiteto desenhou.
+argument|An argument is a disagreement in which people give different opinions.|They had an argument.|She won the argument.|He started an argument.|Eles tiveram uma discussão.|Ela venceu a discussão.|Ele começou uma discussão.
+army|The army is the part of a country's military that fights on land.|He joined the army.|She served in the army.|The army marched.|Ele entrou no exército.|Ela serviu no exército.|O exército marchou.
+athlete|An athlete is a person who plays or trains for sports.|She is an athlete.|He is a strong athlete.|The athlete ran.|Ela é atleta.|Ele é um atleta forte.|O atleta correu.
+attention|Attention is looking, listening, or thinking carefully about one thing.|Pay attention.|She gave attention.|He needs attention.|Preste atenção.|Ela prestou atenção.|Ele precisa de atenção.
+average|Something that is average is normal or in the middle of a group.|She is average.|He is an average student.|The average is ten.|Ela é mediana.|Ele é um aluno mediano.|A média é dez.
+bar|A bar is a place where people buy and drink alcohol, or a long piece of material.|She went to a bar.|He bought a bar.|The bar is busy.|Ela foi a um bar.|Ele comprou uma barra.|O bar está movimentado.
+based|Something that is based somewhere has its home or center there.|The movie is based on a book.|It is based in New York.|She is based here.|O filme é baseado num livro.|É baseado em Nova York.|Ela está baseada aqui.
+behave|If you behave, you act in a good or correct way.|Behave yourself.|She behaved well.|He behaved badly.|Comporte-se.|Ela se comportou bem.|Ele se comportou mal.
+belong|If something belongs to you, you own it, or it is a part of you.|This book belongs to me.|She belongs here.|He belongs to the club.|Este livro é meu.|Ela pertence aqui.|Ele é do clube.
+benefit|A benefit is a good result or something that helps you.|She got a benefit.|He has a benefit.|It is a benefit.|Ela ganhou um benefício.|Ele tem um benefício.|É um benefício.
+billion|A billion is the number one thousand times one million.|The world has a billion people.|She won a billion.|He earned a billion.|O mundo tem um bilhão de pessoas.|Ela ganhou um bilhão.|Ele ganhou um bilhão.
+boil|If you boil a liquid, you heat it until it makes bubbles.|Boil the water.|She boiled an egg.|He boiled the milk.|Ferva a água.|Ela cozinhou um ovo.|Ele ferveu o leite.
+businessman|A businessman is a man whose work is buying and selling or running a company.|He is a businessman.|She met a businessman.|The businessman traveled.|Ele é empresário.|Ela conheceu um empresário.|O empresário viajou.
+camping|Camping is the activity of sleeping outdoors in tents or in nature.|We went camping.|She loves camping.|He is camping.|Fomos acampar.|Ela adora acampar.|Ele está acampando.
+cartoon|A cartoon is a funny drawing or an animated show for children.|She watched a cartoon.|He drew a cartoon.|The cartoon is funny.|Ela assistiu a um desenho animado.|Ele desenhou uma caricatura.|O desenho animado é engraçado.
+certainly|You use certainly to mean for sure or without doubt.|I will certainly come.|She is certainly right.|He certainly is.|Com certeza virei.|Ela certamente está certa.|Ele certamente é.
+chemistry|Chemistry is the science that studies what things are made of.|She studies chemistry.|He likes chemistry.|Chemistry is hard.|Ela estuda química.|Ele gosta de química.|Química é difícil.
+clever|Someone who is clever is smart and learns things quickly.|She is clever.|He is a clever boy.|It is a clever plan.|Ela é esperta.|Ele é um menino esperto.|É um plano inteligente.
+closed|Something that is closed is not open, shut tight or ended.|The door is closed.|The store is closed.|She closed the book.|A porta está fechada.|A loja está fechada.|Ela fechou o livro.
+clothing|Clothing is all the clothes you wear on your body.|She bought clothing.|He washed clothing.|The clothing is clean.|Ela comprou roupas.|Ele lavou roupas.|A roupa está limpa.
+coast|The coast is the land along the edge of the sea.|We drove along the coast.|She lives on the coast.|He saw the coast.|Dirigimos pela costa.|Ela mora no litoral.|Ele viu a costa.
+community|A community is a group of people living in the same place or sharing something.|She serves the community.|He is part of the community.|The community is safe.|Ela serve à comunidade.|Ele é parte da comunidade.|A comunidade é segura.
+condition|The condition of something is the state it is in.|The car is in good condition.|She has a condition.|He checked the condition.|O carro está em bom estado.|Ela tem uma condição.|Ele conferiu o estado.
+connected|Things that are connected are joined or linked together in some way.|They are connected.|The two rooms are connected.|He felt connected.|Eles estão conectados.|Os dois cômodos são conectados.|Ele se sentiu conectado.
+continent|A continent is one of the very large land masses of the Earth, like Africa or Asia.|Asia is a continent.|She lives on a continent.|He visited a continent.|A Ásia é um continente.|Ela mora num continente.|Ele visitou um continente.
+correctly|If something is done correctly, it is done in the right way.|She did it correctly.|He answered correctly.|I wrote it correctly.|Ela fez corretamente.|Ele respondeu corretamente.|Escrevi corretamente.
+creative|Someone who is creative makes new ideas or new things.|She is creative.|He is a creative person.|It is creative work.|Ela é criativa.|Ele é uma pessoa criativa.|É trabalho criativo.
+criminal|A criminal is a person who breaks the law and may be punished.|He is a criminal.|She caught a criminal.|The criminal ran.|Ele é um criminoso.|Ela prendeu um criminoso.|O criminoso correu.
+crowd|A crowd is a large number of people close together.|The crowd cheered.|She saw a crowd.|He joined the crowd.|A multidão comemorou.|Ela viu uma multidão.|Ele se juntou à multidão.
+daily|Something that is daily happens every day, once a day.|She works daily.|He exercises daily.|I read daily.|Ela trabalha todo dia.|Ele se exercita todo dia.|Eu leio todo dia.
+dead|Someone or something that is dead is not alive anymore.|The plant is dead.|He is dead.|She found a dead bird.|A planta está morta.|Ele está morto.|Ela achou um pássaro morto.
+designer|A designer is a person who designs things, like clothes or products.|She is a designer.|He hired a designer.|The designer worked.|Ela é designer.|Ele contratou um designer.|O designer trabalhou.
+detective|A detective is a person whose job is to solve crimes.|She is a detective.|He is a detective.|The detective searched.|Ela é detetive.|Ele é detetive.|O detetive procurou.
+device|A device is a machine or tool made for a special purpose.|She used a device.|He bought a device.|The device is small.|Ela usou um aparelho.|Ele comprou um aparelho.|O aparelho é pequeno.
+differently|If something is done differently, it is done in a different way.|She sees it differently.|He did it differently.|I think differently.|Ela vê isso de outro jeito.|Ele fez de outro jeito.|Penso diferente.
+digital|Something that is digital uses numbers and computers, not paper or analog parts.|She has a digital watch.|He uses digital tools.|It is digital.|Ela tem um relógio digital.|Ele usa ferramentas digitais.|É digital.
+divorced|Someone who is divorced is no longer married to their former partner.|She is divorced.|He is divorced.|They are divorced.|Ela é divorciada.|Ele é divorciado.|Eles são divorciados.
+download|If you download a file, you get it from the internet onto your device.|Download the file.|She downloaded the app.|He downloaded it.|Baixe o arquivo.|Ela baixou o aplicativo.|Ele baixou.
+driving|Driving is the activity of controlling and moving a car or other vehicle.|She is driving.|He learned driving.|Driving is fun.|Ela está dirigindo.|Ele aprendeu a dirigir.|Dirigir é divertido.
+education|Education is the learning a person gets at school or in life.|She has a good education.|He values education.|Education is important.|Ela tem uma boa educação.|Ele valoriza a educação.|Educação é importante.
+electrical|Something that is electrical is about electricity or works with it.|The wire is electrical.|She used electrical tools.|It is electrical.|O fio é elétrico.|Ela usou ferramentas elétricas.|É elétrico.
+electronic|Something that is electronic uses electricity and computer parts to work.|She has an electronic device.|He bought electronic parts.|It is electronic.|Ela tem um aparelho eletrônico.|Ele comprou peças eletrônicas.|É eletrônico.
+employ|If you employ someone, you give them work and pay them.|They employ many people.|She employs him.|He employed her.|Eles empregam muita gente.|Ela emprega ele.|Ele empregou ela.
+employee|An employee is a person who works for a company or another person.|She is an employee.|He is a new employee.|The employee worked.|Ela é funcionária.|Ele é um funcionário novo.|O funcionário trabalhou.
+enormous|Something that is enormous is very big, huge in size.|The elephant is enormous.|She has an enormous house.|It is enormous.|O elefante é enorme.|Ela tem uma casa enorme.|É enorme.
+environment|The environment is the world and nature around us, or the conditions we live in.|Protect the environment.|She cares for the environment.|He studied the environment.|Proteja o meio ambiente.|Ela cuida do meio ambiente.|Ele estudou o meio ambiente.
+evidence|Evidence is the facts that prove something is true or false.|There is evidence.|She found evidence.|He gave evidence.|Há evidências.|Ela achou evidências.|Ele apresentou evidências.
+exactly|You use exactly to mean precisely, without any difference at all.|That is exactly right.|She is exactly on time.|He said exactly.|Isso está exatamente certo.|Ela está exatamente na hora.|Ele disse exatamente.
+exist|If something exists, it is real, it is there in the world.|Does it exist?|She exists.|He proved it exists.|Isso existe?|Ela existe.|Ele provou que existe.
+explanation|An explanation is words that make something clear or give a reason.|She gave an explanation.|He read the explanation.|I need an explanation.|Ela deu uma explicação.|Ele leu a explicação.|Preciso de uma explicação.
+extreme|Something that is extreme is very far, very strong, or the greatest degree.|The weather is extreme.|She is extreme.|It is extreme.|O clima é extremo.|Ela é extrema.|É extremo.
+extremely|You use extremely to mean very much, to a very high degree.|It is extremely cold.|She is extremely smart.|He is extremely tired.|Está extremamente frio.|Ela é extremamente inteligente.|Ele está extremamente cansado.
+factor|A factor is a thing that affects or helps cause a result.|It is a factor.|She considered the factor.|He found a factor.|É um fator.|Ela considerou o fator.|Ele achou um fator.
+fail|If you fail, you do not succeed at what you tried.|She failed the test.|He failed to win.|I failed.|Ela reprovou na prova.|Ele não conseguiu vencer.|Eu falhei.
+female|Someone who is female is a woman, a girl, or an animal of that sex.|She is a female.|He is a female teacher.|The female is strong.|Ela é do sexo feminino.|Ele é uma professora.|A fêmea é forte.
+field|A field is open land for farming or sports, or a subject of work.|She works in a field.|He played in the field.|It is her field.|Ela trabalha num campo.|Ele jogou no campo.|É a área dela.
+firstly|You use firstly to introduce the first point in a list.|Firstly, I agree.|She said firstly.|He went firstly.|Primeiramente, eu concordo.|Ela disse primeiramente.|Ele foi primeiro.
+fishing|Fishing is the activity of catching fish for food or sport.|She went fishing.|He likes fishing.|Fishing is fun.|Ela foi pescar.|Ele gosta de pescar.|Pescar é divertido.
+flying|Flying is the activity of moving through the air, in a plane or by a bird.|The bird is flying.|She is flying.|He is flying.|O pássaro está voando.|Ela está voando.|Ele está voando.
+following|Something that is following comes next or after in order.|Read the following.|She has a following.|He is following.|Leia o seguinte.|Ela tem seguidores.|Ele está seguindo.
+fortunately|You use fortunately to mean by good luck, luckily it happened.|Fortunately, we were saved.|Fortunately, she arrived on time.|Fortunately, it worked.|Felizmente, fomos salvos.|Felizmente, ela chegou a tempo.|Felizmente, funcionou.
+frog|A frog is a small animal with smooth skin and long legs that jumps and lives near water.|The frog jumped.|She saw a frog.|He caught a frog.|O sapo pulou.|Ela viu um sapo.|Ele pegou um sapo.
+gap|A gap is an empty space between two things, or a period of missing time.|There is a gap.|She filled the gap.|He saw a gap.|Há uma lacuna.|Ela preencheu a lacuna.|Ele viu uma abertura.
+goal|A goal is something you want to reach or achieve.|She reached her goal.|He scored a goal.|My goal is clear.|Ela alcançou a meta dela.|Ele fez um gol.|Minha meta é clara.
+god|A god is a divine being that people worship, and the capitalized word names the one worshiped by Christians.|She believes in god.|He prayed to god.|God is great.|Ela acredita em Deus.|Ele rezou para Deus.|Deus é grande.
+gold|Gold is a valuable yellow metal used for jewelry and money, or its color.|She wore gold.|He found gold.|The ring is gold.|Ela usou ouro.|Ele achou ouro.|O anel é de ouro.
+gun|A gun is a weapon that shoots bullets and can hurt or kill.|He has a gun.|She saw a gun.|The gun is loaded.|Ele tem uma arma.|Ela viu uma arma.|A arma está carregada.
+happily|If something is done happily, it is done in a happy way.|She smiled happily.|He worked happily.|They lived happily.|Ela sorriu feliz.|Ele trabalhou feliz.|Eles viveram felizes.
+height|Height is how tall someone or something is, measured upward.|The wall is high in height.|She measured her height.|What is the height?|O muro é alto.|Ela mediu a altura dela.|Qual é a altura?
+hero|A hero is a person who does brave or great things, or the main character of a story.|She is my hero.|He is a hero.|The hero saved us.|Ela é minha heroína.|Ele é um herói.|O herói nos salvou.
+herself|You use herself when the woman or girl already mentioned is also the one the action affects.|She did it herself.|She hurt herself.|She bought herself a gift.|Ela fez sozinha.|Ela se machucou.|Ela comprou um presente para si.
+hold|If you hold something, you keep it in your hand or arms.|Hold the baby.|She held my hand.|He held it tight.|Segure o bebê.|Ela segurou minha mão.|Ele segurou firme.
+human|A human is a person, a being like all of us.|We are human.|She is human.|He is a human.|Somos humanos.|Ela é humana.|Ele é um humano.
+identify|If you identify someone or something, you say who or what they are.|She identified the man.|He identified the bird.|I identified it.|Ela identificou o homem.|Ele identificou o pássaro.|Eu identifiquei.
+illness|An illness is a sickness, a condition that makes the body work badly.|She has an illness.|He fought the illness.|The illness is gone.|Ela tem uma doença.|Ele lutou contra a doença.|A doença passou.
+included|Something that is included is put in with the others, as part of the group.|Dessert is included.|She was included.|He felt included.|A sobremesa está incluída.|Ela foi incluída.|Ele se sentiu incluído.
+including|You use including to mean with the named thing inside the group.|Everyone came, including me.|She bought books, including this.|He invited all, including us.|Todos vieram, inclusive eu.|Ela comprou livros, inclusive este.|Ele convidou todos, inclusive nós.
+increase|If something increases, it becomes more, or you make it more.|She increased the price.|He increased speed.|The cost increased.|Ela aumentou o preço.|Ele aumentou a velocidade.|O custo aumentou.
+incredible|Something that is incredible is very amazing, hard to believe.|It is incredible.|She is incredible.|He did an incredible job.|É incrível.|Ela é incrível.|Ele fez um trabalho incrível.
+independent|Someone or something that is independent is free, not controlled by others.|She is independent.|He is independent.|They are independent.|Ela é independente.|Ele é independente.|Eles são independentes.
+individual|An individual is one single person or thing, alone and separate.|Each individual matters.|She is an individual.|He is an individual.|Cada indivíduo importa.|Ela é um indivíduo.|Ele é um indivíduo.
+industry|Industry is the making of things in factories, or one kind of business.|She works in industry.|He is in the car industry.|The industry is big.|Ela trabalha na indústria.|Ele trabalha na indústria automobilística.|A indústria é grande.
+informal|Something that is informal is not formal, is relaxed and casual.|It is an informal party.|She gave an informal talk.|He dressed informal.|É uma festa informal.|Ela deu uma palestra informal.|Ele se vestiu informalmente.
+inside|You use inside to mean in the middle of something, not outside it.|Come inside.|She is inside.|He went inside.|Entre.|Ela está dentro.|Ele entrou.
+instruction|An instruction is words that tell you what to do or how to do it.|Read the instruction.|She gave an instruction.|He followed the instruction.|Leia a instrução.|Ela deu uma instrução.|Ele seguiu a instrução.
+instructor|An instructor is a person who teaches a skill or a sport.|She is an instructor.|He hired an instructor.|The instructor helped.|Ela é instrutora.|Ele contratou um instrutor.|O instrutor ajudou.
+intelligent|Someone who is intelligent is very smart and learns easily.|She is intelligent.|He is an intelligent man.|The dolphin is very intelligent.|Ela é inteligente.|Ele é um homem inteligente.|O golfinho é muito inteligente.
+international|Something that is international is between or about many countries.|It is an international flight.|She has an international job.|He works international.|É um voo internacional.|Ela tem um emprego internacional.|Ele trabalha internacionalmente.
+invention|An invention is a new thing that someone made for the first time.|It is a great invention.|She made an invention.|He saw the invention.|É uma grande invenção.|Ela fez uma invenção.|Ele viu a invenção.
+invite|If you invite someone, you ask them to come to an event or place.|Invite her.|She invited us.|He invited me.|Convide ela.|Ela nos convidou.|Ele me convidou.
+involve|If something involves you, it includes you or takes part of your time.|It involves work.|She involved herself.|He involved the team.|Envolve trabalho.|Ela se envolveu.|Ele envolveu o time.
+itself|You use itself when the thing already mentioned is also the one the action affects.|It is itself.|She hurt itself.|He saw itself.|É por si só.|Ela se machucou.|Ele se viu.
+jam|Jam is a sweet spread made from cooked fruit and sugar, or a crowded stuck situation.|She put jam on bread.|I like jam.|He made jam.|Ela passou geleia no pão.|Gosto de geleia.|Ele fez geleia.
+jewellery|Jewellery is the rings, necklaces, and other pretty things worn on the body.|She wears jewellery.|He bought jewellery.|The jewellery is gold.|Ela usa joias.|Ele comprou joias.|As joias são de ouro.
+joke|A joke is something funny said or done to make people laugh.|She told a joke.|He laughed at the joke.|It was a joke.|Ela contou uma piada.|Ele riu da piada.|Era uma piada.
+kid|A kid is an informal word for a child, or a young goat.|The kid played.|She has a kid.|He is a kid.|A criança brincou.|Ela tem um filho.|Ele é uma criança.
+king|A king is a man who rules a country by birth.|The king ruled.|She saw the king.|He is the king.|O rei governou.|Ela viu o rei.|Ele é o rei.
+knife|A knife is a tool with a sharp edge used for cutting.|Use a knife.|She cut with a knife.|He sharpened the knife.|Use uma faca.|Ela cortou com uma faca.|Ele afiou a faca.
+knock|If you knock, you hit on a door to make people hear you.|Knock on the door.|She knocked twice.|He knocked.|Bata na porta.|Ela bateu duas vezes.|Ele bateu.
+lady|A lady is a polite word for a woman, often a formal one.|She is a lady.|He is a gentleman.|The lady smiled.|Ela é uma dama.|Ele é um cavalheiro.|A dama sorriu.
+lamp|A lamp is a light in a room that uses electricity.|Turn on the lamp.|She bought a lamp.|The lamp is on.|Ligue a luminária.|Ela comprou uma luminária.|A luminária está ligada.
+laughter|Laughter is the happy sound people make when they laugh.|She heard laughter.|He filled the room with laughter.|Laughter is good.|Ela ouviu risadas.|Ele encheu a sala de risadas.|Rir faz bem.
+law|A law is a rule made by the government that everyone must follow.|It is the law.|She follows the law.|He broke the law.|É a lei.|Ela segue a lei.|Ele infringiu a lei.
+lazy|Someone who is lazy does not want to work or move.|He is lazy.|She is lazy.|Do not be lazy.|Ele é preguiçoso.|Ela é preguiçosa.|Não seja preguiçoso.
+leader|A leader is a person who leads or guides a group.|She is the leader.|He is a good leader.|The leader spoke.|Ela é a líder.|Ele é um bom líder.|O líder falou.
+learning|Learning is the activity of getting knowledge or a new skill.|She loves learning.|He is learning.|Learning is fun.|Ela adora aprender.|Ele está aprendendo.|Aprender é divertido.
+least|You use least to mean the smallest amount or the smallest degree.|At least try.|She did the least.|He has the least.|Pelo menos tente.|Ela fez o mínimo.|Ele tem menos.
+lecture|A lecture is a talk given to students or a group to teach them.|She gave a lecture.|He attended a lecture.|The lecture was long.|Ela deu uma palestra.|Ele assistiu a uma palestra.|A palestra foi longa.
+lemon|A lemon is a sour yellow fruit used for juice and flavor.|She squeezed a lemon.|I like lemon.|He cut a lemon.|Ela espremeu um limão.|Gosto de limão.|Ele cortou um limão.
+less|You use less to mean a smaller amount of something.|I want less.|She has less time.|He ate less.|Quero menos.|Ela tem menos tempo.|Ele comeu menos.
+level|A level is a height, a stage, or a position in a scale.|The water is at a high level.|She reached a level.|He is at level two.|A água está num nível alto.|Ela alcançou um nível.|Ele está no nível dois.
+likely|Something that is likely will probably happen or is probably true.|It is likely to rain.|She is likely to come.|He is likely right.|Provavelmente vai chover.|Ela provavelmente vai vir.|Ele provavelmente está certo.
+link|A link is a connection between things, and the verb means to connect them.|Click the link.|She linked them.|He found a link.|Clique no link.|Ela conectou eles.|Ele achou um link.
+listener|A listener is a person who listens to someone or something.|She is a listener.|He is a good listener.|The listener heard.|Ela é ouvinte.|Ele é um bom ouvinte.|O ouvinte escutou.
+lorry|A lorry is a big truck used to carry goods on roads.|The lorry carried goods.|She saw a lorry.|He drove a lorry.|O caminhão carregou mercadorias.|Ela viu um caminhão.|Ele dirigiu um caminhão.
+loudly|If something is done loudly, it is done with a lot of sound.|She spoke loudly.|He laughed loudly.|They sang loudly.|Ela falou alto.|Ele riu alto.|Eles cantaram alto.
+lovely|Someone or something that is lovely is very nice and pleasant.|She is lovely.|It is a lovely day.|He has a lovely garden.|Ela é adorável.|É um dia lindo.|Ele tem um jardim lindo.
+low|Something that is low is not high, near the ground or at a small level.|The price is low.|She bent low.|He kept it low.|O preço está baixo.|Ela se abaixou.|Ele deixou baixo.
+lucky|Someone who is lucky has good luck and good things happen to them.|I am lucky.|She is lucky.|He was lucky.|Tenho sorte.|Ela tem sorte.|Ele teve sorte.
+mail|Mail is the letters and packages sent to you by post.|Check the mail.|She sent mail.|He got mail.|Confira a correspondência.|Ela mandou uma carta.|Ele recebeu correspondência.
+mark|A mark is a spot or sign on something, and the verb means to write on or score something.|Make a mark.|She marked the paper.|He left a mark.|Faça uma marca.|Ela marcou o papel.|Ele deixou uma marca.
+material|Material is cloth or the stuff used to make something.|The material is strong.|She bought material.|He chose material.|O material é resistente.|Ela comprou material.|Ele escolheu material.
+mathematics|Mathematics is the study of numbers, shapes, and amounts of things.|She loves mathematics.|He teaches mathematics.|Mathematics is hard.|Ela adora matemática.|Ele ensina matemática.|Matemática é difícil.
+maths|Maths is the short British form of the word for the study of numbers and shapes.|She is good at maths.|He does maths.|Maths is fun.|Ela é boa em matemática.|Ele faz matemática.|Matemática é divertida.
+media|The media is television, radio, and newspapers considered together as one group.|The media reported it.|She works in media.|He watches media.|A mídia noticiou.|Ela trabalha na mídia.|Ele acompanha a mídia.
+medicine|Medicine is the drugs and treatment used to make sick people well.|Take the medicine.|She needs medicine.|He bought medicine.|Tome o remédio.|Ela precisa de remédio.|Ele comprou remédio.
+memory|Memory is the power to remember, or what you remember.|She has a good memory.|He lost his memory.|My memory is strong.|Ela tem boa memória.|Ele perdeu a memória.|Minha memória é boa.
+mention|If you mention something, you say it or talk about it briefly.|Did she mention it?|He mentioned you.|I mentioned it.|Ela mencionou?|Ele mencionou você.|Eu mencionei.
+metal|Metal is a hard material like iron, gold, or steel.|The box is metal.|She used metal.|He found metal.|A caixa é de metal.|Ela usou metal.|Ele achou metal.
+method|A method is a planned way of doing something correctly.|Use this method.|She taught a method.|He tried a method.|Use este método.|Ela ensinou um método.|Ele tentou um método.
+middle|The middle is the center part of something, not the edges.|Sit in the middle.|She stood in the middle.|He is in the middle.|Sente no meio.|Ela ficou no meio.|Ele está no meio.
+mind|Your mind is your brain and thoughts, and the verb means to care or object.|I changed my mind.|She has a good mind.|He lost his mind.|Mudei de ideia.|Ela tem uma boa mente.|Ele enlouqueceu.
+mobile|Something that is mobile can move or be carried easily.|She is mobile.|He has a mobile phone.|It is mobile.|Ela é móvel.|Ele tem um celular.|É móvel.
+monkey|A monkey is a smart animal with hands and a long tail that climbs trees.|The monkey ate a banana.|She saw a monkey.|He has a monkey.|O macaco comeu uma banana.|Ela viu um macaco.|Ele tem um macaco.
+moon|The moon is the bright round thing in the night sky that goes around the Earth.|Look at the moon.|The moon is full.|She saw the moon.|Olhe a lua.|A lua está cheia.|Ela viu a lua.
+mostly|You use mostly to mean most of the time or for the greatest part.|She is mostly happy.|He is mostly right.|It is mostly true.|Ela está feliz na maior parte do tempo.|Ele está certo na maioria.|É verdade em grande parte.
+motorcycle|A motorcycle is a two-wheeled vehicle with an engine, like a motorbike.|She rode a motorcycle.|He bought a motorcycle.|The motorcycle is fast.|Ela andou de moto.|Ele comprou uma moto.|A moto é rápida.
+musical|Something that is musical is about music, or a show with songs.|She has a musical talent.|He is musical.|It is a musical show.|Ela tem talento musical.|Ele é musical.|É um show musical.
+narrow|Something that is narrow is not wide, thin from side to side.|The road is narrow.|She went through a narrow gap.|He is narrow.|A estrada é estreita.|Ela passou por uma abertura estreita.|Ele é estreito.
+nature|Nature is the world of plants, animals, mountains, and rivers.|She loves nature.|He walked in nature.|Nature is beautiful.|Ela adora a natureza.|Ele caminhou na natureza.|A natureza é linda.
+neck|Your neck is the part of your body between your head and your body.|My neck hurts.|She has a long neck.|He touched his neck.|Meu pescoço dói.|Ela tem o pescoço longo.|Ele tocou o pescoço dele.
+neither|You use neither to mean not one and not the other of two.|Neither of them came.|She did not either.|He chose neither.|Nenhum dos dois veio.|Ela também não fez.|Ele não escolheu nenhum.
+noisy|Something that is noisy makes a lot of loud sound.|The kids are noisy.|She is noisy.|It is noisy.|As crianças são barulhentas.|Ela é barulhenta.|É barulhento.
+normal|Something that is normal is usual and ordinary, nothing special.|It is normal.|She is a normal person.|He is normal.|É normal.|Ela é uma pessoa normal.|Ele é normal.
+normally|You use normally to mean usually or in the normal way.|She normally walks.|He normally eats lunch.|I normally sleep early.|Ela normalmente caminha.|Ele normalmente almoça.|Eu normalmente durmo cedo.
+novel|A novel is a long story written in a book.|She wrote a novel.|He read a novel.|The novel is good.|Ela escreveu um romance.|Ele leu um romance.|O romance é bom.
+nowhere|Nowhere means not in any place, not anywhere at all.|She is nowhere.|He went nowhere.|I found it nowhere.|Ela não está em lugar nenhum.|Ele não foi a lugar nenhum.|Não achei em lugar nenhum.
+nut|A nut is a hard dry seed inside a shell, like an almond or a walnut.|She ate a nut.|He cracked a nut.|The nut is small.|Ela comeu uma castanha.|Ele quebrou uma castanha.|A castanha é pequena.
+officer|An officer is a person with an official job in the police, the army, or a company.|She is an officer.|He is a police officer.|The officer helped.|Ela é oficial.|Ele é policial.|O oficial ajudou.
+onto|You use onto to mean to a place on top of something.|Jump onto the bed.|She climbed onto the rock.|He put it onto the table.|Pule na cama.|Ela subiu na pedra.|Ele pôs na mesa.
+option|An option is a choice you can make between possibilities.|You have an option.|She chose an option.|He gave an option.|Você tem uma opção.|Ela escolheu uma opção.|Ele deu uma opção.
+ordinary|Something that is ordinary is normal, nothing special or unusual.|It is an ordinary day.|She is ordinary.|He is an ordinary man.|É um dia comum.|Ela é comum.|Ele é um homem comum.
+organization|An organization is a group of people formed for a purpose.|She works for an organization.|He joined an organization.|The organization helps.|Ela trabalha numa organização.|Ele entrou numa organização.|A organização ajuda.
+organize|If you organize things, you arrange them in order or plan an event.|Organize your desk.|She organized the party.|He organized the files.|Organize sua mesa.|Ela organizou a festa.|Ele organizou os arquivos.
+owner|An owner is the person who owns something, to whom it belongs.|She is the owner.|He is the owner of the shop.|The owner came.|Ela é a dona.|Ele é o dono da loja.|O dono veio.
+palace|A palace is a very large and beautiful house for a king, queen, or ruler.|The queen lives in a palace.|She visited the palace.|He saw the palace.|A rainha mora num palácio.|Ela visitou o palácio.|Ele viu o palácio.
+particular|Something that is particular is specific or special, not general.|This particular book is good.|She has a particular taste.|He is particular.|Este livro em particular é bom.|Ela tem um gosto particular.|Ele é exigente.
+pattern|A pattern is a design that repeats, like stripes or flowers on cloth.|She saw a pattern.|He made a pattern.|The pattern is nice.|Ela viu um padrão.|Ele fez um padrão.|O padrão é bonito.
+peace|Peace is the state of no war or fighting, or quiet calm.|We want peace.|She felt peace.|He made peace.|Queremos paz.|Ela sentiu paz.|Ele fez as pazes.
+perform|If you perform, you do a show for people or carry out a task.|She performed on stage.|He performed the task.|They performed.|Ela se apresentou no palco.|Ele executou a tarefa.|Eles se apresentaram.
+permission|Permission is allowing something, saying it is OK to do.|Ask for permission.|She gave permission.|He got permission.|Peça permissão.|Ela deu permissão.|Ele conseguiu permissão.
+pet|A pet is an animal you keep at home for company.|She has a pet.|He is a pet lover.|The pet is cute.|Ela tem um bichinho de estimação.|Ele adora animais de estimação.|O bichinho de estimação é fofo.
+physics|Physics is the science that studies energy, matter, and how things move.|She studies physics.|He likes physics.|Physics is hard.|Ela estuda física.|Ele gosta de física.|Física é difícil.
+pilot|A pilot is a person whose job is to fly a plane.|She is a pilot.|He is a pilot.|The pilot flew.|Ela é piloto.|Ele é piloto.|O piloto voou.
+plate|A plate is a flat round dish for eating from.|Put food on the plate.|She washed the plate.|He used a plate.|Ponha comida no prato.|Ela lavou o prato.|Ele usou um prato.
+pleased|Someone who is pleased is happy with something that happened.|She is pleased.|He is pleased with the gift.|I am pleased.|Ela está satisfeita.|Ele está feliz com o presente.|Estou satisfeito.
+pop|Pop is a kind of popular music, or a short sharp sound.|She likes pop music.|He heard a pop.|The balloon popped.|Ela gosta de música pop.|Ele ouviu um estalo.|O balão estourou.
+possession|A possession is something that you own and keep as yours.|She lost a possession.|He has a possession.|It is my possession.|Ela perdeu uma posse.|Ele tem um bem.|É minha posse.
+possibility|A possibility is a chance that something may happen or be true.|There is a possibility.|She saw a possibility.|He is a possibility.|Há uma possibilidade.|Ela viu uma possibilidade.|Ele é uma possibilidade.
+prison|A prison is a place where criminals are locked in.|He went to prison.|She is in prison.|The prison is big.|Ele foi para a prisão.|Ela está na prisão.|A prisão é grande.
+process|A process is the set of steps for doing or making something.|Learn the process.|She followed the process.|He started the process.|Aprenda o processo.|Ela seguiu o processo.|Ele começou o processo.
+professional|Someone who is professional works for money in a job or sport, or is very skilled.|She is a professional.|He is a professional player.|It is professional.|Ela é profissional.|Ele é um jogador profissional.|É profissional.
+progress|Progress is moving forward, getting better or closer to a goal.|She made progress.|He tracked progress.|The progress is slow.|Ela progrediu.|Ele acompanhou o progresso.|O progresso é lento.
+promise|A promise is a strong statement that you will do something.|She made a promise.|He kept his promise.|I promise.|Ela fez uma promessa.|Ele cumpriu a promessa dele.|Eu prometo.
+provide|If you provide something, you give or supply what is needed.|She provided food.|He provided help.|They provided water.|Ela forneceu comida.|Ele forneceu ajuda.|Eles forneceram água.
+pub|A pub is a place where people meet to drink and talk.|They met at the pub.|She went to the pub.|He opened a pub.|Eles se encontraram no pub.|Ela foi ao pub.|Ele abriu um pub.
+public|Something that is public is for everyone, or open to all people.|The park is public.|She spoke in public.|He is a public figure.|O parque é público.|Ela falou em público.|Ele é uma figura pública.
+quality|Quality is how good or bad something is, its level of value.|The quality is good.|She has quality.|He checked the quality.|A qualidade é boa.|Ela tem qualidade.|Ele conferiu a qualidade.
+rather|You use rather to mean more exactly, or instead of something else.|I would rather go.|She rather likes it.|He is rather tall.|Eu prefiro ir.|Ela gosta bastante.|Ele é meio alto.
+recent|Something that is recent happened not long ago, a short time before now.|She saw a recent photo.|He gave a recent report.|It is recent.|Ela viu uma foto recente.|Ele deu um relatório recente.|É recente.
+reception|A reception is a welcome party, or the desk where visitors are greeted.|The reception was warm.|She stood at reception.|He called reception.|A recepção foi calorosa.|Ela ficou na recepção.|Ele ligou para a recepção.
+recognize|If you recognize someone or something, you know them from before.|I recognize you.|She recognized him.|He recognized the song.|Eu reconheço você.|Ela reconheceu ele.|Ele reconheceu a música.
+recording|A recording is a saved sound or video that can be played back.|She made a recording.|He played the recording.|The recording is clear.|Ela fez uma gravação.|Ele tocou a gravação.|A gravação está clara.
+refer|If you refer to something, you point to it, or you send someone to it.|She referred to the book.|He referred me.|I referred to it.|Ela se referiu ao livro.|Ele me encaminhou.|Eu me referi a isso.
+region|A region is an area of land, part of a country or the world.|The region is large.|She lives in the region.|He visited the region.|A região é grande.|Ela mora na região.|Ele visitou a região.
+relationship|A relationship is the way two people or things are connected or feel about each other.|They have a relationship.|She is in a relationship.|He values the relationship.|Eles têm um relacionamento.|Ela está num relacionamento.|Ele valoriza o relacionamento.
+repair|If you repair something, you fix it when it is broken.|She repaired the car.|He made a repair.|I repaired it.|Ela consertou o carro.|Ele fez um reparo.|Eu consertei.
+replace|If you replace something, you put a new or different one in its place.|She replaced the bulb.|He replaced the old one.|I replaced it.|Ela trocou a lâmpada.|Ele trocou o antigo.|Eu troquei.
+researcher|A researcher is a person who does research, careful study to find facts.|She is a researcher.|He is a good researcher.|The researcher worked.|Ela é pesquisadora.|Ele é um bom pesquisador.|O pesquisador trabalhou.
+respond|If you respond, you answer what was said or done.|She responded quickly.|He responded to me.|I responded.|Ela respondeu rápido.|Ele me respondeu.|Eu respondi.
+ring|A ring is a circle or a piece of jewelry for a finger, and the verb means to make a sound.|She wore a ring.|He rang the bell.|I rang the phone.|Ela usou um anel.|Ele tocou o sino.|Liguei no telefone.
+rise|If something rises, it goes up, and a rise is an increase.|The sun will rise.|She rose early.|He saw a rise.|O sol vai nascer.|Ela levantou cedo.|Ele viu um aumento.
+running|Running is the activity or sport of moving fast on foot.|She loves running.|He is running.|Running is good.|Ela adora correr.|Ele está correndo.|Correr faz bem.
+sadly|You use sadly to mean in a sad way, or unfortunately.|She cried sadly.|He looked sadly.|I sighed sadly.|Ela chorou triste.|Ele olhou triste.|Suspirei triste.
+sailing|Sailing is the activity of traveling on water in a boat with sails.|She went sailing.|He loves sailing.|Sailing is fun.|Ela foi velejar.|Ele adora velejar.|Velejar é divertido.
+sale|A sale is when things are sold at a lower price, or the act of selling.|The sale is today.|She found a sale.|He put it on sale.|A liquidação é hoje.|Ela achou uma promoção.|Ele pôs em promoção.
+scary|Something that is scary makes you feel afraid or frightened.|The movie is scary.|She is scared.|He told a scary story.|O filme é assustador.|Ela está com medo.|Ele contou uma história assustadora.
+screen|A screen is the flat display on a phone, computer, or TV.|Look at the screen.|She has a big screen.|He touched the screen.|Olhe a tela.|Ela tem uma tela grande.|Ele tocou a tela.
+season|A season is a time of the year, like summer or winter.|Summer is a season.|She loves this season.|He worked all season.|O verão é uma estação.|Ela adora esta estação.|Ele trabalhou a temporada toda.
+secondly|You use secondly to introduce the second point in a list.|Secondly, I agree.|She said secondly.|He went secondly.|Em segundo lugar, concordo.|Ela disse em segundo lugar.|Ele foi em segundo.
+secret|A secret is something that is not told to others.|It is a secret.|She has a secret.|He told a secret.|É um segredo.|Ela tem um segredo.|Ele contou um segredo.
+sense|A sense is one of the five ways to feel the world, like sight or smell, or the meaning of a word.|She has a good sense.|He lost his sense.|I sensed it.|Ela tem bom senso.|Ele perdeu o sentido.|Eu senti.
+separate|Things that are separate are apart, not together, and the verb means to keep them apart.|They are separate.|She is separate.|He kept them separate.|Eles estão separados.|Ela está separada.|Ele manteve separados.
+serve|If you serve, you give food to people, or you work for someone or something.|She served dinner.|He served the country.|They served us.|Ela serviu o jantar.|Ele serviu o país.|Eles nos serviram.
+sheet|A sheet is a large cloth for a bed, or a piece of paper.|She changed the sheet.|He wrote on a sheet.|The sheet is clean.|Ela trocou o lençol.|Ele escreveu numa folha.|O lençol está limpo.
+ship|A ship is a large boat that carries people or goods on the sea.|The ship sailed.|She boarded the ship.|He worked on the ship.|O navio navegou.|Ela embarcou no navio.|Ele trabalhou no navio.
+shoulder|Your shoulder is the joint at the top of your arm, where the arm meets the body.|My shoulder hurts.|She has a sore shoulder.|He shrugged his shoulder.|Meu ombro dói.|Ela está com o ombro dolorido.|Ele deu de ombros.
+since|You use since to mean from a time until now, or because.|I have known her since 2010.|She has been here since morning.|He left since then.|Conheço ela desde 2010.|Ela está aqui desde a manhã.|Ele saiu desde então.
+singing|Singing is the activity of making music with your voice.|She loves singing.|He is singing.|I heard singing.|Ela adora cantar.|Ele está cantando.|Ouvi canto.
+single|Something that is single is only one, and the word also describes a person who is not married.|She is single.|He is a single man.|It is a single room.|Ela é solteira.|Ele é um homem solteiro.|É um quarto individual.
+site|A site is a place where something is or happens, or a website.|She visited the site.|He built a site.|The site is old.|Ela visitou o local.|Ele construiu um site.|O local é antigo.
+size|The size of something is how big or small it is.|What size is it?|She is a small size.|He has a big size.|Qual é o tamanho?|Ela veste tamanho pequeno.|Ele veste tamanho grande.
+ski|If you ski, you move over snow on long thin pieces of wood or plastic.|She can ski.|He skied down.|I ski often.|Ela sabe esquiar.|Ele esquiou para baixo.|Esquio com frequência.
+skiing|Skiing is the sport of moving over snow on skis.|She loves skiing.|He went skiing.|Skiing is fun.|Ela adora esquiar.|Ele foi esquiar.|Esquiar é divertido.
+skin|Your skin is the outside covering of your whole body.|She has soft skin.|He has dark skin.|My skin is dry.|Ela tem a pele macia.|Ele tem a pele escura.|Minha pele está seca.
+slowly|If something is done slowly, it is done in a slow way.|She walked slowly.|He drove slowly.|I spoke slowly.|Ela andou devagar.|Ele dirigiu devagar.|Falei devagar.
+smartphone|A smartphone is a phone with computer power, like a small computer.|She has a smartphone.|He bought a smartphone.|The smartphone is new.|Ela tem um smartphone.|Ele comprou um smartphone.|O smartphone é novo.
+smell|A smell is a thing your nose can sense, and the verb means to notice it with your nose.|I smell smoke.|The flowers have a good smell.|He smells bad.|Sinto cheiro de fumaça.|As flores têm um cheiro bom.|Ele cheira mal.
+smoke|Smoke is the gray air that comes from a fire, and the verb means to use tobacco.|I see smoke.|She does not smoke.|He blew smoke.|Vejo fumaça.|Ela não fuma.|Ele soltou fumaça.
+smoking|Smoking is the activity or habit of using tobacco like cigarettes.|Smoking is bad.|She quit smoking.|He is smoking.|Fumar faz mal.|Ela parou de fumar.|Ele está fumando.
+soap|Soap is a substance, like a bar, used for washing.|Wash with soap.|She bought soap.|The soap is white.|Lave com sabão.|Ela comprou sabão.|O sabão é branco.
+social|Something that is social is about people living together, or friendly activity.|She is social.|He is a social person.|It is a social event.|Ela é sociável.|Ele é uma pessoa sociável.|É um evento social.
+sock|A sock is a soft covering for the foot, worn inside a shoe.|She wore a sock.|He lost a sock.|The sock is warm.|Ela usou uma meia.|Ele perdeu uma meia.|A meia é quentinha.
+soft|Something that is soft is not hard, easy to press.|The pillow is soft.|She has soft skin.|He is soft.|O travesseiro é macio.|Ela tem a pele macia.|Ele é mole.
+soldier|A soldier is a person in the army who fights for the country.|He is a soldier.|She is a soldier.|The soldier fought.|Ele é soldado.|Ela é soldado.|O soldado lutou.
+solve|If you solve a problem, you find the answer or the way to fix it.|Solve the problem.|She solved it.|He solved the puzzle.|Resolva o problema.|Ela resolveu.|Ele resolveu o enigma.
+speech|A speech is a talk given to a group of people.|She gave a speech.|He heard a speech.|The speech was good.|Ela fez um discurso.|Ele ouviu um discurso.|O discurso foi bom.
+spoon|A spoon is a tool for eating and stirring food.|Use a spoon.|She ate with a spoon.|He stirred with a spoon.|Use uma colher.|Ela comeu com colher.|Ele mexeu com uma colher.
+stomach|Your stomach is the part of your body where food is digested.|My stomach hurts.|She has a full stomach.|He felt pain in his stomach.|Minha barriga dói.|Ela está de barriga cheia.|Ele sentiu dor no estômago.
+storm|A storm is very bad weather with strong wind and rain or snow.|The storm came.|She feared the storm.|He saw the storm.|A tempestade chegou.|Ela temeu a tempestade.|Ele viu a tempestade.
+straight|Something that is straight is not curved or bent in any way.|Draw a straight line.|She went straight.|The road is long and straight.|Desenhe uma linha reta.|Ela foi direto.|A estrada é longa e reta.
+strange|Something that is strange is not normal or is hard to explain.|That is strange.|She heard a strange sound.|He is strange.|Isso é estranho.|Ela ouviu um som estranho.|Ele é estranho.
+stupid|Someone or something that is stupid is not smart at all.|That is stupid.|She felt stupid.|He is not stupid.|Isso é bobo.|Ela se sentiu burra.|Ele não é burro.
+suddenly|You use suddenly to mean quickly and without any warning.|She suddenly stopped.|He suddenly left.|It suddenly rained.|Ela parou de repente.|Ele saiu de repente.|Choveu de repente.
+suggestion|A suggestion is an idea offered for someone to think about.|She gave a suggestion.|He took a suggestion.|I have a suggestion.|Ela deu uma sugestão.|Ele aceitou uma sugestão.|Tenho uma sugestão.
+surprised|Someone who is surprised feels that something unexpected happened just now.|I am surprised.|She was surprised.|He looked surprised.|Estou surpreso.|Ela ficou surpresa.|Ele parecia surpreso.
+surprising|Something that is surprising causes surprise; it is quite unexpected.|It is surprising.|She had a surprising result.|He made a surprising move.|É surpreendente.|Ela teve um resultado surpreendente.|Ele fez uma jogada surpreendente.
+survey|A survey is a set of questions asked to many people, or a careful look at land.|She took a survey.|He answered a survey.|The survey is short.|Ela respondeu a uma pesquisa.|Ele respondeu uma pesquisa.|A pesquisa é curta.
+symbol|A symbol is a sign or picture that stands for something.|The dove is a symbol.|She drew a symbol.|He used a symbol.|A pomba é um símbolo.|Ela desenhou um símbolo.|Ele usou um símbolo.
+system|A system is a set of parts that work together as one whole.|The system is down.|She built a system.|He fixed the system.|O sistema está fora do ar.|Ela construiu um sistema.|Ele consertou o sistema.
+tablet|A tablet is a small pill of medicine, or a flat touch-screen computer.|Take the tablet.|She bought a tablet.|He used a tablet.|Tome o comprimido.|Ela comprou um tablet.|Ele usou um tablet.
+task|A task is a piece of work that must be done.|Do the task.|She finished the task.|He gave a task.|Faça a tarefa.|Ela terminou a tarefa.|Ele deu uma tarefa.
+teaching|Teaching is the work or activity of helping students learn.|She loves teaching.|He is teaching.|Teaching is hard.|Ela adora ensinar.|Ele está ensinando.|Ensinar é difícil.
+teenage|Someone who is teenage is between thirteen and nineteen years old.|She is a teenage girl.|He has a teenage son.|The teenage years go fast.|Ela é uma adolescente.|Ele tem um filho adolescente.|Os anos de adolescência passam rápido.
+term|A term is a word with a special meaning, or a period of time.|What does the term mean?|She used a term.|He served a term.|O que significa o termo?|Ela usou um termo.|Ele cumpriu um mandato.
+themselves|You use themselves when the people or things already mentioned are also the ones the action affects.|They did it themselves.|They bought themselves gifts.|They are themselves.|Eles fizeram sozinhos.|Eles compraram presentes para si.|Eles são eles mesmos.
+thick|Something that is thick is not thin, wide from one side to the other.|The book is thick.|She has thick hair.|He cut a thick slice.|O livro é grosso.|Ela tem cabelo volumoso.|Ele cortou uma fatia grossa.
+thin|Something that is thin is not thick, narrow from one side to the other.|She is thin.|He is a thin man.|The paper is thin.|Ela é magra.|Ele é um homem magro.|O papel é fino.
+thinking|Thinking is the activity of using your mind to consider things.|She is thinking.|He loves thinking.|I am thinking.|Ela está pensando.|Ele adora pensar.|Estou pensando.
+tie|If you tie something, you fasten it with a knot, or the score ends equal.|She tied a bow.|He wore a tie.|The game ended in a tie.|Ela amarrou um laço.|Ele usou uma gravata.|O jogo terminou empatado.
+tool|A tool is a thing you use to do a job, like a hammer.|Use a tool.|She bought a tool.|He needs a tool.|Use uma ferramenta.|Ela comprou uma ferramenta.|Ele precisa de uma ferramenta.
+top|The top is the highest part or the highest place of something.|Go to the top.|She is on top.|He reached the top.|Vá até o topo.|Ela está no topo.|Ele chegou ao topo.
+touch|If you touch something, you feel it with your hand or another part of your body.|Touch the screen.|She felt a touch.|He touched it.|Toque na tela.|Ela sentiu um toque.|Ele tocou.
+tour|A tour is a trip around a place to see it.|We took a tour.|She gave a tour.|He went on a tour.|Fizemos um passeio guiado.|Ela fez um tour guiado.|Ele fez um tour.
+tourism|Tourism is the business or activity of traveling for fun.|Tourism is big here.|She works in tourism.|He studied tourism.|O turismo é grande aqui.|Ela trabalha com turismo.|Ele estudou turismo.
+towards|You use towards to mean in the direction of something.|Walk towards me.|She moved towards him.|He came towards us.|Caminhe na minha direção.|Ela foi na direção dele.|Ele veio na nossa direção.
+traditional|Something that is traditional follows old ways passed down over time.|It is traditional.|She wore traditional dress.|He is traditional.|É tradicional.|Ela usou roupa tradicional.|Ele é tradicional.
+traveller|A traveller is a person who travels from place to place.|She is a traveller.|He is a traveller.|The traveller stopped.|Ela é viajante.|Ele é viajante.|O viajante parou.
+truck|A truck is a large vehicle for carrying goods on roads.|The truck carried goods.|She drove a truck.|He saw a truck.|O caminhão carregou mercadorias.|Ela dirigiu um caminhão.|Ele viu um caminhão.
+twin|A twin is one of two children born at the same time to the same mother.|She has a twin.|He is a twin.|They are twins.|Ela tem uma gêmea.|Ele é gêmeo.|Eles são gêmeos.
+underground|Something that is underground is under the ground, beneath the surface.|The train goes underground.|She walked underground.|It is underground.|O trem passa por baixo da terra.|Ela andou no subterrâneo.|É subterrâneo.
+understanding|Understanding is knowing what something means, or caring about how others feel.|She has understanding.|He showed understanding.|Thank you for understanding.|Ela tem compreensão.|Ele mostrou compreensão.|Obrigado pela compreensão.
+unfortunately|You use unfortunately to mean by bad luck, sadly it happened.|Unfortunately, it rained.|She was unfortunately late.|Unfortunately, the bus was late.|Infelizmente, choveu.|Ela infelizmente se atrasou.|Infelizmente, o ônibus se atrasou.
+unhappy|Someone who is unhappy is not happy, feels sad or miserable.|She is unhappy.|He is unhappy.|They felt unhappy.|Ela está infeliz.|Ele está infeliz.|Eles se sentiram infelizes.
+unit|A unit is one part of a whole, or a standard amount for measuring.|The unit is small.|She measured a unit.|He bought a unit.|A unidade é pequena.|Ela mediu uma unidade.|Ele comprou uma unidade.
+united|Things or people that are united are joined together as one.|We are united.|She is united with us.|They are united.|Estamos unidos.|Ela está unida a nós.|Eles estão unidos.
+unusual|Something that is unusual is not normal or not common.|It is unusual.|She has an unusual name.|He saw something unusual.|É incomum.|Ela tem um nome incomum.|Ele viu algo incomum.
+user|A user is a person who uses a product, app, or service.|She is a user.|He is a new user.|The user clicked.|Ela é usuária.|Ele é um usuário novo.|O usuário clicou.
+van|A van is a vehicle like a small truck used for carrying goods.|She drove a van.|He bought a van.|The van is big.|Ela dirigiu uma van.|Ele comprou uma van.|A van é grande.
+variety|A variety is many different kinds or types of things.|She offers variety.|He likes variety.|There is a variety.|Ela oferece variedade.|Ele gosta de variedade.|Há uma variedade.
+view|The view is what you can see from a place, and the verb means to see or look.|The view is nice.|She has a view.|He viewed it.|A vista é bonita.|Ela tem uma vista.|Ele viu.
+voice|Your voice is the sound you make when you speak.|She has a sweet voice.|He lost his voice.|I heard a voice.|Ela tem uma voz doce.|Ele perdeu a voz.|Ouvi uma voz.
+war|A war is a large fight between countries or armed groups.|The war ended.|She studied the war.|He fought in war.|A guerra acabou.|Ela estudou a guerra.|Ele lutou na guerra.
+washing|Washing is the activity of cleaning things with water and soap.|She did the washing.|He is washing.|The washing is done.|Ela lavou a roupa.|Ele está lavando.|A lavagem está pronta.
+wave|A wave is a moving line of water on the sea, or the gesture of the hand.|A wave hit the boat.|She gave a wave.|He waved at me.|Uma onda bateu no barco.|Ela acenou.|Ele acenou para mim.
+weak|Someone or something that is weak is not strong at all.|He is weak.|She is weak.|The tea is weak.|Ele é fraco.|Ela é fraca.|O chá está fraco.
+wheel|A wheel is a round thing that turns to move a vehicle.|The car has a wheel.|She turned the wheel.|He fixed the wheel.|O carro tem uma roda.|Ela virou o volante.|Ele consertou a roda.
+whole|The whole of something is all of it, every part.|Eat the whole cake.|She read the whole book.|He saw the whole thing.|Coma o bolo inteiro.|Ela leu o livro inteiro.|Ele viu tudo.
+winner|A winner is a person or team that wins a game or prize.|She is a winner.|He is the winner.|The winner smiled.|Ela é uma vencedora.|Ele é o vencedor.|O vencedor sorriu.
+wood|Wood is the hard material from trees used to build and make things.|The table is wood.|She cut wood.|He bought wood.|A mesa é de madeira.|Ela cortou madeira.|Ele comprou madeira.
+working|Working is doing work, being at a job or being in operation.|She is working.|He is a working man.|It is working.|Ela está trabalhando.|Ele é um trabalhador.|Está funcionando.
+worried|Someone who is worried feels bad or nervous about something.|I am worried.|She is worried.|He felt worried.|Estou preocupado.|Ela está preocupada.|Ele ficou preocupado.
+worse|Something that is worse is more bad than something else.|It is worse.|She felt worse.|He did worse.|É pior.|Ela se sentiu pior.|Ele foi pior.
+worst|Something that is worst is the most bad of all.|It is the worst.|She had the worst day.|He is the worst.|É o pior.|Ela teve o pior dia.|Ele é o pior.
+wow|You say wow to show surprise or admiration at something impressive.|Wow, that is big.|Wow, that view looks great.|Wow, look.|Uau, isso é grande.|Uau, essa vista parece ótima.|Uau, olha.
+yours|You use yours to mean the thing that belongs to you.|This is yours.|The book is yours.|It is yours.|Isso é seu.|O livro é seu.|É seu.
+according to|You use this phrase to mean as said by someone or as shown by something.|According to the news, it rained.|She acted according to plan.|Everything went according to schedule.|Segundo o jornal, choveu.|Ela agiu de acordo com o plano.|Tudo correu de acordo com o planejado.
+all right|All right means that something is OK, acceptable, or fine.|It is all right.|She is all right.|That is all right.|Está tudo bem.|Ela está bem.|Tudo bem.
+any more|You use any more to mean no longer, not now.|I do not want any more.|She does not come any more.|He has no more.|Não quero mais.|Ela não vem mais.|Ele não tem mais.
+per cent|Per cent means out of each hundred, a part of a hundred.|It is ten per cent.|She gave fifty per cent.|He saved ten per cent.|É dez por cento.|Ela deu cinquenta por cento.|Ele economizou dez por cento.
+used to|You use this phrase to talk about something that happened before but does not now.|I used to smoke.|She used to live here.|He used to come.|Eu fumava antes.|Ela morava aqui antes.|Ele vinha antes.
 `;

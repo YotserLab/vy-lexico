@@ -82,11 +82,16 @@ export function parseRawEnrichment(raw: string): Map<string, WordEnrichment> {
     const parts = line.split('|');
     if (parts.length < 5) continue;
 
-    const [wordId, definition, ex1, ex2, ex3] = parts.map((part) => part.trim());
+    const [wordId, definition, ex1, ex2, ex3, pt1, pt2, pt3] = parts.map((part) =>
+      part.trim(),
+    );
     if (!wordId || !definition || !ex1 || !ex2 || !ex3) continue;
 
     const id = wordId.toLowerCase();
-    map.set(id, { wordId: id, definition, examples: [ex1, ex2, ex3] });
+    // ENR-R01/ENR-R06: campos 6-8 são a tradução PT opcional das 3 frases
+    const examplesPt =
+      pt1 && pt2 && pt3 ? ([pt1, pt2, pt3] as const) : undefined;
+    map.set(id, { wordId: id, definition, examples: [ex1, ex2, ex3], examplesPt });
   }
   return map;
 }

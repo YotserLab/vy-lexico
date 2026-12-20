@@ -28,6 +28,7 @@ export interface WordEnrichment {
   readonly wordId: string;
   readonly definition: string;
   readonly examples: readonly [string, string, string];
+  readonly examplesPt?: readonly [string, string, string];
 }
 
 /**

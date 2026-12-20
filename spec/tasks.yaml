@@ -277,3 +277,87 @@ T63:
   parallel: true
   files: [src/data/enrichment/advancedEnrichment.ts]
   status: done
+T64:
+  title: "Mask definition until tap in enrichment section"
+  story: ENR-UC02
+  rules: [ENR-R05]
+  files: [src/components/WordEnrichment.tsx]
+  status: done
+T65:
+  title: "Rewrite basic-level definitions as full learner-style sentences"
+  story: ENR-UC01
+  rules: [ENR-R04]
+  depends_on: [T64]
+  parallel: true
+  files: [src/data/enrichment/basicEnrichment.ts]
+  status: done
+T66:
+  title: "Rewrite intermediate-level definitions as full learner-style sentences"
+  story: ENR-UC01
+  rules: [ENR-R04]
+  depends_on: [T64]
+  parallel: true
+  files: [src/data/enrichment/intermediateEnrichment.ts]
+  status: done
+T67:
+  title: "Rewrite advanced-level definitions as full learner-style sentences"
+  story: ENR-UC01
+  rules: [ENR-R04]
+  depends_on: [T64]
+  parallel: true
+  files: [src/data/enrichment/advancedEnrichment.ts]
+  status: done
+T68:
+  title: "Example translation fields in parser + masked PT reveal + Google Translate link"
+  story: ENR-UC02
+  rules: [ENR-R01, ENR-R06]
+  files: [src/domain/types.ts, src/data/dictionaryCatalog.ts, src/components/WordEnrichment.tsx]
+  status: done
+T69:
+  title: "Generate PT translations for basic-level example sentences"
+  story: ENR-UC02
+  rules: [ENR-R01, ENR-R06]
+  depends_on: [T65, T68]
+  parallel: true
+  files: [src/data/enrichment/basicEnrichment.ts]
+  status: done
+T70:
+  title: "Generate PT translations for intermediate-level example sentences"
+  story: ENR-UC02
+  rules: [ENR-R01, ENR-R06]
+  depends_on: [T66, T68]
+  parallel: true
+  files: [src/data/enrichment/intermediateEnrichment.ts]
+  status: done
+T71:
+  title: "Generate PT translations for advanced-level example sentences"
+  story: ENR-UC02
+  rules: [ENR-R01, ENR-R06]
+  depends_on: [T67, T68]
+  parallel: true
+  files: [src/data/enrichment/advancedEnrichment.ts]
+  status: done
+T72:
+  title: "Fix advanced filler/error example sentences and PT translations"
+  story: ENR-UC02
+  rules: [ENR-R04, ENR-R06]
+  depends_on: [T71]
+  parallel: true
+  files: [src/data/enrichment/advancedEnrichment.ts]
+  status: done
+T73:
+  title: "Fix basic broken/fragment example sentences and PT translations"
+  story: ENR-UC02
+  rules: [ENR-R04, ENR-R06]
+  depends_on: [T69]
+  parallel: true
+  files: [src/data/enrichment/basicEnrichment.ts]
+  status: done
+T74:
+  title: "Fix intermediate flagged example sentences and PT translations"
+  story: ENR-UC02
+  rules: [ENR-R04, ENR-R06]
+  depends_on: [T70]
+  parallel: true
+  files: [src/data/enrichment/intermediateEnrichment.ts]
+  status: done
