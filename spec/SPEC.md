@@ -155,17 +155,24 @@
   - Given importância alterada em qualquer visão, when o controle confirma, then uma indicação visual positiva curta aparece no próprio seletor
 
 ## enrichment (ENR) - Definição curta em inglês e 3 frases de exemplo por palavra, geradas em lotes e exibidas no estudo e no dicionário com pronúncia via TTS.
-- **WordEnrichment**: wordId, definition, examples
-- `ENR-R01` Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês (sem tradução PT), armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3; linhas sem os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção.
+- **WordEnrichment**: wordId, definition, examples, examplesPt
+- `ENR-R01` Cada entrada pode ter enriquecimento com uma definição curta em inglês e exatamente 3 frases de exemplo em inglês, armazenado em arquivos raw por nível no formato id|definição|ex1|ex2|ex3, com traduções PT opcionais nos campos 6-8 (id|definição|ex1|ex2|ex3|pt1|pt2|pt3); linhas sem pelo menos os 5 campos ou com id inexistente no catálogo são ignoradas e a entrada sem enriquecimento exibe normalmente sem a seção.
 - `ENR-R02` No card de estudo a seção de enriquecimento aparece logo após a palavra: primeiro a definição em inglês, depois as 3 frases; cada texto tem botão de pronúncia via TTS (/api/tts com fallback do navegador) e não há MP3 pré-gerado.
 - `ENR-R03` O dicionário exibe a mesma seção de enriquecimento da entrada (definição antes das frases, com os mesmos botões TTS) sob demanda na listagem.
-- `ENR-R04` A definição explica a palavra com outros termos em inglês simples adequados ao nível da entrada e as frases são curtas, cotidianas e fáceis de memorizar.
+- `ENR-R04` A definição é uma frase explicativa completa em inglês simples no estilo de learner's dictionary (ex.: 'If you X, you…', 'A/An X is a thing/person that…'), adequada ao nível da entrada e com detalhe de uso suficiente para entender a palavra sem tradução; as frases de exemplo são curtas, cotidianas e fáceis de memorizar.
+- `ENR-R05` A definição começa oculta (mascarada) em todas as superfícies que a exibem e é revelada apenas por toque/clique explícito; as frases de exemplo permanecem visíveis. O estado de revelação não persiste entre navegações. Em modo pt-en não revelado a seção inteira segue oculta conforme ENR-R02.
+- `ENR-R06` Cada frase de exemplo tem tradução em português armazenada como campos 6-8 do raw, exibida oculta sob a frase e revelada por toque/clique explícito (mesmo padrão da definição); cada frase também tem um link que abre o Google Translate com o texto em inglês preenchido. Frase sem tradução armazenada omite apenas o controle de tradução.
 
 **Stories:**
 - `ENR-UC01` [P2] Estudante lê definição em inglês e ouve frases de exemplo ao estudar (ENR-R01, ENR-R02, ENR-R03, ENR-R04)
   - Given entrada com enriquecimento, when o card de estudo abre, then a definição em inglês aparece logo após a palavra, antes das 3 frases de exemplo
   - Given entrada sem enriquecimento, when o card de estudo abre, then nenhuma seção extra é exibida
   - Given frase de exemplo com botão TTS, when o botão é clicado, then a frase é falada em inglês via /api/tts ou fallback do navegador
+- `ENR-UC02` [P2] Estudante toca na definição oculta para ler o significado em inglês (ENR-R05, ENR-R06, ENR-R02, ENR-R03)
+  - Given entrada com enriquecimento, when a seção abre no estudo ou no dicionário, then a definição aparece mascarada e as frases visíveis
+  - Given definição mascarada, when o estudante toca nela, then o texto completo é revelado
+  - Given frase de exemplo com tradução, when o estudante toca no controle de tradução, then a tradução em português aparece sob a frase
+  - Given frase de exemplo, when o link de tradução é clicado, then o Google Translate abre em nova aba com a frase em inglês preenchida
 
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
@@ -288,6 +295,17 @@
 - [x] `T61` Generate basic-level enrichment content (ENR-UC01, P2) [parallel] after T58
 - [x] `T62` Generate intermediate-level enrichment content (ENR-UC01, P2) [parallel] after T58
 - [x] `T63` Generate advanced-level enrichment content (ENR-UC01, P2) [parallel] after T58
+- [x] `T64` Mask definition until tap in enrichment section (ENR-UC02, P2)
+- [x] `T65` Rewrite basic-level definitions as full learner-style sentences (ENR-UC01, P2) [parallel] after T64
+- [x] `T66` Rewrite intermediate-level definitions as full learner-style sentences (ENR-UC01, P2) [parallel] after T64
+- [x] `T67` Rewrite advanced-level definitions as full learner-style sentences (ENR-UC01, P2) [parallel] after T64
+- [x] `T68` Example translation fields in parser + masked PT reveal + Google Translate link (ENR-UC02, P2)
+- [x] `T69` Generate PT translations for basic-level example sentences (ENR-UC02, P2) [parallel] after T65, T68
+- [x] `T70` Generate PT translations for intermediate-level example sentences (ENR-UC02, P2) [parallel] after T66, T68
+- [x] `T71` Generate PT translations for advanced-level example sentences (ENR-UC02, P2) [parallel] after T67, T68
+- [x] `T72` Fix advanced filler/error example sentences and PT translations (ENR-UC02, P2) [parallel] after T71
+- [x] `T73` Fix basic broken/fragment example sentences and PT translations (ENR-UC02, P2) [parallel] after T69
+- [x] `T74` Fix intermediate flagged example sentences and PT translations (ENR-UC02, P2) [parallel] after T70
 
 ## Changelog (features)
 - `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
@@ -295,6 +313,7 @@
 - `003-importance-session-stability` [done] Manter a palavra atual estável ao alterar importância e exibir confirmação visual positiva curta, evitando avanço acidental da sessão. (adds: IMP-R05, IMP-R06)
 - `004-multi-pos` [done] Permitir múltiplas classes gramaticais por entrada (pos como lista ordenada, primária primeiro), id explícito opcional no 4º campo raw para homógrafos (may modal vs May mês) e revisão editorial completa das entradas com classe não marcada na tradução. (adds: LEX-R11, LEX-R12, LEX-R13; changes: LEX-R02, LEX-R03, LEX-R05)
 - `005-word-enrichment` [done] Enriquecer cada entrada com definição curta em inglês e 3 frases de exemplo geradas em lotes por agentes, exibidas no card de estudo e no dicionário com pronúncia via TTS (sem MP3 pré-gerado). (adds: ENR-R01, ENR-R02, ENR-R03, ENR-R04)
+- `006-definition-reveal-rewrite` [done] Definição e traduções de exemplo começam ocultas (reveladas por toque), definições reescritas como frases explicativas completas estilo COBUILD, tradução PT gerada por frase nos campos 6-8 do raw e link Google Translate por frase. (adds: ENR-R05, ENR-R06; changes: ENR-R01, ENR-R04)
 
 ---
 Gate status: OK
