@@ -1,0 +1,346 @@
+{
+  "theme": "cores",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 21,
+  "itemCount": 21,
+  "items": [
+    {
+      "item": "red",
+      "file": "items/red.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        40,
+        221,
+        304,
+        487
+      ],
+      "outputSize": [
+        264,
+        266
+      ]
+    },
+    {
+      "item": "blue",
+      "file": "items/blue.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        303,
+        221,
+        569,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "green",
+      "file": "items/green.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        568,
+        221,
+        834,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "yellow",
+      "file": "items/yellow.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        833,
+        221,
+        1098,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "orange",
+      "file": "items/orange.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1097,
+        221,
+        1362,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "purple",
+      "file": "items/purple.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1361,
+        221,
+        1627,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "pink",
+      "file": "items/pink.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1626,
+        221,
+        1891,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "brown",
+      "file": "items/brown.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1890,
+        221,
+        2156,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "black",
+      "file": "items/black.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        2155,
+        221,
+        2420,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "white",
+      "file": "items/white.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2419,
+        221,
+        2684,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "gray",
+      "file": "items/gray.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2683,
+        221,
+        2948,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "beige",
+      "file": "items/beige.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2947,
+        221,
+        3213,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "cream",
+      "file": "items/cream.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        3212,
+        221,
+        3478,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "light blue",
+      "file": "items/light-blue.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3477,
+        221,
+        3742,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "dark blue",
+      "file": "items/dark-blue.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3741,
+        221,
+        4006,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "light green",
+      "file": "items/light-green.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        4005,
+        221,
+        4271,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "dark green",
+      "file": "items/dark-green.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        4270,
+        221,
+        4535,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "gold",
+      "file": "items/gold.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        4534,
+        221,
+        4800,
+        487
+      ],
+      "outputSize": [
+        266,
+        266
+      ]
+    },
+    {
+      "item": "silver",
+      "file": "items/silver.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4799,
+        221,
+        5064,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "bronze",
+      "file": "items/bronze.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        5063,
+        221,
+        5328,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    },
+    {
+      "item": "transparent",
+      "file": "items/transparent.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        5327,
+        221,
+        5592,
+        487
+      ],
+      "outputSize": [
+        265,
+        266
+      ]
+    }
+  ]
+}

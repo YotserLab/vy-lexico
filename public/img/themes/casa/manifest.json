@@ -1,0 +1,554 @@
+{
+  "theme": "casa",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 2,
+  "columns": 17,
+  "itemCount": 34,
+  "items": [
+    {
+      "item": "house",
+      "file": "items/house.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        22,
+        22,
+        330,
+        337
+      ],
+      "outputSize": [
+        308,
+        315
+      ]
+    },
+    {
+      "item": "apartment",
+      "file": "items/apartment.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        358,
+        22,
+        666,
+        337
+      ],
+      "outputSize": [
+        308,
+        315
+      ]
+    },
+    {
+      "item": "kitchen",
+      "file": "items/kitchen.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        693,
+        22,
+        998,
+        337
+      ],
+      "outputSize": [
+        305,
+        315
+      ]
+    },
+    {
+      "item": "living room",
+      "file": "items/living-room.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        1025,
+        22,
+        1331,
+        337
+      ],
+      "outputSize": [
+        306,
+        315
+      ]
+    },
+    {
+      "item": "bedroom",
+      "file": "items/bedroom.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1358,
+        22,
+        1661,
+        337
+      ],
+      "outputSize": [
+        303,
+        315
+      ]
+    },
+    {
+      "item": "bathroom",
+      "file": "items/bathroom.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1688,
+        22,
+        1991,
+        337
+      ],
+      "outputSize": [
+        303,
+        315
+      ]
+    },
+    {
+      "item": "office",
+      "file": "items/office.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        2018,
+        22,
+        2320,
+        337
+      ],
+      "outputSize": [
+        302,
+        315
+      ]
+    },
+    {
+      "item": "laundry room",
+      "file": "items/laundry-room.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        2347,
+        22,
+        2640,
+        337
+      ],
+      "outputSize": [
+        293,
+        315
+      ]
+    },
+    {
+      "item": "garage",
+      "file": "items/garage.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        2667,
+        22,
+        2960,
+        337
+      ],
+      "outputSize": [
+        293,
+        315
+      ]
+    },
+    {
+      "item": "garden",
+      "file": "items/garden.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2987,
+        22,
+        3288,
+        337
+      ],
+      "outputSize": [
+        301,
+        315
+      ]
+    },
+    {
+      "item": "refrigerator",
+      "file": "items/refrigerator.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        3315,
+        22,
+        3608,
+        337
+      ],
+      "outputSize": [
+        293,
+        315
+      ]
+    },
+    {
+      "item": "stove",
+      "file": "items/stove.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        3635,
+        22,
+        3935,
+        337
+      ],
+      "outputSize": [
+        300,
+        315
+      ]
+    },
+    {
+      "item": "oven",
+      "file": "items/oven.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        3963,
+        22,
+        4265,
+        337
+      ],
+      "outputSize": [
+        302,
+        315
+      ]
+    },
+    {
+      "item": "microwave",
+      "file": "items/microwave.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        4292,
+        22,
+        4601,
+        337
+      ],
+      "outputSize": [
+        309,
+        315
+      ]
+    },
+    {
+      "item": "sink",
+      "file": "items/sink.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        4628,
+        22,
+        4937,
+        337
+      ],
+      "outputSize": [
+        309,
+        315
+      ]
+    },
+    {
+      "item": "cabinet",
+      "file": "items/cabinet.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        4964,
+        22,
+        5273,
+        337
+      ],
+      "outputSize": [
+        309,
+        315
+      ]
+    },
+    {
+      "item": "table",
+      "file": "items/table.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        5300,
+        22,
+        5610,
+        337
+      ],
+      "outputSize": [
+        310,
+        315
+      ]
+    },
+    {
+      "item": "chair",
+      "file": "items/chair.webp",
+      "row": 1,
+      "column": 0,
+      "sourceBox": [
+        22,
+        368,
+        330,
+        684
+      ],
+      "outputSize": [
+        308,
+        316
+      ]
+    },
+    {
+      "item": "sofa",
+      "file": "items/sofa.webp",
+      "row": 1,
+      "column": 1,
+      "sourceBox": [
+        358,
+        368,
+        666,
+        684
+      ],
+      "outputSize": [
+        308,
+        316
+      ]
+    },
+    {
+      "item": "armchair",
+      "file": "items/armchair.webp",
+      "row": 1,
+      "column": 2,
+      "sourceBox": [
+        693,
+        368,
+        998,
+        684
+      ],
+      "outputSize": [
+        305,
+        316
+      ]
+    },
+    {
+      "item": "television",
+      "file": "items/television.webp",
+      "row": 1,
+      "column": 3,
+      "sourceBox": [
+        1025,
+        368,
+        1331,
+        684
+      ],
+      "outputSize": [
+        306,
+        316
+      ]
+    },
+    {
+      "item": "bookshelf",
+      "file": "items/bookshelf.webp",
+      "row": 1,
+      "column": 4,
+      "sourceBox": [
+        1358,
+        368,
+        1661,
+        684
+      ],
+      "outputSize": [
+        303,
+        316
+      ]
+    },
+    {
+      "item": "bed",
+      "file": "items/bed.webp",
+      "row": 1,
+      "column": 5,
+      "sourceBox": [
+        1688,
+        368,
+        1991,
+        684
+      ],
+      "outputSize": [
+        303,
+        316
+      ]
+    },
+    {
+      "item": "pillow",
+      "file": "items/pillow.webp",
+      "row": 1,
+      "column": 6,
+      "sourceBox": [
+        2018,
+        368,
+        2320,
+        684
+      ],
+      "outputSize": [
+        302,
+        316
+      ]
+    },
+    {
+      "item": "blanket",
+      "file": "items/blanket.webp",
+      "row": 1,
+      "column": 7,
+      "sourceBox": [
+        2347,
+        368,
+        2640,
+        684
+      ],
+      "outputSize": [
+        293,
+        316
+      ]
+    },
+    {
+      "item": "wardrobe",
+      "file": "items/wardrobe.webp",
+      "row": 1,
+      "column": 8,
+      "sourceBox": [
+        2667,
+        368,
+        2960,
+        684
+      ],
+      "outputSize": [
+        293,
+        316
+      ]
+    },
+    {
+      "item": "mirror",
+      "file": "items/mirror.webp",
+      "row": 1,
+      "column": 9,
+      "sourceBox": [
+        2987,
+        368,
+        3288,
+        684
+      ],
+      "outputSize": [
+        301,
+        316
+      ]
+    },
+    {
+      "item": "lamp",
+      "file": "items/lamp.webp",
+      "row": 1,
+      "column": 10,
+      "sourceBox": [
+        3315,
+        368,
+        3608,
+        684
+      ],
+      "outputSize": [
+        293,
+        316
+      ]
+    },
+    {
+      "item": "shower",
+      "file": "items/shower.webp",
+      "row": 1,
+      "column": 11,
+      "sourceBox": [
+        3635,
+        368,
+        3935,
+        684
+      ],
+      "outputSize": [
+        300,
+        316
+      ]
+    },
+    {
+      "item": "toilet",
+      "file": "items/toilet.webp",
+      "row": 1,
+      "column": 12,
+      "sourceBox": [
+        3963,
+        368,
+        4265,
+        684
+      ],
+      "outputSize": [
+        302,
+        316
+      ]
+    },
+    {
+      "item": "bathtub",
+      "file": "items/bathtub.webp",
+      "row": 1,
+      "column": 13,
+      "sourceBox": [
+        4292,
+        368,
+        4601,
+        684
+      ],
+      "outputSize": [
+        309,
+        316
+      ]
+    },
+    {
+      "item": "towel",
+      "file": "items/towel.webp",
+      "row": 1,
+      "column": 14,
+      "sourceBox": [
+        4628,
+        368,
+        4937,
+        684
+      ],
+      "outputSize": [
+        309,
+        316
+      ]
+    },
+    {
+      "item": "soap",
+      "file": "items/soap.webp",
+      "row": 1,
+      "column": 15,
+      "sourceBox": [
+        4964,
+        368,
+        5273,
+        684
+      ],
+      "outputSize": [
+        309,
+        316
+      ]
+    },
+    {
+      "item": "toothbrush",
+      "file": "items/toothbrush.webp",
+      "row": 1,
+      "column": 16,
+      "sourceBox": [
+        5300,
+        368,
+        5610,
+        684
+      ],
+      "outputSize": [
+        310,
+        316
+      ]
+    }
+  ]
+}

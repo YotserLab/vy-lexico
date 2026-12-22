@@ -1,22 +1,41 @@
 import { useState } from 'react';
-import { Languages, Volume2 } from 'lucide-react';
+import { Languages, Loader2, Volume2 } from 'lucide-react';
 import type { WordEnrichment as WordEnrichmentData } from '../domain/types';
+import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { speechService } from '../services/speechService';
 
 interface WordEnrichmentProps {
   readonly enrichment: WordEnrichmentData;
 }
 
+function maskText(text: string): string {
+  return text
+    .split(/(\s+)/)
+    .map((part) =>
+      /^\s+$/.test(part)
+        ? part
+        : '•'.repeat(Math.min(10, Math.max(3, part.length))),
+    )
+    .join('');
+}
+
 function SpeakButton({ text, label }: { readonly text: string; readonly label: string }) {
+  const { speak, isLoading } = useSpeechPlayback();
+  const loading = isLoading('speak');
   if (!speechService.isSupported) return null;
   return (
     <button
       type="button"
-      onClick={() => speechService.speakEnglish(text)}
+      onClick={() => speak('speak', text)}
       aria-label={label}
+      aria-busy={loading}
       className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-md border border-slate-200 text-slate-600 transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
     >
-      <Volume2 className="h-4 w-4" />
+      {loading ? (
+        <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+      ) : (
+        <Volume2 className="h-4 w-4" aria-hidden="true" />
+      )}
     </button>
   );
 }
@@ -29,6 +48,14 @@ export function WordEnrichment({ enrichment }: WordEnrichmentProps) {
   const [revealedTranslations, setRevealedTranslations] = useState<ReadonlySet<number>>(
     new Set(),
   );
+  const [maskedWordId, setMaskedWordId] = useState(enrichment.wordId);
+
+  if (maskedWordId !== enrichment.wordId) {
+    setMaskedWordId(enrichment.wordId);
+    setDefinitionRevealed(false);
+    setRevealedTranslations(new Set());
+  }
+
   const toggleTranslation = (index: number) =>
     setRevealedTranslations((prev) => {
       const next = new Set(prev);
@@ -57,8 +84,8 @@ export function WordEnrichment({ enrichment }: WordEnrichmentProps) {
             <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-[#0F4C81]">
               Definição
             </span>
-            <span aria-hidden="true" className="select-none blur-sm">
-              {enrichment.definition}
+            <span aria-hidden="true" className="select-none tracking-[0.14em] text-slate-400">
+              {maskText(enrichment.definition)}
             </span>
           </button>
         )}
@@ -89,8 +116,8 @@ export function WordEnrichment({ enrichment }: WordEnrichmentProps) {
                       title="Toque para ver a tradução"
                       className="mt-0.5 block cursor-pointer text-left text-xs text-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
                     >
-                      <span aria-hidden="true" className="select-none blur-sm">
-                        {translation}
+                      <span aria-hidden="true" className="select-none tracking-[0.14em] text-slate-400">
+                        {maskText(translation)}
                       </span>
                     </button>
                   ))}

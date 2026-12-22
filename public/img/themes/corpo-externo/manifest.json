@@ -1,0 +1,522 @@
+{
+  "theme": "corpo-externo",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 2,
+  "columns": 16,
+  "itemCount": 32,
+  "items": [
+    {
+      "item": "head",
+      "file": "items/head.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        41,
+        38,
+        339,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "hair",
+      "file": "items/hair.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        392,
+        38,
+        689,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "face",
+      "file": "items/face.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        742,
+        38,
+        1039,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "forehead",
+      "file": "items/forehead.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        1092,
+        38,
+        1389,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "eye",
+      "file": "items/eye.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1442,
+        38,
+        1739,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "eyebrow",
+      "file": "items/eyebrow.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1792,
+        38,
+        2090,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "ear",
+      "file": "items/ear.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        2142,
+        38,
+        2440,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "nose",
+      "file": "items/nose.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        2492,
+        38,
+        2790,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "mouth",
+      "file": "items/mouth.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        2842,
+        38,
+        3140,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "lip",
+      "file": "items/lip.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        3192,
+        38,
+        3490,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "tooth",
+      "file": "items/tooth.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        3541,
+        38,
+        3840,
+        335
+      ],
+      "outputSize": [
+        299,
+        297
+      ]
+    },
+    {
+      "item": "tongue",
+      "file": "items/tongue.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        3893,
+        38,
+        4190,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "chin",
+      "file": "items/chin.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        4243,
+        38,
+        4540,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "neck",
+      "file": "items/neck.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        4593,
+        38,
+        4890,
+        335
+      ],
+      "outputSize": [
+        297,
+        297
+      ]
+    },
+    {
+      "item": "shoulder",
+      "file": "items/shoulder.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        4943,
+        38,
+        5241,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "chest",
+      "file": "items/chest.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        5293,
+        38,
+        5591,
+        335
+      ],
+      "outputSize": [
+        298,
+        297
+      ]
+    },
+    {
+      "item": "back",
+      "file": "items/back.webp",
+      "row": 1,
+      "column": 0,
+      "sourceBox": [
+        41,
+        369,
+        339,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "waist",
+      "file": "items/waist.webp",
+      "row": 1,
+      "column": 1,
+      "sourceBox": [
+        392,
+        369,
+        689,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "belly button",
+      "file": "items/belly-button.webp",
+      "row": 1,
+      "column": 2,
+      "sourceBox": [
+        742,
+        369,
+        1039,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "arm",
+      "file": "items/arm.webp",
+      "row": 1,
+      "column": 3,
+      "sourceBox": [
+        1092,
+        369,
+        1389,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "elbow",
+      "file": "items/elbow.webp",
+      "row": 1,
+      "column": 4,
+      "sourceBox": [
+        1442,
+        369,
+        1739,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "wrist",
+      "file": "items/wrist.webp",
+      "row": 1,
+      "column": 5,
+      "sourceBox": [
+        1792,
+        369,
+        2090,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "hand",
+      "file": "items/hand.webp",
+      "row": 1,
+      "column": 6,
+      "sourceBox": [
+        2142,
+        369,
+        2440,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "finger",
+      "file": "items/finger.webp",
+      "row": 1,
+      "column": 7,
+      "sourceBox": [
+        2492,
+        369,
+        2790,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "thumb",
+      "file": "items/thumb.webp",
+      "row": 1,
+      "column": 8,
+      "sourceBox": [
+        2842,
+        369,
+        3140,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "nail",
+      "file": "items/nail.webp",
+      "row": 1,
+      "column": 9,
+      "sourceBox": [
+        3192,
+        369,
+        3490,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "leg",
+      "file": "items/leg.webp",
+      "row": 1,
+      "column": 10,
+      "sourceBox": [
+        3541,
+        369,
+        3840,
+        667
+      ],
+      "outputSize": [
+        299,
+        298
+      ]
+    },
+    {
+      "item": "knee",
+      "file": "items/knee.webp",
+      "row": 1,
+      "column": 11,
+      "sourceBox": [
+        3893,
+        369,
+        4190,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "ankle",
+      "file": "items/ankle.webp",
+      "row": 1,
+      "column": 12,
+      "sourceBox": [
+        4243,
+        369,
+        4540,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "foot",
+      "file": "items/foot.webp",
+      "row": 1,
+      "column": 13,
+      "sourceBox": [
+        4593,
+        369,
+        4890,
+        667
+      ],
+      "outputSize": [
+        297,
+        298
+      ]
+    },
+    {
+      "item": "toe",
+      "file": "items/toe.webp",
+      "row": 1,
+      "column": 14,
+      "sourceBox": [
+        4943,
+        369,
+        5241,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    },
+    {
+      "item": "heel",
+      "file": "items/heel.webp",
+      "row": 1,
+      "column": 15,
+      "sourceBox": [
+        5293,
+        369,
+        5591,
+        667
+      ],
+      "outputSize": [
+        298,
+        298
+      ]
+    }
+  ]
+}

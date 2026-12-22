@@ -1,0 +1,410 @@
+{
+  "theme": "profissoes",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 25,
+  "itemCount": 25,
+  "items": [
+    {
+      "item": "teacher",
+      "file": "items/teacher.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        39,
+        168,
+        262,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "doctor",
+      "file": "items/doctor.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        261,
+        168,
+        484,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "nurse",
+      "file": "items/nurse.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        483,
+        168,
+        706,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "dentist",
+      "file": "items/dentist.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        705,
+        168,
+        929,
+        536
+      ],
+      "outputSize": [
+        195,
+        320
+      ]
+    },
+    {
+      "item": "scientist",
+      "file": "items/scientist.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        928,
+        168,
+        1151,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "software developer",
+      "file": "items/software-developer.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1150,
+        168,
+        1373,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "engineer",
+      "file": "items/engineer.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1372,
+        168,
+        1595,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "designer",
+      "file": "items/designer.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1594,
+        168,
+        1817,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "manager",
+      "file": "items/manager.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        1816,
+        168,
+        2039,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "accountant",
+      "file": "items/accountant.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2038,
+        168,
+        2261,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "salesperson",
+      "file": "items/salesperson.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2260,
+        168,
+        2483,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "lawyer",
+      "file": "items/lawyer.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2482,
+        168,
+        2705,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "writer",
+      "file": "items/writer.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        2704,
+        168,
+        2927,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "chef",
+      "file": "items/chef.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        2926,
+        168,
+        3150,
+        536
+      ],
+      "outputSize": [
+        195,
+        320
+      ]
+    },
+    {
+      "item": "waiter",
+      "file": "items/waiter.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3149,
+        168,
+        3372,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "waitress",
+      "file": "items/waitress.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3371,
+        168,
+        3594,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "driver",
+      "file": "items/driver.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        3593,
+        168,
+        3816,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "farmer",
+      "file": "items/farmer.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        3815,
+        168,
+        4038,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "mechanic",
+      "file": "items/mechanic.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4037,
+        168,
+        4260,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "electrician",
+      "file": "items/electrician.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4259,
+        168,
+        4483,
+        536
+      ],
+      "outputSize": [
+        195,
+        320
+      ]
+    },
+    {
+      "item": "plumber",
+      "file": "items/plumber.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        4482,
+        168,
+        4705,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "police officer",
+      "file": "items/police-officer.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        4704,
+        168,
+        4927,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "firefighter",
+      "file": "items/firefighter.webp",
+      "row": 0,
+      "column": 22,
+      "sourceBox": [
+        4926,
+        168,
+        5149,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "artist",
+      "file": "items/artist.webp",
+      "row": 0,
+      "column": 23,
+      "sourceBox": [
+        5148,
+        168,
+        5371,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    },
+    {
+      "item": "musician",
+      "file": "items/musician.webp",
+      "row": 0,
+      "column": 24,
+      "sourceBox": [
+        5370,
+        168,
+        5593,
+        536
+      ],
+      "outputSize": [
+        194,
+        320
+      ]
+    }
+  ]
+}

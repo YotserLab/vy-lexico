@@ -1,0 +1,330 @@
+{
+  "theme": "corpo-interno",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 2,
+  "columns": 10,
+  "itemCount": 20,
+  "items": [
+    {
+      "item": "brain",
+      "file": "items/brain.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        141,
+        39,
+        423,
+        332
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "heart",
+      "file": "items/heart.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        704,
+        39,
+        986,
+        332
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "lung",
+      "file": "items/lung.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        1267,
+        39,
+        1549,
+        332
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "liver",
+      "file": "items/liver.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        1831,
+        39,
+        2112,
+        332
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "kidney",
+      "file": "items/kidney.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        2394,
+        39,
+        2675,
+        332
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "stomach",
+      "file": "items/stomach.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        2957,
+        39,
+        3238,
+        332
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "intestine",
+      "file": "items/intestine.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        3520,
+        39,
+        3801,
+        332
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "bladder",
+      "file": "items/bladder.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        4083,
+        39,
+        4364,
+        332
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "muscle",
+      "file": "items/muscle.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        4645,
+        39,
+        4927,
+        332
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "bone",
+      "file": "items/bone.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        5209,
+        39,
+        5491,
+        332
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "skin",
+      "file": "items/skin.webp",
+      "row": 1,
+      "column": 0,
+      "sourceBox": [
+        141,
+        372,
+        423,
+        665
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "spine",
+      "file": "items/spine.webp",
+      "row": 1,
+      "column": 1,
+      "sourceBox": [
+        704,
+        372,
+        986,
+        665
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "rib",
+      "file": "items/rib.webp",
+      "row": 1,
+      "column": 2,
+      "sourceBox": [
+        1267,
+        372,
+        1549,
+        665
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "joint",
+      "file": "items/joint.webp",
+      "row": 1,
+      "column": 3,
+      "sourceBox": [
+        1831,
+        372,
+        2112,
+        665
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "nerve",
+      "file": "items/nerve.webp",
+      "row": 1,
+      "column": 4,
+      "sourceBox": [
+        2394,
+        372,
+        2675,
+        665
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "blood",
+      "file": "items/blood.webp",
+      "row": 1,
+      "column": 5,
+      "sourceBox": [
+        2957,
+        372,
+        3238,
+        665
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "vein",
+      "file": "items/vein.webp",
+      "row": 1,
+      "column": 6,
+      "sourceBox": [
+        3520,
+        372,
+        3801,
+        665
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "artery",
+      "file": "items/artery.webp",
+      "row": 1,
+      "column": 7,
+      "sourceBox": [
+        4083,
+        372,
+        4364,
+        665
+      ],
+      "outputSize": [
+        281,
+        293
+      ]
+    },
+    {
+      "item": "throat",
+      "file": "items/throat.webp",
+      "row": 1,
+      "column": 8,
+      "sourceBox": [
+        4645,
+        372,
+        4927,
+        665
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    },
+    {
+      "item": "windpipe",
+      "file": "items/windpipe.webp",
+      "row": 1,
+      "column": 9,
+      "sourceBox": [
+        5209,
+        372,
+        5491,
+        665
+      ],
+      "outputSize": [
+        282,
+        293
+      ]
+    }
+  ]
+}

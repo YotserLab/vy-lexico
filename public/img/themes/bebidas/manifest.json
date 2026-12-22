@@ -1,0 +1,314 @@
+{
+  "theme": "bebidas",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 19,
+  "itemCount": 19,
+  "items": [
+    {
+      "item": "coffee",
+      "file": "items/coffee.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        84,
+        209,
+        373,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "tea",
+      "file": "items/tea.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        372,
+        209,
+        660,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "hot chocolate",
+      "file": "items/hot-chocolate.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        659,
+        209,
+        947,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "espresso",
+      "file": "items/espresso.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        946,
+        209,
+        1235,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "cappuccino",
+      "file": "items/cappuccino.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1234,
+        209,
+        1523,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "herbal tea",
+      "file": "items/herbal-tea.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1522,
+        209,
+        1810,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "water",
+      "file": "items/water.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1809,
+        209,
+        2097,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "sparkling water",
+      "file": "items/sparkling-water.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        2096,
+        209,
+        2385,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "milk",
+      "file": "items/milk.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        2384,
+        209,
+        2673,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "juice",
+      "file": "items/juice.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2672,
+        209,
+        2961,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "orange juice",
+      "file": "items/orange-juice.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2960,
+        209,
+        3248,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "lemonade",
+      "file": "items/lemonade.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        3247,
+        209,
+        3535,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    },
+    {
+      "item": "iced tea",
+      "file": "items/iced-tea.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        3534,
+        209,
+        3823,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "soda",
+      "file": "items/soda.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3822,
+        209,
+        4111,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "smoothie",
+      "file": "items/smoothie.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        4110,
+        209,
+        4399,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "beer",
+      "file": "items/beer.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        4398,
+        209,
+        4685,
+        497
+      ],
+      "outputSize": [
+        287,
+        288
+      ]
+    },
+    {
+      "item": "wine",
+      "file": "items/wine.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        4684,
+        209,
+        4973,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "cocktail",
+      "file": "items/cocktail.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        4972,
+        209,
+        5261,
+        497
+      ],
+      "outputSize": [
+        289,
+        288
+      ]
+    },
+    {
+      "item": "whiskey",
+      "file": "items/whiskey.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        5260,
+        209,
+        5548,
+        497
+      ],
+      "outputSize": [
+        288,
+        288
+      ]
+    }
+  ]
+}

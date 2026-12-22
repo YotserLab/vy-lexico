@@ -1,0 +1,2 @@
+timestamp_utc,session_id,model,prompt_tokens,completion_tokens,total_tokens,context
+2026-12-22T17:49:47Z,unknown,opencode/big-pickle,unknown,unknown,unknown,add-token-usage-logging-rule; counts not exposed by harness

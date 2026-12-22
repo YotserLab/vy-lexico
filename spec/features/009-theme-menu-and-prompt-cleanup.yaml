@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 009-theme-menu-and-prompt-cleanup
+status: done
+summary: Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens.
+adds: [THM-R11]
+changes: [THM-R07]
+removes: []
+use_cases: [THM-UC01, THM-UC03]
+tasks: [T81, T82]

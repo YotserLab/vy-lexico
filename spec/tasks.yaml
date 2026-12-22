@@ -361,3 +361,61 @@ T74:
   parallel: true
   files: [src/data/enrichment/intermediateEnrichment.ts]
   status: done
+T75:
+  title: "Create static thematic study content with sections and examples"
+  story: THM-UC01
+  rules: [THM-R01, THM-R03]
+  decisions: [D09, D10]
+  files: [src/data/studyThemes.ts, src/data/studyThemes.test.ts]
+  status: done
+T76:
+  title: "Add themes hub and direct theme subpage routes to navigation"
+  story: THM-UC01
+  rules: [THM-R02, THM-R08]
+  depends_on: [T75]
+  files: [src/services/appRoutes.ts, src/hooks/useAppRouter.ts, src/App.tsx, src/components/TopBar.tsx, src/components/ThemesView.tsx, src/hooks/useAppRouter.test.tsx, public/_redirects]
+  status: done
+T77:
+  title: "Build interactive thematic vocabulary cards with hidden translations and audio loading"
+  story: THM-UC02
+  rules: [THM-R03, THM-R04, THM-R05]
+  depends_on: [T76]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
+  status: done
+T78:
+  title: "Add thematic examples plus copyable AI practice prompt"
+  story: THM-UC03
+  rules: [THM-R06]
+  depends_on: [T77]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
+  status: done
+T79:
+  title: "Organize and slice generated theme image assets"
+  story: THM-UC02
+  rules: [THM-R09]
+  decisions: [D10]
+  depends_on: [T77]
+  files: [public/img/themes, tools/themes/slice-theme-sprites.py, src/data/studyThemes.test.ts]
+  status: done
+T80:
+  title: "Integrate real theme artwork with per-item image fallback"
+  story: THM-UC02
+  rules: [THM-R09, THM-R10]
+  depends_on: [T79]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx, src/data/studyThemes.ts]
+  status: done
+
+T81:
+  title: "Move image generation prompts out of theme pages"
+  story: THM-UC03
+  rules: [THM-R07]
+  depends_on: [T80]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx, src/data/studyThemes.ts, src/data/studyThemes.test.ts, tools/themes/PROMPTS_SPRITES_TEMAS.md]
+  status: done
+T82:
+  title: "Add desktop dropdown and mobile expandable theme navigation"
+  story: THM-UC01
+  rules: [THM-R11]
+  depends_on: [T76]
+  files: [src/components/TopBar.tsx, src/components/themesView.test.tsx, src/components/pastVerbsGuide.test.tsx, src/App.tsx]
+  status: done

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { act, cleanup, fireEvent, render } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, within } from '@testing-library/react';
 import { afterEach, test, vi } from 'vitest';
 import { createElement } from 'react';
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
@@ -11,10 +11,12 @@ import {
 } from '../domain/types';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { WeeklyMonthlyRetentionStrategy } from '../services/spacedRepetitionStrategy';
+import { speechService } from '../services/speechService';
 import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
 import { DictionaryView } from './DictionaryView';
 import { RetentionView } from './RetentionView';
 import { StudyWorkspace } from './StudyWorkspace';
+import { WordEnrichment } from './WordEnrichment';
 
 const strategy = new WeeklyMonthlyRetentionStrategy();
 const TODAY = '2025-01-10';
@@ -154,7 +156,8 @@ test('ENR-R02/ENR-UC01: card de estudo mostra definição antes das 3 frases e o
   const text = view.container.textContent ?? '';
   // ENR-R05: definição começa mascarada; frases já visíveis
   const reveal = view.getByLabelText('Revelar definição em inglês');
-  assert.ok(reveal.querySelector('.blur-sm'), 'definição mascarada com blur');
+  assert.ok(!text.includes('a small furry animal kept as a pet'), 'definição real não aparece antes do toque');
+  assert.ok(reveal.textContent?.includes('•••'), 'definição mascarada com bullets');
   assert.ok(text.includes('The cat sleeps.'), 'frase 1 visível');
   assert.ok(text.includes('A cat ran past me.'), 'frase 3 visível');
   fireEvent.click(reveal);
@@ -169,6 +172,142 @@ test('ENR-R02/ENR-UC01: card de estudo mostra definição antes das 3 frases e o
 
   const plain = renderWorkspace(false);
   assert.ok(!(plain.container.textContent ?? '').includes('Definição'), 'sem seção sem enriquecimento');
+});
+
+test('ENR-R05/ENR-R06: definição e traduções voltam mascaradas ao trocar a palavra de estudo', () => {
+  const first: DictionaryEntry = {
+    id: 'cat',
+    en: 'cat',
+    pt: 'gato',
+    pos: ['n'],
+    level: 'basic',
+    enrichment: {
+      wordId: 'cat',
+      definition: 'first definition',
+      examples: ['First cat example.', 'Second cat example.', 'Third cat example.'],
+      examplesPt: ['Primeira frase com gato.', 'Segunda frase com gato.', 'Terceira frase com gato.'],
+    },
+  };
+  const second: DictionaryEntry = {
+    id: 'dog',
+    en: 'dog',
+    pt: 'cachorro',
+    pos: ['n'],
+    level: 'basic',
+    enrichment: {
+      wordId: 'dog',
+      definition: 'second definition',
+      examples: ['First dog example.', 'Second dog example.', 'Third dog example.'],
+      examplesPt: ['Primeira frase com cachorro.', 'Segunda frase com cachorro.', 'Terceira frase com cachorro.'],
+    },
+  };
+  const firstItem: StudySessionItem = { entry: first, record: null, queueType: 'new_today' };
+  const secondItem: StudySessionItem = { entry: second, record: null, queueType: 'new_today' };
+  const sharedProps = {
+    metrics: metrics(),
+    preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+    strategy,
+    todayIso: TODAY,
+    onSubmitReview: noop,
+    onMarkAsKnown: noop,
+    onToggleReviewLater: noop,
+    onStudyReviewLater: noop,
+    onReshuffleSession: noop,
+    onUpdatePreferences: noop,
+    onRequestExtraWords: noop,
+    onOpenDictionary: noop,
+    importanceByWordId: {},
+    onSetWordImportance: noop,
+  };
+  const view = render(
+    createElement(StudyWorkspace, { ...sharedProps, sessionQueue: [firstItem] }),
+  );
+
+  fireEvent.click(view.getByLabelText('Revelar definição em inglês'));
+  fireEvent.click(view.getByLabelText('Revelar tradução da frase 1'));
+  assert.equal(view.queryByLabelText('Revelar definição em inglês'), null, 'definição revelada');
+  assert.equal(view.queryByLabelText('Revelar tradução da frase 1'), null, 'tradução revelada');
+
+  view.rerender(
+    createElement(StudyWorkspace, { ...sharedProps, sessionQueue: [secondItem] }),
+  );
+
+  const resetText = view.container.textContent ?? '';
+  assert.ok(
+    view.queryByLabelText('Revelar definição em inglês'),
+    'definição volta mascarada na próxima palavra',
+  );
+  assert.ok(!resetText.includes('second definition'), 'definição da próxima palavra não vem revelada');
+  assert.ok(
+    view.queryByLabelText('Revelar tradução da frase 1'),
+    'tradução volta mascarada na próxima palavra',
+  );
+  assert.ok(!resetText.includes('Primeira frase com cachorro.'), 'tradução da próxima palavra não vem revelada');
+});
+
+test('ENR-R05/ENR-R06: WordEnrichment reseta máscaras ao trocar wordId sem remontar', () => {
+  const first = {
+    wordId: 'cat',
+    definition: 'first definition',
+    examples: ['First cat example.', 'Second cat example.', 'Third cat example.'] as [string, string, string],
+    examplesPt: ['Primeira frase com gato.', 'Segunda frase com gato.', 'Terceira frase com gato.'] as [string, string, string],
+  };
+  const second = {
+    wordId: 'dog',
+    definition: 'second definition',
+    examples: ['First dog example.', 'Second dog example.', 'Third dog example.'] as [string, string, string],
+    examplesPt: ['Primeira frase com cachorro.', 'Segunda frase com cachorro.', 'Terceira frase com cachorro.'] as [string, string, string],
+  };
+  const view = render(createElement(WordEnrichment, { enrichment: first }));
+
+  fireEvent.click(view.getByLabelText('Revelar definição em inglês'));
+  fireEvent.click(view.getByLabelText('Revelar tradução da frase 1'));
+  assert.ok((view.container.textContent ?? '').includes('first definition'));
+
+  view.rerender(createElement(WordEnrichment, { enrichment: second }));
+
+  const text = view.container.textContent ?? '';
+  assert.ok(view.getByLabelText('Revelar definição em inglês'), 'definição volta a ter botão de revelação');
+  assert.ok(view.getByLabelText('Revelar tradução da frase 1'), 'tradução volta a ter botão de revelação');
+  assert.ok(!text.includes('second definition'), 'definição da nova palavra não vem revelada');
+  assert.ok(!text.includes('Primeira frase com cachorro.'), 'tradução da nova palavra não vem revelada');
+});
+
+test('botão de áudio mostra spinner até a promise do speechService resolver', async () => {
+  Object.defineProperty(window, 'speechSynthesis', {
+    value: {},
+    configurable: true,
+  });
+  let resolveSpeak: () => void = () => {};
+  const speakPromise = new Promise<void>((resolve) => {
+    resolveSpeak = resolve;
+  });
+  const speakSpy = vi
+    .spyOn(speechService, 'speakEnglish')
+    .mockImplementation(() => speakPromise);
+  const enrichment = {
+    wordId: 'cat',
+    definition: 'first definition',
+    examples: ['First cat example.', 'Second cat example.', 'Third cat example.'] as [string, string, string],
+    examplesPt: ['Primeira frase com gato.', 'Segunda frase com gato.', 'Terceira frase com gato.'] as [string, string, string],
+  };
+  const view = render(createElement(WordEnrichment, { enrichment }));
+
+  fireEvent.click(view.getByLabelText('Revelar definição em inglês'));
+  const button = view.getByLabelText('Ouvir definição: first definition');
+  fireEvent.click(button);
+
+  assert.equal(button.getAttribute('aria-busy'), 'true', 'botão entra em loading');
+  assert.ok(button.querySelector('svg.animate-spin'), 'ícone vira spinner');
+
+  await act(async () => {
+    resolveSpeak();
+    await speakPromise;
+  });
+
+  assert.equal(button.getAttribute('aria-busy'), 'false', 'loading termina quando o áudio começa');
+  assert.equal(button.querySelector('svg.animate-spin'), null, 'spinner some após iniciar reprodução');
+  speakSpy.mockRestore();
 });
 
 test('LEX-R08: transcrição figurada aparece só quando showPronunciation está ativo', () => {
@@ -289,7 +428,7 @@ test('IMP-R04: agenda de progresso mostra controle de importância', () => {
   assert.equal(view.getByLabelText('Importância 5 de 5').getAttribute('aria-checked'), 'true');
 });
 
-test('LEX-R05/LEX-R11: entrada multi-pos aparece no filtro Verbo e exibe todas as classes', () => {
+test('LEX-R05/LEX-R11: pills de classe são combináveis e entrada multi-pos aparece no filtro Verbo', () => {
   const cost: DictionaryEntry = { id: 'cost', en: 'cost', pt: 'custo, custar', pos: ['n', 'v'], level: 'basic' };
   const view = render(
     createElement(DictionaryView, {
@@ -311,10 +450,74 @@ test('LEX-R05/LEX-R11: entrada multi-pos aparece no filtro Verbo e exibe todas a
   );
   assert.ok((view.container.textContent ?? '').includes('Substantivo, Verbo'), 'classes exibidas');
 
-  fireEvent.change(view.getByRole('combobox', { name: /classe/i }), { target: { value: 'v' } });
-  const text = view.container.textContent ?? '';
+  const posGroup = within(view.getByRole('group', { name: 'Filtrar por classe gramatical' }));
+  fireEvent.click(posGroup.getByRole('button', { name: 'Verbo' }));
+  let text = view.container.textContent ?? '';
   assert.ok(text.includes('cost'), 'cost permanece no filtro Verbo');
   assert.ok(!text.includes('cat'), 'cat (só substantivo) some do filtro Verbo');
+
+  fireEvent.click(posGroup.getByRole('button', { name: 'Substantivo' }));
+  text = view.container.textContent ?? '';
+  assert.ok(text.includes('cost'), 'cost permanece com Verbo + Substantivo selecionados');
+  assert.ok(text.includes('cat'), 'cat volta ao somar Substantivo ao filtro');
+  assert.equal(posGroup.getByRole('button', { name: 'Verbo' }).getAttribute('aria-pressed'), 'true');
+  assert.equal(posGroup.getByRole('button', { name: 'Substantivo' }).getAttribute('aria-pressed'), 'true');
+});
+
+test('LEX-R05: pills de status são combináveis e status da tabela usa ícone acessível', () => {
+  const laterRecord: WordMemoryRecord = {
+    ...memoryRecord('laterword'),
+    manualStatus: 'review_later',
+  };
+  const knownRecord: WordMemoryRecord = {
+    ...memoryRecord('knownword'),
+    manualStatus: 'learned',
+  };
+  const view = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog([entry('newword'), entry('laterword'), entry('knownword')]),
+      records: { laterword: laterRecord, knownword: knownRecord },
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+
+  assert.ok(view.getByLabelText('Não estudada'), 'status novo vira ícone acessível');
+  assert.ok(view.getByLabelText('Revisar depois'), 'revisar depois vira ícone acessível');
+  assert.ok(view.getByLabelText('Aprendida'), 'aprendida vira ícone acessível');
+
+  const statusGroup = within(view.getByRole('group', { name: 'Filtrar por status de estudo' }));
+  fireEvent.click(statusGroup.getByRole('button', { name: 'Ciclo semanal' }));
+  assert.ok(!(view.container.textContent ?? '').includes('laterword'), 'revisar depois não entra no ciclo semanal');
+  fireEvent.click(statusGroup.getByRole('button', { name: 'Ciclo semanal' }));
+
+  fireEvent.click(statusGroup.getByRole('button', { name: 'Não estudadas' }));
+  let text = view.container.textContent ?? '';
+  assert.ok(text.includes('newword'), 'nova permanece no filtro Não estudadas');
+  assert.ok(!text.includes('laterword'), 'revisar depois some antes de ser somada');
+  assert.ok(!text.includes('knownword'), 'aprendida some antes de ser somada');
+
+  fireEvent.click(statusGroup.getByRole('button', { name: 'Revisar depois' }));
+  text = view.container.textContent ?? '';
+  assert.ok(text.includes('newword'), 'nova permanece ao somar status');
+  assert.ok(text.includes('laterword'), 'revisar depois entra ao somar status');
+  assert.ok(!text.includes('knownword'), 'aprendida ainda fica fora');
+  assert.equal(statusGroup.getByRole('button', { name: 'Não estudadas' }).getAttribute('aria-pressed'), 'true');
+  assert.equal(statusGroup.getByRole('button', { name: 'Revisar depois' }).getAttribute('aria-pressed'), 'true');
+
+  fireEvent.click(statusGroup.getByRole('button', { name: 'Aprendidas / fixadas' }));
+  text = view.container.textContent ?? '';
+  assert.ok(text.includes('knownword'), 'aprendida entra ao somar terceiro status');
 });
 
 test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demanda', () => {
@@ -355,7 +558,8 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
   const text = view.container.textContent ?? '';
   // ENR-R05: definição mascarada mesmo após expandir a linha
   const reveal = view.getByLabelText('Revelar definição em inglês');
-  assert.ok(reveal.querySelector('.blur-sm'), 'definição mascarada com blur');
+  assert.ok(!text.includes('a small furry animal kept as a pet'), 'definição real não aparece antes do toque');
+  assert.ok(reveal.textContent?.includes('•••'), 'definição mascarada com bullets');
   assert.ok(text.includes('The cat sleeps.'), 'frase visível');
   fireEvent.click(reveal);
   const revealedText = view.container.textContent ?? '';
@@ -367,7 +571,8 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
 
   // ENR-R06: tradução PT mascarada por frase + link Google Translate
   const revealPt = view.getByLabelText('Revelar tradução da frase 1');
-  assert.ok(revealPt.querySelector('.blur-sm'), 'tradução mascarada com blur');
+  assert.ok(!(view.container.textContent ?? '').includes('O gato dorme.'), 'tradução real não aparece antes do toque');
+  assert.ok(revealPt.textContent?.includes('•••'), 'tradução mascarada com bullets');
   const googleLink = view.getByLabelText('Traduzir frase 1 no Google Translate');
   assert.ok(
     googleLink.getAttribute('href')?.startsWith('https://translate.google.com/?sl=en&tl=pt&text='),
@@ -402,6 +607,14 @@ test('UI mobile-first: tabelas de dicionário e agenda usam layout responsivo co
   );
   assert.ok(dictionary.container.querySelector('table.responsive-table'));
   assert.ok(dictionary.container.querySelector('td[data-label="Inglês"]'));
+  assert.ok(
+    dictionary.container.querySelector('td[data-label="Inglês"] .whitespace-nowrap'),
+    'palavra em inglês não quebra letra por letra',
+  );
+  assert.ok(
+    dictionary.container.querySelector('td[data-label="Ações"] .flex-wrap'),
+    'ações podem ocupar duas linhas',
+  );
   dictionary.unmount();
 
   const retention = render(

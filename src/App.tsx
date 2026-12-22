@@ -1,23 +1,27 @@
 import { version as appVersion } from '../package.json';
 import { DictionaryView } from './components/DictionaryView';
 import { OfflineIndicator } from './components/OfflineIndicator';
+import { PastVerbsGuideView } from './components/PastVerbsGuideView';
 import { RetentionView } from './components/RetentionView';
 import { SettingsView } from './components/SettingsView';
 import { StudyWorkspace } from './components/StudyWorkspace';
+import { ThemesView } from './components/ThemesView';
 import { TopBar } from './components/TopBar';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
 
 export default function App() {
-  const { activeView, navigateToView } = useAppRouter();
+  const { activeView, activeThemeId, navigateToView, navigateToTheme } = useAppRouter();
   const engine = useStudyEngine();
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
       <TopBar
         activeView={activeView}
+        activeThemeId={activeThemeId}
         pendingCount={engine.sessionQueue.length}
         onNavigate={navigateToView}
+        onNavigateTheme={navigateToTheme}
       />
 
       <main className="flex-1">
@@ -94,6 +98,12 @@ export default function App() {
                 importanceByWordId={engine.snapshot.importanceByWordId}
                 onSetWordImportance={engine.setWordImportance}
               />
+            )}
+
+            {activeView === 'past-verbs' && <PastVerbsGuideView />}
+
+            {activeView === 'themes' && (
+              <ThemesView activeThemeId={activeThemeId} onOpenTheme={navigateToTheme} />
             )}
 
             {activeView === 'settings' && (

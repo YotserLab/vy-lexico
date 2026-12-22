@@ -21,7 +21,7 @@ export interface SpeechConfig {
 export interface ISpeechAdapter {
   readonly isSupported: boolean;
   configure(config: Partial<SpeechConfig>): void;
-  speakEnglish(text: string, rateOverride?: number): void;
+  speakEnglish(text: string, rateOverride?: number): Promise<void>;
   stop(): void;
   getCacheStats(): Promise<AudioCacheStats>;
   clearCache(): Promise<void>;
@@ -74,9 +74,9 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
   }
 
   // AUD-R07: novo speak cancela o anterior; texto vazio não é sintetizado; AUD-R09: provider browser usa Web Speech direto
-  public speakEnglish(text: string, rateOverride?: number): void {
+  public speakEnglish(text: string, rateOverride?: number): Promise<void> {
     const cleaned = text.replace(/\s+/g, ' ').trim();
-    if (!this.isSupported || !cleaned) return;
+    if (!this.isSupported || !cleaned) return Promise.resolve();
 
     this.stop();
     const token = ++this.playbackToken;
@@ -85,10 +85,10 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
 
     if (this.config.provider === 'browser') {
       this.speakViaBrowser(cleaned, effectiveRate);
-      return;
+      return Promise.resolve();
     }
 
-    void this.speakViaCachedEdge(cleaned, this.config.voice, effectiveRate, token);
+    return this.speakViaCachedEdge(cleaned, this.config.voice, effectiveRate, token);
   }
 
   public stop(): void {

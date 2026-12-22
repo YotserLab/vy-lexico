@@ -1,0 +1,378 @@
+{
+  "theme": "verduras-legumes",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 23,
+  "itemCount": 23,
+  "items": [
+    {
+      "item": "lettuce",
+      "file": "items/lettuce.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        73,
+        232,
+        312,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "spinach",
+      "file": "items/spinach.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        311,
+        232,
+        550,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "cabbage",
+      "file": "items/cabbage.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        549,
+        232,
+        789,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "broccoli",
+      "file": "items/broccoli.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        788,
+        232,
+        1028,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "cauliflower",
+      "file": "items/cauliflower.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1027,
+        232,
+        1266,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "arugula",
+      "file": "items/arugula.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1265,
+        232,
+        1504,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "carrot",
+      "file": "items/carrot.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1503,
+        232,
+        1743,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "potato",
+      "file": "items/potato.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1742,
+        232,
+        1982,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "sweet potato",
+      "file": "items/sweet-potato.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        1981,
+        232,
+        2220,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "onion",
+      "file": "items/onion.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2219,
+        232,
+        2458,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "garlic",
+      "file": "items/garlic.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2457,
+        232,
+        2698,
+        472
+      ],
+      "outputSize": [
+        241,
+        240
+      ]
+    },
+    {
+      "item": "beet",
+      "file": "items/beet.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2697,
+        232,
+        2936,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "tomato",
+      "file": "items/tomato.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        2935,
+        232,
+        3174,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "cucumber",
+      "file": "items/cucumber.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3173,
+        232,
+        3412,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "zucchini",
+      "file": "items/zucchini.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3411,
+        232,
+        3652,
+        472
+      ],
+      "outputSize": [
+        241,
+        240
+      ]
+    },
+    {
+      "item": "eggplant",
+      "file": "items/eggplant.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3651,
+        232,
+        3890,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "pumpkin",
+      "file": "items/pumpkin.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        3889,
+        232,
+        4128,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "pepper",
+      "file": "items/pepper.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        4127,
+        232,
+        4367,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "corn",
+      "file": "items/corn.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4366,
+        232,
+        4606,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "bean",
+      "file": "items/bean.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4605,
+        232,
+        4844,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "pea",
+      "file": "items/pea.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        4843,
+        232,
+        5082,
+        472
+      ],
+      "outputSize": [
+        239,
+        240
+      ]
+    },
+    {
+      "item": "mushroom",
+      "file": "items/mushroom.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        5081,
+        232,
+        5321,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    },
+    {
+      "item": "asparagus",
+      "file": "items/asparagus.webp",
+      "row": 0,
+      "column": 22,
+      "sourceBox": [
+        5320,
+        232,
+        5560,
+        472
+      ],
+      "outputSize": [
+        240,
+        240
+      ]
+    }
+  ]
+}

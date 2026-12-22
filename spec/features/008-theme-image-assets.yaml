@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 008-theme-image-assets
+status: done
+summary: Integra aos temas os assets visuais gerados no Google Flow, com recortes individuais por termo e fallback emoji.
+adds: [THM-R09, THM-R10]
+changes: []
+removes: []
+use_cases: [THM-UC02]
+tasks: [T79, T80]

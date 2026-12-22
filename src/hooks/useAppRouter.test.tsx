@@ -23,6 +23,37 @@ test('navigateToView atualiza view e slug sem recarregar', () => {
   assert.equal(window.location.pathname, '/ajustes');
 });
 
+test('rota do guia de verbos no passado usa slug próprio', () => {
+  go('/verbos-passado');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'past-verbs');
+
+  act(() => result.current.navigateToView('past-verbs'));
+  assert.equal(window.location.pathname, '/verbos-passado');
+});
+
+test('THM-R02/THM-R08: rotas de temas preservam id e navegam sem recarregar', () => {
+  go('/temas/cores');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'themes');
+  assert.equal(result.current.activeThemeId, 'cores');
+
+  act(() => result.current.navigateToTheme('frutas'));
+  assert.equal(result.current.activeThemeId, 'frutas');
+  assert.equal(window.location.pathname, '/temas/frutas');
+
+  act(() => result.current.navigateToTheme(null));
+  assert.equal(result.current.activeThemeId, null);
+  assert.equal(window.location.pathname, '/temas');
+});
+
+test('THM-R02: slug inexistente ainda abre a view de temas para estado não encontrado', () => {
+  go('/temas/inexistente');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'themes');
+  assert.equal(result.current.activeThemeId, 'inexistente');
+});
+
 test('evento popstate sincroniza a view', () => {
   go('/estudar');
   const { result } = renderHook(() => useAppRouter());

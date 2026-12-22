@@ -1,12 +1,12 @@
 # Spec (generated; do not edit)
 
-**PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size M)
+**PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size L)
 
 **Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais e navegação direta por tema
 
-**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak
+**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto
 
 ## study (STD) - Motor de estudo diário com fila de sessão, agendamento de repetição espaçada e métricas de retenção.
 - **WordMemoryRecord**: wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate
@@ -174,6 +174,40 @@
   - Given frase de exemplo com tradução, when o estudante toca no controle de tradução, then a tradução em português aparece sob a frase
   - Given frase de exemplo, when o link de tradução é clicado, then o Google Translate abre em nova aba com a frase em inglês preenchida
 
+## themes (THM) - Central de estudo temático com subpáginas de vocabulário visual, áudio e assets visuais otimizados.
+- **StudyTheme**: id, title, subtitle, emoji, sections, examples, practicePrompt
+- **ThemeSection**: id, title, items
+- **ThemeItem**: en, pt, emoji, note
+- **ThemeExample**: en, pt
+- **ThemeVisualAssets**: mainImage, spriteImage, itemImages
+- `THM-R01` A central /temas lista pelo menos 10 temas de vocabulário, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
+- `THM-R02` Cada tema possui subpágina com URL direta /temas/<id>; uma rota de tema inexistente mostra estado de não encontrado com caminho de volta ao hub.
+- `THM-R03` Cada subpágina organiza o vocabulário em seções e contém pelo menos 12 itens EN-PT no total.
+- `THM-R04` Cada item tem visual próprio, termo em inglês com botão de áudio e tradução PT-BR inicialmente oculta até toque/clique explícito.
+- `THM-R05` Todo botão de áudio de item ou exemplo usa speechService e mostra spinner com aria-busy até a reprodução começar.
+- `THM-R06` Cada subpágina contém pelo menos 3 frases de exemplo EN-PT e um prompt de prática com IA copiável.
+- `THM-R07` Os prompts usados para gerar sprite/ilustrações ficam documentados fora da interface do app em tools/themes/PROMPTS_SPRITES_TEMAS.md, sem bloco de prompts de imagem nas subpáginas.
+- `THM-R08` O item Temas aparece na navegação desktop e no menu hambúrguer mobile, e a navegação interna atualiza a URL sem recarregar o app.
+- `THM-R09` Cada tema tem assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item, nomeado pelo slug do termo em inglês.
+- `THM-R10` Se um recorte individual estiver ausente ou falhar, o card usa o emoji do item como fallback acessível sem quebrar áudio nem revelação da tradução.
+- `THM-R11` O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
+
+**Stories:**
+- `THM-UC01` [P1] Estudante abre o hub de temas e entra em uma subpágina por card ou URL direta (THM-R01, THM-R02, THM-R08, THM-R11)
+  - Given o app em /temas, when a central renderiza, then aparecem cards para corpo humano, cores, casa, animais, transportes, profissões, frutas, verduras, comidas e bebidas
+  - Given a URL direta /temas/cores, when o app carrega, then a subpágina de cores é exibida sem passar pelo hub
+  - Given a URL /temas/inexistente, when o app carrega, then aparece estado de tema não encontrado com ação para voltar ao hub
+  - Given o menu Temas, when o estudante interage no desktop ou mobile, then pode abrir o hub ou navegar diretamente para um tema específico
+- `THM-UC02` [P1] Estudante estuda vocabulário visual com tradução sob demanda e áudio (THM-R03, THM-R04, THM-R05, THM-R09, THM-R10)
+  - Given a subpágina de frutas, when renderiza, then os itens aparecem agrupados com traduções ocultas
+  - Given uma tradução oculta, when o estudante toca nela, then somente aquela tradução é revelada
+  - Given um clique no botão de áudio, when o áudio ainda está sendo buscado, then o botão mostra spinner até a reprodução começar
+  - Given uma subpágina com assets gerados, when um item renderiza, then o card usa o recorte individual correspondente ao termo
+  - Given um recorte individual ausente ou inválido, when a imagem falha, then o card mantém o emoji como fallback acessível
+- `THM-UC03` [P2] Estudante copia prompt de prática para usar em IA externa, enquanto prompts de arte ficam documentados fora da interface (THM-R06, THM-R07)
+  - Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável
+  - Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês
+
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
 - `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
@@ -208,6 +242,8 @@
 - `D06` Léxico embutido como constantes TypeScript em vez de banco/API: conteúdo estático somente leitura
 - `D07` Expandir o catálogo para 8.312 entradas em vez de substituir palavras: prioridade pedagógica é cobrir lacunas comuns sem perder vocabulário já curado
 - `D08` Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
+- `D09` Conteúdo temático embutido como constantes TypeScript em vez de CMS/backend: vocabulário editorial estático precisa funcionar offline sem custo operacional
+- `D10` Assets visuais gerados externamente no Google Flow e fatiados por script reproduzível em vez de geração dentro do app: preserva custo zero, offline-first e controle editorial dos recortes
 
 ## Data model
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
@@ -224,12 +260,18 @@
 - **AppMetaTable**: key: text pk, value: text (preferences json, streak_days, last_study_date, schema_version)
 - **SpeechConfig**: provider: enum edge|browser, voice: enum 6 vozes Edge, rate: number
 - **AudioCacheEntry**: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int, lastUsedAt: timestamp LRU
+- **StudyTheme**: id: slug unique, title: string pt-BR, subtitle: string, emoji: string, sections: ThemeSection[], examples: ThemeExample[], practicePrompt: string
+- **ThemeSection**: id: slug unique dentro do tema, title: string pt-BR, items: ThemeItem[]
+- **ThemeItem**: en: string, pt: string, emoji: string, note: string opcional
+- **ThemeExample**: en: string, pt: string
+- **ThemeVisualAssets**: mainImage: /img/themes/<id>/main.jpg, spriteImage: /img/themes/<id>/sprite.jpg, itemImages: /img/themes/<id>/items/<slug>.webp
 - **StudyStoreSnapshot**: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
 
 ## Contracts
 - Contract `get-tts-audio` [http] speech -> study (AUD-R03, AUD-R04, AUD-R06, AUD-R08)
 - Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
 - Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
+- Contract `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11
 
 ## Tasks (dependency order; MVP = P1)
 - [x] `T01` Baseline: persistência SQLite WASM + IndexedDB com migração e backup (PER-UC01, P1) **MVP**
@@ -306,6 +348,14 @@
 - [x] `T72` Fix advanced filler/error example sentences and PT translations (ENR-UC02, P2) [parallel] after T71
 - [x] `T73` Fix basic broken/fragment example sentences and PT translations (ENR-UC02, P2) [parallel] after T69
 - [x] `T74` Fix intermediate flagged example sentences and PT translations (ENR-UC02, P2) [parallel] after T70
+- [x] `T75` Create static thematic study content with sections and examples (THM-UC01, P1) **MVP**
+- [x] `T76` Add themes hub and direct theme subpage routes to navigation (THM-UC01, P1) **MVP** after T75
+- [x] `T77` Build interactive thematic vocabulary cards with hidden translations and audio loading (THM-UC02, P1) **MVP** after T76
+- [x] `T78` Add thematic examples plus copyable AI practice prompt (THM-UC03, P2) after T77
+- [x] `T79` Organize and slice generated theme image assets (THM-UC02, P1) **MVP** after T77
+- [x] `T80` Integrate real theme artwork with per-item image fallback (THM-UC02, P1) **MVP** after T79
+- [x] `T81` Move image generation prompts out of theme pages (THM-UC03, P2) after T80
+- [x] `T82` Add desktop dropdown and mobile expandable theme navigation (THM-UC01, P1) **MVP** after T76
 
 ## Changelog (features)
 - `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
@@ -314,6 +364,9 @@
 - `004-multi-pos` [done] Permitir múltiplas classes gramaticais por entrada (pos como lista ordenada, primária primeiro), id explícito opcional no 4º campo raw para homógrafos (may modal vs May mês) e revisão editorial completa das entradas com classe não marcada na tradução. (adds: LEX-R11, LEX-R12, LEX-R13; changes: LEX-R02, LEX-R03, LEX-R05)
 - `005-word-enrichment` [done] Enriquecer cada entrada com definição curta em inglês e 3 frases de exemplo geradas em lotes por agentes, exibidas no card de estudo e no dicionário com pronúncia via TTS (sem MP3 pré-gerado). (adds: ENR-R01, ENR-R02, ENR-R03, ENR-R04)
 - `006-definition-reveal-rewrite` [done] Definição e traduções de exemplo começam ocultas (reveladas por toque), definições reescritas como frases explicativas completas estilo COBUILD, tradução PT gerada por frase nos campos 6-8 do raw e link Google Translate por frase. (adds: ENR-R05, ENR-R06; changes: ENR-R01, ENR-R04)
+- `007-thematic-study-pages` [done] Adiciona central /temas com subpáginas visuais de vocabulário, áudio e prompts copiáveis para sprites/ilustrações geradas por IA externa. (adds: THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08)
+- `008-theme-image-assets` [done] Integra aos temas os assets visuais gerados no Google Flow, com recortes individuais por termo e fallback emoji. (adds: THM-R09, THM-R10)
+- `009-theme-menu-and-prompt-cleanup` [done] Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens. (adds: THM-R11; changes: THM-R07)
 
 ---
 Gate status: OK

@@ -2,10 +2,14 @@ import React, { useMemo, useState } from 'react';
 import {
   BookOpen,
   Bookmark,
+  Calendar,
   Check,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Circle,
+  Clock,
+  Loader2,
   Plus,
   Search,
   Volume2,
@@ -20,16 +24,14 @@ import {
   DEFAULT_WORD_IMPORTANCE,
   PartOfSpeech,
   POS_LABELS,
-  RetentionPhase,
   WordImportanceLevel,
   WordMemoryRecord,
 } from '../domain/types';
+import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { formatRelativeDuePt } from '../services/dateUtils';
 import { getPortuguesePronunciation } from '../services/pronunciationService';
 import { ISpacedRepetitionStrategy } from '../services/spacedRepetitionStrategy';
 import { speechService } from '../services/speechService';
-
-type DictionaryStatusFilter = RetentionPhase | 'all' | 'review_later';
 
 interface DictionaryViewProps {
   readonly catalog: IDictionaryCatalog;
@@ -51,12 +53,43 @@ interface DictionaryViewProps {
 // LEX-R06: paginação de 50 em 50 com contagem de resultados
 const PAGE_SIZE = 50;
 
-const PHASE_LABEL_PT: Record<RetentionPhase, string> = {
-  new: 'Não estudada',
-  weekly: 'Ciclo semanal',
-  monthly: 'Revisão mensal',
-  mastered: 'Aprendida',
-};
+const STATUS_META = {
+  new: {
+    label: 'Não estudada',
+    filterLabel: 'Não estudadas',
+    icon: Circle,
+    badgeClass: 'border-slate-200 bg-slate-50 text-slate-400',
+  },
+  review_later: {
+    label: 'Revisar depois',
+    filterLabel: 'Revisar depois',
+    icon: Bookmark,
+    badgeClass: 'border-amber-200 bg-amber-50 text-amber-700',
+  },
+  weekly: {
+    label: 'Ciclo semanal',
+    filterLabel: 'Ciclo semanal',
+    icon: Clock,
+    badgeClass: 'border-[#0F4C81]/20 bg-[#0F4C81]/5 text-[#0F4C81]',
+  },
+  monthly: {
+    label: 'Revisão mensal',
+    filterLabel: 'Revisão mensal',
+    icon: Calendar,
+    badgeClass: 'border-amber-200 bg-amber-50 text-amber-700',
+  },
+  mastered: {
+    label: 'Aprendida / fixada',
+    filterLabel: 'Aprendidas / fixadas',
+    icon: CheckCircle2,
+    badgeClass: 'border-emerald-200 bg-emerald-50 text-emerald-700',
+  },
+} as const;
+
+type DictionaryStatusValue = keyof typeof STATUS_META;
+
+const POS_OPTIONS = Object.keys(POS_LABELS) as PartOfSpeech[];
+const STATUS_OPTIONS = Object.keys(STATUS_META) as DictionaryStatusValue[];
 
 export const DictionaryView: React.FC<DictionaryViewProps> = ({
   catalog,
@@ -76,10 +109,11 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [levelFilter, setLevelFilter] = useState<DifficultyLevel | 'all'>('all');
-  const [posFilter, setPosFilter] = useState<PartOfSpeech | 'all'>('all');
-  const [statusFilter, setStatusFilter] = useState<DictionaryStatusFilter>('all');
+  const [posFilters, setPosFilters] = useState<PartOfSpeech[]>([]);
+  const [statusFilters, setStatusFilters] = useState<DictionaryStatusValue[]>([]);
   const [page, setPage] = useState(1);
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
 
   const queuedSet = useMemo(() => new Set(queuedWordIds), [queuedWordIds]);
 
@@ -90,16 +124,21 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
       levelFilter === 'all' ? catalog.all : catalog.getByLevel(levelFilter);
 
     return source.filter((entry) => {
-      // LEX-R05: filtro de classe retém a entrada quando qualquer pos corresponde
-      if (posFilter !== 'all' && !entry.pos.includes(posFilter)) return false;
+      // LEX-R05: filtro de classe retém a entrada quando qualquer pos selecionada corresponde
+      if (
+        posFilters.length > 0 &&
+        !entry.pos.some((pos) => posFilters.includes(pos))
+      ) {
+        return false;
+      }
 
-      if (statusFilter !== 'all') {
+      if (statusFilters.length > 0) {
         const record = records[entry.id] ?? null;
-        if (statusFilter === 'review_later') {
-          if (record?.manualStatus !== 'review_later') return false;
-        } else if (strategy.classifyPhase(record) !== statusFilter) {
-          return false;
-        }
+        const entryStatus: DictionaryStatusValue =
+          record?.manualStatus === 'review_later'
+            ? 'review_later'
+            : strategy.classifyPhase(record);
+        if (!statusFilters.includes(entryStatus)) return false;
       }
 
       if (!query) return true;
@@ -107,7 +146,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
         entry.en.includes(query) || normalizeText(entry.pt).includes(query)
       );
     });
-  }, [catalog, levelFilter, posFilter, records, searchQuery, statusFilter, strategy]);
+  }, [catalog, levelFilter, posFilters, records, searchQuery, statusFilters, strategy]);
 
   const totalPages = Math.max(1, Math.ceil(filteredEntries.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -117,8 +156,26 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   const handleResetFilters = () => {
     setSearchQuery('');
     setLevelFilter('all');
-    setPosFilter('all');
-    setStatusFilter('all');
+    setPosFilters([]);
+    setStatusFilters([]);
+    setPage(1);
+  };
+
+  const togglePosFilter = (pos: PartOfSpeech) => {
+    setPosFilters((current) =>
+      current.includes(pos)
+        ? current.filter((value) => value !== pos)
+        : [...current, pos],
+    );
+    setPage(1);
+  };
+
+  const toggleStatusFilter = (status: DictionaryStatusValue) => {
+    setStatusFilters((current) =>
+      current.includes(status)
+        ? current.filter((value) => value !== status)
+        : [...current, status],
+    );
     setPage(1);
   };
 
@@ -225,64 +282,93 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4">
-          <div className="flex flex-wrap items-center gap-4">
-            <label className="flex items-center gap-2 text-xs text-slate-600">
-              <span>Classe:</span>
-              <select
-                value={posFilter}
-                onChange={(e) => {
-                  setPosFilter(e.target.value as PartOfSpeech | 'all');
-                  setPage(1);
-                }}
-                className="h-9 rounded-md border border-slate-300 bg-white px-3 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+        <div className="border-t border-slate-100 pt-4">
+          <div className="grid gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+            <div>
+              <span className="text-xs font-semibold tracking-wide text-slate-500 uppercase">
+                Classe
+              </span>
+              <div
+                role="group"
+                aria-label="Filtrar por classe gramatical"
+                className="mt-2 flex flex-wrap gap-1.5"
               >
-                <option value="all">Todas</option>
-                {(Object.keys(POS_LABELS) as PartOfSpeech[]).map((pos) => (
-                  <option key={pos} value={pos}>
-                    {POS_LABELS[pos]}
-                  </option>
-                ))}
-              </select>
-            </label>
+                {POS_OPTIONS.map((pos) => {
+                  const selected = posFilters.includes(pos);
+                  return (
+                    <button
+                      key={pos}
+                      type="button"
+                      aria-pressed={selected}
+                      onClick={() => togglePosFilter(pos)}
+                      className={`inline-flex h-8 cursor-pointer items-center rounded-full border px-3 text-xs font-medium whitespace-nowrap transition-colors ${
+                        selected
+                          ? 'border-[#0F4C81] bg-[#0F4C81]/5 text-[#0F4C81]'
+                          : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900'
+                      }`}
+                    >
+                      {POS_LABELS[pos]}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
-            <label className="flex items-center gap-2 text-xs text-slate-600">
-              <span>Status:</span>
-              <select
-                value={statusFilter}
-                onChange={(e) => {
-                  setStatusFilter(e.target.value as DictionaryStatusFilter);
-                  setPage(1);
-                }}
-                className="h-9 rounded-md border border-slate-300 bg-white px-3 text-xs text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+            <div>
+              <span className="text-xs font-semibold tracking-wide text-slate-500 uppercase">
+                Status
+              </span>
+              <div
+                role="group"
+                aria-label="Filtrar por status de estudo"
+                className="mt-2 flex flex-wrap gap-1.5"
               >
-                <option value="all">Todos os status</option>
-                <option value="new">Não estudadas</option>
-                <option value="review_later">Revisar depois</option>
-                <option value="weekly">Ciclo semanal (1–7d)</option>
-                <option value="monthly">Revisão mensal (30d)</option>
-                <option value="mastered">Aprendidas / Fixadas</option>
-              </select>
-            </label>
-
-            {(searchQuery ||
-              levelFilter !== 'all' ||
-              posFilter !== 'all' ||
-              statusFilter !== 'all') && (
-              <button
-                type="button"
-                onClick={handleResetFilters}
-                className="cursor-pointer text-xs font-medium text-[#0F4C81] hover:underline"
-              >
-                Limpar filtros
-              </button>
-            )}
+                {STATUS_OPTIONS.map((status) => {
+                  const meta = STATUS_META[status];
+                  const StatusIcon = meta.icon;
+                  const selected = statusFilters.includes(status);
+                  return (
+                    <button
+                      key={status}
+                      type="button"
+                      aria-pressed={selected}
+                      onClick={() => toggleStatusFilter(status)}
+                      className={`inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-full border px-3 text-xs font-medium whitespace-nowrap transition-colors ${
+                        selected
+                          ? 'border-[#0F4C81] bg-[#0F4C81]/5 text-[#0F4C81]'
+                          : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900'
+                      }`}
+                    >
+                      <StatusIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                      {meta.filterLabel}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
-          <p className="font-mono text-xs tabular-nums text-slate-500">
-            {filteredEntries.length.toLocaleString('pt-BR')}{' '}
-            {filteredEntries.length === 1 ? 'resultado' : 'resultados'}
-          </p>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              {(searchQuery ||
+                levelFilter !== 'all' ||
+                posFilters.length > 0 ||
+                statusFilters.length > 0) && (
+                <button
+                  type="button"
+                  onClick={handleResetFilters}
+                  className="cursor-pointer text-xs font-medium text-[#0F4C81] hover:underline"
+                >
+                  Limpar filtros
+                </button>
+              )}
+            </div>
+
+            <p className="font-mono text-xs tabular-nums text-slate-500">
+              {filteredEntries.length.toLocaleString('pt-BR')}{' '}
+              {filteredEntries.length === 1 ? 'resultado' : 'resultados'}
+            </p>
+          </div>
         </div>
       </div>
 
@@ -306,17 +392,17 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
           </div>
         ) : (
           <div className="overflow-x-auto">
-            <table className="responsive-table w-full border-collapse text-left">
+            <table className="responsive-table w-full border-collapse text-left lg:min-w-[1040px]">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50/70 text-xs font-medium text-slate-500">
-                  <th className="py-3 pr-3 pl-5">Inglês</th>
+                  <th className="py-3 pr-3 pl-5 sm:min-w-[220px]">Inglês</th>
                   <th className="px-3 py-3">Português</th>
                   <th className="hidden px-3 py-3 lg:table-cell">
                     Nível · Classe
                   </th>
                   <th className="hidden px-3 py-3 sm:table-cell">Status</th>
                   <th className="px-3 py-3">Importância</th>
-                  <th className="py-3 pr-5 pl-3 text-right">Ações</th>
+                  <th className="py-3 pr-5 pl-3 text-right sm:w-[220px]">Ações</th>
                 </tr>
               </thead>
               <tbody className="sm:divide-y sm:divide-slate-100 text-sm">
@@ -326,30 +412,38 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                   const isQueued = queuedSet.has(entry.id);
                   const isLearned = record?.manualStatus === 'learned';
                   const isReviewLater = record?.manualStatus === 'review_later';
+                  const statusMeta = isReviewLater ? STATUS_META.review_later : STATUS_META[phase];
+                  const statusLabel = isLearned ? 'Aprendida' : statusMeta.label;
+                  const StatusIcon = statusMeta.icon;
 
                   return (
                     <React.Fragment key={entry.id}>
                     <tr
                       className="transition-colors duration-100 hover:bg-slate-50/70"
                     >
-                      <td data-label="Inglês" className="py-3.5 pr-3 pl-5">
-                        <div className="flex items-center gap-2">
+                      <td data-label="Inglês" className="py-3.5 pr-3 pl-5 sm:min-w-[220px]">
+                        <div className="flex min-w-0 items-center gap-2">
                           {speechService.isSupported && (
                             <button
                               type="button"
-                              onClick={() => speechService.speakEnglish(entry.en)}
+                              onClick={() => speakWithLoading(entry.id, entry.en)}
                               aria-label={`Ouvir ${entry.en}`}
+                              aria-busy={isSpeechLoading(entry.id)}
                               className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-md text-slate-400 transition-colors hover:bg-slate-100 hover:text-[#0F4C81]"
                             >
-                              <Volume2 className="h-4 w-4" />
+                              {isSpeechLoading(entry.id) ? (
+                                <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+                              ) : (
+                                <Volume2 className="h-4 w-4" aria-hidden="true" />
+                              )}
                             </button>
                           )}
                           <div>
                             <div className="flex flex-wrap items-baseline gap-x-2">
-                              <span className="font-display text-base font-medium text-slate-900 [overflow-wrap:anywhere]">
+                              <span className="font-display text-base font-medium whitespace-nowrap text-slate-900">
                                 {entry.en}
                               </span>
-                              <span className="font-mono text-xs text-[#0F4C81]/80 [overflow-wrap:anywhere]">
+                              <span className="font-mono text-xs whitespace-nowrap text-[#0F4C81]/80">
                                 /{getPortuguesePronunciation(entry.en)}/
                               </span>
                             </div>
@@ -383,30 +477,21 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                       </td>
 
                       <td data-label="Status" className="hidden px-3 py-3.5 text-xs sm:table-cell whitespace-nowrap">
-                        {isReviewLater ? (
-                          <span className="font-medium text-amber-700">
-                            Revisar depois
-                          </span>
-                        ) : (
+                        <div className="flex items-center gap-2">
                           <span
-                            className={`font-medium ${
-                              phase === 'mastered'
-                                ? 'text-emerald-700'
-                                : phase === 'monthly'
-                                  ? 'text-amber-700'
-                                  : phase === 'weekly'
-                                    ? 'text-[#0F4C81]'
-                                    : 'text-slate-400'
-                            }`}
+                            role="img"
+                            aria-label={statusLabel}
+                            title={statusLabel}
+                            className={`inline-flex h-8 w-8 items-center justify-center rounded-full border ${statusMeta.badgeClass}`}
                           >
-                            {isLearned ? 'Aprendida' : PHASE_LABEL_PT[phase]}
+                            <StatusIcon className="h-4 w-4" aria-hidden="true" />
                           </span>
-                        )}
-                        {record && !isLearned && (
-                          <span className="ml-1.5 text-slate-400">
-                            · {formatRelativeDuePt(record.nextReviewDate, todayIso)}
-                          </span>
-                        )}
+                          {record && !isLearned && (
+                            <span className="text-slate-400">
+                              {formatRelativeDuePt(record.nextReviewDate, todayIso)}
+                            </span>
+                          )}
+                        </div>
                       </td>
 
                       <td data-label="Importância" className="px-3 py-3.5 whitespace-nowrap">
@@ -417,8 +502,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                         />
                       </td>
 
-                      <td data-label="Ações" className="py-3.5 pr-5 pl-3 text-right whitespace-nowrap">
-                        <div className="inline-flex items-center justify-end gap-1.5">
+                      <td data-label="Ações" className="py-3.5 pr-5 pl-3 text-right sm:w-[220px]">
+                        <div className="flex flex-wrap items-center justify-end gap-1.5 sm:max-w-[220px]">
                           {entry.enrichment && (
                             <button
                               type="button"
@@ -513,7 +598,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                     {expandedId === entry.id && entry.enrichment && (
                       <tr className="bg-slate-50/50">
                         <td colSpan={6} className="px-5 pb-4 pt-1">
-                          <WordEnrichment enrichment={entry.enrichment} />
+                          <WordEnrichment key={entry.enrichment.wordId} enrichment={entry.enrichment} />
                         </td>
                       </tr>
                     )}

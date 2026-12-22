@@ -1,0 +1,362 @@
+{
+  "theme": "frutas",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 22,
+  "itemCount": 22,
+  "items": [
+    {
+      "item": "apple",
+      "file": "items/apple.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        72,
+        239,
+        301,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "banana",
+      "file": "items/banana.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        322,
+        239,
+        551,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "orange",
+      "file": "items/orange.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        573,
+        239,
+        802,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "grape",
+      "file": "items/grape.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        824,
+        239,
+        1052,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "strawberry",
+      "file": "items/strawberry.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        1074,
+        239,
+        1303,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "watermelon",
+      "file": "items/watermelon.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1324,
+        239,
+        1553,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "pineapple",
+      "file": "items/pineapple.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1575,
+        239,
+        1804,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "mango",
+      "file": "items/mango.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1825,
+        239,
+        2054,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "pear",
+      "file": "items/pear.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        2076,
+        239,
+        2304,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "peach",
+      "file": "items/peach.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2326,
+        239,
+        2555,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "lemon",
+      "file": "items/lemon.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2577,
+        239,
+        2805,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "lime",
+      "file": "items/lime.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2827,
+        239,
+        3056,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "papaya",
+      "file": "items/papaya.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        3077,
+        239,
+        3306,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "coconut",
+      "file": "items/coconut.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3328,
+        239,
+        3556,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "kiwi",
+      "file": "items/kiwi.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3579,
+        239,
+        3807,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "passion fruit",
+      "file": "items/passion-fruit.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3829,
+        239,
+        4057,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "cherry",
+      "file": "items/cherry.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        4079,
+        239,
+        4308,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "plum",
+      "file": "items/plum.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        4329,
+        239,
+        4559,
+        470
+      ],
+      "outputSize": [
+        230,
+        231
+      ]
+    },
+    {
+      "item": "blueberry",
+      "file": "items/blueberry.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4580,
+        239,
+        4808,
+        470
+      ],
+      "outputSize": [
+        228,
+        231
+      ]
+    },
+    {
+      "item": "raspberry",
+      "file": "items/raspberry.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4830,
+        239,
+        5059,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "blackberry",
+      "file": "items/blackberry.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        5081,
+        239,
+        5310,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    },
+    {
+      "item": "avocado",
+      "file": "items/avocado.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        5331,
+        239,
+        5560,
+        470
+      ],
+      "outputSize": [
+        229,
+        231
+      ]
+    }
+  ]
+}

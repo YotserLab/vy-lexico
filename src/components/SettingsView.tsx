@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Database, Download, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
+import { Database, Download, Loader2, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
 import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
@@ -9,6 +9,7 @@ import {
   DifficultyLevel,
   StudyPreferences,
 } from '../domain/types';
+import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { SqliteEngineInfo } from '../repositories/studyProgressRepository';
 import { AudioCacheStats } from '../repositories/ttsAudioCacheStore';
 import { speechService } from '../services/speechService';
@@ -61,6 +62,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     type: 'ok' | 'error';
     text: string;
   } | null>(null);
+  const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
 
   useEffect(() => {
     let active = true;
@@ -83,7 +85,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       voice: preferences.ttsVoice,
       rate: preferences.ttsRate,
     });
-    speechService.speakEnglish('knowledge, thorough, schedule, vocabulary');
+    speakWithLoading('test-voice', 'knowledge, thorough, schedule, vocabulary');
     setTimeout(() => {
       void refreshAudioCacheStats();
     }, 1500);
@@ -510,9 +512,14 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <button
               type="button"
               onClick={handleTestVoice}
+              aria-busy={isSpeechLoading('test-voice')}
               className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-lg bg-[#0F4C81] px-4 text-xs font-medium text-white whitespace-nowrap transition-colors hover:bg-[#0B3B66]"
             >
-              <Volume2 className="h-4 w-4" aria-hidden="true" />
+              {isSpeechLoading('test-voice') ? (
+                <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+              ) : (
+                <Volume2 className="h-4 w-4" aria-hidden="true" />
+              )}
               Testar pronúncia
             </button>
 

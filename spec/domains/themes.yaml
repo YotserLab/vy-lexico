@@ -1,0 +1,54 @@
+domain: themes
+prefix: THM
+summary: Central de estudo temático com subpáginas de vocabulário visual, áudio e assets visuais otimizados.
+entities:
+  StudyTheme: [id, title, subtitle, emoji, sections, examples, practicePrompt]
+  ThemeSection: [id, title, items]
+  ThemeItem: [en, pt, emoji, note]
+  ThemeExample: [en, pt]
+  ThemeVisualAssets: [mainImage, spriteImage, itemImages]
+states: "na: conteudo editorial estatico sem ciclo de vida de negocio"
+permissions:
+  student: [browse_themes, view_theme_detail, reveal_translation, play_theme_audio, copy_practice_prompt]
+rules:
+  THM-R01: A central /temas lista pelo menos 10 temas de vocabulário, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
+  THM-R02: Cada tema possui subpágina com URL direta /temas/<id>; uma rota de tema inexistente mostra estado de não encontrado com caminho de volta ao hub.
+  THM-R03: Cada subpágina organiza o vocabulário em seções e contém pelo menos 12 itens EN-PT no total.
+  THM-R04: Cada item tem visual próprio, termo em inglês com botão de áudio e tradução PT-BR inicialmente oculta até toque/clique explícito.
+  THM-R05: Todo botão de áudio de item ou exemplo usa speechService e mostra spinner com aria-busy até a reprodução começar.
+  THM-R06: Cada subpágina contém pelo menos 3 frases de exemplo EN-PT e um prompt de prática com IA copiável.
+  THM-R07: Os prompts usados para gerar sprite/ilustrações ficam documentados fora da interface do app em tools/themes/PROMPTS_SPRITES_TEMAS.md, sem bloco de prompts de imagem nas subpáginas.
+  THM-R08: O item Temas aparece na navegação desktop e no menu hambúrguer mobile, e a navegação interna atualiza a URL sem recarregar o app.
+  THM-R09: Cada tema tem assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item, nomeado pelo slug do termo em inglês.
+  THM-R10: Se um recorte individual estiver ausente ou falhar, o card usa o emoji do item como fallback acessível sem quebrar áudio nem revelação da tradução.
+  THM-R11: O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
+use_cases:
+  THM-UC01:
+    priority: P1
+    story: Estudante abre o hub de temas e entra em uma subpágina por card ou URL direta
+    rules: [THM-R01, THM-R02, THM-R08, THM-R11]
+    acceptance:
+      - "Given o app em /temas, when a central renderiza, then aparecem cards para corpo humano, cores, casa, animais, transportes, profissões, frutas, verduras, comidas e bebidas"
+      - "Given a URL direta /temas/cores, when o app carrega, then a subpágina de cores é exibida sem passar pelo hub"
+      - "Given a URL /temas/inexistente, when o app carrega, then aparece estado de tema não encontrado com ação para voltar ao hub"
+      - "Given o menu Temas, when o estudante interage no desktop ou mobile, then pode abrir o hub ou navegar diretamente para um tema específico"
+  THM-UC02:
+    priority: P1
+    story: Estudante estuda vocabulário visual com tradução sob demanda e áudio
+    rules: [THM-R03, THM-R04, THM-R05, THM-R09, THM-R10]
+    acceptance:
+      - "Given a subpágina de frutas, when renderiza, then os itens aparecem agrupados com traduções ocultas"
+      - "Given uma tradução oculta, when o estudante toca nela, then somente aquela tradução é revelada"
+      - "Given um clique no botão de áudio, when o áudio ainda está sendo buscado, then o botão mostra spinner até a reprodução começar"
+      - "Given uma subpágina com assets gerados, when um item renderiza, then o card usa o recorte individual correspondente ao termo"
+      - "Given um recorte individual ausente ou inválido, when a imagem falha, then o card mantém o emoji como fallback acessível"
+  THM-UC03:
+    priority: P2
+    story: Estudante copia prompt de prática para usar em IA externa, enquanto prompts de arte ficam documentados fora da interface
+    rules: [THM-R06, THM-R07]
+    acceptance:
+      - "Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável"
+      - "Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês"
+edge_cases:
+  - "Recorte individual ausente ou inválido mostra visual emoji acessível como fallback -> THM-R10"
+  - "Segundo clique em tradução revelada mantém a tradução visível; não há necessidade de reocultar -> THM-R04"

@@ -1,0 +1,410 @@
+{
+  "theme": "comidas",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 25,
+  "itemCount": 25,
+  "items": [
+    {
+      "item": "breakfast",
+      "file": "items/breakfast.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        39,
+        245,
+        244,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "lunch",
+      "file": "items/lunch.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        262,
+        245,
+        467,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "dinner",
+      "file": "items/dinner.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        485,
+        245,
+        689,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "snack",
+      "file": "items/snack.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        708,
+        245,
+        912,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "dessert",
+      "file": "items/dessert.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        931,
+        245,
+        1135,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "bread",
+      "file": "items/bread.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1154,
+        245,
+        1358,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "rice",
+      "file": "items/rice.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1377,
+        245,
+        1581,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "beans",
+      "file": "items/beans.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1599,
+        245,
+        1804,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "pasta",
+      "file": "items/pasta.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        1822,
+        245,
+        2027,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "egg",
+      "file": "items/egg.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2045,
+        245,
+        2250,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "cheese",
+      "file": "items/cheese.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2268,
+        245,
+        2472,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "meat",
+      "file": "items/meat.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2491,
+        245,
+        2695,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "chicken",
+      "file": "items/chicken.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        2714,
+        245,
+        2918,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "fish",
+      "file": "items/fish.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        2937,
+        245,
+        3141,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "salad",
+      "file": "items/salad.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3160,
+        245,
+        3364,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "soup",
+      "file": "items/soup.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3383,
+        245,
+        3587,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "pizza",
+      "file": "items/pizza.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        3606,
+        245,
+        3810,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "sandwich",
+      "file": "items/sandwich.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        3828,
+        245,
+        4033,
+        460
+      ],
+      "outputSize": [
+        205,
+        215
+      ]
+    },
+    {
+      "item": "hamburger",
+      "file": "items/hamburger.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4051,
+        245,
+        4255,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "french fries",
+      "file": "items/french-fries.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4274,
+        245,
+        4478,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "cake",
+      "file": "items/cake.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        4497,
+        245,
+        4701,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "cookie",
+      "file": "items/cookie.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        4720,
+        245,
+        4924,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "ice cream",
+      "file": "items/ice-cream.webp",
+      "row": 0,
+      "column": 22,
+      "sourceBox": [
+        4943,
+        245,
+        5147,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "chocolate",
+      "file": "items/chocolate.webp",
+      "row": 0,
+      "column": 23,
+      "sourceBox": [
+        5166,
+        245,
+        5370,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    },
+    {
+      "item": "sauce",
+      "file": "items/sauce.webp",
+      "row": 0,
+      "column": 24,
+      "sourceBox": [
+        5389,
+        245,
+        5593,
+        460
+      ],
+      "outputSize": [
+        204,
+        215
+      ]
+    }
+  ]
+}

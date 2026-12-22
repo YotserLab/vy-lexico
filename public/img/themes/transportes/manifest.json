@@ -1,0 +1,394 @@
+{
+  "theme": "transportes",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 24,
+  "itemCount": 24,
+  "items": [
+    {
+      "item": "car",
+      "file": "items/car.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        39,
+        248,
+        248,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "bus",
+      "file": "items/bus.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        272,
+        248,
+        480,
+        456
+      ],
+      "outputSize": [
+        208,
+        208
+      ]
+    },
+    {
+      "item": "train",
+      "file": "items/train.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        504,
+        248,
+        713,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "subway",
+      "file": "items/subway.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        736,
+        248,
+        945,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "bicycle",
+      "file": "items/bicycle.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        969,
+        248,
+        1177,
+        456
+      ],
+      "outputSize": [
+        208,
+        208
+      ]
+    },
+    {
+      "item": "motorcycle",
+      "file": "items/motorcycle.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1201,
+        248,
+        1410,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "truck",
+      "file": "items/truck.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1434,
+        248,
+        1643,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "taxi",
+      "file": "items/taxi.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1666,
+        248,
+        1875,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "van",
+      "file": "items/van.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        1898,
+        248,
+        2107,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "scooter",
+      "file": "items/scooter.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2130,
+        248,
+        2339,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "airplane",
+      "file": "items/airplane.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2363,
+        248,
+        2572,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "helicopter",
+      "file": "items/helicopter.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2596,
+        248,
+        2804,
+        456
+      ],
+      "outputSize": [
+        208,
+        208
+      ]
+    },
+    {
+      "item": "boat",
+      "file": "items/boat.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        2828,
+        248,
+        3037,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "ship",
+      "file": "items/ship.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3060,
+        248,
+        3269,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "ferry",
+      "file": "items/ferry.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3292,
+        248,
+        3501,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "airport",
+      "file": "items/airport.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3525,
+        248,
+        3734,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "bus station",
+      "file": "items/bus-station.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        3757,
+        248,
+        3966,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "train station",
+      "file": "items/train-station.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        3990,
+        248,
+        4199,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "ticket",
+      "file": "items/ticket.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4222,
+        248,
+        4431,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "driver",
+      "file": "items/driver.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4454,
+        248,
+        4663,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "passenger",
+      "file": "items/passenger.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        4687,
+        248,
+        4895,
+        456
+      ],
+      "outputSize": [
+        208,
+        208
+      ]
+    },
+    {
+      "item": "ambulance",
+      "file": "items/ambulance.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        4919,
+        248,
+        5128,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    },
+    {
+      "item": "fire truck",
+      "file": "items/fire-truck.webp",
+      "row": 0,
+      "column": 22,
+      "sourceBox": [
+        5152,
+        248,
+        5360,
+        456
+      ],
+      "outputSize": [
+        208,
+        208
+      ]
+    },
+    {
+      "item": "police car",
+      "file": "items/police-car.webp",
+      "row": 0,
+      "column": 23,
+      "sourceBox": [
+        5384,
+        248,
+        5593,
+        456
+      ],
+      "outputSize": [
+        209,
+        208
+      ]
+    }
+  ]
+}

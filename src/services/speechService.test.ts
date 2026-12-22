@@ -159,3 +159,27 @@ test('AUD-R10: chamadas simultâneas da mesma chave dividem uma única requisiç
   if (resolveFetch) (resolveFetch as (r: Response) => void)(audioResponse());
   await flush();
 });
+
+test('speakEnglish mantém a promise pendente até o backend entregar o áudio para reprodução', async () => {
+  let resolveFetch: ((r: Response) => void) | null = null;
+  const fetchMock = vi.fn().mockImplementation(
+    () =>
+      new Promise((resolve) => {
+        resolveFetch = resolve as (r: Response) => void;
+      }),
+  );
+  vi.stubGlobal('fetch', fetchMock);
+
+  const playback = speechService.speakEnglish('loading state');
+  let settled = false;
+  void playback.then(() => {
+    settled = true;
+  });
+
+  await flush(4);
+  assert.equal(settled, false, 'promise continua pendente durante o fetch do TTS');
+
+  if (resolveFetch) (resolveFetch as (r: Response) => void)(audioResponse());
+  await flush();
+  assert.equal(settled, true, 'promise resolve quando o áudio começa a tocar');
+});

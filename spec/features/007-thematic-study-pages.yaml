@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 007-thematic-study-pages
+status: done
+summary: Adiciona central /temas com subpáginas visuais de vocabulário, áudio e prompts copiáveis para sprites/ilustrações geradas por IA externa.
+adds: [THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08]
+changes: []
+removes: []
+use_cases: [THM-UC01, THM-UC02, THM-UC03]
+tasks: [T75, T76, T77, T78]

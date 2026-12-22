@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ChevronRight,
   Eye,
+  Loader2,
   RotateCcw,
   Shuffle,
   Volume2,
@@ -27,6 +28,7 @@ import {
   WordImportanceLevel,
 } from '../domain/types';
 import { StudyMetrics } from '../hooks/useStudyEngine';
+import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { formatIntervalLabel, formatShortDatePt } from '../services/dateUtils';
 import { getPortuguesePronunciation } from '../services/pronunciationService';
 import { ISpacedRepetitionStrategy } from '../services/spacedRepetitionStrategy';
@@ -137,6 +139,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   );
   const [lastFeedback, setLastFeedback] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
 
   const currentWordId = currentItem?.entry.id ?? null;
   const currentImportance = currentItem
@@ -478,11 +481,16 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                     (preferences.studyDirection === 'en-pt' || revealed) && (
                       <button
                         type="button"
-                        onClick={() => speechService.speakEnglish(currentItem.entry.en)}
+                        onClick={() => speakWithLoading('current-word', currentItem.entry.en)}
                         aria-label={`Ouvir pronúncia de ${currentItem.entry.en}`}
+                        aria-busy={isSpeechLoading('current-word')}
                         className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
                       >
-                        <Volume2 className="h-5 w-5" />
+                        {isSpeechLoading('current-word') ? (
+                          <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" />
+                        ) : (
+                          <Volume2 className="h-5 w-5" aria-hidden="true" />
+                        )}
                       </button>
                     )}
                 </div>
@@ -490,7 +498,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 {/* ENR-R02: definição + 3 frases logo após a palavra; oculto em pt-en não revelado para não expor a resposta */}
                 {currentItem.entry.enrichment &&
                   (preferences.studyDirection === 'en-pt' || revealed) && (
-                    <WordEnrichment enrichment={currentItem.entry.enrichment} />
+                    <WordEnrichment key={currentItem.entry.id} enrichment={currentItem.entry.enrichment} />
                   )}
 
                 {preferences.exerciseMode === 'typing' && !revealed && (

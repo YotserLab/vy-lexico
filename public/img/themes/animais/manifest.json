@@ -1,0 +1,394 @@
+{
+  "theme": "animais",
+  "source": "sprite.jpg",
+  "main": "main.jpg",
+  "rows": 1,
+  "columns": 24,
+  "itemCount": 24,
+  "items": [
+    {
+      "item": "dog",
+      "file": "items/dog.webp",
+      "row": 0,
+      "column": 0,
+      "sourceBox": [
+        42,
+        226,
+        274,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "cat",
+      "file": "items/cat.webp",
+      "row": 0,
+      "column": 1,
+      "sourceBox": [
+        273,
+        226,
+        506,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "bird",
+      "file": "items/bird.webp",
+      "row": 0,
+      "column": 2,
+      "sourceBox": [
+        505,
+        226,
+        736,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "fish",
+      "file": "items/fish.webp",
+      "row": 0,
+      "column": 3,
+      "sourceBox": [
+        735,
+        226,
+        968,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "rabbit",
+      "file": "items/rabbit.webp",
+      "row": 0,
+      "column": 4,
+      "sourceBox": [
+        967,
+        226,
+        1198,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "hamster",
+      "file": "items/hamster.webp",
+      "row": 0,
+      "column": 5,
+      "sourceBox": [
+        1197,
+        226,
+        1430,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "turtle",
+      "file": "items/turtle.webp",
+      "row": 0,
+      "column": 6,
+      "sourceBox": [
+        1429,
+        226,
+        1661,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "horse",
+      "file": "items/horse.webp",
+      "row": 0,
+      "column": 7,
+      "sourceBox": [
+        1660,
+        226,
+        1892,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "cow",
+      "file": "items/cow.webp",
+      "row": 0,
+      "column": 8,
+      "sourceBox": [
+        1891,
+        226,
+        2124,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "pig",
+      "file": "items/pig.webp",
+      "row": 0,
+      "column": 9,
+      "sourceBox": [
+        2123,
+        226,
+        2354,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "chicken",
+      "file": "items/chicken.webp",
+      "row": 0,
+      "column": 10,
+      "sourceBox": [
+        2353,
+        226,
+        2586,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "duck",
+      "file": "items/duck.webp",
+      "row": 0,
+      "column": 11,
+      "sourceBox": [
+        2585,
+        226,
+        2816,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "sheep",
+      "file": "items/sheep.webp",
+      "row": 0,
+      "column": 12,
+      "sourceBox": [
+        2815,
+        226,
+        3048,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "goat",
+      "file": "items/goat.webp",
+      "row": 0,
+      "column": 13,
+      "sourceBox": [
+        3047,
+        226,
+        3278,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "donkey",
+      "file": "items/donkey.webp",
+      "row": 0,
+      "column": 14,
+      "sourceBox": [
+        3277,
+        226,
+        3510,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "lion",
+      "file": "items/lion.webp",
+      "row": 0,
+      "column": 15,
+      "sourceBox": [
+        3509,
+        226,
+        3741,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "tiger",
+      "file": "items/tiger.webp",
+      "row": 0,
+      "column": 16,
+      "sourceBox": [
+        3740,
+        226,
+        3972,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "elephant",
+      "file": "items/elephant.webp",
+      "row": 0,
+      "column": 17,
+      "sourceBox": [
+        3971,
+        226,
+        4204,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "monkey",
+      "file": "items/monkey.webp",
+      "row": 0,
+      "column": 18,
+      "sourceBox": [
+        4203,
+        226,
+        4434,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "bear",
+      "file": "items/bear.webp",
+      "row": 0,
+      "column": 19,
+      "sourceBox": [
+        4433,
+        226,
+        4666,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "snake",
+      "file": "items/snake.webp",
+      "row": 0,
+      "column": 20,
+      "sourceBox": [
+        4665,
+        226,
+        4896,
+        479
+      ],
+      "outputSize": [
+        231,
+        253
+      ]
+    },
+    {
+      "item": "frog",
+      "file": "items/frog.webp",
+      "row": 0,
+      "column": 21,
+      "sourceBox": [
+        4895,
+        226,
+        5128,
+        479
+      ],
+      "outputSize": [
+        233,
+        253
+      ]
+    },
+    {
+      "item": "wolf",
+      "file": "items/wolf.webp",
+      "row": 0,
+      "column": 22,
+      "sourceBox": [
+        5127,
+        226,
+        5359,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    },
+    {
+      "item": "fox",
+      "file": "items/fox.webp",
+      "row": 0,
+      "column": 23,
+      "sourceBox": [
+        5358,
+        226,
+        5590,
+        479
+      ],
+      "outputSize": [
+        232,
+        253
+      ]
+    }
+  ]
+}
