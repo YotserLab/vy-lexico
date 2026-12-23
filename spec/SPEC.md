@@ -4,7 +4,7 @@
 
 **Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais e navegação direta por tema
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema
 
 **Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto
 
@@ -174,23 +174,29 @@
   - Given frase de exemplo com tradução, when o estudante toca no controle de tradução, then a tradução em português aparece sob a frase
   - Given frase de exemplo, when o link de tradução é clicado, then o Google Translate abre em nova aba com a frase em inglês preenchida
 
-## themes (THM) - Central de estudo temático com subpáginas de vocabulário visual, áudio e assets visuais otimizados.
-- **StudyTheme**: id, title, subtitle, emoji, sections, examples, practicePrompt
+## themes (THM) - Central de estudo temático com subpáginas de vocabulário visual, rotinas, situações cotidianas, áudio e assets visuais otimizados.
+- **StudyTheme**: id, title, subtitle, emoji, group, assetStatus, sections, examples, dialogues, practicePrompt
 - **ThemeSection**: id, title, items
-- **ThemeItem**: en, pt, emoji, note
+- **ThemeItem**: en, pt, emoji, note, kind
 - **ThemeExample**: en, pt
+- **ThemeDialogue**: id, title, lines
+- **ThemeDialogueLine**: speaker, en, pt
 - **ThemeVisualAssets**: mainImage, spriteImage, itemImages
-- `THM-R01` A central /temas lista pelo menos 10 temas de vocabulário, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
+- `THM-R01` O grupo Vocabulário visual da central /temas lista pelo menos 10 temas, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
 - `THM-R02` Cada tema possui subpágina com URL direta /temas/<id>; uma rota de tema inexistente mostra estado de não encontrado com caminho de volta ao hub.
 - `THM-R03` Cada subpágina organiza o vocabulário em seções e contém pelo menos 12 itens EN-PT no total.
 - `THM-R04` Cada item tem visual próprio, termo em inglês com botão de áudio e tradução PT-BR inicialmente oculta até toque/clique explícito.
-- `THM-R05` Todo botão de áudio de item ou exemplo usa speechService e mostra spinner com aria-busy até a reprodução começar.
+- `THM-R05` Todo botão de áudio de item, exemplo ou fala de diálogo usa speechService e mostra spinner com aria-busy até a reprodução começar.
 - `THM-R06` Cada subpágina contém pelo menos 3 frases de exemplo EN-PT e um prompt de prática com IA copiável.
 - `THM-R07` Os prompts usados para gerar sprite/ilustrações ficam documentados fora da interface do app em tools/themes/PROMPTS_SPRITES_TEMAS.md, sem bloco de prompts de imagem nas subpáginas.
 - `THM-R08` O item Temas aparece na navegação desktop e no menu hambúrguer mobile, e a navegação interna atualiza a URL sem recarregar o app.
-- `THM-R09` Cada tema tem assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item, nomeado pelo slug do termo em inglês.
-- `THM-R10` Se um recorte individual estiver ausente ou falhar, o card usa o emoji do item como fallback acessível sem quebrar áudio nem revelação da tradução.
+- `THM-R09` Temas com assetStatus generated têm assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item; o nome usa slug lowercase com palavras separadas por hífen e pontuação removida.
+- `THM-R10` Temas com assetStatus emoji-first usam emoji como visual principal sem requisitar recortes; se um recorte de tema generated falhar, o emoji aparece com role img e aria-label do termo sem quebrar áudio nem revelação.
 - `THM-R11` O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
+- `THM-R12` {'summary': 'O catálogo inclui 22 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.', 'parts': {'THM-R12a': 'Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes.', 'THM-R12b': 'Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem e informacoes-direcoes.', 'THM-R12c': 'Consumo e serviços inclui restaurante-refeicoes, compras-servicos e dinheiro-banco-documentos.', 'THM-R12d': 'Saúde e emergências inclui emergencias, hospital-saude e farmacia-remedios.', 'THM-R12e': 'Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao e clima-tempo.'}}
+- `THM-R13` Todo item possui kind object, action ou expression; itens legados sem kind usam object como default, enquanto temas de rotina/situação usam principalmente verbos, frases de ação e expressões práticas EN-PT.
+- `THM-R14` Cada tema de rotina/situação contém pelo menos um mini-diálogo situacional EN-PT de 4 a 8 falas com pelo menos dois interlocutores, áudio nas falas inglesas e tradução PT-BR revelável.
+- `THM-R15` O campo group usa visual, rotinas, mobilidade, consumo, saude ou relacoes; hub e menus exibem esses grupos como Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências e Relações e vida prática.
 
 **Stories:**
 - `THM-UC01` [P1] Estudante abre o hub de temas e entra em uma subpágina por card ou URL direta (THM-R01, THM-R02, THM-R08, THM-R11)
@@ -204,6 +210,20 @@
   - Given um clique no botão de áudio, when o áudio ainda está sendo buscado, then o botão mostra spinner até a reprodução começar
   - Given uma subpágina com assets gerados, when um item renderiza, then o card usa o recorte individual correspondente ao termo
   - Given um recorte individual ausente ou inválido, when a imagem falha, then o card mantém o emoji como fallback acessível
+- `THM-UC04` [P1] Estudante navega pelo catálogo expandido agrupado e abre um tema específico de rotina ou situação (THM-R12, THM-R15, THM-R02, THM-R08, THM-R11)
+  - Given o app em /temas, when a central renderiza, then os temas aparecem agrupados em Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências, e Relações e vida prática
+  - Given o catálogo expandido, when o estudante procura rotinas, then encontra temas como rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes
+  - Given o menu Temas, when o catálogo expandido renderiza, then os links permanecem organizados por grupo sem depender de recarregar o app
+  - Given a URL direta /temas/rotina-diaria, when o app carrega, then a subpágina correspondente é exibida
+- `THM-UC05` [P1] Estudante estuda verbos, frases de ação e expressões práticas do cotidiano com tradução sob demanda e áudio (THM-R13, THM-R03, THM-R04, THM-R05)
+  - Given a subpágina rotina-diaria, when renderiza, then há itens como take a shower, brush my teeth, have coffee, watch TV e go to sleep organizados em seções
+  - Given uma subpágina de rotina/situação, when um item é uma ação ou expressão, then seu kind editorial diferencia esse conteúdo de objetos visuais
+  - Given uma tradução oculta de frase de ação, when o estudante toca nela, then somente aquela tradução é revelada
+  - Given um item de ação, when o estudante toca no áudio, then speechService reproduz o texto inglês com spinner até iniciar
+- `THM-UC06` [P1] Estudante pratica mini-diálogos situacionais em inglês com tradução PT-BR revelável (THM-R14, THM-R05)
+  - Given uma subpágina de restaurante, when a área de diálogos renderiza, then há pelo menos um mini-diálogo situacional de 4 a 8 falas
+  - Given uma fala inglesa de diálogo, when o estudante toca no áudio, then speechService reproduz a fala com spinner até iniciar
+  - Given uma tradução PT-BR de fala, when o estudante toca nela, then a tradução é revelada sem afetar as demais falas
 - `THM-UC03` [P2] Estudante copia prompt de prática para usar em IA externa, enquanto prompts de arte ficam documentados fora da interface (THM-R06, THM-R07)
   - Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável
   - Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês
@@ -244,6 +264,8 @@
 - `D08` Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 - `D09` Conteúdo temático embutido como constantes TypeScript em vez de CMS/backend: vocabulário editorial estático precisa funcionar offline sem custo operacional
 - `D10` Assets visuais gerados externamente no Google Flow e fatiados por script reproduzível em vez de geração dentro do app: preserva custo zero, offline-first e controle editorial dos recortes
+- `D11` Organizar a expansão cotidiana em temas específicos agrupados em vez de poucas páginas amplas: preserva URLs diretas e facilita lotes editoriais paralelos
+- `D12` Publicar temas de rotina/situação em modo emoji-first antes de novos sprites: conteúdo pedagógico não fica bloqueado pela geração externa de arte
 
 ## Data model
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
@@ -260,10 +282,12 @@
 - **AppMetaTable**: key: text pk, value: text (preferences json, streak_days, last_study_date, schema_version)
 - **SpeechConfig**: provider: enum edge|browser, voice: enum 6 vozes Edge, rate: number
 - **AudioCacheEntry**: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int, lastUsedAt: timestamp LRU
-- **StudyTheme**: id: slug unique, title: string pt-BR, subtitle: string, emoji: string, sections: ThemeSection[], examples: ThemeExample[], practicePrompt: string
+- **StudyTheme**: id: slug unique, title: string pt-BR, subtitle: string, emoji: string, group: enum visual|rotinas|mobilidade|consumo|saude|relacoes, assetStatus: enum generated|emoji-first, sections: ThemeSection[], examples: ThemeExample[], dialogues: ThemeDialogue[], practicePrompt: string
 - **ThemeSection**: id: slug unique dentro do tema, title: string pt-BR, items: ThemeItem[]
-- **ThemeItem**: en: string, pt: string, emoji: string, note: string opcional
+- **ThemeItem**: en: string, pt: string, emoji: string, note: string opcional, kind: enum object|action|expression, default object para legado
 - **ThemeExample**: en: string, pt: string
+- **ThemeDialogue**: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
+- **ThemeDialogueLine**: speaker: string curto, en: string, pt: string
 - **ThemeVisualAssets**: mainImage: /img/themes/<id>/main.jpg, spriteImage: /img/themes/<id>/sprite.jpg, itemImages: /img/themes/<id>/items/<slug>.webp
 - **StudyStoreSnapshot**: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
 
@@ -271,7 +295,7 @@
 - Contract `get-tts-audio` [http] speech -> study (AUD-R03, AUD-R04, AUD-R06, AUD-R08)
 - Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
 - Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
-- Contract `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11
+- Contract `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11, THM-R12, THM-R13, THM-R14, THM-R15
 
 ## Tasks (dependency order; MVP = P1)
 - [x] `T01` Baseline: persistência SQLite WASM + IndexedDB com migração e backup (PER-UC01, P1) **MVP**
@@ -356,6 +380,17 @@
 - [x] `T80` Integrate real theme artwork with per-item image fallback (THM-UC02, P1) **MVP** after T79
 - [x] `T81` Move image generation prompts out of theme pages (THM-UC03, P2) after T80
 - [x] `T82` Add desktop dropdown and mobile expandable theme navigation (THM-UC01, P1) **MVP** after T76
+- [x] `T83` Extend theme schema and split existing visual themes into a group data file (THM-UC05, P1) **MVP**
+- [x] `T84` Render grouped hub, emoji-first cards, and item kind presentation (THM-UC04, P1) **MVP** [parallel] after T83
+- [x] `T85` Render grouped desktop and mobile theme navigation (THM-UC04, P1) **MVP** [parallel] after T83
+- [x] `T86` Render situational mini-dialogues with revealable translations and audio loading (THM-UC06, P1) **MVP** after T84
+- [x] `T87` Add routines and actions editorial batch (THM-UC05, P1) **MVP** [parallel] after T83
+- [x] `T88` Add mobility and outings editorial batch (THM-UC05, P1) **MVP** [parallel] after T83
+- [x] `T89` Add shopping and services editorial batch (THM-UC05, P1) **MVP** [parallel] after T83
+- [x] `T90` Add health and emergencies editorial batch (THM-UC05, P1) **MVP** [parallel] after T83
+- [x] `T91` Add community and practical life editorial batch (THM-UC05, P1) **MVP** [parallel] after T83
+- [x] `T92` Register all editorial batches and enforce complete catalog coverage (THM-UC04, P1) **MVP** after T87, T88, T89, T90, T91
+- [x] `T93` Validate expanded catalog routes, fallbacks, menus, dialogues, and production build (THM-UC04, P1) **MVP** after T85, T86, T92
 
 ## Changelog (features)
 - `001-expand-common-vocabulary` [done] Expandir o catálogo de 7.000 para 8.311 entradas adicionando todo o vocabulário comum ausente do relatório editorial aprovado. (adds: LEX-R09, LEX-R10; changes: LEX-R01, LEX-R02, LEX-R03, AUD-R12)
@@ -367,6 +402,7 @@
 - `007-thematic-study-pages` [done] Adiciona central /temas com subpáginas visuais de vocabulário, áudio e prompts copiáveis para sprites/ilustrações geradas por IA externa. (adds: THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08)
 - `008-theme-image-assets` [done] Integra aos temas os assets visuais gerados no Google Flow, com recortes individuais por termo e fallback emoji. (adds: THM-R09, THM-R10)
 - `009-theme-menu-and-prompt-cleanup` [done] Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens. (adds: THM-R11; changes: THM-R07)
+- `010-daily-life-situations` [done] Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first. (adds: THM-R12, THM-R13, THM-R14, THM-R15; changes: THM-R01, THM-R05, THM-R09, THM-R10)
 
 ---
 Gate status: OK

@@ -419,3 +419,88 @@ T82:
   depends_on: [T76]
   files: [src/components/TopBar.tsx, src/components/themesView.test.tsx, src/components/pastVerbsGuide.test.tsx, src/App.tsx]
   status: done
+
+T83:
+  title: "Extend theme schema and split existing visual themes into a group data file"
+  story: THM-UC05
+  rules: [THM-R09, THM-R13]
+  decisions: [D11, D12]
+  files: [src/data/studyThemes.ts, src/data/themes/visualThemes.ts, src/data/studyThemes.test.ts]
+  status: done
+T84:
+  title: "Render grouped hub, emoji-first cards, and item kind presentation"
+  story: THM-UC04
+  rules: [THM-R10, THM-R13, THM-R15]
+  depends_on: [T83]
+  parallel: true
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
+  status: done
+T85:
+  title: "Render grouped desktop and mobile theme navigation"
+  story: THM-UC04
+  rules: [THM-R11, THM-R15]
+  depends_on: [T83]
+  parallel: true
+  files: [src/components/TopBar.tsx, src/components/topBarThemes.test.tsx]
+  status: done
+T86:
+  title: "Render situational mini-dialogues with revealable translations and audio loading"
+  story: THM-UC06
+  rules: [THM-R05, THM-R14]
+  depends_on: [T84]
+  files: [src/components/ThemesView.tsx, src/components/ThemeDialogues.tsx, src/components/ThemeSpeakButton.tsx, src/components/themeDialogues.test.tsx]
+  status: done
+T87:
+  title: "Add routines and actions editorial batch"
+  story: THM-UC05
+  rules: [THM-R03, THM-R06, THM-R12a, THM-R13, THM-R14]
+  depends_on: [T83]
+  parallel: true
+  files: [src/data/themes/routines.ts, src/data/themes/routines.test.ts]
+  status: done
+T88:
+  title: "Add mobility and outings editorial batch"
+  story: THM-UC05
+  rules: [THM-R03, THM-R06, THM-R12b, THM-R13, THM-R14]
+  depends_on: [T83]
+  parallel: true
+  files: [src/data/themes/mobility.ts, src/data/themes/mobility.test.ts]
+  status: done
+T89:
+  title: "Add shopping and services editorial batch"
+  story: THM-UC05
+  rules: [THM-R03, THM-R06, THM-R12c, THM-R13, THM-R14]
+  depends_on: [T83]
+  parallel: true
+  files: [src/data/themes/consumption.ts, src/data/themes/consumption.test.ts]
+  status: done
+T90:
+  title: "Add health and emergencies editorial batch"
+  story: THM-UC05
+  rules: [THM-R03, THM-R06, THM-R12d, THM-R13, THM-R14]
+  depends_on: [T83]
+  parallel: true
+  files: [src/data/themes/health.ts, src/data/themes/health.test.ts]
+  status: done
+T91:
+  title: "Add community and practical life editorial batch"
+  story: THM-UC05
+  rules: [THM-R03, THM-R06, THM-R12e, THM-R13, THM-R14]
+  depends_on: [T83]
+  parallel: true
+  files: [src/data/themes/life.ts, src/data/themes/life.test.ts]
+  status: done
+T92:
+  title: "Register all editorial batches and enforce complete catalog coverage"
+  story: THM-UC04
+  rules: [THM-R01, THM-R12, THM-R15]
+  depends_on: [T87, T88, T89, T90, T91]
+  files: [src/data/studyThemes.ts, src/data/studyThemes.test.ts]
+  status: done
+T93:
+  title: "Validate expanded catalog routes, fallbacks, menus, dialogues, and production build"
+  story: THM-UC04
+  rules: [THM-R02, THM-R09, THM-R10, THM-R12, THM-R15]
+  depends_on: [T85, T86, T92]
+  files: [src/data/studyThemes.test.ts, src/components/themesView.test.tsx, src/components/themeDialogues.test.tsx, src/components/topBarThemes.test.tsx, src/hooks/useAppRouter.test.tsx]
+  status: done

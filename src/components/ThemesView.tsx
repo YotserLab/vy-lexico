@@ -5,23 +5,24 @@ import {
   Check,
   ClipboardCopy,
   Eye,
-  Loader2,
   MessageSquareText,
   Sparkles,
-  Volume2,
 } from 'lucide-react';
 import {
   countThemeItems,
   getStudyTheme,
   getThemeItemImagePath,
+  getThemeItemKind,
   getThemeMainImagePath,
   getThemeSpriteImagePath,
   STUDY_THEMES,
   StudyTheme,
+  THEME_GROUPS,
   ThemeItem,
+  ThemeItemKind,
 } from '../data/studyThemes';
-import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
-import { speechService } from '../services/speechService';
+import { ThemeDialogues } from './ThemeDialogues';
+import { ThemeSpeakButton } from './ThemeSpeakButton';
 
 interface ThemesViewProps {
   readonly activeThemeId: string | null;
@@ -74,45 +75,33 @@ function CopyButton({
   );
 }
 
-// THM-R05: o spinner permanece até speechService resolver no início da reprodução.
-function ThemeSpeakButton({ text, label }: { readonly text: string; readonly label: string }) {
-  const { speak, isLoading } = useSpeechPlayback();
-  const loading = isLoading('speak');
-  if (!speechService.isSupported) return null;
+// THM-R05: o botão de áudio compartilhado vive em ./ThemeSpeakButton para reúso
+// por itens, exemplos e falas de diálogo sem import circular.
+// THM-R13: rótulos editoriais em pt-BR para o kind de cada item.
+export const THEME_ITEM_KIND_LABELS: Record<ThemeItemKind, string> = {
+  object: 'objeto',
+  action: 'ação',
+  expression: 'expressão',
+};
 
-  return (
-    <button
-      type="button"
-      onClick={() => speak('speak', text, 0.92)}
-      aria-label={label}
-      aria-busy={loading}
-      title={label}
-      className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-md border border-slate-200 bg-white text-slate-500 transition-colors hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
-    >
-      {loading ? (
-        <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-      ) : (
-        <Volume2 className="h-4 w-4" aria-hidden="true" />
-      )}
-    </button>
-  );
-}
-
-// THM-R04/THM-R09/THM-R10: visual individual real, com emoji acessível como fallback.
-function ThemeItemCard({ themeId, item }: { readonly themeId: string; readonly item: ThemeItem }) {
+// THM-R04/THM-R09/THM-R10: temas generated usam recorte individual com emoji acessível
+// como fallback; temas emoji-first usam o emoji como visual principal sem requisitar recortes.
+export function ThemeItemCard({ theme, item }: { readonly theme: StudyTheme; readonly item: ThemeItem }) {
   const [revealed, setRevealed] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
+  const emojiFirst = theme.assetStatus === 'emoji-first';
+  const kindLabel = THEME_ITEM_KIND_LABELS[getThemeItemKind(item)];
 
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-md">
       <div className="flex h-32 items-center justify-center border-b border-slate-100 bg-white">
-        {imageFailed ? (
+        {emojiFirst || imageFailed ? (
           <span role="img" aria-label={`Visual de ${item.en}`} className="text-6xl">
             {item.emoji}
           </span>
         ) : (
           <img
-            src={getThemeItemImagePath(themeId, item.en)}
+            src={getThemeItemImagePath(theme.id, item.en)}
             alt={`Ilustração de ${item.en}`}
             loading="lazy"
             decoding="async"
@@ -124,9 +113,14 @@ function ThemeItemCard({ themeId, item }: { readonly themeId: string; readonly i
       <div className="p-4">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <h4 className="font-display text-lg font-semibold text-slate-950 [overflow-wrap:anywhere]">
-              {item.en}
-            </h4>
+            <div className="flex flex-wrap items-center gap-2">
+              <h4 className="font-display text-lg font-semibold text-slate-950 [overflow-wrap:anywhere]">
+                {item.en}
+              </h4>
+              <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500">
+                {kindLabel}
+              </span>
+            </div>
             {item.note && <p className="mt-1 text-xs text-slate-500">{item.note}</p>}
           </div>
           <ThemeSpeakButton text={item.en} label={`Ouvir ${item.en}`} />
@@ -149,6 +143,14 @@ function ThemeItemCard({ themeId, item }: { readonly themeId: string; readonly i
       </div>
     </article>
   );
+}
+
+// THM-R15: agrupa o catálogo na ordem editorial de THEME_GROUPS, omitindo grupos sem temas.
+export function groupThemesByGroup(themes: readonly StudyTheme[]) {
+  return THEME_GROUPS.map((group) => ({
+    group,
+    themes: themes.filter((theme) => theme.group === group.id),
+  })).filter((entry) => entry.themes.length > 0);
 }
 
 function ThemeHub({ onOpenTheme }: { readonly onOpenTheme: (themeId: string) => void }) {
@@ -190,42 +192,69 @@ function ThemeHub({ onOpenTheme }: { readonly onOpenTheme: (themeId: string) => 
         </div>
       </section>
 
-      <section className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {STUDY_THEMES.map((theme) => (
-          <button
-            key={theme.id}
-            type="button"
-            onClick={() => onOpenTheme(theme.id)}
-            className="group cursor-pointer overflow-hidden rounded-3xl border border-slate-200 bg-white text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
-          >
-            <div className="relative h-36 overflow-hidden bg-white">
-              <img
-                src={getThemeMainImagePath(theme.id)}
-                alt={`Ilustração do tema ${theme.title}`}
-                loading="lazy"
-                decoding="async"
-                className="h-full w-full object-cover object-center transition-transform group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-white/75 via-white/10 to-transparent" />
-              <span
-                role="img"
-                aria-label={`Visual do tema ${theme.title}`}
-                className={`absolute bottom-3 right-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${theme.gradientClass} text-2xl text-white shadow-lg`}
+      {/* THM-R15: catálogo agrupado por THEME_GROUPS; grupos vazios ficam ocultos até receberem temas. */}
+      {groupThemesByGroup(STUDY_THEMES).map(({ group, themes }) => (
+        <section key={group.id} className="mt-10" aria-label={group.title}>
+          <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <h2 className="font-display text-2xl font-semibold text-slate-950">{group.title}</h2>
+              <p className="mt-1 text-sm text-slate-600">
+                {themes.length} {themes.length === 1 ? 'tema' : 'temas'} neste grupo
+              </p>
+            </div>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {themes.map((theme) => (
+              <button
+                key={theme.id}
+                type="button"
+                onClick={() => onOpenTheme(theme.id)}
+                className="group cursor-pointer overflow-hidden rounded-3xl border border-slate-200 bg-white text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
               >
-                {theme.emoji}
-              </span>
-            </div>
-            <div className="p-5">
-              <h2 className="font-display text-xl font-semibold text-slate-950">{theme.title}</h2>
-              <p className="mt-2 min-h-12 text-sm leading-6 text-slate-600">{theme.subtitle}</p>
-              <div className="mt-4 flex items-center justify-between text-xs font-medium text-slate-500">
-                <span>{countThemeItems(theme)} termos</span>
-                <span className="text-[#0F4C81]">Abrir tema →</span>
-              </div>
-            </div>
-          </button>
-        ))}
-      </section>
+                <div className="relative h-36 overflow-hidden bg-white">
+                  {theme.assetStatus === 'emoji-first' ? (
+                    <div className={`flex h-full w-full items-center justify-center bg-gradient-to-br ${theme.gradientClass}`}>
+                      <span
+                        role="img"
+                        aria-label={`Visual do tema ${theme.title}`}
+                        className="text-6xl drop-shadow-lg"
+                      >
+                        {theme.emoji}
+                      </span>
+                    </div>
+                  ) : (
+                    <>
+                      <img
+                        src={getThemeMainImagePath(theme.id)}
+                        alt={`Ilustração do tema ${theme.title}`}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover object-center transition-transform group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-white/75 via-white/10 to-transparent" />
+                      <span
+                        role="img"
+                        aria-label={`Visual do tema ${theme.title}`}
+                        className={`absolute bottom-3 right-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${theme.gradientClass} text-2xl text-white shadow-lg`}
+                      >
+                        {theme.emoji}
+                      </span>
+                    </>
+                  )}
+                </div>
+                <div className="p-5">
+                  <h3 className="font-display text-xl font-semibold text-slate-950">{theme.title}</h3>
+                  <p className="mt-2 min-h-12 text-sm leading-6 text-slate-600">{theme.subtitle}</p>
+                  <div className="mt-4 flex items-center justify-between text-xs font-medium text-slate-500">
+                    <span>{countThemeItems(theme)} termos</span>
+                    <span className="text-[#0F4C81]">Abrir tema →</span>
+                  </div>
+                </div>
+              </button>
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   );
 }
@@ -284,16 +313,20 @@ function ThemeDetail({
             </span>
           </div>
         </div>
-        <div className="mx-6 mb-6 overflow-hidden rounded-2xl bg-white p-2 shadow-lg sm:mx-8 sm:mb-8 lg:mx-10 lg:mb-10">
-          <img
-            src={getThemeMainImagePath(theme.id)}
-            alt={`Ilustração principal do tema ${theme.title}`}
-            decoding="async"
-            className="w-full object-contain"
-          />
-        </div>
+        {/* THM-R10: temas emoji-first não requisitam imagens geradas em /img/themes/... */}
+        {theme.assetStatus === 'generated' && (
+          <div className="mx-6 mb-6 overflow-hidden rounded-2xl bg-white p-2 shadow-lg sm:mx-8 sm:mb-8 lg:mx-10 lg:mb-10">
+            <img
+              src={getThemeMainImagePath(theme.id)}
+              alt={`Ilustração principal do tema ${theme.title}`}
+              decoding="async"
+              className="w-full object-contain"
+            />
+          </div>
+        )}
       </section>
 
+      {theme.assetStatus === 'generated' && (
       <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
@@ -316,6 +349,7 @@ function ThemeDetail({
           />
         </div>
       </section>
+      )}
 
       {/* THM-R07: prompts de geração de imagem ficam fora da UI, documentados em tools/themes/PROMPTS_SPRITES_TEMAS.md. */}
       {theme.sections.map((themeSection) => (
@@ -331,7 +365,7 @@ function ThemeDetail({
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {themeSection.items.map((entry) => (
-              <ThemeItemCard key={`${themeSection.id}-${entry.en}`} themeId={theme.id} item={entry} />
+              <ThemeItemCard key={`${themeSection.id}-${entry.en}`} theme={theme} item={entry} />
             ))}
           </div>
         </section>
@@ -357,6 +391,12 @@ function ThemeDetail({
           ))}
         </div>
       </section>
+
+      {/* THM-R14: mini-diálogos situacionais aparecem entre exemplos e prática,
+          apenas quando o tema registra diálogos não vazios. */}
+      {theme.dialogues && theme.dialogues.length > 0 && (
+        <ThemeDialogues dialogues={theme.dialogues} />
+      )}
 
       <section className="mt-8 rounded-3xl border border-[#0F4C81]/20 bg-blue-50/70 p-5 sm:p-6">
         <div className="flex flex-wrap items-start justify-between gap-4">

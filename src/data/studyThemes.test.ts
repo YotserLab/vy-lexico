@@ -8,6 +8,7 @@ import {
   getThemeItemImagePath,
   getThemeMainImagePath,
   getThemeSpriteImagePath,
+  getThemeItemKind,
   STUDY_THEMES,
   themeAssetSlug,
 } from './studyThemes';
@@ -53,6 +54,74 @@ test('THM-R02: ids são únicos e temas podem ser encontrados por slug', () => {
   assert.ok(colors, 'tema cores encontrado por id');
 });
 
+const EXPECTED_GROUP_IDS = {
+  visual: [
+    'corpo-externo',
+    'corpo-interno',
+    'cores',
+    'casa',
+    'animais',
+    'transportes',
+    'profissoes',
+    'frutas',
+    'verduras-legumes',
+    'comidas',
+    'bebidas',
+  ],
+  rotinas: [
+    'rotina-diaria',
+    'higiene-pessoal',
+    'tarefas-domesticas',
+    'trabalho',
+    'escola-estudo',
+    'lazer-brincadeiras',
+    'academia-esportes',
+  ],
+  mobilidade: [
+    'transporte-transito',
+    'passeios-parque',
+    'viagem-hospedagem',
+    'informacoes-direcoes',
+  ],
+  consumo: ['restaurante-refeicoes', 'compras-servicos', 'dinheiro-banco-documentos'],
+  saude: ['emergencias', 'hospital-saude', 'farmacia-remedios'],
+  relacoes: [
+    'familia-visitas',
+    'igreja-fe',
+    'solidariedade-voluntariado',
+    'tecnologia-comunicacao',
+    'clima-tempo',
+  ],
+} as const;
+
+test('THM-R12/THM-R15: catálogo completo registra os 33 temas nos seis grupos editoriais', () => {
+  assert.equal(STUDY_THEMES.length, 33, 'catálogo deve ter 11 visuais + 22 editoriais');
+  for (const [group, expectedIds] of Object.entries(EXPECTED_GROUP_IDS)) {
+    const actualIds = STUDY_THEMES.filter((theme) => theme.group === group).map((theme) => theme.id);
+    assert.deepEqual(actualIds, expectedIds, `grupo ${group} fora da ordem ou incompleto`);
+  }
+  const routine = getStudyTheme('rotina-diaria');
+  assert.ok(routine, 'URL direta /temas/rotina-diaria depende do registro por slug');
+  assert.equal(routine.group, 'rotinas');
+});
+
+test('THM-R12/THM-R13/THM-R14: os 22 temas editoriais são emoji-first, têm kind e mini-diálogos', () => {
+  const editorialThemes = STUDY_THEMES.filter((theme) => theme.group !== 'visual');
+  assert.equal(editorialThemes.length, 22, 'expansão editorial deve ter 22 temas');
+  for (const theme of editorialThemes) {
+    assert.equal(theme.assetStatus, 'emoji-first', `${theme.id} deveria ser emoji-first`);
+    assert.ok(theme.dialogues && theme.dialogues.length >= 1, `${theme.id} sem mini-diálogo`);
+    for (const dialogue of theme.dialogues ?? []) {
+      assert.ok(dialogue.lines.length >= 4, `${theme.id}/${dialogue.id} com menos de 4 falas`);
+      assert.ok(dialogue.lines.length <= 8, `${theme.id}/${dialogue.id} com mais de 8 falas`);
+      assert.ok(new Set(dialogue.lines.map((line) => line.speaker)).size >= 2, `${theme.id}/${dialogue.id} sem 2 falantes`);
+    }
+    for (const entry of theme.sections.flatMap((themeSection) => themeSection.items)) {
+      assert.ok(entry.kind, `${theme.id}/${entry.en} sem kind explícito`);
+    }
+  }
+});
+
 test('THM-R07: prompts de geração de imagem ficam documentados fora da interface do app', () => {
   const promptsPath = join(process.cwd(), 'tools', 'themes', 'PROMPTS_SPRITES_TEMAS.md');
   assert.ok(existsSync(promptsPath), 'documento operacional de prompts ausente');
@@ -83,9 +152,9 @@ test('THM-R09: helper gera slugs e caminhos estáveis dos assets temáticos', ()
   assert.equal(getThemeSpriteImagePath('casa'), '/img/themes/casa/sprite.webp');
 });
 
-test('THM-R09: todo tema tem main, sprite e um recorte webp por item na ordem editorial', () => {
+test('THM-R09: temas generated têm main, sprite e um recorte webp por item na ordem editorial', () => {
   let totalItems = 0;
-  for (const theme of STUDY_THEMES) {
+  for (const theme of STUDY_THEMES.filter((entry) => entry.assetStatus === 'generated')) {
     const themeDir = join(process.cwd(), 'public', 'img', 'themes', theme.id);
     assert.ok(existsSync(join(themeDir, 'main.jpg')), `${theme.id} sem main.jpg`);
     assert.ok(existsSync(join(themeDir, 'sprite.jpg')), `${theme.id} sem sprite.jpg`);
@@ -110,4 +179,20 @@ test('THM-R09: todo tema tem main, sprite e um recorte webp por item na ordem ed
     totalItems += expectedItems.length;
   }
   assert.equal(totalItems, 269, 'cobertura completa dos 269 termos temáticos');
+});
+
+
+test('THM-R13: temas visuais usam grupo visual, assets gerados e kind object por default', () => {
+  for (const theme of STUDY_THEMES.filter((entry) => entry.group === 'visual')) {
+    assert.equal(theme.assetStatus, 'generated', `${theme.id} sem assets gerados`);
+    for (const entry of theme.sections.flatMap((themeSection) => themeSection.items)) {
+      assert.equal(getThemeItemKind(entry), 'object', `${theme.id}/${entry.en} deveria usar kind object por default`);
+    }
+  }
+});
+
+test('THM-R09: slug de asset normaliza frases, apostrofos e pontuação', () => {
+  assert.equal(themeAssetSlug("I'm lost"), 'im-lost');
+  assert.equal(themeAssetSlug('It’s raining!'), 'its-raining');
+  assert.equal(themeAssetSlug('a table for two'), 'a-table-for-two');
 });

@@ -10,3 +10,4 @@ coverage/
 .wrangler/
 public/banco/
 tools/edge-tts/edge-tts
+spec/.locks/

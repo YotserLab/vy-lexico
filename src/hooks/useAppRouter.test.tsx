@@ -54,6 +54,17 @@ test('THM-R02: slug inexistente ainda abre a view de temas para estado não enco
   assert.equal(result.current.activeThemeId, 'inexistente');
 });
 
+test('THM-R02/THM-R12: URL direta de tema editorial de rotinas é preservada sem recarregar', () => {
+  go('/temas/rotina-diaria');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'themes');
+  assert.equal(result.current.activeThemeId, 'rotina-diaria');
+
+  act(() => result.current.navigateToTheme('higiene-pessoal'));
+  assert.equal(result.current.activeThemeId, 'higiene-pessoal');
+  assert.equal(window.location.pathname, '/temas/higiene-pessoal');
+});
+
 test('evento popstate sincroniza a view', () => {
   go('/estudar');
   const { result } = renderHook(() => useAppRouter());

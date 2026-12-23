@@ -10,7 +10,7 @@ scope:
   - acompanhamento de retenção, streak e previsão de revisões
   - pronúncia neural Edge TTS com cache offline e fallback do navegador
   - backup/restauração local em JSON e SQLite
-  - central de vocabulário temático com subpáginas visuais e navegação direta por tema
+  - central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema
 out_of_scope:
   - contas, login, sincronização entre dispositivos ou backend de usuário
   - significados além da tradução PT-BR curta já existente no léxico

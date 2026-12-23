@@ -1,27 +1,40 @@
 domain: themes
 prefix: THM
-summary: Central de estudo temático com subpáginas de vocabulário visual, áudio e assets visuais otimizados.
+summary: Central de estudo temático com subpáginas de vocabulário visual, rotinas, situações cotidianas, áudio e assets visuais otimizados.
 entities:
-  StudyTheme: [id, title, subtitle, emoji, sections, examples, practicePrompt]
+  StudyTheme: [id, title, subtitle, emoji, group, assetStatus, sections, examples, dialogues, practicePrompt]
   ThemeSection: [id, title, items]
-  ThemeItem: [en, pt, emoji, note]
+  ThemeItem: [en, pt, emoji, note, kind]
   ThemeExample: [en, pt]
+  ThemeDialogue: [id, title, lines]
+  ThemeDialogueLine: [speaker, en, pt]
   ThemeVisualAssets: [mainImage, spriteImage, itemImages]
 states: "na: conteudo editorial estatico sem ciclo de vida de negocio"
 permissions:
   student: [browse_themes, view_theme_detail, reveal_translation, play_theme_audio, copy_practice_prompt]
 rules:
-  THM-R01: A central /temas lista pelo menos 10 temas de vocabulário, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
+  THM-R01: O grupo Vocabulário visual da central /temas lista pelo menos 10 temas, incluindo corpo humano externo, corpo humano interno, cores, casa, animais, transportes, profissões, frutas, verduras e legumes, comidas e bebidas.
   THM-R02: Cada tema possui subpágina com URL direta /temas/<id>; uma rota de tema inexistente mostra estado de não encontrado com caminho de volta ao hub.
   THM-R03: Cada subpágina organiza o vocabulário em seções e contém pelo menos 12 itens EN-PT no total.
   THM-R04: Cada item tem visual próprio, termo em inglês com botão de áudio e tradução PT-BR inicialmente oculta até toque/clique explícito.
-  THM-R05: Todo botão de áudio de item ou exemplo usa speechService e mostra spinner com aria-busy até a reprodução começar.
+  THM-R05: Todo botão de áudio de item, exemplo ou fala de diálogo usa speechService e mostra spinner com aria-busy até a reprodução começar.
   THM-R06: Cada subpágina contém pelo menos 3 frases de exemplo EN-PT e um prompt de prática com IA copiável.
   THM-R07: Os prompts usados para gerar sprite/ilustrações ficam documentados fora da interface do app em tools/themes/PROMPTS_SPRITES_TEMAS.md, sem bloco de prompts de imagem nas subpáginas.
   THM-R08: O item Temas aparece na navegação desktop e no menu hambúrguer mobile, e a navegação interna atualiza a URL sem recarregar o app.
-  THM-R09: Cada tema tem assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item, nomeado pelo slug do termo em inglês.
-  THM-R10: Se um recorte individual estiver ausente ou falhar, o card usa o emoji do item como fallback acessível sem quebrar áudio nem revelação da tradução.
+  THM-R09: Temas com assetStatus generated têm assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item; o nome usa slug lowercase com palavras separadas por hífen e pontuação removida.
+  THM-R10: Temas com assetStatus emoji-first usam emoji como visual principal sem requisitar recortes; se um recorte de tema generated falhar, o emoji aparece com role img e aria-label do termo sem quebrar áudio nem revelação.
   THM-R11: O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
+  THM-R12:
+    summary: O catálogo inclui 22 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.
+    parts:
+      THM-R12a: Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes.
+      THM-R12b: Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem e informacoes-direcoes.
+      THM-R12c: Consumo e serviços inclui restaurante-refeicoes, compras-servicos e dinheiro-banco-documentos.
+      THM-R12d: Saúde e emergências inclui emergencias, hospital-saude e farmacia-remedios.
+      THM-R12e: Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao e clima-tempo.
+  THM-R13: Todo item possui kind object, action ou expression; itens legados sem kind usam object como default, enquanto temas de rotina/situação usam principalmente verbos, frases de ação e expressões práticas EN-PT.
+  THM-R14: Cada tema de rotina/situação contém pelo menos um mini-diálogo situacional EN-PT de 4 a 8 falas com pelo menos dois interlocutores, áudio nas falas inglesas e tradução PT-BR revelável.
+  THM-R15: O campo group usa visual, rotinas, mobilidade, consumo, saude ou relacoes; hub e menus exibem esses grupos como Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências e Relações e vida prática.
 use_cases:
   THM-UC01:
     priority: P1
@@ -49,6 +62,34 @@ use_cases:
     acceptance:
       - "Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável"
       - "Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês"
+  THM-UC04:
+    priority: P1
+    story: Estudante navega pelo catálogo expandido agrupado e abre um tema específico de rotina ou situação
+    rules: [THM-R12, THM-R15, THM-R02, THM-R08, THM-R11]
+    acceptance:
+      - "Given o app em /temas, when a central renderiza, then os temas aparecem agrupados em Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências, e Relações e vida prática"
+      - "Given o catálogo expandido, when o estudante procura rotinas, then encontra temas como rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes"
+      - "Given o menu Temas, when o catálogo expandido renderiza, then os links permanecem organizados por grupo sem depender de recarregar o app"
+      - "Given a URL direta /temas/rotina-diaria, when o app carrega, then a subpágina correspondente é exibida"
+  THM-UC05:
+    priority: P1
+    story: Estudante estuda verbos, frases de ação e expressões práticas do cotidiano com tradução sob demanda e áudio
+    rules: [THM-R13, THM-R03, THM-R04, THM-R05]
+    acceptance:
+      - "Given a subpágina rotina-diaria, when renderiza, then há itens como take a shower, brush my teeth, have coffee, watch TV e go to sleep organizados em seções"
+      - "Given uma subpágina de rotina/situação, when um item é uma ação ou expressão, then seu kind editorial diferencia esse conteúdo de objetos visuais"
+      - "Given uma tradução oculta de frase de ação, when o estudante toca nela, then somente aquela tradução é revelada"
+      - "Given um item de ação, when o estudante toca no áudio, then speechService reproduz o texto inglês com spinner até iniciar"
+  THM-UC06:
+    priority: P1
+    story: Estudante pratica mini-diálogos situacionais em inglês com tradução PT-BR revelável
+    rules: [THM-R14, THM-R05]
+    acceptance:
+      - "Given uma subpágina de restaurante, when a área de diálogos renderiza, then há pelo menos um mini-diálogo situacional de 4 a 8 falas"
+      - "Given uma fala inglesa de diálogo, when o estudante toca no áudio, then speechService reproduz a fala com spinner até iniciar"
+      - "Given uma tradução PT-BR de fala, when o estudante toca nela, then a tradução é revelada sem afetar as demais falas"
 edge_cases:
   - "Recorte individual ausente ou inválido mostra visual emoji acessível como fallback -> THM-R10"
   - "Segundo clique em tradução revelada mantém a tradução visível; não há necessidade de reocultar -> THM-R04"
+  - "Tema emoji-first sem recorte gerado usa emoji como visual principal sem requisitar imagem até um lote futuro de assets alterar assetStatus -> THM-R09, THM-R10"
+  - "Catálogo grande mantém links organizados por grupo no hub e nos menus para evitar lista plana excessiva -> THM-R15"

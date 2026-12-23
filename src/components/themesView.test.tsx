@@ -3,8 +3,9 @@ import { act, cleanup, fireEvent, render, within } from '@testing-library/react'
 import { afterEach, test, vi } from 'vitest';
 import { createElement } from 'react';
 import { speechService } from '../services/speechService';
-import { ThemesView } from './ThemesView';
+import { groupThemesByGroup, ThemeItemCard, ThemesView } from './ThemesView';
 import { TopBar } from './TopBar';
+import { STUDY_THEMES, StudyTheme } from '../data/studyThemes';
 
 afterEach(() => {
   cleanup();
@@ -142,6 +143,124 @@ test('THM-R10: falha no recorte individual usa fallback emoji sem quebrar revela
 
   fireEvent.click(within(appleCard).getByLabelText('Revelar tradução de apple'));
   assert.ok(within(appleCard).getByText('maçã'), 'tradução continua funcionando após fallback');
+});
+
+// THM-R15: o hub exibe os grupos editoriais como seções descritivas com seus temas.
+test('THM-R12/THM-R15: hub agrupa os 33 temas por THEME_GROUPS com seções descritivas', () => {
+  const { view } = renderThemes(null);
+
+  const visualSection = view.getByLabelText('Vocabulário visual');
+  assert.ok(visualSection, 'seção do grupo visual renderiza');
+  assert.ok(within(visualSection).getByText('Frutas'), 'tema visual dentro da seção do grupo');
+  assert.ok(within(visualSection).getByText('Bebidas'), 'outro tema visual dentro da seção');
+
+  const routinesSection = view.getByLabelText('Rotinas e ações');
+  assert.ok(within(routinesSection).getByText('Rotina diária'), 'rotina-diaria aparece no grupo de rotinas');
+  assert.ok(within(routinesSection).getByText('Academia e esportes'), 'academia-esportes aparece no grupo de rotinas');
+  assert.ok(view.getByLabelText('Mobilidade e passeios'), 'grupo mobilidade renderiza');
+  assert.ok(view.getByLabelText('Consumo e serviços'), 'grupo consumo renderiza');
+  assert.ok(view.getByLabelText('Saúde e emergências'), 'grupo saúde renderiza');
+  assert.ok(view.getByLabelText('Relações e vida prática'), 'grupo relações renderiza');
+
+  // Seam do helper: a ordem editorial e a cobertura completa do catálogo expandido.
+  const grouped = groupThemesByGroup(STUDY_THEMES);
+  assert.deepEqual(
+    grouped.map((entry) => entry.group.id),
+    ['visual', 'rotinas', 'mobilidade', 'consumo', 'saude', 'relacoes'],
+  );
+  assert.deepEqual(
+    grouped.map((entry) => entry.themes.length),
+    [11, 7, 4, 3, 3, 5],
+    '11 temas visuais + 22 temas editoriais distribuídos por grupo',
+  );
+  assert.equal(
+    grouped.flatMap((entry) => entry.themes).length,
+    STUDY_THEMES.length,
+    'todos os temas aparecem uma vez no hub agrupado',
+  );
+});
+
+function buildEmojiFirstTheme(): StudyTheme {
+  return {
+    id: 'rotina-diaria',
+    title: 'Rotina diária',
+    subtitle: 'Ações do dia a dia',
+    emoji: '🌅',
+    gradientClass: 'from-amber-500 to-orange-600',
+    group: 'rotinas',
+    assetStatus: 'emoji-first',
+    sections: [
+      {
+        id: 'manha',
+        title: 'Manhã',
+        items: [
+          { en: 'take a shower', pt: 'tomar banho', emoji: '🚿', kind: 'action' },
+          { en: 'good morning', pt: 'bom dia', emoji: '☀️', kind: 'expression' },
+          { en: 'toothbrush', pt: 'escova de dentes', emoji: '🪥' },
+        ],
+      },
+    ],
+    examples: [],
+    practicePrompt: 'Practice routine phrases.',
+  };
+}
+
+// THM-R10/THM-R12: uma subpágina editorial real emoji-first não requisita assets generated.
+test('THM-R10/THM-R12: subpágina rotina-diaria usa somente emojis, sem main, sprite ou recortes', () => {
+  const { view } = renderThemes('rotina-diaria');
+
+  assert.ok(view.getByText('Rotina diária'), 'tema editorial abre por slug real');
+  assert.equal(view.queryByAltText('Ilustração principal do tema Rotina diária'), null, 'sem main.webp');
+  assert.equal(view.queryByAltText('Sprite completo do tema Rotina diária'), null, 'sem sprite.webp');
+  assert.equal(view.queryByAltText('Ilustração de take a shower'), null, 'sem recorte individual');
+  assert.ok(view.getByLabelText('Visual de take a shower'), 'emoji acessível do item renderiza');
+  assert.ok(view.getAllByText('ação').length > 0, 'badge de ação renderiza nos itens editoriais');
+});
+
+// THM-R10: tema emoji-first usa emoji como visual principal sem requisitar recortes.
+test('THM-R10: item de tema emoji-first renderiza emoji acessível sem img nem requisição de recorte', () => {
+  const theme = buildEmojiFirstTheme();
+  const item = theme.sections[0]!.items[0]!;
+  const view = render(createElement(ThemeItemCard, { theme, item }));
+
+  const visual = view.getByLabelText('Visual de take a shower');
+  assert.equal(visual.getAttribute('role'), 'img', 'emoji tem role img');
+  assert.equal(visual.textContent, '🚿', 'emoji é o visual principal');
+  assert.equal(view.queryByAltText('Ilustração de take a shower'), null, 'nenhum img de recorte renderiza');
+  assert.equal(
+    view.container.querySelector('img'),
+    null,
+    'nenhuma tag img no card emoji-first (sem requisição a /img/themes/...)',
+  );
+
+  // Revelação da tradução continua funcionando no fluxo emoji-first.
+  fireEvent.click(view.getByLabelText('Revelar tradução de take a shower'));
+  assert.ok(view.getByText('tomar banho'), 'tradução revelada no tema emoji-first');
+});
+
+// THM-R13: kind editorial aparece em pt-BR; legado sem kind usa objeto por default.
+test('THM-R13: badge editorial de kind diferencia ação, expressão e objeto (default legado)', () => {
+  const theme = buildEmojiFirstTheme();
+  const [action, expression, legacy] = theme.sections[0]!.items;
+
+  const actionView = render(createElement(ThemeItemCard, { theme, item: action! }));
+  assert.ok(actionView.getByText('ação'), 'item action exibe badge ação');
+  actionView.unmount();
+
+  const expressionView = render(createElement(ThemeItemCard, { theme, item: expression! }));
+  assert.ok(expressionView.getByText('expressão'), 'item expression exibe badge expressão');
+  expressionView.unmount();
+
+  const legacyView = render(createElement(ThemeItemCard, { theme, item: legacy! }));
+  assert.ok(legacyView.getByText('objeto'), 'item sem kind exibe badge objeto por default');
+  legacyView.unmount();
+});
+
+test('THM-R13: itens legados do catálogo visual exibem badge objeto por default', () => {
+  const { view } = renderThemes('frutas');
+  const appleCard = view.getByText('apple').closest('article');
+  assert.ok(appleCard, 'card apple encontrado');
+  assert.ok(within(appleCard).getByText('objeto'), 'apple sem kind explícito é objeto');
 });
 
 test('THM-R09: cards do hub usam a ilustração principal otimizada de cada tema', () => {

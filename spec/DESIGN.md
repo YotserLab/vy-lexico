@@ -56,7 +56,7 @@ graph TD
 - `src/repositories/: persistência SQLite WASM, blob IndexedDB, cache de áudio, seed demo`
 - `src/data/lexicon/: 8.312 entradas raw em arquivos base/expansão por nível`
 - `src/components/: visões study/dictionary/retention/settings/themes e UI compartilhada`
-- `src/data/studyThemes.ts: conteúdo editorial estático das páginas temáticas`
+- `src/data/studyThemes.ts: registro editorial dos temas; src/data/themes/: lotes de conteúdo por grupo editorial`
 - `functions/api/tts.ts: Pages Function de produção; server.ts: Express de dev`
 - `shared/edgeTtsCore.ts: protocolo Edge TTS compartilhado cliente/servidor`
 - `tools/edge-tts/: utilitário Go de geração batch de sprites; tools/pronunciation/: piloto CMUdict; tools/themes/: scripts de assets visuais temáticos`
@@ -77,6 +77,8 @@ graph TD
 - **D08**: Armazenar importância fora de word_memory: permite priorizar palavras ainda não estudadas sem criar registro SRS nem afetar elegibilidade/cotas (IMP-R03)
 - **D09**: Conteúdo temático embutido como constantes TypeScript em vez de CMS/backend: vocabulário editorial estático precisa funcionar offline sem custo operacional
 - **D10**: Assets visuais gerados externamente no Google Flow e fatiados por script reproduzível em vez de geração dentro do app: preserva custo zero, offline-first e controle editorial dos recortes
+- **D11**: Organizar a expansão cotidiana em temas específicos agrupados em vez de poucas páginas amplas: preserva URLs diretas e facilita lotes editoriais paralelos
+- **D12**: Publicar temas de rotina/situação em modo emoji-first antes de novos sprites: conteúdo pedagógico não fica bloqueado pela geração externa de arte
 
 ## Data Model
 
@@ -138,7 +140,7 @@ Fields: key: string voice::rate::texto, audio: ArrayBuffer mp3, byteLength: int,
 
 ### StudyTheme
 
-Fields: id: slug unique, title: string pt-BR, subtitle: string, emoji: string, sections: ThemeSection[], examples: ThemeExample[], practicePrompt: string
+Fields: id: slug unique, title: string pt-BR, subtitle: string, emoji: string, group: enum visual|rotinas|mobilidade|consumo|saude|relacoes, assetStatus: enum generated|emoji-first, sections: ThemeSection[], examples: ThemeExample[], dialogues: ThemeDialogue[], practicePrompt: string
 
 ### ThemeSection
 
@@ -146,11 +148,19 @@ Fields: id: slug unique dentro do tema, title: string pt-BR, items: ThemeItem[]
 
 ### ThemeItem
 
-Fields: en: string, pt: string, emoji: string, note: string opcional
+Fields: en: string, pt: string, emoji: string, note: string opcional, kind: enum object|action|expression, default object para legado
 
 ### ThemeExample
 
 Fields: en: string, pt: string
+
+### ThemeDialogue
+
+Fields: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
+
+### ThemeDialogueLine
+
+Fields: speaker: string curto, en: string, pt: string
 
 ### ThemeVisualAssets
 
@@ -186,7 +196,7 @@ Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map da
 
 - `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
 - `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
-- `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11
+- `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11, THM-R12, THM-R13, THM-R14, THM-R15
 
 ## Error Handling
 

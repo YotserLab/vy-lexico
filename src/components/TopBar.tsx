@@ -1,10 +1,26 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { PWAInstallButton } from './PWAInstallButton';
-import { countThemeItems, STUDY_THEMES } from '../data/studyThemes';
+import { countThemeItems, STUDY_THEMES, THEME_GROUPS } from '../data/studyThemes';
+import type { StudyTheme, ThemeGroupId } from '../data/studyThemes';
 import type { AppView } from '../services/appRoutes';
 
 export type { AppView } from '../services/appRoutes';
+
+export interface ThemeGroupSection {
+  readonly groupId: ThemeGroupId;
+  readonly groupTitle: string;
+  readonly themes: readonly StudyTheme[];
+}
+
+// THM-R15: agrupa os temas na ordem declarada de THEME_GROUPS, omitindo grupos vazios.
+export const groupThemesByGroup = (themes: readonly StudyTheme[]): readonly ThemeGroupSection[] =>
+  THEME_GROUPS.flatMap((group) => {
+    const inGroup = themes.filter((theme) => theme.group === group.id);
+    return inGroup.length === 0
+      ? []
+      : [{ groupId: group.id, groupTitle: group.title, themes: inGroup }];
+  });
 
 interface TopBarProps {
   readonly activeView: AppView;
@@ -184,22 +200,33 @@ export const TopBar: React.FC<TopBarProps> = ({
                         Todos os temas
                       </button>
                       <div className="my-2 border-t border-slate-100" />
-                      {STUDY_THEMES.map((theme) => (
-                        <button
-                          key={theme.id}
-                          type="button"
-                          role="menuitem"
-                          onClick={() => navigateTheme(theme.id)}
-                          className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left text-sm transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
-                            activeThemeId === theme.id ? 'bg-blue-50 text-[#0F4C81]' : 'text-slate-700'
-                          }`}
-                        >
-                          <span className="flex min-w-0 items-center gap-2">
-                            <span aria-hidden="true">{theme.emoji}</span>
-                            <span className="truncate font-medium">{theme.title}</span>
-                          </span>
-                          <span className="shrink-0 text-xs text-slate-400">{countThemeItems(theme)}</span>
-                        </button>
+                      {/* THM-R15: links organizados sob os cabeçalhos dos grupos na ordem de THEME_GROUPS */}
+                      {groupThemesByGroup(STUDY_THEMES).map((section) => (
+                        <div key={section.groupId}>
+                          <div
+                            aria-hidden="true"
+                            className="px-3 pt-2 pb-1 text-xs font-semibold tracking-wide text-slate-400 uppercase"
+                          >
+                            {section.groupTitle}
+                          </div>
+                          {section.themes.map((theme) => (
+                            <button
+                              key={theme.id}
+                              type="button"
+                              role="menuitem"
+                              onClick={() => navigateTheme(theme.id)}
+                              className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left text-sm transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+                                activeThemeId === theme.id ? 'bg-blue-50 text-[#0F4C81]' : 'text-slate-700'
+                              }`}
+                            >
+                              <span className="flex min-w-0 items-center gap-2">
+                                <span aria-hidden="true">{theme.emoji}</span>
+                                <span className="truncate font-medium">{theme.title}</span>
+                              </span>
+                              <span className="shrink-0 text-xs text-slate-400">{countThemeItems(theme)}</span>
+                            </button>
+                          ))}
+                        </div>
                       ))}
                     </div>
                   )}
@@ -250,12 +277,15 @@ export const TopBar: React.FC<TopBarProps> = ({
                     </button>
 
                     {mobileThemesOpen && (
-                      <div id="mobile-themes-list" className="mt-1 ml-4 grid gap-1 border-l border-slate-200 pl-3">
+                      <div
+                        id="mobile-themes-list"
+                        className="mt-1 ml-4 grid min-w-0 gap-1 overflow-x-hidden border-l border-slate-200 pl-3"
+                      >
                         {/* THM-R11: no mobile, a lista de temas expande dentro do menu hambúrguer */}
                         <button
                           type="button"
                           onClick={() => navigateTheme(null)}
-                          className={`cursor-pointer rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+                          className={`cursor-pointer rounded-xl px-3 py-3 text-left text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
                             isActive && activeThemeId === null
                               ? 'bg-blue-50 text-[#0F4C81]'
                               : 'text-slate-600 hover:bg-slate-50 hover:text-slate-950'
@@ -263,20 +293,31 @@ export const TopBar: React.FC<TopBarProps> = ({
                         >
                           Todos os temas
                         </button>
-                        {STUDY_THEMES.map((theme) => (
-                          <button
-                            key={theme.id}
-                            type="button"
-                            onClick={() => navigateTheme(theme.id)}
-                            className={`flex cursor-pointer items-center gap-2 rounded-xl px-3 py-2.5 text-left text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
-                              activeThemeId === theme.id
-                                ? 'bg-blue-50 text-[#0F4C81]'
-                                : 'text-slate-600 hover:bg-slate-50 hover:text-slate-950'
-                            }`}
-                          >
-                            <span aria-hidden="true">{theme.emoji}</span>
-                            <span>{theme.title}</span>
-                          </button>
+                        {/* THM-R15: mesmos grupos do desktop, com rótulos claros e espaçamento mobile */}
+                        {groupThemesByGroup(STUDY_THEMES).map((section) => (
+                          <div key={section.groupId} className="grid min-w-0 gap-1">
+                            <div
+                              aria-hidden="true"
+                              className="px-3 pt-2 pb-1 text-xs font-semibold tracking-wide text-slate-400 uppercase"
+                            >
+                              {section.groupTitle}
+                            </div>
+                            {section.themes.map((theme) => (
+                              <button
+                                key={theme.id}
+                                type="button"
+                                onClick={() => navigateTheme(theme.id)}
+                                className={`flex min-w-0 cursor-pointer items-center gap-2 rounded-xl px-3 py-3 text-left text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+                                  activeThemeId === theme.id
+                                    ? 'bg-blue-50 text-[#0F4C81]'
+                                    : 'text-slate-600 hover:bg-slate-50 hover:text-slate-950'
+                                }`}
+                              >
+                                <span aria-hidden="true">{theme.emoji}</span>
+                                <span className="truncate">{theme.title}</span>
+                              </button>
+                            ))}
+                          </div>
                         ))}
                       </div>
                     )}

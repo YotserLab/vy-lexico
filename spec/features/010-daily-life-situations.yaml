@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 010-daily-life-situations
+status: done
+summary: Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first.
+adds: [THM-R12, THM-R13, THM-R14, THM-R15]
+changes: [THM-R01, THM-R05, THM-R09, THM-R10]
+removes: []
+use_cases: [THM-UC04, THM-UC05, THM-UC06]
+tasks: [T83, T84, T85, T86, T87, T88, T89, T90, T91, T92, T93]
