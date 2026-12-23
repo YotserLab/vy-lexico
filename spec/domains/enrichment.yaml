@@ -13,6 +13,7 @@ rules:
   ENR-R04: "A definição é uma frase explicativa completa em inglês simples no estilo de learner's dictionary (ex.: 'If you X, you…', 'A/An X is a thing/person that…'), adequada ao nível da entrada e com detalhe de uso suficiente para entender a palavra sem tradução; as frases de exemplo são curtas, cotidianas e fáceis de memorizar."
   ENR-R05: "A definição começa oculta (mascarada) em todas as superfícies que a exibem e é revelada apenas por toque/clique explícito; as frases de exemplo permanecem visíveis. O estado de revelação não persiste entre navegações. Em modo pt-en não revelado a seção inteira segue oculta conforme ENR-R02."
   ENR-R06: "Cada frase de exemplo tem tradução em português armazenada como campos 6-8 do raw, exibida oculta sob a frase e revelada por toque/clique explícito (mesmo padrão da definição); cada frase também tem um link que abre o Google Translate com o texto em inglês preenchido. Frase sem tradução armazenada omite apenas o controle de tradução."
+  ENR-R07: "Os dados raw de enriquecimento são carregados assíncronamente por nível fora do bundle inicial; ao abrir uma superfície de enriquecimento, o app carrega o nível correspondente e só então exibe definição e exemplos preservando mascaramento, traduções, áudio e sem exibir conteúdo de uma palavra anterior após troca de card."
 use_cases:
   ENR-UC01:
     priority: P2
@@ -35,3 +36,5 @@ edge_cases:
   - "Entrada sem enriquecimento não mostra a seção -> ENR-R01"
   - "Linha de enriquecimento com id desconhecido é ignorada sem quebrar o catálogo -> ENR-R01"
   - "Falha do /api/tts cai no fallback de voz do navegador -> ENR-R02"
+  - "Falha no carregamento assíncrono de enriquecimento omite a seção sem quebrar estudo ou dicionário -> ENR-R07"
+  - "Carregamento concluído depois da troca de palavra não exibe enriquecimento da palavra anterior -> ENR-R07"

@@ -1,0 +1,59 @@
+domain: seo
+prefix: SEO
+summary: Descoberta pública do app com páginas estáticas indexáveis, metadados por rota, imagens sociais e cobertura escalável do dicionário.
+entities:
+  PublicRoute: [path, title, description, canonicalUrl, ogImage, robotsPolicy, inSitemap]
+  DictionaryIndexPage: [letter, entries, levelCounts]
+  SitemapEntry: [loc, lastmod]
+states: "na: rotas, metadados e artefatos gerados em build sem ciclo de vida de negócio"
+permissions:
+  visitor: [view_public_page, follow_index_link, share_link_preview]
+  crawler: [read_prerendered_html, read_robots, read_sitemap]
+rules:
+  SEO-R01: As rotas públicas /, /temas, /temas/<id> registrado, /verbos-passado, /dicionario, /dicionario/<nivel> e /dicionario/indice/<letra> com entradas são pré-renderizadas em build; o HTML inicial contém o conteúdo principal legível sem JavaScript.
+  SEO-R02: A rota / é uma landing page pública com proposta do app e links para /estudar, /dicionario, /temas e /verbos-passado; /estudar, /progresso e /ajustes são áreas internas noindex fora do sitemap.
+  SEO-R03: O dicionário ganha 3 páginas de nível (basico, intermediario, avancado) e páginas de índice por letra geradas do mesmo dictionaryCatalog; páginas individuais por palavra ficam fora do escopo desta feature.
+  SEO-R04: Cada página /dicionario/indice/<letra> lista entradas EN-PT da letra agrupadas por nível com links para /dicionario?busca=<termo>; a letra é a primeira letra a-z normalizada sem acento, entradas fora de a-z usam 0-9, e letras sem entradas não geram página nem entram no sitemap.
+  SEO-R05: Toda rota pública tem title único de até 60 caracteres, meta description única de até 160 caracteres e canonical absoluto sem query params e sem barra final duplicada, exceto a home /.
+  SEO-R06: Toda rota pública emite og:title, og:description, og:type, og:url, og:image, og:image:width=1200, og:image:height=630, og:locale=pt_BR, og:site_name, twitter:card=summary_large_image, twitter:title, twitter:description e twitter:image com URLs absolutas; existe uma imagem social padrão 1200x630 usada por todas as rotas.
+  SEO-R07: /robots.txt permite rastreamento das rotas públicas, bloqueia apenas /api/ e referencia a URL absoluta de /sitemap.xml; /estudar, /progresso e /ajustes permanecem rastreáveis para que o noindex seja lido.
+  SEO-R08: /sitemap.xml é gerado no build e lista apenas rotas públicas indexáveis existentes, com loc absoluto e lastmod da data do build.
+  SEO-R09: URLs inexistentes ou temas desconhecidos não entram no sitemap; o estado de não encontrado usa noindex e oferece caminho de volta, mesmo quando a infraestrutura estática responde 200.
+  SEO-R10: O conteúdo pré-renderizado funciona como fallback sem JavaScript, com textos editoriais completos e links navegáveis mesmo quando a versão interativa oculta traduções até toque; ao carregar, o React substitui o fallback preservando a mesma rota pública.
+  SEO-R11: canonical, og:url e sitemap usam SITE_URL absoluto configurável; quando SITE_URL não é informado, o build usa https://vy-lexico.pages.dev como fallback documentado e nunca emite canonical relativo.
+  SEO-R12: As rotas públicas usam code splitting por rota e o bundle inicial não embute os dados raw de enriquecimento; o carregamento assíncrono desses dados preserva o comportamento editorial existente.
+  SEO-R13: Os HTMLs pré-renderizados são excluídos do precache obrigatório do service worker; offline-first continua pelo shell/app já precacheado, enquanto o HTML estático é prioridade da primeira resposta HTTP.
+use_cases:
+  SEO-UC01:
+    priority: P1
+    story: Visitante descobre uma página pública por busca ou link social e entende o conteúdo sem executar JavaScript
+    rules: [SEO-R01, SEO-R02, SEO-R05, SEO-R06, SEO-R10]
+    acceptance:
+      - "Given a URL /temas/cores, when o HTML inicial chega, then title, description, canonical e conteúdo principal da subpágina já estão no markup sem executar JavaScript"
+      - "Given a home /, when o HTML inicial renderiza, then aparecem a proposta do app e links para estudar, dicionário, temas e verbos no passado"
+      - "Given uma página pública compartilhada, when o crawler de rede social lê o HTML, then og:image absoluto 1200x630 e twitter:card estão presentes"
+      - "Given JavaScript desabilitado, when o visitante abre /verbos-passado, then o guia permanece legível e os links internos funcionam"
+  SEO-UC02:
+    priority: P1
+    story: Crawler indexa páginas públicas e cobertura lexical por índices em vez de páginas thin por palavra
+    rules: [SEO-R03, SEO-R04, SEO-R07, SEO-R08, SEO-R09]
+    acceptance:
+      - "Given /robots.txt, when o crawler lê, then encontra bloqueio de áreas internas e a linha Sitemap absoluta"
+      - "Given /sitemap.xml, when parseado, then contém /, /dicionario, 3 páginas de nível, letras de índice com entradas, /temas, cada /temas/<id> e /verbos-passado"
+      - "Given /dicionario/indice/a, when o HTML inicial renderiza, then entradas EN-PT da letra A aparecem agrupadas por nível com links de busca"
+      - "Given /temas/inexistente, when acessado, then a página não consta no sitemap e o estado exibido usa noindex"
+      - "Given /estudar, /progresso ou /ajustes, when o HTML inicial é lido, then há meta robots noindex e a URL não consta no sitemap"
+  SEO-UC03:
+    priority: P1
+    story: Página pública mantém carregamento inicial enxuto mesmo com catálogo e enriquecimento grandes
+    rules: [SEO-R12, SEO-R13]
+    acceptance:
+      - "Given build de produção, when os chunks são inspecionados, then os dados raw de enriquecimento não estão no chunk inicial das rotas públicas"
+      - "Given uma rota pública fria, when o HTML chega, then o conteúdo principal é visível antes do carregamento do JavaScript da rota"
+      - "Given o service worker gerado, when o precache é inspecionado, then HTMLs pré-renderizados de rotas públicas não aparecem como entradas obrigatórias individuais"
+edge_cases:
+  - "Letra sem nenhuma entrada não gera página nem entra no sitemap -> SEO-R04, SEO-R08"
+  - "Entrada fora de a-z é agrupada na página de índice 0-9 quando existir -> SEO-R04"
+  - "Busca com query params canonicaliza para a rota base sem query -> SEO-R05, SEO-R09"
+  - "Tema emoji-first usa a mesma imagem social padrão das demais rotas -> SEO-R06"
+  - "Build sem SITE_URL usa fallback https://vy-lexico.pages.dev explicitamente, sem canonical relativo -> SEO-R11"

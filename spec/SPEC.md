@@ -2,11 +2,11 @@
 
 **PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size L)
 
-**Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
+**Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login; visitor: Pessoa que descobre o app por busca ou link social e consome páginas públicas antes de usar o PWA; crawler: Agente automatizado de busca ou rede social que lê HTML público sem necessariamente executar JavaScript
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema; páginas públicas indexáveis com HTML pré-renderizado em build, metadados SEO e cobertura do dicionário por páginas de índice
 
-**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto
+**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto; páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO; hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO; dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
 
 ## study (STD) - Motor de estudo diário com fila de sessão, agendamento de repetição espaçada e métricas de retenção.
 - **WordMemoryRecord**: wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate
@@ -60,6 +60,7 @@
 - `LEX-R11` A interface exibe todas as classes gramaticais da entrada separadas por vírgula via POS_LABELS; a seleção de heterônimos para o piloto de pronúncia usa a pos primária.
 - `LEX-R12` A lista pos cobre todas as classes gramaticais do termo inglês que têm sentido presente na tradução; a revisão editorial percorre as entradas cuja tradução contém classe não marcada (ex.: infinitivo PT em verbete não verbal) e corrige o pos, como cost|custo, custar|n,v e export|exportar|v.
 - `LEX-R13` Homógrafos que exigem entradas separadas usam o 4º campo raw como id explícito; o modal 'may' (poder, talvez) usa id 'may-modal' enquanto 'May' (mês) mantém o id 'may'.
+- `LEX-R14` A URL /dicionario?busca=<termo> inicializa a busca do dicionário com o termo decodificado; navegação interna pode atualizar ou preservar o parâmetro sem alterar os filtros de nível, classe gramatical e status.
 
 **Stories:**
 - `LEX-UC01` [P1] Estudante pesquisa palavra no dicionário por termo em inglês ou português (LEX-R05, LEX-R06)
@@ -72,6 +73,9 @@
   - Given catálogo expandido, when busca 'ice cream', then encontra a expressão multiword basic
   - Given catálogo expandido, when busca 'May', then o id é minúsculo e a exibição preserva a maiúscula do mês
   - Given catálogo expandido, when busca 'may', then encontra 'May' (mês, id may) e 'may' (modal, id may-modal) como entradas distintas
+- `LEX-UC06` [P1] Visitante chega de um índice lexical com a busca do dicionário preenchida (LEX-R14)
+  - Given a URL /dicionario?busca=ice%20cream, when o dicionário abre, then o campo de busca contém 'ice cream' e a listagem já aparece filtrada
+  - Given a URL /dicionario?busca=c%C3%A3o, when o dicionário abre, then o termo decodificado 'cão' é usado na busca normalizada
 - `LEX-UC05` [P2] Estudante vê e filtra palavras com mais de uma classe gramatical (LEX-R03, LEX-R05, LEX-R11, LEX-R12)
   - Given entrada 'cost' com pos n,v, when o filtro Verbo está ativo, then 'cost' aparece na listagem com classes 'Substantivo, Verbo'
   - Given linha raw 'export|exportar|v', when o catálogo carrega, then a pos da entrada é a lista ['v'] e ela aparece no filtro de verbos
@@ -162,6 +166,7 @@
 - `ENR-R04` A definição é uma frase explicativa completa em inglês simples no estilo de learner's dictionary (ex.: 'If you X, you…', 'A/An X is a thing/person that…'), adequada ao nível da entrada e com detalhe de uso suficiente para entender a palavra sem tradução; as frases de exemplo são curtas, cotidianas e fáceis de memorizar.
 - `ENR-R05` A definição começa oculta (mascarada) em todas as superfícies que a exibem e é revelada apenas por toque/clique explícito; as frases de exemplo permanecem visíveis. O estado de revelação não persiste entre navegações. Em modo pt-en não revelado a seção inteira segue oculta conforme ENR-R02.
 - `ENR-R06` Cada frase de exemplo tem tradução em português armazenada como campos 6-8 do raw, exibida oculta sob a frase e revelada por toque/clique explícito (mesmo padrão da definição); cada frase também tem um link que abre o Google Translate com o texto em inglês preenchido. Frase sem tradução armazenada omite apenas o controle de tradução.
+- `ENR-R07` Os dados raw de enriquecimento são carregados assíncronamente por nível fora do bundle inicial; ao abrir uma superfície de enriquecimento, o app carrega o nível correspondente e só então exibe definição e exemplos preservando mascaramento, traduções, áudio e sem exibir conteúdo de uma palavra anterior após troca de card.
 
 **Stories:**
 - `ENR-UC01` [P2] Estudante lê definição em inglês e ouve frases de exemplo ao estudar (ENR-R01, ENR-R02, ENR-R03, ENR-R04)
@@ -228,11 +233,47 @@
   - Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável
   - Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês
 
+## seo (SEO) - Descoberta pública do app com páginas estáticas indexáveis, metadados por rota, imagens sociais e cobertura escalável do dicionário.
+- **PublicRoute**: path, title, description, canonicalUrl, ogImage, robotsPolicy, inSitemap
+- **DictionaryIndexPage**: letter, entries, levelCounts
+- **SitemapEntry**: loc, lastmod
+- `SEO-R01` As rotas públicas /, /temas, /temas/<id> registrado, /verbos-passado, /dicionario, /dicionario/<nivel> e /dicionario/indice/<letra> com entradas são pré-renderizadas em build; o HTML inicial contém o conteúdo principal legível sem JavaScript.
+- `SEO-R02` A rota / é uma landing page pública com proposta do app e links para /estudar, /dicionario, /temas e /verbos-passado; /estudar, /progresso e /ajustes são áreas internas noindex fora do sitemap.
+- `SEO-R03` O dicionário ganha 3 páginas de nível (basico, intermediario, avancado) e páginas de índice por letra geradas do mesmo dictionaryCatalog; páginas individuais por palavra ficam fora do escopo desta feature.
+- `SEO-R04` Cada página /dicionario/indice/<letra> lista entradas EN-PT da letra agrupadas por nível com links para /dicionario?busca=<termo>; a letra é a primeira letra a-z normalizada sem acento, entradas fora de a-z usam 0-9, e letras sem entradas não geram página nem entram no sitemap.
+- `SEO-R05` Toda rota pública tem title único de até 60 caracteres, meta description única de até 160 caracteres e canonical absoluto sem query params e sem barra final duplicada, exceto a home /.
+- `SEO-R06` Toda rota pública emite og:title, og:description, og:type, og:url, og:image, og:image:width=1200, og:image:height=630, og:locale=pt_BR, og:site_name, twitter:card=summary_large_image, twitter:title, twitter:description e twitter:image com URLs absolutas; existe uma imagem social padrão 1200x630 usada por todas as rotas.
+- `SEO-R07` /robots.txt permite rastreamento das rotas públicas, bloqueia apenas /api/ e referencia a URL absoluta de /sitemap.xml; /estudar, /progresso e /ajustes permanecem rastreáveis para que o noindex seja lido.
+- `SEO-R08` /sitemap.xml é gerado no build e lista apenas rotas públicas indexáveis existentes, com loc absoluto e lastmod da data do build.
+- `SEO-R09` URLs inexistentes ou temas desconhecidos não entram no sitemap; o estado de não encontrado usa noindex e oferece caminho de volta, mesmo quando a infraestrutura estática responde 200.
+- `SEO-R10` O conteúdo pré-renderizado funciona como fallback sem JavaScript, com textos editoriais completos e links navegáveis mesmo quando a versão interativa oculta traduções até toque; ao carregar, o React substitui o fallback preservando a mesma rota pública.
+- `SEO-R11` canonical, og:url e sitemap usam SITE_URL absoluto configurável; quando SITE_URL não é informado, o build usa https://vy-lexico.pages.dev como fallback documentado e nunca emite canonical relativo.
+- `SEO-R12` As rotas públicas usam code splitting por rota e o bundle inicial não embute os dados raw de enriquecimento; o carregamento assíncrono desses dados preserva o comportamento editorial existente.
+- `SEO-R13` Os HTMLs pré-renderizados são excluídos do precache obrigatório do service worker; offline-first continua pelo shell/app já precacheado, enquanto o HTML estático é prioridade da primeira resposta HTTP.
+
+**Stories:**
+- `SEO-UC01` [P1] Visitante descobre uma página pública por busca ou link social e entende o conteúdo sem executar JavaScript (SEO-R01, SEO-R02, SEO-R05, SEO-R06, SEO-R10)
+  - Given a URL /temas/cores, when o HTML inicial chega, then title, description, canonical e conteúdo principal da subpágina já estão no markup sem executar JavaScript
+  - Given a home /, when o HTML inicial renderiza, then aparecem a proposta do app e links para estudar, dicionário, temas e verbos no passado
+  - Given uma página pública compartilhada, when o crawler de rede social lê o HTML, then og:image absoluto 1200x630 e twitter:card estão presentes
+  - Given JavaScript desabilitado, when o visitante abre /verbos-passado, then o guia permanece legível e os links internos funcionam
+- `SEO-UC02` [P1] Crawler indexa páginas públicas e cobertura lexical por índices em vez de páginas thin por palavra (SEO-R03, SEO-R04, SEO-R07, SEO-R08, SEO-R09)
+  - Given /robots.txt, when o crawler lê, then encontra bloqueio de áreas internas e a linha Sitemap absoluta
+  - Given /sitemap.xml, when parseado, then contém /, /dicionario, 3 páginas de nível, letras de índice com entradas, /temas, cada /temas/<id> e /verbos-passado
+  - Given /dicionario/indice/a, when o HTML inicial renderiza, then entradas EN-PT da letra A aparecem agrupadas por nível com links de busca
+  - Given /temas/inexistente, when acessado, then a página não consta no sitemap e o estado exibido usa noindex
+  - Given /estudar, /progresso ou /ajustes, when o HTML inicial é lido, then há meta robots noindex e a URL não consta no sitemap
+- `SEO-UC03` [P1] Página pública mantém carregamento inicial enxuto mesmo com catálogo e enriquecimento grandes (SEO-R12, SEO-R13)
+  - Given build de produção, when os chunks são inspecionados, then os dados raw de enriquecimento não estão no chunk inicial das rotas públicas
+  - Given uma rota pública fria, when o HTML chega, then o conteúdo principal é visível antes do carregamento do JavaScript da rota
+  - Given o service worker gerado, when o precache é inspecionado, then HTMLs pré-renderizados de rotas públicas não aparecem como entradas obrigatórias individuais
+
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
 - `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
 - `NF03` Dependências JavaScript são fixadas em lockfile (pnpm-lock.yaml).
 - `NF04` Todo o progresso do usuário permanece no dispositivo (SQLite WASM + IndexedDB); nenhum dado de estudo é enviado a servidor próprio.
+- `NF05` Rotas públicas entregam o conteúdo principal no HTML inicial sem depender de JavaScript e mantêm o JavaScript inicial separado por rota.
 
 ## Assumptions (assumed, not confirmed)
 - `A01` Um único usuário por dispositivo/navegador; não há identidade nem isolamento multiusuário.
@@ -242,6 +283,7 @@
 - `A05` A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
 - `A06` A expansão usa o vocabulário de referência do vy-englishimmersion como fila editorial aprovada pelo usuário, incluindo expressões multiword e variantes de grafia.
 - `A07` Traduções importadas são normalizadas por regras e exceções manuais, mas ainda podem exigir revisão editorial fina posterior.
+- `A08` A origem pública canônica é https://vy-lexico.pages.dev até que um domínio customizado seja configurado; SITE_URL pode sobrescrever essa origem em builds futuros.
 
 ## Constraints
 - **team**: 1 desenvolvedor, sem equipe de operações
@@ -266,6 +308,9 @@
 - `D10` Assets visuais gerados externamente no Google Flow e fatiados por script reproduzível em vez de geração dentro do app: preserva custo zero, offline-first e controle editorial dos recortes
 - `D11` Organizar a expansão cotidiana em temas específicos agrupados em vez de poucas páginas amplas: preserva URLs diretas e facilita lotes editoriais paralelos
 - `D12` Publicar temas de rotina/situação em modo emoji-first antes de novos sprites: conteúdo pedagógico não fica bloqueado pela geração externa de arte
+- `D13` Pré-render estático pós-build com fallback HTML em vez de SSR/hidratação: Pages é estática, o conteúdo editorial é conhecido em build e React pode substituir o fallback sem risco de mismatch
+- `D14` Cobertura lexical por páginas de nível e índice por letra em vez de páginas por palavra: evita 8.312 páginas thin e mantém build/deploy baratos
+- `D15` Carregar enriquecimento assíncronamente por nível e dividir views por rota: remove cerca de 2 MB de dados editoriais do caminho inicial sem mudar o comportamento de estudo
 
 ## Data model
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
@@ -290,12 +335,19 @@
 - **ThemeDialogueLine**: speaker: string curto, en: string, pt: string
 - **ThemeVisualAssets**: mainImage: /img/themes/<id>/main.jpg, spriteImage: /img/themes/<id>/sprite.jpg, itemImages: /img/themes/<id>/items/<slug>.webp
 - **StudyStoreSnapshot**: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
+- **PublicRoute**: path: string rota pública, title: string único <=60, description: string única <=160, canonicalUrl: absolute url, ogImage: absolute url 1200x630, robotsPolicy: enum index|noindex, inSitemap: bool
+- **DictionaryIndexPage**: letter: a-z|0-9, entries: DictionaryEntry[] agrupadas por nível, levelCounts: map level->int
+- **SitemapEntry**: loc: absolute url, lastmod: date iso do build
 
 ## Contracts
 - Contract `get-tts-audio` [http] speech -> study (AUD-R03, AUD-R04, AUD-R06, AUD-R08)
 - Contract `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
 - Contract `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
 - Contract `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11, THM-R12, THM-R13, THM-R14, THM-R15
+- Contract `seo-prerender` [job] seo -> search-and-social-crawlers (SEO-R01, SEO-R04, SEO-R05, SEO-R06, SEO-R08, SEO-R10, SEO-R11)
+  - idempotency: rebuild regenera os mesmos arquivos a partir do mesmo conteúdo e SITE_URL
+  - on_failure: falha de geração interrompe o build com erro explícito
+- Contract `dictionary-index-screen`: dictionaryCatalog -> DictionaryIndexView (screen) -> SEO-R03, SEO-R04, LEX-R14
 
 ## Tasks (dependency order; MVP = P1)
 - [x] `T01` Baseline: persistência SQLite WASM + IndexedDB com migração e backup (PER-UC01, P1) **MVP**
@@ -308,6 +360,15 @@
 - [x] `T08` Baseline: síntese Edge TTS em camadas com cache e fallback (AUD-UC01, P1) **MVP**
 - [x] `T09` Baseline: degradação offline para voz do navegador (AUD-UC02, P1) **MVP** after T08
 - [x] `T10` Baseline: área experimental de audio sprite isolada do fluxo de estudo (AUD-UC03, P2)
+- [ ] `T94` Declare public SEO route inventory and metadata model (SEO-UC01, P1) **MVP**
+- [ ] `T95` Add public landing page, home routing, and noindex internal areas (SEO-UC01, P1) **MVP** after T94
+- [ ] `T97` Add dictionary index routes and deep-linked dictionary search (LEX-UC06, P1) **MVP** [parallel] after T95
+- [ ] `T100` Split public and application routes into lazy bundles (SEO-UC03, P1) **MVP** after T97
+- [ ] `T101` Load enrichment data asynchronously by level (SEO-UC03, P1) **MVP** after T100
+- [ ] `T96` Build static prerender engine for core public pages (SEO-UC01, P1) **MVP** [parallel] after T95
+- [ ] `T98` Prerender dictionary level and letter index pages (SEO-UC02, P1) **MVP** after T96, T97
+- [ ] `T99` Generate robots.txt, sitemap.xml, and default social image (SEO-UC02, P1) **MVP** [parallel] after T98
+- [ ] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
@@ -403,6 +464,7 @@
 - `008-theme-image-assets` [done] Integra aos temas os assets visuais gerados no Google Flow, com recortes individuais por termo e fallback emoji. (adds: THM-R09, THM-R10)
 - `009-theme-menu-and-prompt-cleanup` [done] Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens. (adds: THM-R11; changes: THM-R07)
 - `010-daily-life-situations` [done] Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first. (adds: THM-R12, THM-R13, THM-R14, THM-R15; changes: THM-R01, THM-R05, THM-R09, THM-R10)
+- `011-seo-friendly` [approved] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
 
 ---
 Gate status: OK

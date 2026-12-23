@@ -18,6 +18,13 @@ graph TD
     BlobStore["indexedDbBlobStore.ts<br/>(IndexedDB)"]
     Catalog["dictionaryCatalog.ts<br/>(TS constants)"]
     SW["Workbox Service Worker"]
+    SeoRoutes["seoRoutes.ts<br/>(public route metadata)"]
+    EnrichLoader["enrichmentLoader.ts<br/>(async per level)"]
+  end
+
+  subgraph Build
+    Prerender["tools/seo/prerender.ts<br/>(static HTML fallback)"]
+    SeoArtifacts["robots.txt + sitemap.xml<br/>(build artifacts)"]
   end
 
   subgraph Server
@@ -38,8 +45,13 @@ graph TD
   TtsAPI --> EdgeTTS
   Repo --> BlobStore
   UI --> PronSvc
+  UI --> SeoRoutes
+  UI --> EnrichLoader
   SW -.precaches.-> UI
   AudioCache -. IndexedDB .-> BlobStore
+  Prerender -.reads.-> Catalog
+  Prerender -.reads.-> SeoRoutes
+  Prerender -.writes.-> SeoArtifacts
 ```
 
 **Stack:**
@@ -60,10 +72,15 @@ graph TD
 - `functions/api/tts.ts: Pages Function de produção; server.ts: Express de dev`
 - `shared/edgeTtsCore.ts: protocolo Edge TTS compartilhado cliente/servidor`
 - `tools/edge-tts/: utilitário Go de geração batch de sprites; tools/pronunciation/: piloto CMUdict; tools/themes/: scripts de assets visuais temáticos`
+- `src/data/seoRoutes.ts: tabela declarativa de rotas públicas, metadados e política de indexação`
+- `src/components/HomeView.tsx e src/components/DictionaryIndexView.tsx: páginas públicas editoriais/indexáveis`
+- `src/data/enrichment/enrichmentLoader.ts: carregamento assíncrono de enriquecimento por nível`
+- `tools/seo/: prerender pós-build, páginas estáticas de índice, robots.txt, sitemap.xml e validação de artefatos`
 
 **External systems:**
 
 - Microsoft Edge Read Aloud TTS: síntese neural das palavras via websocket (AUD-R01)
+- search-and-social-crawlers
 
 ## Decisions
 
@@ -79,6 +96,9 @@ graph TD
 - **D10**: Assets visuais gerados externamente no Google Flow e fatiados por script reproduzível em vez de geração dentro do app: preserva custo zero, offline-first e controle editorial dos recortes
 - **D11**: Organizar a expansão cotidiana em temas específicos agrupados em vez de poucas páginas amplas: preserva URLs diretas e facilita lotes editoriais paralelos
 - **D12**: Publicar temas de rotina/situação em modo emoji-first antes de novos sprites: conteúdo pedagógico não fica bloqueado pela geração externa de arte
+- **D13**: Pré-render estático pós-build com fallback HTML em vez de SSR/hidratação: Pages é estática, o conteúdo editorial é conhecido em build e React pode substituir o fallback sem risco de mismatch
+- **D14**: Cobertura lexical por páginas de nível e índice por letra em vez de páginas por palavra: evita 8.312 páginas thin e mantém build/deploy baratos
+- **D15**: Carregar enriquecimento assíncronamente por nível e dividir views por rota: remove cerca de 2 MB de dados editoriais do caminho inicial sem mudar o comportamento de estudo
 
 ## Data Model
 
@@ -170,6 +190,18 @@ Fields: mainImage: /img/themes/<id>/main.jpg, spriteImage: /img/themes/<id>/spri
 
 Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
 
+### PublicRoute
+
+Fields: path: string rota pública, title: string único <=60, description: string única <=160, canonicalUrl: absolute url, ogImage: absolute url 1200x630, robotsPolicy: enum index|noindex, inSitemap: bool
+
+### DictionaryIndexPage
+
+Fields: letter: a-z|0-9, entries: DictionaryEntry[] agrupadas por nível, levelCounts: map level->int
+
+### SitemapEntry
+
+Fields: loc: absolute url, lastmod: date iso do build
+
 
 ## Data Flows
 
@@ -185,6 +217,14 @@ Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map da
 
 **Happy path:** student -> speechService -> IndexedDB cache hit? -> /api/tts -> Edge TTS websocket -> MP3 -> cache IndexedDB + edge cache -> HTMLAudio
 
+### seo-prerender
+
+**Happy path:** vite build -> tools/seo/prerender.ts -> seoRoutes + studyThemes + dictionaryCatalog -> HTML estático por rota + robots.txt + sitemap.xml -> dist/
+
+### load-enrichment
+
+**Happy path:** student abre WordEnrichment -> enrichmentLoader.load(level) -> dynamic import do raw do nível -> parse/cache em memória -> WordEnrichment
+
 
 ## Interfaces
 
@@ -197,6 +237,17 @@ Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map da
 - `study-session-screen`: useStudyEngine -> StudyWorkspace (screen) -> STD-R07, STD-R08, STD-R12, STD-R13, IMP-R02, IMP-R04
 - `dictionary-screen`: dictionaryCatalog -> DictionaryView (screen) -> LEX-R04, LEX-R05, LEX-R06, IMP-R04
 - `themes-screen`: studyThemes -> ThemesView (screen) -> THM-R01, THM-R02, THM-R03, THM-R04, THM-R05, THM-R06, THM-R07, THM-R08, THM-R09, THM-R10, THM-R11, THM-R12, THM-R13, THM-R14, THM-R15
+### `seo-prerender` [job]
+
+**Flow:** seo → search-and-social-crawlers
+
+**Rules:** SEO-R01, SEO-R04, SEO-R05, SEO-R06, SEO-R08, SEO-R10, SEO-R11
+
+**Idempotency:** rebuild regenera os mesmos arquivos a partir do mesmo conteúdo e SITE_URL
+
+**On failure:** falha de geração interrompe o build com erro explícito
+
+- `dictionary-index-screen`: dictionaryCatalog -> DictionaryIndexView (screen) -> SEO-R03, SEO-R04, LEX-R14
 
 ## Error Handling
 
@@ -205,6 +256,8 @@ Fields: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map da
 **persistence:** binário corrompido recria banco vazio; import inválido rejeitado com mensagem sem alterar estado
 
 **external_services:** sem retry no cliente; fallback imediato para Web Speech API
+
+**seo_build:** falha ao gerar HTML, sitemap ou imagem social interrompe o build; enriquecimento assíncrono com falha omite a seção sem quebrar estudo/dicionário
 
 
 ---

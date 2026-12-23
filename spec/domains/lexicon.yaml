@@ -20,6 +20,7 @@ rules:
   LEX-R11: A interface exibe todas as classes gramaticais da entrada separadas por vírgula via POS_LABELS; a seleção de heterônimos para o piloto de pronúncia usa a pos primária.
   LEX-R12: "A lista pos cobre todas as classes gramaticais do termo inglês que têm sentido presente na tradução; a revisão editorial percorre as entradas cuja tradução contém classe não marcada (ex.: infinitivo PT em verbete não verbal) e corrige o pos, como cost|custo, custar|n,v e export|exportar|v."
   LEX-R13: Homógrafos que exigem entradas separadas usam o 4º campo raw como id explícito; o modal 'may' (poder, talvez) usa id 'may-modal' enquanto 'May' (mês) mantém o id 'may'.
+  LEX-R14: A URL /dicionario?busca=<termo> inicializa a busca do dicionário com o termo decodificado; navegação interna pode atualizar ou preservar o parâmetro sem alterar os filtros de nível, classe gramatical e status.
 use_cases:
   LEX-UC01:
     priority: P1
@@ -50,6 +51,13 @@ use_cases:
     acceptance:
       - "Given entrada 'cost' com pos n,v, when o filtro Verbo está ativo, then 'cost' aparece na listagem com classes 'Substantivo, Verbo'"
       - "Given linha raw 'export|exportar|v', when o catálogo carrega, then a pos da entrada é a lista ['v'] e ela aparece no filtro de verbos"
+  LEX-UC06:
+    priority: P1
+    story: Visitante chega de um índice lexical com a busca do dicionário preenchida
+    rules: [LEX-R14]
+    acceptance:
+      - "Given a URL /dicionario?busca=ice%20cream, when o dicionário abre, then o campo de busca contém 'ice cream' e a listagem já aparece filtrada"
+      - "Given a URL /dicionario?busca=c%C3%A3o, when o dicionário abre, then o termo decodificado 'cão' é usado na busca normalizada"
   LEX-UC03:
     priority: P2
     story: Estudante vê pronúncia figurada ao estudar quando a preferência está ativa

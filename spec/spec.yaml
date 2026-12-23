@@ -4,6 +4,8 @@ size: L
 vision: PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.
 users:
   student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
+  visitor: Pessoa que descobre o app por busca ou link social e consome páginas públicas antes de usar o PWA
+  crawler: Agente automatizado de busca ou rede social que lê HTML público sem necessariamente executar JavaScript
 scope:
   - sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório
   - dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis
@@ -11,6 +13,7 @@ scope:
   - pronúncia neural Edge TTS com cache offline e fallback do navegador
   - backup/restauração local em JSON e SQLite
   - central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema
+  - páginas públicas indexáveis com HTML pré-renderizado em build, metadados SEO e cobertura do dicionário por páginas de índice
 out_of_scope:
   - contas, login, sincronização entre dispositivos ou backend de usuário
   - significados além da tradução PT-BR curta já existente no léxico
@@ -18,12 +21,16 @@ out_of_scope:
   - correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado)
   - compartilhamento social, notificações push e gamificação além do streak
   - geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto
-domains: [study, lexicon, speech, persistence, importance, enrichment, themes]
+  - páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO
+  - hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO
+  - dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
+domains: [study, lexicon, speech, persistence, importance, enrichment, themes, seo]
 non_functional:
   NF01: O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
   NF02: A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
   NF03: Dependências JavaScript são fixadas em lockfile (pnpm-lock.yaml).
   NF04: Todo o progresso do usuário permanece no dispositivo (SQLite WASM + IndexedDB); nenhum dado de estudo é enviado a servidor próprio.
+  NF05: Rotas públicas entregam o conteúdo principal no HTML inicial sem depender de JavaScript e mantêm o JavaScript inicial separado por rota.
 constraints:
   team: "1 desenvolvedor, sem equipe de operações"
   budget_monthly: "R$ 0 (hospedagem estática Cloudflare Pages)"
@@ -37,6 +44,7 @@ assumptions:
   A05: A estratégia de repetição implementada (1d→2d→4d→30d→60d) é o comportamento desejado, conforme documentado no código.
   A06: A expansão usa o vocabulário de referência do vy-englishimmersion como fila editorial aprovada pelo usuário, incluindo expressões multiword e variantes de grafia.
   A07: Traduções importadas são normalizadas por regras e exceções manuais, mas ainda podem exigir revisão editorial fina posterior.
+  A08: A origem pública canônica é https://vy-lexico.pages.dev até que um domínio customizado seja configurado; SITE_URL pode sobrescrever essa origem em builds futuros.
 open_questions: []
 discarded_packs:
   auth: "app local single-user sem contas nem login"

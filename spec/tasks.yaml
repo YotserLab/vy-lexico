@@ -504,3 +504,75 @@ T93:
   depends_on: [T85, T86, T92]
   files: [src/data/studyThemes.test.ts, src/components/themesView.test.tsx, src/components/themeDialogues.test.tsx, src/components/topBarThemes.test.tsx, src/hooks/useAppRouter.test.tsx]
   status: done
+T94:
+  title: "Declare public SEO route inventory and metadata model"
+  agent: main
+  story: SEO-UC01
+  rules: [SEO-R01, SEO-R05, SEO-R06, SEO-R11]
+  decisions: [D13]
+  files: [src/data/seoRoutes.ts, src/data/seoRoutes.test.ts]
+  status: doing
+T95:
+  title: "Add public landing page, home routing, and noindex internal areas"
+  story: SEO-UC01
+  rules: [SEO-R02, SEO-R09]
+  depends_on: [T94]
+  files: [src/services/appRoutes.ts, src/hooks/useAppRouter.ts, src/hooks/useAppRouter.test.tsx, src/components/HomeView.tsx, src/components/homeView.test.tsx, src/App.tsx, src/components/TopBar.tsx, src/components/topBarThemes.test.tsx]
+  status: todo
+T96:
+  title: "Build static prerender engine for core public pages"
+  story: SEO-UC01
+  rules: [SEO-R01, SEO-R02, SEO-R05, SEO-R06, SEO-R10, SEO-R11]
+  decisions: [D13]
+  depends_on: [T95]
+  parallel: true
+  files: [tools/seo/prerender.ts, tools/seo/staticContent.ts, tools/seo/prerender.test.ts, package.json, vite.config.ts, index.html, public/_redirects]
+  status: todo
+T97:
+  title: "Add dictionary index routes and deep-linked dictionary search"
+  story: LEX-UC06
+  rules: [SEO-R03, SEO-R04, LEX-R14]
+  decisions: [D14]
+  depends_on: [T95]
+  parallel: true
+  files: [src/data/dictionaryIndex.ts, src/data/dictionaryIndex.test.ts, src/components/DictionaryIndexView.tsx, src/components/dictionaryIndexView.test.tsx, src/services/appRoutes.ts, src/hooks/useAppRouter.ts, src/hooks/useAppRouter.test.tsx, src/App.tsx, src/components/DictionaryView.tsx, src/components/lexiconViews.test.tsx]
+  status: todo
+T98:
+  title: "Prerender dictionary level and letter index pages"
+  story: SEO-UC02
+  rules: [SEO-R01, SEO-R03, SEO-R04]
+  decisions: [D13, D14]
+  depends_on: [T96, T97]
+  files: [tools/seo/prerender.ts, tools/seo/staticContent.ts, tools/seo/prerender.test.ts]
+  status: todo
+T99:
+  title: "Generate robots.txt, sitemap.xml, and default social image"
+  story: SEO-UC02
+  rules: [SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R11]
+  depends_on: [T98]
+  parallel: true
+  files: [tools/seo/seoArtifacts.ts, tools/seo/seoArtifacts.test.ts, public/img/social/og-default.png]
+  status: todo
+T100:
+  title: "Split public and application routes into lazy bundles"
+  story: SEO-UC03
+  rules: [SEO-R12, SEO-R13]
+  decisions: [D15]
+  depends_on: [T97]
+  files: [src/App.tsx, src/main.tsx, src/components/TopBar.tsx, src/components/ThemesView.tsx, src/components/DictionaryView.tsx, src/components/RetentionView.tsx, src/components/SettingsView.tsx, src/components/PastVerbsGuideView.tsx]
+  status: todo
+T101:
+  title: "Load enrichment data asynchronously by level"
+  story: SEO-UC03
+  rules: [SEO-R12, ENR-R07]
+  decisions: [D15]
+  depends_on: [T100]
+  files: [src/data/dictionaryCatalog.ts, src/data/enrichment/enrichmentLoader.ts, src/data/enrichment/enrichmentLoader.test.ts, src/hooks/useWordEnrichment.ts, src/hooks/useWordEnrichment.test.tsx, src/components/StudyWorkspace.tsx, src/components/DictionaryView.tsx, src/components/lexiconViews.test.tsx]
+  status: todo
+T102:
+  title: "Validate prerendered HTML, sitemap coverage, canonical tags, and production build"
+  story: SEO-UC02
+  rules: [SEO-R01, SEO-R05, SEO-R08, SEO-R09, SEO-R10]
+  depends_on: [T99, T101]
+  files: [tools/seo/validateSeoBuild.test.ts, tools/seo/prerender.test.ts, src/hooks/useAppRouter.test.tsx]
+  status: todo
