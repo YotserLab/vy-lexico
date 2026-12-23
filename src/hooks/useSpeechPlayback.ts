@@ -13,7 +13,7 @@ export function useSpeechPlayback() {
     };
   }, []);
 
-  const speak = useCallback((key: string, text: string, rate?: number) => {
+  const speak = useCallback((key: string, text: string, rate?: number, useBrowserVoice = false) => {
     const requestId = (requestIdsRef.current.get(key) ?? 0) + 1;
     requestIdsRef.current.set(key, requestId);
     setLoadingKeys((current) => {
@@ -34,7 +34,11 @@ export function useSpeechPlayback() {
       });
     };
 
-    void speechService.speakEnglish(text, rate).then(finishLoading, finishLoading);
+    // AUD-R13: useBrowserVoice fala direto pela Web Speech, sem cache nem rede
+    const playback = useBrowserVoice
+      ? speechService.speakEnglishViaBrowser(text, rate)
+      : speechService.speakEnglish(text, rate);
+    void playback.then(finishLoading, finishLoading);
   }, []);
 
   const isLoading = useCallback(

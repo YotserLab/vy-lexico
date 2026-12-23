@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 012-study-browser-tts
+status: done
+summary: Adiciona ao card de estudo um segundo botão de áudio que fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, para ouvir sem depender do servidor TTS.
+adds: [AUD-R13]
+changes: []
+removes: []
+use_cases: [AUD-UC04]
+tasks: [T103]

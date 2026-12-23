@@ -97,6 +97,7 @@
 - `AUD-R10` Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
 - `AUD-R11` A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
 - `AUD-R12` Não há UI experimental de sprites ativa; os 72 sprites pré-gerados permanecem apenas como infraestrutura isolada, cobrem somente o catálogo original de 7.000 palavras, não cobrem as 1.311 entradas comuns adicionadas e ainda não integram a reprodução principal.
+- `AUD-R13` No card de estudo, um botão dedicado ao lado do botão de pronúncia fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, sem cache e sem chamada de rede; o botão compartilha as condições de visibilidade do botão de pronúncia e só é renderizado quando speechSynthesis está disponível.
 
 **Stories:**
 - `AUD-UC01` [P1] Estudante ouve a pronúncia neural de uma palavra durante o estudo (AUD-R01, AUD-R07, AUD-R10)
@@ -107,6 +108,9 @@
   - Given palavra não cacheada e navegador offline, when toca, then fala via Web Speech API
 - `AUD-UC03` [P2] Estudante personaliza voz, velocidade e provedor de TTS nas configurações (AUD-R03, AUD-R04, AUD-R09)
   - Given provider browser selecionado, when toca, then nenhuma chamada /api/tts acontece
+- `AUD-UC04` [P2] Estudante ouve a palavra com a voz do navegador sem depender do servidor TTS (AUD-R13, AUD-R09)
+  - Given provider edge ativo, when toca o botão TTS do navegador, then a palavra é falada via speechSynthesis sem chamada a /api/tts
+  - Given navegador sem speechSynthesis, when o card é renderizado, then o botão TTS do navegador não aparece
 
 ## persistence (PER) - Persistência offline-first do progresso em SQLite WASM serializado em IndexedDB, com migração, backup e restauração.
 - **StudyStoreSnapshot**: version, records, dailyLogs, queuedWordIds, importanceByWordId, preferences, streakDays, lastStudyDate
@@ -369,6 +373,7 @@
 - [ ] `T98` Prerender dictionary level and letter index pages (SEO-UC02, P1) **MVP** after T96, T97
 - [ ] `T99` Generate robots.txt, sitemap.xml, and default social image (SEO-UC02, P1) **MVP** [parallel] after T98
 - [ ] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
+- [x] `T103` Add browser Web Speech TTS button to the study card (AUD-UC04, P2)
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
@@ -465,6 +470,7 @@
 - `009-theme-menu-and-prompt-cleanup` [done] Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens. (adds: THM-R11; changes: THM-R07)
 - `010-daily-life-situations` [done] Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first. (adds: THM-R12, THM-R13, THM-R14, THM-R15; changes: THM-R01, THM-R05, THM-R09, THM-R10)
 - `011-seo-friendly` [approved] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
+- `012-study-browser-tts` [done] Adiciona ao card de estudo um segundo botão de áudio que fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, para ouvir sem depender do servidor TTS. (adds: AUD-R13)
 
 ---
 Gate status: OK

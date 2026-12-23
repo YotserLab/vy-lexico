@@ -142,6 +142,15 @@ test('AUD-R09: provider browser usa Web Speech diretamente sem rede', async () =
   assert.ok(speakCalls.includes('browser mode'));
 });
 
+test('AUD-R13: speakEnglishViaBrowser usa Web Speech ignorando o provider edge', async () => {
+  const fetchMock = vi.fn().mockResolvedValue(audioResponse());
+  vi.stubGlobal('fetch', fetchMock);
+  speechService.configure({ provider: 'edge' });
+  await speechService.speakEnglishViaBrowser('browser button');
+  assert.equal(fetchMock.mock.calls.length, 0);
+  assert.ok(speakCalls.includes('browser button'));
+});
+
 test('AUD-R10: chamadas simultâneas da mesma chave dividem uma única requisição', async () => {
   let resolveFetch: ((r: Response) => void) | null = null;
   const fetchMock = vi.fn().mockImplementation(

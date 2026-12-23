@@ -20,8 +20,10 @@ export interface SpeechConfig {
 
 export interface ISpeechAdapter {
   readonly isSupported: boolean;
+  readonly isBrowserSpeechSupported: boolean;
   configure(config: Partial<SpeechConfig>): void;
   speakEnglish(text: string, rateOverride?: number): Promise<void>;
+  speakEnglishViaBrowser(text: string, rateOverride?: number): Promise<void>;
   stop(): void;
   getCacheStats(): Promise<AudioCacheStats>;
   clearCache(): Promise<void>;
@@ -62,6 +64,11 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     return typeof Audio !== 'undefined' || 'speechSynthesis' in window;
   }
 
+  // AUD-R13: o botão TTS dedicado só aparece quando a Web Speech API existe
+  public get isBrowserSpeechSupported(): boolean {
+    return typeof window !== 'undefined' && 'speechSynthesis' in window;
+  }
+
   public configure(next: Partial<SpeechConfig>): void {
     this.config = {
       provider: next.provider ?? this.config.provider,
@@ -89,6 +96,17 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
     }
 
     return this.speakViaCachedEdge(cleaned, this.config.voice, effectiveRate, token);
+  }
+
+  // AUD-R13: fala forçada pela Web Speech do navegador, sem cache nem rede, ignorando o provider configurado
+  public speakEnglishViaBrowser(text: string, rateOverride?: number): Promise<void> {
+    const cleaned = text.replace(/\s+/g, ' ').trim();
+    if (!this.isBrowserSpeechSupported || !cleaned) return Promise.resolve();
+
+    this.stop();
+    speechLog('speak browser', { texto: cleaned, rate: rateOverride ?? this.config.rate });
+    this.speakViaBrowser(cleaned, rateOverride ?? this.config.rate);
+    return Promise.resolve();
   }
 
   public stop(): void {

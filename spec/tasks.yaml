@@ -576,3 +576,9 @@ T102:
   depends_on: [T99, T101]
   files: [tools/seo/validateSeoBuild.test.ts, tools/seo/prerender.test.ts, src/hooks/useAppRouter.test.tsx]
   status: todo
+T103:
+  title: "Add browser Web Speech TTS button to the study card"
+  story: AUD-UC04
+  rules: [AUD-R13, AUD-R09]
+  files: [src/services/speechService.ts, src/services/speechService.test.ts, src/hooks/useSpeechPlayback.ts, src/components/StudyWorkspace.tsx]
+  status: done
