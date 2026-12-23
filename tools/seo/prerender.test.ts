@@ -79,7 +79,7 @@ test('SEO-R01: renderPage produz HTML completo com conteúdo principal e assets 
   assert.ok(html.includes('Temas de vocabulário'));
 });
 
-test('SEO-R01/SEO-R02: runPrerender gera index das rotas públicas e shell.html noindex', () => {
+test('SEO-R01/SEO-R02: runPrerender gera index das rotas públicas e 404.html noindex', () => {
   const dist = tmpDist();
   const result = runPrerender(dist, { siteUrl: 'https://ex.com' });
 
@@ -103,7 +103,7 @@ test('SEO-R01/SEO-R02: runPrerender gera index das rotas públicas e shell.html 
   assert.ok(temas.includes('id="seo-fallback"'));
   assert.ok(temas.includes('canonical" href="https://ex.com/temas"'));
 
-  const shell = fs.readFileSync(path.join(dist, 'shell.html'), 'utf8');
+  const shell = fs.readFileSync(path.join(dist, '404.html'), 'utf8');
   assert.ok(shell.includes('content="noindex"'), 'shell segue noindex');
 });
 

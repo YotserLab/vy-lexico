@@ -40,7 +40,7 @@ test('SEO-R12: dados raw de enriquecimento não são importados estaticamente pe
   );
 });
 
-test('SEO-R13: HTMLs pré-renderizados e shell.html ficam fora do precache do service worker', () => {
+test('SEO-R13: HTMLs pré-renderizados e 404.html ficam fora do precache do service worker', () => {
   const viteConfig = fs.readFileSync(
     path.join(repoRoot, 'vite.config.ts'),
     'utf-8',
@@ -48,7 +48,7 @@ test('SEO-R13: HTMLs pré-renderizados e shell.html ficam fora do precache do se
   const ignoresBlock = viteConfig.match(/globIgnores:\s*\[([^\]]+)\]/);
   assert.ok(ignoresBlock, 'globIgnores deve existir no workbox config');
   for (const pattern of [
-    'shell.html',
+    '404.html',
     'temas/**/index.html',
     'dicionario/**/index.html',
     'verbos-passado/index.html',
@@ -60,10 +60,12 @@ test('SEO-R13: HTMLs pré-renderizados e shell.html ficam fora do precache do se
   }
 });
 
-test('SEO-R13: _redirects serve o shell noindex para rotas internas (SPA fallback)', () => {
-  const redirects = fs.readFileSync(
-    path.join(repoRoot, 'public/_redirects'),
-    'utf-8',
-  );
-  assert.match(redirects, /\/\* \/shell\.html 200/);
+test('SEO-R09: não existe _redirects splat — o fallback SPA é o 404.html nativo do Pages', () => {
+  // Um splat /* tem precedência sobre todos os assets estáticos no Pages e
+  // reescreveria até as páginas pré-renderizadas; o fallback correto é 404.html
+  const redirectsPath = path.join(repoRoot, 'public/_redirects');
+  if (fs.existsSync(redirectsPath)) {
+    const redirects = fs.readFileSync(redirectsPath, 'utf8');
+    assert.ok(!redirects.includes('/*'), '_redirects não pode ter regra splat');
+  }
 });

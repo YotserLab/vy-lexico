@@ -21,8 +21,9 @@ import type { StaticContentContext } from './staticContent';
  *
  * Lê o shell compilado em dist/index.html, injeta o head SEO de cada rota
  * pública e um fallback HTML navegável sem JavaScript, e grava
- * dist/<rota>/index.html. O shell original (noindex) vai para dist/shell.html
- * e é o alvo do fallback de _redirects para áreas internas e URLs desconhecidas.
+ * dist/<rota>/index.html. O shell original (noindex) vai para dist/404.html,
+ * que o Pages serve como fallback quando nenhum arquivo estático casa a rota
+ * (áreas internas do SPA e URLs desconhecidas).
  */
 
 const META_TAGS_TO_STRIP = /<meta\s+(?:name|property)="(?:og|twitter):[^"]*"[^>]*>\s*/g;
@@ -165,8 +166,9 @@ export function runPrerender(
     files.push(target);
   }
 
-  // SEO-R02/SEO-R09: shell noindex cobre áreas internas e URLs desconhecidas
-  fs.writeFileSync(path.join(distDir, 'shell.html'), template);
+  // SEO-R02/SEO-R09: o shell noindex vira o 404.html do Pages — fallback de
+  // rotas internas do SPA e de URLs desconhecidas, sem _redirects splat
+  fs.writeFileSync(path.join(distDir, '404.html'), template);
 
   return {
     routes: routes.map((route) => route.path),

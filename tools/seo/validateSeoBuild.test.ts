@@ -146,8 +146,8 @@ test('SEO-R09: URLs inexistentes caem no shell noindex (sem entrada no inventár
   assert.ok(!routes.includes('/temas/tema-inexistente'));
   assert.ok(!routes.some((route) => route.startsWith('/dicionario/indice/') && !fs.existsSync(filePathForRoute(dir, route))));
 
-  const shell = fs.readFileSync(path.join(dir, 'shell.html'), 'utf8');
-  assert.ok(shell.includes('content="noindex"'), 'shell servido via _redirects deve ser noindex');
+  const shell = fs.readFileSync(path.join(dir, '404.html'), 'utf8');
+  assert.ok(shell.includes('content="noindex"'), '404.html do Pages deve ser noindex');
 });
 
 test('SEO-R10: fallback fica após #root e oferece links navegáveis', () => {

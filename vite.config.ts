@@ -56,7 +56,7 @@ export default defineConfig(() => {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,wasm}'],
           // SEO-R13: HTMLs pré-renderizados ficam fora do precache; o offline segue pelo shell (index.html)
           globIgnores: [
-            'shell.html',
+            '404.html',
             'temas/**/index.html',
             'dicionario/**/index.html',
             'verbos-passado/index.html',
