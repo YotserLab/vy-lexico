@@ -252,7 +252,7 @@ export const TopBar: React.FC<TopBarProps> = ({
         <nav
           id="mobile-navigation"
           aria-label="Menu de navegação mobile"
-          className="border-t border-slate-200 bg-white sm:hidden"
+          className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-t border-slate-200 bg-white sm:hidden"
         >
           <div className="mx-auto grid max-w-6xl gap-1 px-4 py-3 sm:px-6 lg:px-8">
             {NAV_ITEMS.map((item) => {
