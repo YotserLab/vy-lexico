@@ -151,6 +151,51 @@ test('AUD-R13: speakEnglishViaBrowser usa Web Speech ignorando o provider edge',
   assert.ok(speakCalls.includes('browser button'));
 });
 
+test('AUD-R07: speak posterior não aborta síntese em voo, que conclui gravando no cache', async () => {
+  const resolvers: Array<(r: Response) => void> = [];
+  const fetchMock = vi.fn().mockImplementation(
+    () =>
+      new Promise((resolve) => {
+        resolvers.push(resolve as (r: Response) => void);
+      }),
+  );
+  vi.stubGlobal('fetch', fetchMock);
+
+  void speechService.speakEnglish('primeira frase longa');
+  await flush(3);
+  void speechService.speakEnglish('segunda frase longa');
+  await flush(3);
+  assert.equal(fetchMock.mock.calls.length, 2, 'as duas sínteses seguem sem abort');
+
+  resolvers.forEach((resolve) => resolve(audioResponse()));
+  await flush();
+
+  await speechService.speakEnglish('primeira frase longa');
+  await flush();
+  assert.equal(fetchMock.mock.calls.length, 2, 'primeira frase veio do cache sem nova rede');
+});
+
+test('AUD-R10: re-speak do mesmo texto durante o fetch compartilha a promise e reproduz', async () => {
+  let resolveFetch: ((r: Response) => void) | null = null;
+  const fetchMock = vi.fn().mockImplementation(
+    () =>
+      new Promise((resolve) => {
+        resolveFetch = resolve as (r: Response) => void;
+      }),
+  );
+  vi.stubGlobal('fetch', fetchMock);
+
+  void speechService.speakEnglish('mesma frase');
+  await flush(3);
+  void speechService.speakEnglish('mesma frase');
+  await flush(3);
+  assert.equal(fetchMock.mock.calls.length, 1, 'dedup compartilha a requisição');
+
+  if (resolveFetch) (resolveFetch as (r: Response) => void)(audioResponse());
+  await flush();
+  assert.ok(FakeAudio.instances.length >= 1, 'áudio reproduz após a promise resolver');
+});
+
 test('AUD-R10: chamadas simultâneas da mesma chave dividem uma única requisição', async () => {
   let resolveFetch: ((r: Response) => void) | null = null;
   const fetchMock = vi.fn().mockImplementation(

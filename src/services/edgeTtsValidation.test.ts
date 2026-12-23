@@ -37,7 +37,8 @@ test('AUD-R04: rate é clampado entre -30% e +30% com padrão -5%', () => {
 test('AUD-R06: validateTtsRequest rejeita texto vazio, longo demais e voz inválida', () => {
   assert.throws(() => validateTtsRequest({ text: '' }), /vazio/i);
   assert.throws(() => validateTtsRequest({ text: '   ' }), /vazio/i);
-  assert.throws(() => validateTtsRequest({ text: 'x'.repeat(121) }), /120/);
+  assert.doesNotThrow(() => validateTtsRequest({ text: 'x'.repeat(240) }));
+  assert.throws(() => validateTtsRequest({ text: 'x'.repeat(241) }), /240/);
   assert.throws(
     () => validateTtsRequest({ text: 'hello', voice: 'en-US-EvilNeural' }),
     /lista permitida/i,

@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 013-tts-cache-completion
+status: done
+summary: "Corrige o cache de áudio TTS de frases/definições: sínteses em voo não são mais abortadas por um novo speak (concluem só para gravar no cache), o limite de texto do /api/tts sobe para 240 caracteres cobrindo todas as definições, e a abertura do IndexedDB re-tenta após falha em vez de ficar rejeitada para sempre."
+adds: []
+changes: [AUD-R06, AUD-R07]
+removes: []
+use_cases: []
+tasks: [T104]

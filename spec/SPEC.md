@@ -90,8 +90,8 @@
 - `AUD-R03` As vozes válidas são as 6 do catálogo Edge (Ava, Andrew, Jenny, Guy en-US e Sonia, Ryan en-GB); qualquer outra é rejeitada na validação.
 - `AUD-R04` A velocidade é normalizada para percentual SSML estritamente entre -30% e +30%; vazio/inválido cai no padrão -5% (0,95x); multiplicadores 0,5–1,5 são convertidos.
 - `AUD-R05` Offline (navigator.onLine false) sem hit de cache ou falha upstream/rede/autoplay cai silenciosamente no TTS do navegador com voz en-US e rate limitado entre 0,6 e 1,4.
-- `AUD-R06` O endpoint /api/tts valida texto de no máximo 120 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
-- `AUD-R07` Um novo speak() cancela o áudio e a síntese em andamento; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
+- `AUD-R06` O endpoint /api/tts valida texto de no máximo 240 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
+- `AUD-R07` Um novo speak() cancela a reprodução e a fala em andamento; requisições /api/tts já disparadas não são abortadas e concluem em segundo plano apenas para gravar no cache, sem reproduzir; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
 - `AUD-R08` Áudio com byteLength 0 ou resposta não-audio do endpoint é tratado como erro e aciona o fallback do navegador.
 - `AUD-R09` Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
 - `AUD-R10` Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
@@ -374,6 +374,7 @@
 - [ ] `T99` Generate robots.txt, sitemap.xml, and default social image (SEO-UC02, P1) **MVP** [parallel] after T98
 - [ ] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
 - [x] `T103` Add browser Web Speech TTS button to the study card (AUD-UC04, P2)
+- [x] `T104` Let in-flight TTS fetches complete for cache and raise text limit (setup, -)
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
@@ -471,6 +472,7 @@
 - `010-daily-life-situations` [done] Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first. (adds: THM-R12, THM-R13, THM-R14, THM-R15; changes: THM-R01, THM-R05, THM-R09, THM-R10)
 - `011-seo-friendly` [approved] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
 - `012-study-browser-tts` [done] Adiciona ao card de estudo um segundo botão de áudio que fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, para ouvir sem depender do servidor TTS. (adds: AUD-R13)
+- `013-tts-cache-completion` [done] Corrige o cache de áudio TTS de frases/definições: sínteses em voo não são mais abortadas por um novo speak (concluem só para gravar no cache), o limite de texto do /api/tts sobe para 240 caracteres cobrindo todas as definições, e a abertura do IndexedDB re-tenta após falha em vez de ficar rejeitada para sempre. (changes: AUD-R06, AUD-R07)
 
 ---
 Gate status: OK

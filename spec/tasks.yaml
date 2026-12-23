@@ -582,3 +582,8 @@ T103:
   rules: [AUD-R13, AUD-R09]
   files: [src/services/speechService.ts, src/services/speechService.test.ts, src/hooks/useSpeechPlayback.ts, src/components/StudyWorkspace.tsx]
   status: done
+T104:
+  title: "Let in-flight TTS fetches complete for cache and raise text limit"
+  rules: [AUD-R07, AUD-R06]
+  files: [src/services/speechService.ts, src/services/speechService.test.ts, src/repositories/ttsAudioCacheStore.ts, shared/edgeTtsCore.ts]
+  status: done

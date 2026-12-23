@@ -37,20 +37,26 @@ class IndexedDbTtsAudioCacheStore implements ITtsAudioCacheStore {
   }
 
   private openDb(): Promise<IDBDatabase> {
-    if (this.dbPromise) return this.dbPromise;
-    this.dbPromise = new Promise((resolve, reject) => {
-      const request = window.indexedDB.open(DB_NAME, DB_VERSION);
-      request.onupgradeneeded = () => {
-        const db = request.result;
-        if (!db.objectStoreNames.contains(STORE_NAME)) {
-          const store = db.createObjectStore(STORE_NAME, { keyPath: 'key' });
-          store.createIndex('by_last_used', 'lastUsedAt', { unique: false });
-        }
-      };
-      request.onsuccess = () => resolve(request.result);
-      request.onerror = () =>
-        reject(request.error ?? new Error('Falha ao abrir cache de áudio IndexedDB.'));
-    });
+    if (!this.dbPromise) {
+      const pending = new Promise<IDBDatabase>((resolve, reject) => {
+        const request = window.indexedDB.open(DB_NAME, DB_VERSION);
+        request.onupgradeneeded = () => {
+          const db = request.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            const store = db.createObjectStore(STORE_NAME, { keyPath: 'key' });
+            store.createIndex('by_last_used', 'lastUsedAt', { unique: false });
+          }
+        };
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () =>
+          reject(request.error ?? new Error('Falha ao abrir cache de áudio IndexedDB.'));
+      });
+      // AUD-R01: falha na abertura libera nova tentativa em vez de travar o cache para sempre
+      pending.catch(() => {
+        if (this.dbPromise === pending) this.dbPromise = null;
+      });
+      this.dbPromise = pending;
+    }
     return this.dbPromise;
   }
 

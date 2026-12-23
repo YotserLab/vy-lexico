@@ -43,7 +43,7 @@ export type EdgeTtsVoiceId = (typeof EDGE_TTS_VOICES)[number]['id'];
 
 export const DEFAULT_EDGE_VOICE: EdgeTtsVoiceId = 'en-US-AvaMultilingualNeural';
 export const DEFAULT_TTS_RATE = 0.95;
-export const MAX_TTS_TEXT_LENGTH = 120;
+export const MAX_TTS_TEXT_LENGTH = 240;
 
 const ALLOWED_VOICE_SET = new Set<string>(EDGE_TTS_VOICES.map((v) => v.id));
 
@@ -123,7 +123,7 @@ export function formatSsmlRate(ratePercent: number): string {
   return `${clamped >= 0 ? '+' : ''}${clamped}%`;
 }
 
-// AUD-R06: validação de entrada do endpoint — texto ≤120 chars, voz allowlist, rate
+// AUD-R06: validação de entrada do endpoint — texto ≤240 chars, voz allowlist, rate
 export function validateTtsRequest(input: {
   text: unknown;
   voice?: unknown;

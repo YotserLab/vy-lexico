@@ -51,7 +51,6 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
 
   private currentAudio: HTMLAudioElement | null = null;
   private currentObjectUrl: string | null = null;
-  private activeAbortController: AbortController | null = null;
   private inFlightFetches = new Map<string, Promise<ArrayBuffer>>();
   private playbackToken = 0;
 
@@ -111,11 +110,6 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
 
   public stop(): void {
     this.playbackToken += 1;
-
-    if (this.activeAbortController) {
-      this.activeAbortController.abort();
-      this.activeAbortController = null;
-    }
 
     if (this.currentAudio) {
       try {
@@ -193,6 +187,7 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
   }
 
   // AUD-R10: requisições simultâneas da mesma chave compartilham a Promise em voo; AUD-R08: resposta não-áudio ou vazia é erro
+  // AUD-R07: o fetch nunca é abortado por stop()/novo speak — conclui em segundo plano para gravar no cache
   private fetchAndCacheAudio(
     text: string,
     voice: EdgeTtsVoiceId,
@@ -204,9 +199,6 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
       return existingFlight;
     }
 
-    const controller = new AbortController();
-    this.activeAbortController = controller;
-
     const params = new URLSearchParams({
       text,
       voice,
@@ -215,7 +207,6 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
 
     const promise = fetch(`/api/tts?${params.toString()}`, {
       method: 'GET',
-      signal: controller.signal,
     })
       .then(async (response) => {
         if (!response.ok) {
@@ -235,9 +226,6 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
       })
       .finally(() => {
         this.inFlightFetches.delete(cacheKey);
-        if (this.activeAbortController === controller) {
-          this.activeAbortController = null;
-        }
       });
 
     this.inFlightFetches.set(cacheKey, promise);

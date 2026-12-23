@@ -13,8 +13,8 @@ rules:
   AUD-R03: As vozes válidas são as 6 do catálogo Edge (Ava, Andrew, Jenny, Guy en-US e Sonia, Ryan en-GB); qualquer outra é rejeitada na validação.
   AUD-R04: A velocidade é normalizada para percentual SSML estritamente entre -30% e +30%; vazio/inválido cai no padrão -5% (0,95x); multiplicadores 0,5–1,5 são convertidos.
   AUD-R05: Offline (navigator.onLine false) sem hit de cache ou falha upstream/rede/autoplay cai silenciosamente no TTS do navegador com voz en-US e rate limitado entre 0,6 e 1,4.
-  AUD-R06: O endpoint /api/tts valida texto de no máximo 120 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
-  AUD-R07: Um novo speak() cancela o áudio e a síntese em andamento; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
+  AUD-R06: O endpoint /api/tts valida texto de no máximo 240 caracteres, voz na lista permitida e rate; responde MP3 com cache imutável de 1 ano no edge e cache LRU de 1000 entradas no servidor Node de desenvolvimento.
+  AUD-R07: Um novo speak() cancela a reprodução e a fala em andamento; requisições /api/tts já disparadas não são abortadas e concluem em segundo plano apenas para gravar no cache, sem reproduzir; texto vazio ou só espaços não é sintetizado; espaços duplicados são colapsados.
   AUD-R08: Áudio com byteLength 0 ou resposta não-audio do endpoint é tratado como erro e aciona o fallback do navegador.
   AUD-R09: Quando provider é 'browser', a fala usa diretamente a Web Speech API sem cache nem chamada de rede.
   AUD-R10: Requisições simultâneas para a mesma chave são deduplicadas compartilhando a mesma Promise em voo.
@@ -52,3 +52,6 @@ use_cases:
 edge_cases:
   - "Resposta 200 sem content-type de áudio aciona fallback -> AUD-R08"
   - "Quota do IndexedDB cheia mantém áudio ao menos em memória na sessão -> AUD-R02"
+  - "Novo speak durante fetch deixa a síntese anterior concluir apenas para gravar no cache, sem reproduzir -> AUD-R07"
+  - "Texto acima de 240 caracteres é rejeitado pelo endpoint e cai no fallback do navegador -> AUD-R06"
+  - "Falha na abertura do IndexedDB deixa a próxima operação re-tentar a abertura -> AUD-R01"
