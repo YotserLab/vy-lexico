@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "vite build",
+    "build": "vite build && tsx tools/seo/prerender.ts --with-dictionary-index",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "deploy": "pnpm run build && wrangler pages deploy dist --project-name vy-lexico --branch main",

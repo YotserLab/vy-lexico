@@ -20,6 +20,7 @@ import { WordEnrichment } from './WordEnrichment';
 import {
   DIFFICULTY_CEFR,
   DIFFICULTY_LABELS,
+  DictionaryEntry,
   DifficultyLevel,
   DEFAULT_WORD_IMPORTANCE,
   PartOfSpeech,
@@ -28,6 +29,7 @@ import {
   WordMemoryRecord,
 } from '../domain/types';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
+import { useWordEnrichment } from '../hooks/useWordEnrichment';
 import { formatRelativeDuePt } from '../services/dateUtils';
 import { getPortuguesePronunciation } from '../services/pronunciationService';
 import { ISpacedRepetitionStrategy } from '../services/spacedRepetitionStrategy';
@@ -91,6 +93,13 @@ type DictionaryStatusValue = keyof typeof STATUS_META;
 const POS_OPTIONS = Object.keys(POS_LABELS) as PartOfSpeech[];
 const STATUS_OPTIONS = Object.keys(STATUS_META) as DictionaryStatusValue[];
 
+// ENR-R03/ENR-R07: a linha expandida carrega o nível da entrada sob demanda
+const EntryEnrichmentRow: React.FC<{ entry: DictionaryEntry }> = ({ entry }) => {
+  const enrichment = useWordEnrichment(entry);
+  if (!enrichment) return null;
+  return <WordEnrichment key={enrichment.wordId} enrichment={enrichment} />;
+};
+
 export const DictionaryView: React.FC<DictionaryViewProps> = ({
   catalog,
   records,
@@ -107,7 +116,11 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   importanceByWordId,
   onSetWordImportance,
 }) => {
-  const [searchQuery, setSearchQuery] = useState('');
+  // LEX-R14: /dicionario?busca=<termo> inicializa a busca a partir da URL
+  const [searchQuery, setSearchQuery] = useState(
+    () =>
+      new URLSearchParams(window.location.search).get('busca') ?? '',
+  );
   const [levelFilter, setLevelFilter] = useState<DifficultyLevel | 'all'>('all');
   const [posFilters, setPosFilters] = useState<PartOfSpeech[]>([]);
   const [statusFilters, setStatusFilters] = useState<DictionaryStatusValue[]>([]);
@@ -504,8 +517,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
 
                       <td data-label="Ações" className="py-3.5 pr-5 pl-3 text-right sm:w-[220px]">
                         <div className="flex flex-wrap items-center justify-end gap-1.5 sm:max-w-[220px]">
-                          {entry.enrichment && (
-                            <button
+                          {/* ENR-R03: enriquecimento sob demanda — o botão aparece para toda entrada; a seção só renderiza se houver dados */}
+                          <button
                               type="button"
                               onClick={() =>
                                 setExpandedId(expandedId === entry.id ? null : entry.id)
@@ -524,8 +537,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                               }`}
                             >
                               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                            </button>
-                          )}
+                          </button>
                           <button
                             type="button"
                             onClick={() => onToggleLearned(entry.id)}
@@ -595,10 +607,10 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                       </td>
                     </tr>
                     {/* ENR-R03: seção de enriquecimento sob demanda na listagem */}
-                    {expandedId === entry.id && entry.enrichment && (
+                    {expandedId === entry.id && (
                       <tr className="bg-slate-50/50">
                         <td colSpan={6} className="px-5 pb-4 pt-1">
-                          <WordEnrichment key={entry.enrichment.wordId} enrichment={entry.enrichment} />
+                          <EntryEnrichmentRow entry={entry} />
                         </td>
                       </tr>
                     )}

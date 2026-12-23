@@ -1,7 +1,7 @@
 # Change to an existing spec. The domains stay the source of truth (current state);
 # this file records the delta. Removed rule IDs are never reused.
 feature: 011-seo-friendly
-status: approved
+status: done
 summary: Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial.
 adds: [SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14]
 changes: []

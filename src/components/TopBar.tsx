@@ -122,7 +122,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           {/* Zona 1: Wordmark limpa em elemento único */}
           <button
             type="button"
-            onClick={() => navigate('study')}
+            onClick={() => navigate('home')}
             className="font-display shrink-0 cursor-pointer text-xl font-semibold tracking-tight text-slate-900 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F4C81] sm:order-1"
           >
             VY Lexico

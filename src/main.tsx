@@ -43,6 +43,8 @@ async function bootstrap(): Promise<void> {
 
   const { default: App } = await import('./App.tsx');
   createRoot(document.getElementById('root')!).render(<App />);
+  // SEO-R10: o HTML pré-renderizado serviu como fallback sem JS; o React assume a rota
+  document.getElementById('seo-fallback')?.remove();
 }
 
 void bootstrap();

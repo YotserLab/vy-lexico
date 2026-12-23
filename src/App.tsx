@@ -1,19 +1,69 @@
 import { version as appVersion } from '../package.json';
-import { DictionaryView } from './components/DictionaryView';
 import { OfflineIndicator } from './components/OfflineIndicator';
-import { PastVerbsGuideView } from './components/PastVerbsGuideView';
-import { RetentionView } from './components/RetentionView';
-import { SettingsView } from './components/SettingsView';
-import { StudyWorkspace } from './components/StudyWorkspace';
-import { ThemesView } from './components/ThemesView';
 import { TopBar } from './components/TopBar';
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
 import { initAuth } from './services/authService';
 
+// SEO-R12: code splitting por rota — cada view vira um chunk carregado sob demanda
+const HomeView = lazy(() =>
+  import('./components/HomeView').then((m) => ({ default: m.HomeView })),
+);
+const StudyWorkspace = lazy(() =>
+  import('./components/StudyWorkspace').then((m) => ({
+    default: m.StudyWorkspace,
+  })),
+);
+const DictionaryView = lazy(() =>
+  import('./components/DictionaryView').then((m) => ({
+    default: m.DictionaryView,
+  })),
+);
+const DictionaryIndexView = lazy(() =>
+  import('./components/DictionaryIndexView').then((m) => ({
+    default: m.DictionaryIndexView,
+  })),
+);
+const RetentionView = lazy(() =>
+  import('./components/RetentionView').then((m) => ({
+    default: m.RetentionView,
+  })),
+);
+const ThemesView = lazy(() =>
+  import('./components/ThemesView').then((m) => ({ default: m.ThemesView })),
+);
+const PastVerbsGuideView = lazy(() =>
+  import('./components/PastVerbsGuideView').then((m) => ({
+    default: m.PastVerbsGuideView,
+  })),
+);
+const SettingsView = lazy(() =>
+  import('./components/SettingsView').then((m) => ({
+    default: m.SettingsView,
+  })),
+);
+
+// SEO-R02/SEO-R09: áreas internas e rotas desconhecidas marcam noindex no cliente;
+// o HTML inicial já sai noindex do shell estático
+const PUBLIC_VIEWS: ReadonlySet<string> = new Set([
+  'home',
+  'dictionary',
+  'past-verbs',
+  'themes',
+]);
+
 export default function App() {
-  const { activeView, activeThemeId, navigateToView, navigateToTheme } = useAppRouter();
+  const {
+    activeView,
+    activeThemeId,
+    activeDictionaryLevel,
+    activeDictionaryLetter,
+    navigateToView,
+    navigateToTheme,
+    navigateToDictionaryIndex,
+    navigateToDictionaryLevel,
+  } = useAppRouter();
   const engine = useStudyEngine();
 
   // AUT-R04: resolve o estado da sessão uma vez na abertura do app
@@ -23,6 +73,9 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
+      {!PUBLIC_VIEWS.has(activeView) && (
+        <meta name="robots" content="noindex" />
+      )}
       <TopBar
         activeView={activeView}
         activeThemeId={activeThemeId}
@@ -39,7 +92,15 @@ export default function App() {
             </p>
           </div>
         ) : (
-          <>
+          <Suspense
+            fallback={
+              <div className="mx-auto max-w-6xl px-4 py-20 text-center sm:px-6 lg:px-8">
+                <p className="text-sm font-medium text-slate-500">
+                  Carregando página...
+                </p>
+              </div>
+            }
+          >
             {engine.initError && (
               <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
                 <div
@@ -47,6 +108,34 @@ export default function App() {
                   className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900"
                 >
                   Aviso ao abrir o banco local: {engine.initError}
+                </div>
+              </div>
+            )}
+
+            {activeView === 'home' && (
+              <HomeView
+                totalWords={engine.catalog.stats.total}
+                onNavigate={navigateToView}
+              />
+            )}
+
+            {activeView === 'notfound' && (
+              <div className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6 lg:px-8">
+                <div className="rounded-3xl border border-amber-200 bg-amber-50 p-8">
+                  <h1 className="font-display text-3xl font-semibold text-slate-950">
+                    Página não encontrada
+                  </h1>
+                  <p className="mt-3 text-sm leading-6 text-slate-600">
+                    O endereço acessado não corresponde a nenhuma página do VY
+                    Lexico.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => navigateToView('home')}
+                    className="mt-6 inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#0F4C81] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#0B3B66]"
+                  >
+                    Voltar ao início
+                  </button>
                 </div>
               </div>
             )}
@@ -72,7 +161,27 @@ export default function App() {
               />
             )}
 
-            {activeView === 'dictionary' && (
+            {activeView === 'dictionary' &&
+              (activeDictionaryLetter || activeDictionaryLevel) && (
+                <DictionaryIndexView
+                  letter={activeDictionaryLetter}
+                  levelSlug={activeDictionaryLevel}
+                  catalog={engine.catalog}
+                  onOpenSearch={(term) =>
+                    navigateToView(
+                      'dictionary',
+                      `?busca=${encodeURIComponent(term)}`,
+                    )
+                  }
+                  onOpenDictionary={() => navigateToView('dictionary')}
+                  onOpenLetter={navigateToDictionaryIndex}
+                  onOpenLevel={navigateToDictionaryLevel}
+                />
+              )}
+
+            {activeView === 'dictionary' &&
+              !activeDictionaryLetter &&
+              !activeDictionaryLevel && (
               <DictionaryView
                 catalog={engine.catalog}
                 records={engine.snapshot.records}
@@ -127,7 +236,7 @@ export default function App() {
                 onResetAllProgress={engine.resetAllProgress}
               />
             )}
-          </>
+          </Suspense>
         )}
       </main>
 

@@ -15,6 +15,62 @@ test('inicializa a view a partir do slug da URL', () => {
   assert.equal(result.current.activeView, 'dictionary');
 });
 
+test('SEO-R02: raiz abre a landing pública e navegação home escreve /', () => {
+  go('/');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'home');
+
+  act(() => result.current.navigateToView('study'));
+  assert.equal(window.location.pathname, '/estudar');
+  act(() => result.current.navigateToView('home'));
+  assert.equal(window.location.pathname, '/');
+});
+
+test('SEO-R09: URL desconhecida cai no estado não encontrado', () => {
+  go('/rota-que-nao-existe');
+  const { result } = renderHook(() => useAppRouter());
+  assert.equal(result.current.activeView, 'notfound');
+});
+
+test('SEO-R03/SEO-R04: rotas de nível e índice por letra resolvem para o dicionário', () => {
+  go('/dicionario/basico');
+  let hook = renderHook(() => useAppRouter());
+  assert.equal(hook.result.current.activeView, 'dictionary');
+  assert.equal(hook.result.current.activeDictionaryLevel, 'basico');
+  hook.unmount();
+
+  go('/dicionario/indice/a');
+  hook = renderHook(() => useAppRouter());
+  assert.equal(hook.result.current.activeView, 'dictionary');
+  assert.equal(hook.result.current.activeDictionaryLetter, 'a');
+  hook.unmount();
+
+  go('/dicionario/indice/0-9');
+  hook = renderHook(() => useAppRouter());
+  assert.equal(hook.result.current.activeDictionaryLetter, '0-9');
+  hook.unmount();
+});
+
+test('SEO-R09/SEO-R03: slug de nível inválido e letra fora do padrão caem em não encontrado', () => {
+  go('/dicionario/experto');
+  let hook = renderHook(() => useAppRouter());
+  assert.equal(hook.result.current.activeView, 'notfound');
+  hook.unmount();
+
+  go('/dicionario/indice/ab');
+  hook = renderHook(() => useAppRouter());
+  assert.equal(hook.result.current.activeView, 'notfound');
+  hook.unmount();
+});
+
+test('LEX-R14: navigateToView com query atualiza ?busca= na URL', () => {
+  go('/dicionario/indice/a');
+  const { result } = renderHook(() => useAppRouter());
+  act(() => result.current.navigateToView('dictionary', '?busca=apple'));
+  assert.equal(window.location.pathname, '/dicionario');
+  assert.equal(window.location.search, '?busca=apple');
+});
+
 test('navigateToView atualiza view e slug sem recarregar', () => {
   go('/');
   const { result } = renderHook(() => useAppRouter());

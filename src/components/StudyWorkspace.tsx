@@ -30,6 +30,7 @@ import {
   WordImportanceLevel,
 } from '../domain/types';
 import { useAuthState } from '../hooks/useAuth';
+import { useWordEnrichment } from '../hooks/useWordEnrichment';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { formatIntervalLabel, formatShortDatePt } from '../services/dateUtils';
@@ -135,6 +136,8 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   onSetWordImportance,
 }) => {
   const currentItem = sessionQueue[0] ?? null;
+  // ENR-R07: enriquecimento do card atual carregado sob demanda por nível
+  const currentEnrichment = useWordEnrichment(currentItem?.entry ?? null);
   const upcomingItems = sessionQueue.slice(1, 5);
 
   const [revealed, setRevealed] = useState(false);
@@ -533,9 +536,9 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 </div>
 
                 {/* ENR-R02: definição + 3 frases logo após a palavra; oculto em pt-en não revelado para não expor a resposta */}
-                {currentItem.entry.enrichment &&
+                {currentEnrichment &&
                   (preferences.studyDirection === 'en-pt' || revealed) && (
-                    <WordEnrichment key={currentItem.entry.id} enrichment={currentItem.entry.enrichment} />
+                    <WordEnrichment key={currentItem.entry.id} enrichment={currentEnrichment} />
                   )}
 
                 {preferences.exerciseMode === 'typing' && !revealed && (

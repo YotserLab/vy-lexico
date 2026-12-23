@@ -1,7 +1,8 @@
 # HANDOFF
 
-## Estado atual — 2026-12-10
+## Estado atual — 2026-12-23
 
+- **Feature `011-seo-friendly` implementada (T94-T102, FINISHED, não commitada).** Build gera 66 páginas estáticas (home, temas, verbos-passado, dicionário + níveis + índices por letra) com metadados únicos e conteúdo legível sem JS; `shell.html` noindex cobre rotas internas via `_redirects`; robots.txt + sitemap.xml + og-image gerados em `tools/seo/`; code splitting por rota (`React.lazy`) cortou o bundle inicial de ~2,5MB para ~400KB — enriquecimento passou a carregar por nível sob demanda (`enrichmentLoader`/`useWordEnrichment`). `vitest` 285/285, `tsc` limpo, `check`/`finish` OK (108 tasks, 111 regras). Deploy pendente.
 - **Features `014-tts-abuse-protection` e `015-google-auth` implementadas e commitadas (`072f9ae`, versão `0.5.0`), deploy ainda não realizado.** `/api/tts` agora bloqueia origens externas (403), rate-limita por IP (429+Retry-After) e exige sessão Google válida (401 `AUTH_REQUIRED`); deslogados usam a voz do navegador. Deploy depende de: criar OAuth Client (Web) no Google Cloud com origens `https://vy-lexico.pages.dev` e `https://vy-lexico.yotserlab.com`, definir `GOOGLE_CLIENT_ID` + `SESSION_SECRET` nas env vars do projeto Pages e `VITE_GOOGLE_CLIENT_ID` no build local (`.env`). Sem as envs o backend falha fechado — deploy sem elas deixa todos na voz do navegador.
 - Gerenciador de pacotes padronizado para **pnpm 12.16.1** via campo `packageManager` em `package.json`.
 - `bun.lock` foi removido; a instalação canônica passa a ser `pnpm-lock.yaml`.

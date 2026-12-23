@@ -402,15 +402,15 @@
 - [x] `T08` Baseline: síntese Edge TTS em camadas com cache e fallback (AUD-UC01, P1) **MVP**
 - [x] `T09` Baseline: degradação offline para voz do navegador (AUD-UC02, P1) **MVP** after T08
 - [x] `T10` Baseline: área experimental de audio sprite isolada do fluxo de estudo (AUD-UC03, P2)
-- [ ] `T94` Declare public SEO route inventory and metadata model (SEO-UC01, P1) **MVP**
-- [ ] `T95` Add public landing page, home routing, and noindex internal areas (SEO-UC01, P1) **MVP** after T94
-- [ ] `T97` Add dictionary index routes and deep-linked dictionary search (LEX-UC06, P1) **MVP** [parallel] after T95
-- [ ] `T100` Split public and application routes into lazy bundles (SEO-UC03, P1) **MVP** after T97
-- [ ] `T101` Load enrichment data asynchronously by level (SEO-UC03, P1) **MVP** after T100
-- [ ] `T96` Build static prerender engine for core public pages (SEO-UC01, P1) **MVP** [parallel] after T95
-- [ ] `T98` Prerender dictionary level and letter index pages (SEO-UC02, P1) **MVP** after T96, T97
-- [ ] `T99` Generate robots.txt, sitemap.xml, and default social image (SEO-UC02, P1) **MVP** [parallel] after T98
-- [ ] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
+- [x] `T94` Declare public SEO route inventory and metadata model (SEO-UC01, P1) **MVP**
+- [x] `T95` Add public landing page, home routing, and noindex internal areas (SEO-UC01, P1) **MVP** after T94
+- [x] `T97` Add dictionary index routes and deep-linked dictionary search (LEX-UC06, P1) **MVP** [parallel] after T95
+- [x] `T100` Split public and application routes into lazy bundles (SEO-UC03, P1) **MVP** after T97
+- [x] `T101` Load enrichment data asynchronously by level (SEO-UC03, P1) **MVP** after T100
+- [x] `T96` Build static prerender engine for core public pages (SEO-UC01, P1) **MVP** [parallel] after T95
+- [x] `T98` Prerender dictionary level and letter index pages (SEO-UC02, P1) **MVP** after T96, T97
+- [x] `T99` Generate robots.txt, sitemap.xml, and default social image (SEO-UC02, P1) **MVP** [parallel] after T98
+- [x] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
 - [x] `T103` Add browser Web Speech TTS button to the study card (AUD-UC04, P2)
 - [x] `T104` Let in-flight TTS fetches complete for cache and raise text limit (setup, -)
 - [x] `T105` Protect /api/tts against external abuse with origin gating and per-IP rate limits (AUD-UC05, P2)

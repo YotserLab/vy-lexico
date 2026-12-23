@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
 import { dictionaryCatalog, normalizeText, parseRawEnrichment, parseRawLexicon } from './dictionaryCatalog';
+import { loadEnrichmentForLevel } from './enrichment/enrichmentLoader';
 import { BASIC_ENRICHMENT_RAW } from './enrichment/basicEnrichment';
 import { INTERMEDIATE_ENRICHMENT_RAW } from './enrichment/intermediateEnrichment';
 import { ADVANCED_ENRICHMENT_RAW } from './enrichment/advancedEnrichment';
@@ -138,10 +139,14 @@ test('ENR-R01: parser de enriquecimento exige 5 campos e ignora linhas inválida
   assert.ok(!map.has('incompleto'));
 });
 
-test('ENR-UC01: entrada enriquecida expõe definição e 3 frases', () => {
+test('ENR-UC01/ENR-R07: entrada enriquecida expõe definição e 3 frases via loader assíncrono', async () => {
   const cat = dictionaryCatalog.getById('cat');
-  assert.equal(cat?.enrichment?.definition, 'A cat is a small furry animal that people often keep as a pet in their homes.');
-  assert.equal(cat?.enrichment?.examples.length, 3);
+  assert.ok(cat, 'cat existe no catálogo');
+  assert.equal(cat.enrichment, undefined, 'catálogo não embute enriquecimento');
+  const byId = await loadEnrichmentForLevel(cat.level);
+  const enrichment = byId.get('cat');
+  assert.equal(enrichment?.definition, 'A cat is a small furry animal that people often keep as a pet in their homes.');
+  assert.equal(enrichment?.examples.length, 3);
 });
 
 test('ENR-R04: enriquecimento cobre o nível com definição e 3 frases em inglês simples', () => {
@@ -184,12 +189,13 @@ test('ENR-R01/ENR-R06: campos 6-8 do raw viram tradução PT opcional das frases
   assert.equal(map.get('cow')?.examplesPt, undefined, 'tradução parcial é descartada');
 });
 
-test('ENR-R01: getByLevel retorna entradas com enriquecimento anexado', () => {
+test('ENR-R01/ENR-R07: loader cobre todas as entradas de cada nível', async () => {
   for (const level of ['basic', 'intermediate', 'advanced'] as const) {
     const entries = dictionaryCatalog.getByLevel(level);
     assert.ok(entries.length > 0);
+    const byId = await loadEnrichmentForLevel(level);
     for (const entry of entries) {
-      assert.ok(entry.enrichment, `${level}/${entry.id}: sem enriquecimento via getByLevel`);
+      assert.ok(byId.has(entry.id), `${level}/${entry.id}: sem enriquecimento no loader`);
     }
   }
 });

@@ -54,6 +54,13 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,wasm}'],
+          // SEO-R13: HTMLs pré-renderizados ficam fora do precache; o offline segue pelo shell (index.html)
+          globIgnores: [
+            'shell.html',
+            'temas/**/index.html',
+            'dicionario/**/index.html',
+            'verbos-passado/index.html',
+          ],
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallbackDenylist: [/^\/api\//],
           runtimeCaching: [

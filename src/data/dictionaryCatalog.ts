@@ -1,7 +1,4 @@
 import { DictionaryEntry, DifficultyLevel, PartOfSpeech, WordEnrichment } from '../domain/types';
-import { BASIC_ENRICHMENT_RAW } from './enrichment/basicEnrichment';
-import { INTERMEDIATE_ENRICHMENT_RAW } from './enrichment/intermediateEnrichment';
-import { ADVANCED_ENRICHMENT_RAW } from './enrichment/advancedEnrichment';
 import { BASIC_LEXICON_RAW } from './lexicon/basic';
 import { BASIC_LEXICON_EXPANSION_RAW } from './lexicon/basicExpansion';
 import { INTERMEDIATE_LEXICON_RAW } from './lexicon/intermediate';
@@ -135,17 +132,9 @@ class InMemoryDictionaryCatalog implements IDictionaryCatalog {
       ...parseRawLexicon(ADVANCED_COMMON_VOCABULARY_RAW, 'advanced', seen),
     ].sort((a, b) => a.en.localeCompare(b.en));
 
-    // ENR-R01: enriquecimento junta por id; ids desconhecidos são ignorados
-    const enrichmentById = new Map<string, WordEnrichment>([
-      ...parseRawEnrichment(BASIC_ENRICHMENT_RAW),
-      ...parseRawEnrichment(INTERMEDIATE_ENRICHMENT_RAW),
-      ...parseRawEnrichment(ADVANCED_ENRICHMENT_RAW),
-    ]);
-
-    this.all = [...basic, ...intermediate, ...advanced].map((entry) => {
-      const enrichment = enrichmentById.get(entry.id);
-      return enrichment ? { ...entry, enrichment } : entry;
-    });
+    // ENR-R07: o enriquecimento não é mais unido aqui — os dados raw são
+    // carregados assincronamente por nível via enrichmentLoader
+    this.all = [...basic, ...intermediate, ...advanced];
     this.groupedByLevel = {
       basic: this.all.filter((entry) => entry.level === 'basic'),
       intermediate: this.all.filter((entry) => entry.level === 'intermediate'),

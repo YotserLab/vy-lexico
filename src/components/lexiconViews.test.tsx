@@ -540,7 +540,7 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
   };
   const view = render(
     createElement(DictionaryView, {
-      catalog: makeCatalog([enriched, entry('dog')]),
+      catalog: makeCatalog([enriched, entry('zz-no-enrichment')]),
       records: {},
       queuedWordIds: [],
       reviewLaterCount: 0,
@@ -586,7 +586,17 @@ test('ENR-R03: dicionário expande a linha com definição e 3 frases sob demand
   fireEvent.click(revealPt);
   assert.ok((view.container.textContent ?? '').includes('O gato dorme.'), 'tradução PT visível após toque');
 
-  assert.equal(view.queryByLabelText('Definição e frases de exemplo de dog'), null, 'entrada sem enriquecimento não tem botão');
+  // ENR-R03/ENR-R07: o botão existe para toda entrada; uma entrada sem
+  // enriquecimento (id fora do catálogo de raw) expande sem seção de revelação
+  const noDataButton = view.getByLabelText(
+    'Definição e frases de exemplo de zz-no-enrichment',
+  );
+  fireEvent.click(noDataButton);
+  assert.equal(
+    view.queryAllByLabelText('Revelar definição em inglês').length,
+    0,
+    'expandir entrada sem enriquecimento não exibe seção de revelação',
+  );
 });
 
 test('UI mobile-first: tabelas de dicionário e agenda usam layout responsivo com rótulos', () => {
