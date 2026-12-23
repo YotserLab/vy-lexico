@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 015-google-auth
+status: done
+summary: "Adiciona domínio auth: login opcional via Google Identity Services emite cookie de sessão HMAC de 30 dias que libera /api/tts (401 AUTH_REQUIRED sem sessão); deslogado o app segue completo com a voz do navegador."
+adds: [AUT-R01, AUT-R02, AUT-R03, AUT-R04, AUT-R05, AUT-R06, AUT-R07, AUT-R08, AUT-R09]
+changes: []
+removes: []
+use_cases: [AUT-UC01, AUT-UC02, AUT-UC03]
+tasks: [T106, T107, T108]

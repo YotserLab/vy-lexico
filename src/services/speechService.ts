@@ -6,6 +6,7 @@ import {
   normalizeRatePercent,
 } from '../../shared/edgeTtsCore';
 import { TtsProvider } from '../domain/types';
+import { isAuthenticated } from './authService';
 import {
   AudioCacheStats,
   ITtsAudioCacheStore,
@@ -164,6 +165,12 @@ class CachedEdgeSpeechAdapter implements ISpeechAdapter {
       if (!audioBuffer) {
         if (typeof navigator !== 'undefined' && navigator.onLine === false) {
           speechLog('offline, usando fallback do navegador', text);
+          this.speakViaBrowser(text, rate);
+          return;
+        }
+        // AUT-R05/AUT-R06: sem sessão o /api/tts responde 401 — nem tenta a rede
+        if (!isAuthenticated()) {
+          speechLog('sem sessão, usando fallback do navegador', text);
           this.speakViaBrowser(text, rate);
           return;
         }

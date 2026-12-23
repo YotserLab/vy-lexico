@@ -7,6 +7,7 @@ import {
   ChevronRight,
   Eye,
   Loader2,
+  Lock,
   RotateCcw,
   Shuffle,
   Speech,
@@ -28,6 +29,7 @@ import {
   StudySessionItem,
   WordImportanceLevel,
 } from '../domain/types';
+import { useAuthState } from '../hooks/useAuth';
 import { StudyMetrics } from '../hooks/useStudyEngine';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { formatIntervalLabel, formatShortDatePt } from '../services/dateUtils';
@@ -56,6 +58,7 @@ interface StudyWorkspaceProps {
   readonly onUpdatePreferences: (patch: Partial<StudyPreferences>) => void;
   readonly onRequestExtraWords: (count?: number) => void;
   readonly onOpenDictionary: () => void;
+  readonly onOpenSettings: () => void;
   readonly importanceByWordId: Record<string, WordImportanceLevel>;
   readonly onSetWordImportance: (wordId: string, importance: WordImportanceLevel) => void;
 }
@@ -127,6 +130,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   onUpdatePreferences,
   onRequestExtraWords,
   onOpenDictionary,
+  onOpenSettings,
   importanceByWordId,
   onSetWordImportance,
 }) => {
@@ -141,6 +145,7 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   const [lastFeedback, setLastFeedback] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
+  const auth = useAuthState();
 
   const currentWordId = currentItem?.entry.id ?? null;
   const currentImportance = currentItem
@@ -509,6 +514,18 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                             ) : (
                               <Speech className="h-5 w-5" aria-hidden="true" />
                             )}
+                          </button>
+                        )}
+                        {/* AUT-R06: deslogado, aviso discreto de que o login libera a voz neural */}
+                        {!auth.authenticated && !auth.loading && (
+                          <button
+                            type="button"
+                            onClick={onOpenSettings}
+                            aria-label="Fazer login para liberar a voz neural"
+                            title="Voz neural exige login — entre com Google nos Ajustes"
+                            className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-dashed border-slate-300 text-slate-400 transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                          >
+                            <Lock className="h-4 w-4" aria-hidden="true" />
                           </button>
                         )}
                       </div>

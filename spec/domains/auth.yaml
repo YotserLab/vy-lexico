@@ -1,0 +1,51 @@
+# Cohesive business domain. Max. 15 rules; above that, split the domain.
+# Rules: 1 line, <= 500 characters, testable, 1 fact per rule, no repeating another rule.
+domain: auth
+prefix: AUT
+summary: Login Google opcional que libera a voz neural no /api/tts; sem sessão o app inteiro continua funcionando e a pronúncia cai no TTS do navegador.
+entities:
+  GoogleIdentity: [sub, email, name]
+  SessionPayload: [sub, email, name, iat, exp]
+  ClientAuthState: [authenticated, email, name]
+states:
+  SessionPayload: "emitida -> ativa -> expirada | logout"
+permissions:
+  student: [login_google, logout, use_app_anonymous, neural_tts_with_session]
+rules:
+  AUT-R01: "O login usa Google Identity Services com qualquer conta Google válida; não existe cadastro próprio, senha, e-mail de verificação nem multi-fator."
+  AUT-R02: "POST /api/auth/google recebe {credential} com o ID token do Google e valida assinatura, aud igual a GOOGLE_CLIENT_ID, iss accounts.google.com e exp via endpoint tokeninfo; token inválido responde 401 sem emitir sessão."
+  AUT-R03: "A sessão é o cookie vy_session HttpOnly, SameSite=Lax, Secure, assinado com HMAC-SHA256 (SESSION_SECRET), payload {sub, email, name, iat, exp} com validade de 30 dias, verificado localmente no isolate sem storage."
+  AUT-R04: "GET /api/auth/me informa se a sessão é válida com email e nome; POST /api/auth/logout expira o cookie imediatamente — não há revogação antes da validade."
+  AUT-R05: "/api/tts exige sessão válida: ausente, adulterado ou expirado responde 401 AUTH_REQUIRED antes da validação de parâmetros e de qualquer cache ou síntese; a checagem ocorre após o rate limit total, então floods não autenticados consomem a cota de requisições."
+  AUT-R06: "Sem sessão o app continua funcional para todo o estudo; a pronúncia cai na Web Speech API do navegador pelo mesmo caminho do fallback de erro, e os controles de áudio exibem aviso discreto de que o login libera a voz neural."
+  AUT-R07: "Ajustes mostram o estado da sessão (e-mail quando logado), botão Entrar com Google e Sair; após o login o TTS neural volta a funcionar sem recarregar a página."
+  AUT-R08: "O Express local implementa os mesmos endpoints e validações; AUTH_DISABLED=1 desativa a exigência de sessão apenas em desenvolvimento."
+  AUT-R09: "Sem GOOGLE_CLIENT_ID ou SESSION_SECRET configurados, /api/tts responde 401 AUTH_REQUIRED (falha fechada, nunca libera síntese) e /api/auth/* responde 503."
+use_cases:
+  AUT-UC01:
+    priority: P1
+    story: Estudante entra com Google para liberar a voz neural
+    rules: [AUT-R01, AUT-R02, AUT-R03, AUT-R05, AUT-R07]
+    acceptance:
+      - "Given app aberto sem sessão, when clica Entrar com Google e conclui, then a sessão é emitida por 30 dias e o próximo áudio usa /api/tts"
+      - "Given ID token adulterado ou expirado, when POST /api/auth/google, then responde 401 e nenhum cookie é emitido"
+  AUT-UC02:
+    priority: P1
+    story: Estudante deslogado continua estudando com a voz do navegador
+    rules: [AUT-R05, AUT-R06]
+    acceptance:
+      - "Given sem cookie de sessão, when toca a pronúncia, then /api/tts responde 401 e o app fala via Web Speech API sem quebrar o fluxo"
+      - "Given sem sessão, when olha os controles de áudio, then vê aviso de que o login libera a voz neural"
+  AUT-UC03:
+    priority: P2
+    story: Estudante sai da conta e volta ao modo anônimo
+    rules: [AUT-R04, AUT-R06, AUT-R07]
+    acceptance:
+      - "Given logado, when clica Sair, then o cookie expira, /api/auth/me passa a responder deslogado e o áudio volta ao fallback do navegador"
+edge_cases:
+  - "ID token com aud diferente de GOOGLE_CLIENT_ID é rejeitado -> AUT-R02"
+  - "ID token expirado ou iss fora de accounts.google.com é rejeitado -> AUT-R02"
+  - "Cookie adulterado ou expirado equivale a ausência de sessão -> AUT-R03, AUT-R05"
+  - "AUTH_DISABLED=1 libera /api/tts sem sessão apenas em desenvolvimento -> AUT-R08"
+  - "Backend sem SESSION_SECRET falha fechado com 401 em /api/tts e 503 em /api/auth/* -> AUT-R09"
+  - "Áudio já cacheado no IndexedDB continua tocando offline mesmo sem login -> AUT-R06"

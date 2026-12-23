@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { beforeEach, test, vi } from 'vitest';
 import 'fake-indexeddb/auto';
+import { setAuthState } from './authService';
 import { speechService } from './speechService';
 import { ttsAudioCacheStore } from '../repositories/ttsAudioCacheStore';
 
@@ -71,6 +72,8 @@ beforeEach(async () => {
 
   speechService.configure({ provider: 'edge', voice: 'en-US-AvaMultilingualNeural', rate: 0.95 });
   speechService.stop();
+  // AUT-R05: a rede só é chamada com sessão válida — testes assumem usuário logado
+  setAuthState({ authenticated: true, email: 't@test.dev', name: 'T', loading: false, authDisabled: false });
   await ttsAudioCacheStore.clear();
 });
 
@@ -97,6 +100,17 @@ test('AUD-R05: offline sem cache cai no TTS do navegador sem chamar rede', async
   await flush();
   assert.equal(fetchMock.mock.calls.length, 0);
   assert.ok(speakCalls.includes('offline word'), 'fallback navegador usado');
+});
+
+test('AUT-R06: sem sessão não faz fetch e cai na voz do navegador', async () => {
+  const fetchMock = vi.fn().mockResolvedValue(audioResponse());
+  vi.stubGlobal('fetch', fetchMock);
+  setAuthState({ authenticated: false, loading: false });
+
+  speechService.speakEnglish('anonymous word');
+  await flush();
+  assert.equal(fetchMock.mock.calls.length, 0, 'não chama a rede deslogado');
+  assert.ok(speakCalls.includes('anonymous word'), 'fallback navegador usado');
 });
 
 test('AUD-R05: erro upstream aciona fallback do navegador', async () => {

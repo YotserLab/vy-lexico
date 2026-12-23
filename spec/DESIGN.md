@@ -99,6 +99,9 @@ graph TD
 - **D13**: Pré-render estático pós-build com fallback HTML em vez de SSR/hidratação: Pages é estática, o conteúdo editorial é conhecido em build e React pode substituir o fallback sem risco de mismatch
 - **D14**: Cobertura lexical por páginas de nível e índice por letra em vez de páginas por palavra: evita 8.312 páginas thin e mantém build/deploy baratos
 - **D15**: Carregar enriquecimento assíncronamente por nível e dividir views por rota: remove cerca de 2 MB de dados editoriais do caminho inicial sem mudar o comportamento de estudo
+- **D16**: Proteção anti-abuso do /api/tts em código (fetch metadata + rate limit por IP em memória do isolate) em vez de bindings pagos ou só WAF de zona: custo zero, portável ao Express local; regra de rate limit no WAF da Cloudflare segue recomendada como camada adicional
+- **D17**: Login Google via Google Identity Services + verificação do ID token no endpoint tokeninfo em vez de fluxo redirect/JWKS próprio: menos código e nenhuma biblioteca nova, e a verificação externa só acontece uma vez por login
+- **D18**: Sessão como cookie HMAC-SHA256 de 30 dias verificada localmente em vez de sessão em KV/R2: zero storage e zero custo, aceitando a ausência de revogação antecipada
 
 ## Data Model
 
@@ -177,6 +180,18 @@ Fields: en: string, pt: string
 ### ThemeDialogue
 
 Fields: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
+
+### GoogleIdentity
+
+Fields: sub: string id Google único, email: string, name: string
+
+### SessionPayload
+
+Fields: sub: string id Google, email: string, name: string, iat: timestamp emissão, exp: timestamp até 30 dias
+
+### ClientAuthState
+
+Fields: authenticated: bool, email: string|null, name: string|null
 
 ### ThemeDialogueLine
 

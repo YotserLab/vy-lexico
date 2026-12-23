@@ -2,11 +2,11 @@
 
 **PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.**  (size L)
 
-**Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login; visitor: Pessoa que descobre o app por busca ou link social e consome páginas públicas antes de usar o PWA; crawler: Agente automatizado de busca ou rede social que lê HTML público sem necessariamente executar JavaScript
+**Users:** student: Pessoa única que estuda inglês no próprio dispositivo, sem conta própria; login Google opcional libera a voz neural; visitor: Pessoa que descobre o app por busca ou link social e consome páginas públicas antes de usar o PWA; crawler: Agente automatizado de busca ou rede social que lê HTML público sem necessariamente executar JavaScript
 
-**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema; páginas públicas indexáveis com HTML pré-renderizado em build, metadados SEO e cobertura do dicionário por páginas de índice
+**Scope:** sessão diária de estudo com palavras novas, revisões vencidas e reforço aleatório; dicionário pesquisável de 8.312 palavras e expressões EN-PT em 3 níveis; acompanhamento de retenção, streak e previsão de revisões; pronúncia neural Edge TTS com cache offline e fallback do navegador; backup/restauração local em JSON e SQLite; central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema; páginas públicas indexáveis com HTML pré-renderizado em build, metadados SEO e cobertura do dicionário por páginas de índice; login Google opcional que libera a voz neural no /api/tts; deslogado o app segue com a voz do navegador
 
-**Out of scope:** contas, login, sincronização entre dispositivos ou backend de usuário; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto; páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO; hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO; dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
+**Out of scope:** sincronização entre dispositivos, perfis multiusuário ou backend de dados de estudo; significados além da tradução PT-BR curta já existente no léxico; integração dos audio sprites pré-gerados ao fluxo de estudo (experimental); correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado); compartilhamento social, notificações push e gamificação além do streak; geração automática de novas artes finais por IA dentro do app; os assets atuais são gerados externamente e incorporados ao projeto; páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO; hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO; dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
 
 ## study (STD) - Motor de estudo diário com fila de sessão, agendamento de repetição espaçada e métricas de retenção.
 - **WordMemoryRecord**: wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate
@@ -98,6 +98,8 @@
 - `AUD-R11` A limpeza do cache de áudio esvazia IndexedDB e memória sem afetar o progresso de estudo.
 - `AUD-R12` Não há UI experimental de sprites ativa; os 72 sprites pré-gerados permanecem apenas como infraestrutura isolada, cobrem somente o catálogo original de 7.000 palavras, não cobrem as 1.311 entradas comuns adicionadas e ainda não integram a reprodução principal.
 - `AUD-R13` No card de estudo, um botão dedicado ao lado do botão de pronúncia fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, sem cache e sem chamada de rede; o botão compartilha as condições de visibilidade do botão de pronúncia e só é renderizado quando speechSynthesis está disponível.
+- `AUD-R14` O endpoint /api/tts rejeita com 403 requisições de origem externa detectadas por fetch metadata: Sec-Fetch-Site cross-site, ou Origin/Referer cujo host não seja nem termine em vy-lexico.pages.dev, vy-lexico.yotserlab.com ou localhost; requisições sem nenhum desses cabeçalhos passam, mas contam no rate limit.
+- `AUD-R15` O endpoint /api/tts limita por IP (CF-Connecting-IP, com fallback X-Forwarded-For) em janela deslizante na memória do isolate: até 120 requisições/min e até 30 sínteses novas/min (cache miss) por IP, com teto global de 240 sínteses/min por isolate; excedente responde 429 com Retry-After sem chamar o upstream; hits de edge cache/R2 consomem apenas a cota total; limites configuráveis por variáveis de ambiente; o Express local aplica as mesmas verificações.
 
 **Stories:**
 - `AUD-UC01` [P1] Estudante ouve a pronúncia neural de uma palavra durante o estudo (AUD-R01, AUD-R07, AUD-R10)
@@ -111,6 +113,11 @@
 - `AUD-UC04` [P2] Estudante ouve a palavra com a voz do navegador sem depender do servidor TTS (AUD-R13, AUD-R09)
   - Given provider edge ativo, when toca o botão TTS do navegador, then a palavra é falada via speechSynthesis sem chamada a /api/tts
   - Given navegador sem speechSynthesis, when o card é renderizado, then o botão TTS do navegador não aparece
+- `AUD-UC05` [P2] Operador mantém o endpoint /api/tts protegido contra abuso externo e rajadas (AUD-R14, AUD-R15)
+  - Given requisição com Sec-Fetch-Site cross-site, when chega a /api/tts, then responde 403 sem validar nem sintetizar
+  - Given mesmo IP acima da cota de sínteses novas, when pede texto não cacheado, then responde 429 com Retry-After sem chamar o Edge TTS
+  - Given texto já presente no edge cache, when IP estourou a cota de síntese, then ainda recebe 200 do cache
+  - Given IP com mais de 120 requisições em 1 minuto, when nova requisição, then responde 429
 
 ## persistence (PER) - Persistência offline-first do progresso em SQLite WASM serializado em IndexedDB, com migração, backup e restauração.
 - **StudyStoreSnapshot**: version, records, dailyLogs, queuedWordIds, importanceByWordId, preferences, streakDays, lastStudyDate
@@ -272,6 +279,31 @@
   - Given uma rota pública fria, when o HTML chega, then o conteúdo principal é visível antes do carregamento do JavaScript da rota
   - Given o service worker gerado, when o precache é inspecionado, then HTMLs pré-renderizados de rotas públicas não aparecem como entradas obrigatórias individuais
 
+## auth (AUT) - Login Google opcional que libera a voz neural no /api/tts; sem sessão o app inteiro continua funcionando e a pronúncia cai no TTS do navegador.
+- **GoogleIdentity**: sub, email, name
+- **SessionPayload**: sub, email, name, iat, exp
+- **ClientAuthState**: authenticated, email, name
+- States SessionPayload: emitida -> ativa -> expirada | logout
+- `AUT-R01` O login usa Google Identity Services com qualquer conta Google válida; não existe cadastro próprio, senha, e-mail de verificação nem multi-fator.
+- `AUT-R02` POST /api/auth/google recebe {credential} com o ID token do Google e valida assinatura, aud igual a GOOGLE_CLIENT_ID, iss accounts.google.com e exp via endpoint tokeninfo; token inválido responde 401 sem emitir sessão.
+- `AUT-R03` A sessão é o cookie vy_session HttpOnly, SameSite=Lax, Secure, assinado com HMAC-SHA256 (SESSION_SECRET), payload {sub, email, name, iat, exp} com validade de 30 dias, verificado localmente no isolate sem storage.
+- `AUT-R04` GET /api/auth/me informa se a sessão é válida com email e nome; POST /api/auth/logout expira o cookie imediatamente — não há revogação antes da validade.
+- `AUT-R05` /api/tts exige sessão válida: ausente, adulterado ou expirado responde 401 AUTH_REQUIRED antes da validação de parâmetros e de qualquer cache ou síntese; a checagem ocorre após o rate limit total, então floods não autenticados consomem a cota de requisições.
+- `AUT-R06` Sem sessão o app continua funcional para todo o estudo; a pronúncia cai na Web Speech API do navegador pelo mesmo caminho do fallback de erro, e os controles de áudio exibem aviso discreto de que o login libera a voz neural.
+- `AUT-R07` Ajustes mostram o estado da sessão (e-mail quando logado), botão Entrar com Google e Sair; após o login o TTS neural volta a funcionar sem recarregar a página.
+- `AUT-R08` O Express local implementa os mesmos endpoints e validações; AUTH_DISABLED=1 desativa a exigência de sessão apenas em desenvolvimento.
+- `AUT-R09` Sem GOOGLE_CLIENT_ID ou SESSION_SECRET configurados, /api/tts responde 401 AUTH_REQUIRED (falha fechada, nunca libera síntese) e /api/auth/* responde 503.
+
+**Stories:**
+- `AUT-UC01` [P1] Estudante entra com Google para liberar a voz neural (AUT-R01, AUT-R02, AUT-R03, AUT-R05, AUT-R07)
+  - Given app aberto sem sessão, when clica Entrar com Google e conclui, then a sessão é emitida por 30 dias e o próximo áudio usa /api/tts
+  - Given ID token adulterado ou expirado, when POST /api/auth/google, then responde 401 e nenhum cookie é emitido
+- `AUT-UC02` [P1] Estudante deslogado continua estudando com a voz do navegador (AUT-R05, AUT-R06)
+  - Given sem cookie de sessão, when toca a pronúncia, then /api/tts responde 401 e o app fala via Web Speech API sem quebrar o fluxo
+  - Given sem sessão, when olha os controles de áudio, then vê aviso de que o login libera a voz neural
+- `AUT-UC03` [P2] Estudante sai da conta e volta ao modo anônimo (AUT-R04, AUT-R06, AUT-R07)
+  - Given logado, when clica Sair, then o cookie expira, /api/auth/me passa a responder deslogado e o áudio volta ao fallback do navegador
+
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
 - `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
@@ -315,6 +347,9 @@
 - `D13` Pré-render estático pós-build com fallback HTML em vez de SSR/hidratação: Pages é estática, o conteúdo editorial é conhecido em build e React pode substituir o fallback sem risco de mismatch
 - `D14` Cobertura lexical por páginas de nível e índice por letra em vez de páginas por palavra: evita 8.312 páginas thin e mantém build/deploy baratos
 - `D15` Carregar enriquecimento assíncronamente por nível e dividir views por rota: remove cerca de 2 MB de dados editoriais do caminho inicial sem mudar o comportamento de estudo
+- `D16` Proteção anti-abuso do /api/tts em código (fetch metadata + rate limit por IP em memória do isolate) em vez de bindings pagos ou só WAF de zona: custo zero, portável ao Express local; regra de rate limit no WAF da Cloudflare segue recomendada como camada adicional
+- `D17` Login Google via Google Identity Services + verificação do ID token no endpoint tokeninfo em vez de fluxo redirect/JWKS próprio: menos código e nenhuma biblioteca nova, e a verificação externa só acontece uma vez por login
+- `D18` Sessão como cookie HMAC-SHA256 de 30 dias verificada localmente em vez de sessão em KV/R2: zero storage e zero custo, aceitando a ausência de revogação antecipada
 
 ## Data model
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
@@ -336,6 +371,9 @@
 - **ThemeItem**: en: string, pt: string, emoji: string, note: string opcional, kind: enum object|action|expression, default object para legado
 - **ThemeExample**: en: string, pt: string
 - **ThemeDialogue**: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
+- **GoogleIdentity**: sub: string id Google único, email: string, name: string
+- **SessionPayload**: sub: string id Google, email: string, name: string, iat: timestamp emissão, exp: timestamp até 30 dias
+- **ClientAuthState**: authenticated: bool, email: string|null, name: string|null
 - **ThemeDialogueLine**: speaker: string curto, en: string, pt: string
 - **ThemeVisualAssets**: mainImage: /img/themes/<id>/main.jpg, spriteImage: /img/themes/<id>/sprite.jpg, itemImages: /img/themes/<id>/items/<slug>.webp
 - **StudyStoreSnapshot**: version: int 3, records: map wordId->WordMemoryRecord, dailyLogs: map date->DailyActivityLog, queuedWordIds: lista ordenada, importanceByWordId: map wordId->importance 1-5, preferences: StudyPreferences, streakDays: int >=0, lastStudyDate: date iso|null
@@ -375,6 +413,10 @@
 - [ ] `T102` Validate prerendered HTML, sitemap coverage, canonical tags, and production build (SEO-UC02, P1) **MVP** after T99, T101
 - [x] `T103` Add browser Web Speech TTS button to the study card (AUD-UC04, P2)
 - [x] `T104` Let in-flight TTS fetches complete for cache and raise text limit (setup, -)
+- [x] `T105` Protect /api/tts against external abuse with origin gating and per-IP rate limits (AUD-UC05, P2)
+- [x] `T106` Shared auth session module: Google ID token verification and signed session cookie (AUT-UC01, P1) **MVP**
+- [x] `T107` Auth endpoints and /api/tts session gating in Pages Function and Express (AUT-UC02, P1) **MVP**
+- [x] `T108` Client auth service, Settings login UI and audio login notice (AUT-UC03, P2)
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
@@ -473,6 +515,8 @@
 - `011-seo-friendly` [approved] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
 - `012-study-browser-tts` [done] Adiciona ao card de estudo um segundo botão de áudio que fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, para ouvir sem depender do servidor TTS. (adds: AUD-R13)
 - `013-tts-cache-completion` [done] Corrige o cache de áudio TTS de frases/definições: sínteses em voo não são mais abortadas por um novo speak (concluem só para gravar no cache), o limite de texto do /api/tts sobe para 240 caracteres cobrindo todas as definições, e a abertura do IndexedDB re-tenta após falha em vez de ficar rejeitada para sempre. (changes: AUD-R06, AUD-R07)
+- `014-tts-abuse-protection` [done] Protege o endpoint /api/tts contra abuso: bloqueio 403 de origens externas via fetch metadata (Sec-Fetch-Site/Origin/Referer) e rate limit por IP com 429 + Retry-After que não consome upstream em hits de cache; as mesmas verificações valem para o Express local. (adds: AUD-R14, AUD-R15)
+- `015-google-auth` [done] Adiciona domínio auth: login opcional via Google Identity Services emite cookie de sessão HMAC de 30 dias que libera /api/tts (401 AUTH_REQUIRED sem sessão); deslogado o app segue completo com a voz do navegador. (adds: AUT-R01, AUT-R02, AUT-R03, AUT-R04, AUT-R05, AUT-R06, AUT-R07, AUT-R08, AUT-R09)
 
 ---
 Gate status: OK

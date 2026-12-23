@@ -11,6 +11,13 @@ import {
   ValidatedTtsParams,
   validateTtsRequest,
 } from '../../shared/edgeTtsCore';
+import {
+  enforceAbuseProtection,
+  jsonError,
+  rateLimitedResponse,
+  sessionGateResponse,
+} from '../_utils';
+import type { AbusePreCheck, PagesFunctionContext } from '../_utils';
 
 /**
  * Cloudflare Pages Function — /api/tts
@@ -23,35 +30,12 @@ import {
  *   3) Cache local no navegador (IndexedDB) no cliente PWA
  */
 
-interface CloudflareR2Object {
-  arrayBuffer(): Promise<ArrayBuffer>;
-}
-
-interface CloudflareR2Bucket {
-  get(key: string): Promise<CloudflareR2Object | null>;
-  put(
-    key: string,
-    value: ArrayBuffer | Uint8Array,
-    options?: { httpMetadata?: { contentType?: string; cacheControl?: string } },
-  ): Promise<void>;
-}
-
 interface CloudflareWebSocket extends WebSocket {
   accept(): void;
 }
 
 interface CloudflareUpgradeResponse extends Response {
   readonly webSocket?: CloudflareWebSocket;
-}
-
-interface PagesFunctionEnv {
-  readonly TTS_AUDIO_CACHE?: CloudflareR2Bucket;
-}
-
-interface PagesFunctionContext {
-  readonly request: Request;
-  readonly env: PagesFunctionEnv;
-  waitUntil(promise: Promise<unknown>): void;
 }
 
 // AUD-R06: resposta MP3 com cache imutável de 1 ano no edge
@@ -182,19 +166,10 @@ function buildR2ObjectKey(params: ValidatedTtsParams): string {
   return `tts/v1/${params.voice}/${params.rateLabel}/${safeText}.mp3`;
 }
 
-function jsonError(status: number, code: string, message: string): Response {
-  return new Response(JSON.stringify({ error: { code, message } }), {
-    status,
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store',
-    },
-  });
-}
-
 async function resolveWithCache(
   context: PagesFunctionContext,
   params: ValidatedTtsParams,
+  preCheck: AbusePreCheck,
 ): Promise<Response> {
   const origin = new URL(context.request.url).origin;
   const cacheRequest = buildCanonicalCacheUrl(origin, params);
@@ -238,6 +213,12 @@ async function resolveWithCache(
     }
   }
 
+  // AUD-R15: cache miss consome cota de síntese (por IP + teto do isolate)
+  const synthCheck = preCheck.guard.checkSynthesis(preCheck.ip);
+  if (!synthCheck.allowed) {
+    return rateLimitedResponse(synthCheck.retryAfterSeconds);
+  }
+
   // 3) Síntese ao vivo via Microsoft Edge Neural TTS WebSocket
   const audioBytes = await synthesizeEdgeAudioInWorker(params);
   const audioBuffer = audioBytes.buffer.slice(
@@ -274,6 +255,13 @@ async function resolveWithCache(
 export const onRequestGet = async (
   context: PagesFunctionContext,
 ): Promise<Response> => {
+  const preCheck = enforceAbuseProtection(context);
+  if (preCheck.response) return preCheck.response;
+
+  // AUT-R05: sessão obrigatória antes de validar/sintetizar
+  const authBlock = await sessionGateResponse(context);
+  if (authBlock) return authBlock;
+
   const url = new URL(context.request.url);
   let params: ValidatedTtsParams;
   try {
@@ -291,7 +279,7 @@ export const onRequestGet = async (
   }
 
   try {
-    return await resolveWithCache(context, params);
+    return await resolveWithCache(context, params, preCheck);
   } catch (err) {
     console.error('Edge TTS Cloudflare error:', err);
     return jsonError(
@@ -305,6 +293,13 @@ export const onRequestGet = async (
 export const onRequestPost = async (
   context: PagesFunctionContext,
 ): Promise<Response> => {
+  const preCheck = enforceAbuseProtection(context);
+  if (preCheck.response) return preCheck.response;
+
+  // AUT-R05: sessão obrigatória antes de validar/sintetizar
+  const authBlock = await sessionGateResponse(context);
+  if (authBlock) return authBlock;
+
   let body: unknown;
   try {
     body = await context.request.json();
@@ -333,7 +328,7 @@ export const onRequestPost = async (
   }
 
   try {
-    return await resolveWithCache(context, params);
+    return await resolveWithCache(context, params, preCheck);
   } catch (err) {
     console.error('Edge TTS Cloudflare error:', err);
     return jsonError(

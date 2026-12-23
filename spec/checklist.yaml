@@ -14,11 +14,11 @@ base.10: "yes STD-R07, STD-R02, AUD-R01"   # What is the MVP definition of done 
 
 # --- pack security: always (every app)
 security.01: "yes AUD-R06"   # Is every external input validated on the server (type, size, format)?
-security.02: "na: não há backend de usuário nem recursos protegidos; único endpoint público é o proxy TTS read-only"   # Is authorization checked per resource/action in the backend, not just hidden in the UI?
+security.02: "yes AUT-R05"   # Is authorization checked per resource/action in the backend, not just hidden in the UI?
 security.03: "yes NF03"   # Are secrets and keys kept out of the code and the repository?
 security.04: "na: não há SQL dinâmico com input do usuário nem renderização de HTML bruto; queries usam prepared statements e o React escapa o conteúdo"   # Protection against injection (SQL/command) and XSS in rendered output?
-security.05: "na: não há sessão, cookies de auth nem CSRF; único cookie é o muid aleatório exigido pelo serviço Edge"   # CSRF/CORS/cookies (HttpOnly, Secure, SameSite) defined for the session mechanism used?
-security.06: "yes AUD-R06, AUD-R02"   # Rate limit or abuse protection on sensitive endpoints?
+security.05: "yes AUT-R03"   # CSRF/CORS/cookies (HttpOnly, Secure, SameSite) defined for the session mechanism used?
+security.06: "yes AUD-R14, AUD-R15"   # Rate limit or abuse protection on sensitive endpoints?
 security.07: "na: não há logs de servidor nem dados sensíveis trafegados"   # Is sensitive data masked in logs and error responses?
 security.08: "yes NF03"   # Are dependencies pinned and is there a plan to patch vulnerabilities?
 
@@ -44,7 +44,7 @@ files.07: "yes PER-R07"   # Names, collisions and special characters?
 
 # --- pack integrations: external APIs, webhooks or services
 integrations.01: "yes AUD-R01, AUD-R06"   # Which external systems and what is each one used for?
-integrations.02: "na: Edge TTS read-aloud é endpoint público sem credencial de usuário nem rotação"   # Authentication, usage limits and credential rotation?
+integrations.02: "yes AUT-R02"   # Authentication, usage limits and credential rotation?
 integrations.03: "na: cliente faz chamada única sem retry automático; falha degrada para voz do navegador em vez de re-tentar"   # Timeout, retry with backoff and idempotency in calls?
 integrations.04: "yes AUD-R05, AUD-R08"   # Behavior when the external service is down (fallback/degradation)?
 integrations.05: "na: não há webhooks de entrada"   # Incoming webhooks: signature, ordering and duplicate events?
@@ -66,19 +66,19 @@ ui.01: "yes PER-R05, STD-UC01"   # Do all screens have loading, empty, error and
 ui.02: "na: não há formulários de entrada livre além da busca; preferências são presets e selects sem validação de campo"   # Form validation: when does it happen and are there per-field messages?
 ui.03: "yes PER-R10"   # Do destructive actions ask for confirmation and allow undo when possible?
 ui.04: "yes AUD-R07, AUD-R10"   # Is double click/resubmission blocked during the request?
-ui.05: "na: SPA local sem rotas protegidas nem login; as 4 visões são tabs internas"   # Protected routes, post-login redirect and 404 page?
+ui.05: "yes AUT-R06, AUT-R07"   # Protected routes, post-login redirect and 404 page?
 ui.06: "na: responsividade mobile implementada com Tailwind; acessibilidade formal (ARIA/teclado) não está especificada no código atual"   # Responsiveness (mobile) and basic accessibility (keyboard, contrast, labels)?
 ui.07: "yes A02"   # Language and formats (locale, date, currency); is i18n planned?
-ui.08: "na: não há sessão expirável; dados ficam no dispositivo"   # Session expired in the middle of an action: what happens to what the user typed?
+ui.08: "yes AUT-R05, AUT-R06"   # Session expired in the middle of an action: what happens to what the user typed?
 
 # --- pack api: backend exposes an API (REST/GraphQL) to clients
 api.01: "na: endpoint interno único /api/tts consumido só pelo próprio PWA, sem versionamento"   # Versioning and policy for breaking changes?
 api.02: "yes AUD-R06"   # Standard error format (code, message, invalid fields) and HTTP status codes?
-api.03: "na: endpoint público read-only de síntese, sem autenticação"   # Authentication and scopes per endpoint?
+api.03: "yes AUT-R05"   # Authentication and scopes per endpoint?
 api.04: "na: não há endpoints de listagem"   # Standardized pagination, filters and maximum limits?
 api.05: "yes AUD-R06"   # Rate limit and informative headers?
 api.06: "yes AUD-R10"   # Idempotency-Key on create/payment operations?
-api.07: "na: API trivial de 1 endpoint documentada no código compartilhado"   # Documentation (OpenAPI) kept alongside the code?
+api.07: "na: API interna documentada pelo spec e pelo código compartilhado"   # Documentation (OpenAPI) kept alongside the code?
 
 # --- pack operations: app going to production
 operations.01: "na: hosting estático Cloudflare Pages; Function sem logging estruturado implementado"   # Structured logs with request id and defined levels?

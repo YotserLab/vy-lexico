@@ -17,6 +17,20 @@ import {
   validateTtsRequest,
 } from './shared/edgeTtsCore.ts';
 import type { ValidatedTtsParams } from './shared/edgeTtsCore.ts';
+import {
+  createTtsAbuseGuard,
+  extractClientIp,
+  isCrossOriginRequest,
+  resolveTtsAbuseLimits,
+} from './shared/ttsAbuseGuard.ts';
+import {
+  buildExpiredSessionCookie,
+  buildSessionCookie,
+  isAuthConfigured,
+  isAuthDisabled,
+  readSessionFromCookies,
+  verifyGoogleIdToken,
+} from './shared/authSession.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -52,6 +66,86 @@ function setCachedAudio(key: string, bytes: Uint8Array): void {
     if (oldestKey) audioCache.delete(oldestKey);
   }
   audioCache.set(key, bytes);
+}
+
+// AUD-R15: rate limit por IP em memória, espelhando a Pages Function de produção
+const ttsAbuseGuard = createTtsAbuseGuard(
+  resolveTtsAbuseLimits(process.env as Record<string, string | undefined>),
+);
+
+function sendRateLimited(res: express.Response, retryAfterSeconds: number): void {
+  res.setHeader('Retry-After', String(retryAfterSeconds));
+  res.status(429).json({
+    error: {
+      code: 'RATE_LIMITED',
+      message: 'Muitas requisições. Tente novamente em instantes.',
+    },
+  });
+}
+
+// AUD-R14/R15: origem externa -> 403; acima da cota total -> 429; retorna o IP liberado
+function enforceTtsAbuseProtection(
+  req: express.Request,
+  res: express.Response,
+): string | null {
+  if (
+    isCrossOriginRequest({
+      secFetchSite: req.get('sec-fetch-site'),
+      origin: req.get('origin'),
+      referer: req.get('referer'),
+    })
+  ) {
+    res.status(403).json({
+      error: {
+        code: 'FORBIDDEN_ORIGIN',
+        message: 'Origem não autorizada para este endpoint.',
+      },
+    });
+    return null;
+  }
+
+  const ip = extractClientIp({
+    cfConnectingIp: req.get('cf-connecting-ip'),
+    xForwardedFor: req.get('x-forwarded-for'),
+    remoteAddress: req.ip,
+  });
+  const check = ttsAbuseGuard.checkRequest(ip);
+  if (!check.allowed) {
+    sendRateLimited(res, check.retryAfterSeconds);
+    return null;
+  }
+  return ip;
+}
+
+// AUT-R05/AUT-R08/AUT-R09: sessão obrigatória; bypass dev; falha fechada sem config
+async function enforceSessionGate(
+  req: express.Request,
+  res: express.Response,
+): Promise<boolean> {
+  if (isAuthDisabled(process.env)) return true;
+  if (!isAuthConfigured(process.env)) {
+    res.status(401).json({
+      error: {
+        code: 'AUTH_REQUIRED',
+        message: 'Autenticação não configurada no servidor.',
+      },
+    });
+    return false;
+  }
+  const session = await readSessionFromCookies(
+    req.get('cookie') ?? null,
+    process.env.SESSION_SECRET as string,
+  );
+  if (!session) {
+    res.status(401).json({
+      error: {
+        code: 'AUTH_REQUIRED',
+        message: 'Faça login para usar a voz neural.',
+      },
+    });
+    return false;
+  }
+  return true;
 }
 
 function synthesizeEdgeAudioNode(
@@ -162,6 +256,7 @@ function synthesizeEdgeAudioNode(
 }
 
 async function handleTtsRequest(
+  clientIp: string,
   rawInput: { text: unknown; voice?: unknown; rate?: unknown },
   res: express.Response,
 ): Promise<void> {
@@ -184,6 +279,13 @@ async function handleTtsRequest(
     res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
     res.setHeader('X-TTS-Cache', 'HIT');
     res.status(200).send(Buffer.from(cached));
+    return;
+  }
+
+  // AUD-R15: cache miss consome cota de síntese (por IP + teto do processo)
+  const synthCheck = ttsAbuseGuard.checkSynthesis(clientIp);
+  if (!synthCheck.allowed) {
+    sendRateLimited(res, synthCheck.retryAfterSeconds);
     return;
   }
 
@@ -211,7 +313,11 @@ async function startServer(): Promise<void> {
   app.use(express.json({ limit: '4kb' }));
 
   app.get('/api/tts', async (req, res) => {
+    const clientIp = enforceTtsAbuseProtection(req, res);
+    if (!clientIp) return;
+    if (!(await enforceSessionGate(req, res))) return;
     await handleTtsRequest(
+      clientIp,
       {
         text: req.query.text,
         voice: req.query.voice,
@@ -222,11 +328,15 @@ async function startServer(): Promise<void> {
   });
 
   app.post('/api/tts', async (req, res) => {
+    const clientIp = enforceTtsAbuseProtection(req, res);
+    if (!clientIp) return;
+    if (!(await enforceSessionGate(req, res))) return;
     const body =
       req.body && typeof req.body === 'object' && !Array.isArray(req.body)
         ? (req.body as Record<string, unknown>)
         : {};
     await handleTtsRequest(
+      clientIp,
       {
         text: body.text,
         voice: body.voice,
@@ -234,6 +344,88 @@ async function startServer(): Promise<void> {
       },
       res,
     );
+  });
+
+  // AUT-R01/AUT-R02: login Google — valida o ID token e emite cookie de sessão
+  app.post('/api/auth/google', async (req, res) => {
+    const clientIp = enforceTtsAbuseProtection(req, res);
+    if (!clientIp) return;
+    if (isAuthDisabled(process.env) || !isAuthConfigured(process.env)) {
+      res.status(503).json({
+        error: {
+          code: 'AUTH_UNAVAILABLE',
+          message: 'Login não configurado no servidor.',
+        },
+      });
+      return;
+    }
+    const body =
+      req.body && typeof req.body === 'object' && !Array.isArray(req.body)
+        ? (req.body as Record<string, unknown>)
+        : {};
+    if (typeof body.credential !== 'string' || !body.credential) {
+      res.status(400).json({
+        error: {
+          code: 'INVALID_REQUEST',
+          message: 'O campo "credential" é obrigatório.',
+        },
+      });
+      return;
+    }
+    const identity = await verifyGoogleIdToken(
+      body.credential,
+      process.env.GOOGLE_CLIENT_ID as string,
+    );
+    if (!identity) {
+      res.status(401).json({
+        error: {
+          code: 'AUTH_INVALID',
+          message: 'Credencial Google inválida ou expirada.',
+        },
+      });
+      return;
+    }
+    const cookie = await buildSessionCookie(
+      identity,
+      process.env.SESSION_SECRET as string,
+    );
+    res.setHeader('Set-Cookie', cookie);
+    res.status(200).json({
+      authenticated: true,
+      email: identity.email,
+      name: identity.name,
+    });
+  });
+
+  // AUT-R04: estado da sessão; AUTH_DISABLED responde autenticado (dev)
+  app.get('/api/auth/me', async (req, res) => {
+    const clientIp = enforceTtsAbuseProtection(req, res);
+    if (!clientIp) return;
+    if (isAuthDisabled(process.env)) {
+      res.status(200).json({
+        authenticated: true,
+        email: 'dev@localhost',
+        name: 'Dev local',
+        authDisabled: true,
+      });
+      return;
+    }
+    const session = process.env.SESSION_SECRET
+      ? await readSessionFromCookies(req.get('cookie') ?? null, process.env.SESSION_SECRET)
+      : null;
+    res.status(200).json(
+      session
+        ? { authenticated: true, email: session.email, name: session.name }
+        : { authenticated: false },
+    );
+  });
+
+  // AUT-R04: logout expira o cookie imediatamente
+  app.post('/api/auth/logout', async (req, res) => {
+    const clientIp = enforceTtsAbuseProtection(req, res);
+    if (!clientIp) return;
+    res.setHeader('Set-Cookie', buildExpiredSessionCookie());
+    res.status(200).json({ authenticated: false });
   });
 
   const httpServer = http.createServer(app);

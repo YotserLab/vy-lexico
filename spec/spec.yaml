@@ -3,7 +3,7 @@ spec_version: 3
 size: L
 vision: PWA offline-first para um estudante brasileiro memorizar 8.312 palavras e expressões inglesas comuns com repetição espaçada semanal/mensal e pronúncia neural.
 users:
-  student: Pessoa única que estuda inglês no próprio dispositivo, sem conta ou login
+  student: Pessoa única que estuda inglês no próprio dispositivo, sem conta própria; login Google opcional libera a voz neural
   visitor: Pessoa que descobre o app por busca ou link social e consome páginas públicas antes de usar o PWA
   crawler: Agente automatizado de busca ou rede social que lê HTML público sem necessariamente executar JavaScript
 scope:
@@ -14,8 +14,9 @@ scope:
   - backup/restauração local em JSON e SQLite
   - central de vocabulário temático com subpáginas visuais, rotinas/situações cotidianas e navegação direta por tema
   - páginas públicas indexáveis com HTML pré-renderizado em build, metadados SEO e cobertura do dicionário por páginas de índice
+  - login Google opcional que libera a voz neural no /api/tts; deslogado o app segue com a voz do navegador
 out_of_scope:
-  - contas, login, sincronização entre dispositivos ou backend de usuário
+  - sincronização entre dispositivos, perfis multiusuário ou backend de dados de estudo
   - significados além da tradução PT-BR curta já existente no léxico
   - integração dos audio sprites pré-gerados ao fluxo de estudo (experimental)
   - correção em massa das transcrições fonéticas PT-BR figuradas (piloto isolado)
@@ -24,7 +25,7 @@ out_of_scope:
   - páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO
   - hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO
   - dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
-domains: [study, lexicon, speech, persistence, importance, enrichment, themes, seo]
+domains: [study, lexicon, speech, persistence, importance, enrichment, themes, seo, auth]
 non_functional:
   NF01: O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
   NF02: A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.

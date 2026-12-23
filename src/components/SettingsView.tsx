@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Database, Download, Loader2, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
+import { Database, Download, Loader2, LogOut, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
 import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
@@ -9,9 +9,15 @@ import {
   DifficultyLevel,
   StudyPreferences,
 } from '../domain/types';
+import { useAuthState } from '../hooks/useAuth';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { SqliteEngineInfo } from '../repositories/studyProgressRepository';
 import { AudioCacheStats } from '../repositories/ttsAudioCacheStore';
+import {
+  isGoogleLoginAvailable,
+  logout,
+  renderGoogleSignInButton,
+} from '../services/authService';
 import { speechService } from '../services/speechService';
 
 interface SettingsViewProps {
@@ -63,6 +69,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     text: string;
   } | null>(null);
   const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
+  const auth = useAuthState();
+  const googleButtonRef = useRef<HTMLDivElement>(null);
+  const googleLoginAvailable = isGoogleLoginAvailable();
 
   useEffect(() => {
     let active = true;
@@ -73,6 +82,16 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       active = false;
     };
   }, []);
+
+  // AUT-R01/AUT-R07: botão oficial do Google só aparece para usuário deslogado
+  useEffect(() => {
+    if (auth.authenticated || !googleLoginAvailable) return;
+    const container = googleButtonRef.current;
+    if (!container) return;
+    void renderGoogleSignInButton(container).catch(() => {
+      // GIS indisponível (bloqueio de script/rede): o aviso textual permanece
+    });
+  }, [auth.authenticated, googleLoginAvailable]);
 
   const refreshAudioCacheStats = async () => {
     const stats = await speechService.getCacheStats();
@@ -415,12 +434,48 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         <p className="mt-1 text-xs text-slate-500">
           Usa vozes neurais do Microsoft Edge via Cloudflare Function (
           <span className="font-mono">/api/tts</span>) com cache automático no Edge e
-          no navegador (IndexedDB) para reprodução instantânea e offline. Em caso de
-          falha de rede, alterna automaticamente para a voz do navegador.
+          no navegador (IndexedDB) para reprodução instantânea e offline. Exige
+          login com Google; sem sessão ou em caso de falha de rede, alterna
+          automaticamente para a voz do navegador.
         </p>
 
         <div className="mt-6 space-y-6 divide-y divide-slate-100">
+          {/* AUT-R05/AUT-R07: a voz neural exige sessão; sem login o app usa a voz do navegador */}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-sm font-medium text-slate-900">
+                Login para voz neural
+              </p>
+              <p className="text-xs text-slate-500">
+                {auth.authenticated
+                  ? 'Voz neural liberada para esta sessão.'
+                  : 'Entre com Google para usar a voz neural. Sem login, a pronúncia usa a voz do navegador.'}
+              </p>
+            </div>
+            {auth.loading ? null : auth.authenticated ? (
+              <div className="flex items-center gap-3">
+                <span className="max-w-48 truncate text-xs text-slate-600">
+                  {auth.email ?? 'sessão ativa'}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void logout()}
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 px-3.5 py-2 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-50"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                  Sair
+                </button>
+              </div>
+            ) : googleLoginAvailable ? (
+              <div ref={googleButtonRef} className="shrink-0" />
+            ) : (
+              <p className="text-xs text-slate-400">
+                Login indisponível neste ambiente.
+              </p>
+            )}
+          </div>
+
+          <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-sm font-medium text-slate-900">Motor de voz</p>
               <p className="text-xs text-slate-500">

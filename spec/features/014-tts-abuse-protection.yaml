@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 014-tts-abuse-protection
+status: done
+summary: "Protege o endpoint /api/tts contra abuso: bloqueio 403 de origens externas via fetch metadata (Sec-Fetch-Site/Origin/Referer) e rate limit por IP com 429 + Retry-After que não consome upstream em hits de cache; as mesmas verificações valem para o Express local."
+adds: [AUD-R14, AUD-R15]
+changes: []
+removes: []
+use_cases: [AUD-UC05]
+tasks: [T105]

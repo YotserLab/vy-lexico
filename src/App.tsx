@@ -7,12 +7,19 @@ import { SettingsView } from './components/SettingsView';
 import { StudyWorkspace } from './components/StudyWorkspace';
 import { ThemesView } from './components/ThemesView';
 import { TopBar } from './components/TopBar';
+import { useEffect } from 'react';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
+import { initAuth } from './services/authService';
 
 export default function App() {
   const { activeView, activeThemeId, navigateToView, navigateToTheme } = useAppRouter();
   const engine = useStudyEngine();
+
+  // AUT-R04: resolve o estado da sessão uma vez na abertura do app
+  useEffect(() => {
+    void initAuth();
+  }, []);
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
@@ -59,6 +66,7 @@ export default function App() {
                 onUpdatePreferences={engine.updatePreferences}
                 onRequestExtraWords={engine.requestExtraWords}
                 onOpenDictionary={() => navigateToView('dictionary')}
+                onOpenSettings={() => navigateToView('settings')}
                 importanceByWordId={engine.snapshot.importanceByWordId}
                 onSetWordImportance={engine.setWordImportance}
               />

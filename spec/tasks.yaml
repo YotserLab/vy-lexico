@@ -587,3 +587,30 @@ T104:
   rules: [AUD-R07, AUD-R06]
   files: [src/services/speechService.ts, src/services/speechService.test.ts, src/repositories/ttsAudioCacheStore.ts, shared/edgeTtsCore.ts]
   status: done
+T105:
+  title: "Protect /api/tts against external abuse with origin gating and per-IP rate limits"
+  story: AUD-UC05
+  rules: [AUD-R14, AUD-R15]
+  decisions: [D16]
+  files: [shared/ttsAbuseGuard.ts, src/services/ttsAbuseGuard.test.ts, functions/api/tts.ts, server.ts]
+  status: done
+T106:
+  title: "Shared auth session module: Google ID token verification and signed session cookie"
+  story: AUT-UC01
+  rules: [AUT-R02, AUT-R03]
+  decisions: [D17, D18]
+  files: [shared/authSession.ts, src/services/authSession.test.ts]
+  status: done
+T107:
+  title: "Auth endpoints and /api/tts session gating in Pages Function and Express"
+  story: AUT-UC02
+  rules: [AUT-R04, AUT-R05, AUT-R08, AUT-R09]
+  decisions: [D18]
+  files: [functions/_utils.ts, functions/api/auth/google.ts, functions/api/auth/me.ts, functions/api/auth/logout.ts, functions/api/tts.ts, server.ts]
+  status: done
+T108:
+  title: "Client auth service, Settings login UI and audio login notice"
+  story: AUT-UC03
+  rules: [AUT-R01, AUT-R06, AUT-R07]
+  files: [src/services/authService.ts, src/services/authService.test.ts, src/hooks/useAuth.ts, src/components/SettingsView.tsx, src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx, src/services/speechService.ts, src/services/speechService.test.ts, src/App.tsx]
+  status: done
