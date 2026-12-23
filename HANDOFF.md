@@ -2,6 +2,7 @@
 
 ## Estado atual — 2026-12-10
 
+- **Features `014-tts-abuse-protection` e `015-google-auth` implementadas e commitadas (`072f9ae`, versão `0.5.0`), deploy ainda não realizado.** `/api/tts` agora bloqueia origens externas (403), rate-limita por IP (429+Retry-After) e exige sessão Google válida (401 `AUTH_REQUIRED`); deslogados usam a voz do navegador. Deploy depende de: criar OAuth Client (Web) no Google Cloud com origens `https://vy-lexico.pages.dev` e `https://vy-lexico.yotserlab.com`, definir `GOOGLE_CLIENT_ID` + `SESSION_SECRET` nas env vars do projeto Pages e `VITE_GOOGLE_CLIENT_ID` no build local (`.env`). Sem as envs o backend falha fechado — deploy sem elas deixa todos na voz do navegador.
 - Gerenciador de pacotes padronizado para **pnpm 12.16.1** via campo `packageManager` em `package.json`.
 - `bun.lock` foi removido; a instalação canônica passa a ser `pnpm-lock.yaml`.
 - `pnpm-workspace.yaml` registra as decisões de permissão:
