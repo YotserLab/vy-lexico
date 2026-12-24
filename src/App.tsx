@@ -4,7 +4,12 @@ import { TopBar } from './components/TopBar';
 import { lazy, Suspense, useEffect } from 'react';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
-import { disableDriveSync, enableDriveSync } from './services/driveSync';
+import {
+  disableDriveSync,
+  enableDriveSync,
+  pullIfNewer,
+  pushNow,
+} from './services/driveSync';
 import { initAuth } from './services/authService';
 import { applyFontScale } from './services/fontScale';
 
@@ -253,6 +258,15 @@ export default function App() {
                 onResetAllProgress={engine.resetAllProgress}
                 onEnableDriveSync={() => enableDriveSync(engine.snapshot)}
                 onDisableDriveSync={disableDriveSync}
+                onSyncNow={async () => {
+                  const remote = await pullIfNewer();
+                  if (remote) {
+                    await engine.importRemoteSnapshot(remote);
+                    return 'received';
+                  }
+                  await pushNow(engine.snapshot);
+                  return 'sent';
+                }}
               />
             )}
           </Suspense>

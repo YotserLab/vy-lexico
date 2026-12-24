@@ -36,6 +36,13 @@ export interface DriveSyncStatus {
   readonly lastSyncAt: string | null;
   readonly lastError: string | null;
   readonly primary: boolean;
+  readonly lastLocalWriteAt: string | null;
+}
+
+// SYN-R08: leitura do que está gravado na cópia remota do Drive
+export interface RemoteFileInfo {
+  readonly exportedAt: string;
+  readonly itemCount: number | null;
 }
 
 export interface RemoteSnapshotPayload {
@@ -84,6 +91,7 @@ const ANONYMOUS_STATUS: DriveSyncStatus = {
   lastSyncAt: null,
   lastError: null,
   primary: false,
+  lastLocalWriteAt: null,
 };
 
 let config: DriveSyncConfig = loadConfig();
@@ -135,6 +143,7 @@ function refreshStatus(): void {
     lastSyncAt: config.lastSyncAt,
     lastError: config.lastError,
     primary: config.primary,
+    lastLocalWriteAt: config.lastLocalWriteAt,
   };
 }
 
@@ -145,6 +154,9 @@ export function getDriveSyncStatus(): DriveSyncStatus {
 export function getServerDriveSyncStatus(): DriveSyncStatus {
   return ANONYMOUS_STATUS;
 }
+
+// status reflete a config carregada do storage desde a primeira leitura
+refreshStatus();
 
 export function isDriveSyncEnabled(): boolean {
   return config.enabled;
@@ -341,6 +353,40 @@ export async function pullIfNewer(): Promise<unknown | null> {
     });
     return null;
   }
+}
+
+// SYN-R08: lê a cópia remota para exibir no painel por dispositivo (sem importar)
+export async function getRemoteStatus(): Promise<RemoteFileInfo | null> {
+  if (!config.enabled) return null;
+  try {
+    const fileId = config.fileId ?? (await findFile())?.id ?? null;
+    if (!fileId) return null;
+    if (!config.fileId) saveConfig({ fileId });
+    const response = await driveFetch(`${DRIVE_FILES_URL}/${fileId}?alt=media`);
+    const payload = (await response.json()) as RemoteSnapshotPayload;
+    const records = (
+      payload.snapshot as { records?: Record<string, unknown> } | undefined
+    )?.records;
+    return {
+      exportedAt: payload.exportedAt,
+      itemCount: records ? Object.keys(records).length : null,
+    };
+  } catch (error) {
+    saveConfig({
+      lastError:
+        error instanceof Error ? error.message : 'Falha ao ler o Drive.',
+    });
+    return null;
+  }
+}
+
+// SYN-R09: envio imediato fora do debounce, disparado pela sync manual
+export async function pushNow(snapshot: unknown): Promise<void> {
+  if (!config.enabled) return;
+  await upload({
+    exportedAt: new Date().toISOString(),
+    snapshot,
+  });
 }
 
 // SYN-R01: ativação exige sessão Google e consentimento incremental

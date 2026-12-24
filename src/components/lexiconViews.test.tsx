@@ -770,6 +770,7 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
       onResetAllProgress: async () => {},
       onEnableDriveSync: async () => {},
       onDisableDriveSync: noop,
+      onSyncNow: async () => 'sent' as const,
     }),
   );
 
@@ -821,6 +822,7 @@ test('SYN-R06: sem login a seção de sincronização mostra orientação e fica
       onResetAllProgress: async () => {},
       onEnableDriveSync: async () => {},
       onDisableDriveSync: noop,
+      onSyncNow: async () => 'sent' as const,
     }),
   );
 
@@ -863,6 +865,7 @@ test('SYN-R05: usuário logado ativa a sincronização pelo botão da seção', 
       onDisableDriveSync: () => {
         calls.push('disable');
       },
+      onSyncNow: async () => 'sent' as const,
     }),
   );
 
@@ -920,6 +923,7 @@ test('SYN-R05/SYN-R07: card de sincronização permite marcar dispositivo princi
       onResetAllProgress: async () => {},
       onEnableDriveSync: async () => {},
       onDisableDriveSync: noop,
+      onSyncNow: async () => 'sent' as const,
     }),
   );
 
@@ -927,6 +931,99 @@ test('SYN-R05/SYN-R07: card de sincronização permite marcar dispositivo princi
   assert.equal(getDriveSyncStatus().primary, false);
   fireEvent.click(view.getByRole('switch', { name: 'Definir como principal' }));
   assert.equal(getDriveSyncStatus().primary, true);
+
+  __resetDriveSyncForTests();
+  setAuthState({ authenticated: false });
+  vi.unstubAllGlobals();
+});
+
+test('SYN-R08/SYN-R09: painel mostra estado local e remoto e botão dispara a sync', async () => {
+  (
+    globalThis as unknown as {
+      google: { accounts: { oauth2: { initTokenClient: unknown } } };
+    }
+  ).google = {
+    accounts: {
+      oauth2: {
+        initTokenClient: (config: {
+          callback: (r: { access_token: string; expires_in: number }) => void;
+        }) => ({
+          requestAccessToken: () =>
+            config.callback({ access_token: 'tok', expires_in: 3600 }),
+        }),
+      },
+    },
+  };
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(async (url: string) => {
+      if (url.includes('alt=media')) {
+        return new Response(
+          JSON.stringify({
+            exportedAt: '2026-12-24T12:00:00.000Z',
+            snapshot: { records: { w1: {}, w2: {} } },
+          }),
+          { status: 200 },
+        );
+      }
+      if (url.includes('uploadType')) {
+        return new Response(JSON.stringify({ id: 'f1' }), { status: 200 });
+      }
+      return new Response(JSON.stringify({ files: [{ id: 'f1' }] }), {
+        status: 200,
+      });
+    }),
+  );
+  vi.stubEnv('VITE_GOOGLE_CLIENT_ID', 'test-client-id');
+  setAuthState({ authenticated: true, email: 'u@x.com', loading: false });
+  await enableDriveSync({});
+
+  const syncCalls: string[] = [];
+  const view = render(
+    createElement(SettingsView, {
+      preferences: { ...DEFAULT_PREFERENCES },
+      engineInfo: {
+        engine: 'sqlite-wasm',
+        byteLength: 0,
+        wordMemoryRows: 0,
+        dailyLogRows: 0,
+      },
+      onUpdatePreferences: noop,
+      onExportSqlite: () => new Uint8Array(0),
+      onImportSqlite: async () => {},
+      onExportBackup: () => '{}',
+      onImportBackup: async () => {},
+      onLoadDemoData: noop,
+      onResetAllProgress: async () => {},
+      onEnableDriveSync: async () => {},
+      onDisableDriveSync: noop,
+      onSyncNow: async () => {
+        syncCalls.push('sync');
+        return 'received' as const;
+      },
+    }),
+  );
+
+  assert.ok(view.getByText('Estado da sincronização'), 'painel de status visível');
+  assert.ok(
+    view.getByText('Este dispositivo:'),
+    'carimbos locais exibidos',
+  );
+  await vi.waitFor(() =>
+    assert.ok(
+      view.getByText(/cópia de .*2 palavras/),
+      'estado da cópia remota exibido',
+    ),
+  );
+
+  fireEvent.click(view.getByRole('button', { name: /Sincronizar agora/ }));
+  await vi.waitFor(() => assert.deepEqual(syncCalls, ['sync']));
+  await vi.waitFor(() =>
+    assert.ok(
+      view.getByText(/importado neste dispositivo/),
+      'resultado da sync exibido na seção',
+    ),
+  );
 
   __resetDriveSyncForTests();
   setAuthState({ authenticated: false });

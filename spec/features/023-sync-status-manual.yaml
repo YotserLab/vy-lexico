@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 023-sync-status-manual
+status: done           # draft | approved | done
+summary: Painel de status da sync por dispositivo (carimbos locais + estado da cópia remota no Drive) e botão de sincronização manual que faz pull ou push imediato.
+adds: [SYN-R08, SYN-R09]             # new rule IDs (already written in domains/)
+changes: [SYN-R05] # rule IDs whose text changed
+removes: []                 # rule IDs deleted from domains/
+use_cases: [SYN-UC05]       # stories added or changed (e.g. ORD-UC03)
+tasks: [T123, T124]         # tasks in tasks.yaml that implement this feature

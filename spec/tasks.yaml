@@ -697,3 +697,15 @@ T122:
   rules: [SYN-R05]
   files: [src/components/SettingsView.tsx, src/hooks/useDriveSync.ts, src/components/lexiconViews.test.tsx]
   status: done
+T123:
+  title: "Drive sync service: remote status read and immediate push"
+  story: SYN-UC05
+  rules: [SYN-R03, SYN-R08, SYN-R09]
+  files: [src/services/driveSync.ts, src/services/driveSync.test.ts]
+  status: done
+T124:
+  title: "Settings sync card: per-device status panel and manual sync button"
+  story: SYN-UC05
+  rules: [SYN-R05, SYN-R08, SYN-R09]
+  files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx, src/hooks/useStudyEngine.ts, src/App.tsx]
+  status: done

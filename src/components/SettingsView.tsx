@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { CloudUpload, Database, Download, Loader2, LogOut, RotateCcw, Smartphone, Trash2, Upload, Volume2 } from 'lucide-react';
+import { CloudUpload, Database, Download, Loader2, LogOut, RefreshCw, RotateCcw, Smartphone, Trash2, Upload, Volume2 } from 'lucide-react';
 import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
@@ -20,7 +20,8 @@ import {
   logout,
   renderGoogleSignInButton,
 } from '../services/authService';
-import { setPrimaryDevice } from '../services/driveSync';
+import { getRemoteStatus, setPrimaryDevice } from '../services/driveSync';
+import type { RemoteFileInfo } from '../services/driveSync';
 import { speechService } from '../services/speechService';
 
 interface SettingsViewProps {
@@ -35,6 +36,7 @@ interface SettingsViewProps {
   readonly onResetAllProgress: () => Promise<void>;
   readonly onEnableDriveSync: () => Promise<void>;
   readonly onDisableDriveSync: () => void;
+  readonly onSyncNow: () => Promise<'received' | 'sent'>;
 }
 
 const DAILY_GOAL_PRESETS = [3, 5, 7, 10, 15] as const;
@@ -64,6 +66,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   onResetAllProgress,
   onEnableDriveSync,
   onDisableDriveSync,
+  onSyncNow,
 }) => {
   const jsonInputRef = useRef<HTMLInputElement>(null);
   const sqliteInputRef = useRef<HTMLInputElement>(null);
@@ -82,6 +85,24 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   const driveSync = useDriveSyncStatus();
   const googleButtonRef = useRef<HTMLDivElement>(null);
   const googleLoginAvailable = isGoogleLoginAvailable();
+  // SYN-R08: estado da cópia remota exibido por dispositivo
+  const [remoteInfo, setRemoteInfo] = useState<RemoteFileInfo | null>(null);
+  const [manualSyncing, setManualSyncing] = useState(false);
+  const [syncResult, setSyncResult] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!auth.authenticated || !driveSync.enabled) {
+      setRemoteInfo(null);
+      return;
+    }
+    let active = true;
+    void getRemoteStatus().then((info) => {
+      if (active) setRemoteInfo(info);
+    });
+    return () => {
+      active = false;
+    };
+  }, [auth.authenticated, driveSync.enabled, driveSync.lastSyncAt]);
 
   useEffect(() => {
     let active = true;
@@ -763,6 +784,73 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />
                 {driveSync.primary ? 'Principal' : 'Definir como principal'}
               </button>
+            </div>
+          ) : null}
+
+          {/* SYN-R08/R09: status por dispositivo + sincronização manual */}
+          {auth.authenticated && driveSync.enabled ? (
+            <div className="flex flex-col gap-3 pt-6">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div className="min-w-0">
+                  <p className="text-sm font-medium text-slate-900">
+                    Estado da sincronização
+                  </p>
+                  <dl className="mt-1.5 space-y-1 text-xs text-slate-500">
+                    <div className="flex gap-1.5">
+                      <dt className="shrink-0 font-medium text-slate-600">Este dispositivo:</dt>
+                      <dd>
+                        última gravação{' '}
+                        {driveSync.lastLocalWriteAt
+                          ? new Date(driveSync.lastLocalWriteAt).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })
+                          : '—'}
+                        {' · '}última cópia{' '}
+                        {driveSync.lastSyncAt
+                          ? new Date(driveSync.lastSyncAt).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })
+                          : '—'}
+                      </dd>
+                    </div>
+                    <div className="flex gap-1.5">
+                      <dt className="shrink-0 font-medium text-slate-600">Google Drive:</dt>
+                      <dd>
+                        {remoteInfo
+                          ? `cópia de ${new Date(remoteInfo.exportedAt).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}${remoteInfo.itemCount != null ? ` · ${remoteInfo.itemCount.toLocaleString('pt-BR')} palavras` : ''}`
+                          : 'sem cópia ainda'}
+                      </dd>
+                    </div>
+                  </dl>
+                  {syncResult ? (
+                    <p className="mt-1.5 text-xs text-slate-600">{syncResult}</p>
+                  ) : null}
+                </div>
+                <button
+                  type="button"
+                  disabled={driveSync.syncing || manualSyncing}
+                  onClick={() => {
+                    setManualSyncing(true);
+                    setSyncResult(null);
+                    void onSyncNow()
+                      .then((result) =>
+                        setSyncResult(
+                          result === 'received'
+                            ? 'Progresso do Drive importado neste dispositivo.'
+                            : 'Cópia enviada ao Drive agora.',
+                        ),
+                      )
+                      .catch(() =>
+                        setSyncResult('Falha ao sincronizar — tente de novo.'),
+                      )
+                      .finally(() => setManualSyncing(false));
+                  }}
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 px-3.5 py-2 text-xs font-medium whitespace-nowrap text-slate-700 transition-colors hover:bg-slate-50 disabled:opacity-60"
+                >
+                  {manualSyncing ? (
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
+                  ) : (
+                    <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
+                  )}
+                  {manualSyncing ? 'Sincronizando…' : 'Sincronizar agora'}
+                </button>
+              </div>
             </div>
           ) : null}
         </div>

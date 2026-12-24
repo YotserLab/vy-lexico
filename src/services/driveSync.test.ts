@@ -3,9 +3,11 @@ import {
   disableDriveSync,
   enableDriveSync,
   getDriveSyncStatus,
+  getRemoteStatus,
   isDriveSyncEnabled,
   markLocalWrite,
   pullIfNewer,
+  pushNow,
   pushSnapshot,
   setPrimaryDevice,
   __resetDriveSyncForTests,
@@ -278,6 +280,63 @@ describe('driveSync', () => {
 
     const remote = await pullIfNewer();
     expect(remote).toEqual({ records: { remote: true } });
+  });
+
+  test('SYN-R08: getRemoteStatus devolve exportedAt e contagem de itens do snapshot remoto', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        if (url.includes('alt=media')) {
+          return jsonResponse({
+            exportedAt: '2026-12-24T12:00:00.000Z',
+            snapshot: { records: { w1: {}, w2: {}, w3: {} } },
+          });
+        }
+        if (url.includes('uploadType')) return jsonResponse({ id: 'f1' });
+        return jsonResponse({ files: [{ id: 'f1' }] });
+      }),
+    );
+    await enableDriveSync({});
+
+    const info = await getRemoteStatus();
+    expect(info?.exportedAt).toBe('2026-12-24T12:00:00.000Z');
+    expect(info?.itemCount).toBe(3);
+  });
+
+  test('SYN-R08: status expõe lastLocalWriteAt da config carregada', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        if (url.includes('uploadType')) return jsonResponse({ id: 'f1' });
+        return jsonResponse({ files: [{ id: 'f1' }] });
+      }),
+    );
+    await enableDriveSync({});
+    markLocalWrite('2026-12-24T09:30:00.000Z');
+
+    expect(getDriveSyncStatus().lastLocalWriteAt).toBe(
+      '2026-12-24T09:30:00.000Z',
+    );
+  });
+
+  test('SYN-R09: pushNow envia o estado local imediatamente, sem debounce', async () => {
+    const uploads: string[] = [];
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        if (url.includes('uploadType')) {
+          uploads.push(url);
+          return jsonResponse({ id: 'f1' });
+        }
+        return jsonResponse({ files: [{ id: 'f1' }] });
+      }),
+    );
+    await enableDriveSync({});
+    uploads.length = 0;
+
+    await pushNow({ records: { w1: {} } });
+
+    expect(uploads.length, 'upload imediato sem esperar o debounce').toBe(1);
   });
 
   test('SYN-R05: desativar limpa a config do dispositivo sem chamar o Drive', async () => {

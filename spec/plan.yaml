@@ -88,6 +88,7 @@ data_model:
   AppMetaTable: ["key: text pk", "value: text (preferences json, streak_days, last_study_date, schema_version)"]
   SpeechConfig: ["provider: enum edge|browser", "voice: enum 6 vozes Edge", "rate: number"]
   AudioCacheEntry: ["key: string voice::rate::texto", "audio: ArrayBuffer mp3", "byteLength: int", "lastUsedAt: timestamp LRU"]
+  RemoteStatus: ["exportedAt: timestamp iso", "itemCount: int|null contagem de itens do snapshot remoto"]
   StudyTheme: ["id: slug unique", "title: string pt-BR", "subtitle: string", "emoji: string", "group: enum visual|rotinas|mobilidade|consumo|saude|relacoes", "assetStatus: enum generated|emoji-first", "sections: ThemeSection[]", "examples: ThemeExample[]", "dialogues: ThemeDialogue[]", "practicePrompt: string"]
   ThemeSection: ["id: slug unique dentro do tema", "title: string pt-BR", "items: ThemeItem[]"]
   ThemeItem: ["en: string", "pt: string", "emoji: string", "note: string opcional", "kind: enum object|action|expression, default object para legado"]

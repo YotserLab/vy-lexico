@@ -5,11 +5,12 @@ prefix: SYN
 summary: Sincronização opcional do snapshot de progresso com a pasta oculta appDataFolder do Google Drive do usuário, last-write-wins, sem backend próprio.
 entities:
   DriveSyncConfig: [enabled, fileId, lastSyncAt, lastLocalWriteAt, primary]
+  RemoteStatus: [exportedAt, itemCount]
   RemoteSnapshot: [exportedAt, snapshot]
 states:
   DriveSyncConfig: "desativado -> ativado (com arquivo criado) -> desativado | erro"
 permissions:
-  student: [enable_drive_sync, disable_drive_sync, see_sync_status]
+  student: [enable_drive_sync, disable_drive_sync, see_sync_status, sync_now]
 rules:
   SYN-R01: A sincronização usa a pasta oculta appDataFolder do Google Drive via escopo incremental drive.appdata e exige sessão Google ativa; a ativação é opt-in e por dispositivo.
   SYN-R02: Após cada gravação local, o snapshot exportado em JSON é enviado ao arquivo único do app no Drive com debounce; falhas de rede não bloqueiam nem perdem o uso local.
@@ -18,6 +19,8 @@ rules:
   SYN-R05: Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente), permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto e marcar o dispositivo como principal.
   SYN-R06: Sem usuário autenticado, a seção de sincronização mostra orientação de login e permanece inativa.
   SYN-R07: O dispositivo marcado como principal, ao detectar remoto mais novo e gravações locais após a última sincronização (conflito), mantém o estado local e o próximo push o impõe ao remoto em vez de importar; sem gravações locais novas ou sem histórico de sync, o pull normal do SYN-R03 acontece.
+  SYN-R08: Com sync ativa, os Ajustes exibem por dispositivo os carimbos locais (última gravação e última sincronização) e o estado da cópia remota no Drive (exportedAt e quantidade de itens do snapshot remoto).
+  SYN-R09: O estudante pode disparar sincronização manual nos Ajustes, que importa o remoto quando mais novo (SYN-R03/SYN-R07, sem regravar carimbo local) ou envia o estado local imediatamente, exibindo o resultado na seção.
 use_cases:
   SYN-UC01:
     priority: P1
@@ -47,6 +50,14 @@ use_cases:
       - "Given dispositivo principal com gravações locais após a última sync e remoto mais novo, when o app inicia, then o local é mantido e o próximo push sobrescreve o remoto"
       - "Given dispositivo principal sem gravações locais novas e remoto mais novo, when o app inicia, then o snapshot remoto é importado normalmente"
       - "Given dispositivo não marcado como principal, when remoto é mais novo, then o snapshot remoto é importado normalmente"
+  SYN-UC05:
+    priority: P1
+    story: Estudante confere o que está no Drive e dispara a sincronização na hora
+    rules: [SYN-R03, SYN-R05, SYN-R08, SYN-R09]
+    acceptance:
+      - "Given sync ativa, when os Ajustes abrem, then a seção mostra os carimbos locais e o exportedAt e contagem de itens da cópia remota"
+      - "Given remoto mais novo, when o estudante dispara a sync manual, then o remoto é importado sem regravar o carimbo local"
+      - "Given local mais novo ou igual ao remoto, when o estudante dispara a sync manual, then o estado local é enviado ao Drive imediatamente"
 edge_cases:
   - "Primeiro enable em dispositivo novo com remoto existente: remote mais novo vence e substitui o local vazio -> SYN-R03"
   - "Token expirado no meio da sessão: requestAccessToken silencioso renova antes do próximo upload -> SYN-R04"

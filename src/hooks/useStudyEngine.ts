@@ -645,6 +645,19 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [releaseImportancePin, repository],
   );
 
+  // SYN-R09: pull manual importa o remoto sem recarimbar nem reenviar o local
+  const importRemoteSnapshot = useCallback(
+    async (remote: unknown) => {
+      const imported = await repository.importJson(JSON.stringify(remote));
+      releaseImportancePin();
+      setExtraNewAllowance(0);
+      setCompletedRecallIdsToday(new Set());
+      setSnapshot(imported);
+      setEngineInfo(repository.getEngineInfo());
+    },
+    [releaseImportancePin, repository],
+  );
+
   const exportSqliteBinary = useCallback(() => {
     return repository.exportSqliteBinary();
   }, [repository]);
@@ -688,6 +701,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     resetAllProgress,
     exportBackupJson,
     importBackupJson,
+    importRemoteSnapshot,
     exportSqliteBinary,
     importSqliteBinary,
   };
