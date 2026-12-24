@@ -29,6 +29,7 @@ export const DEFAULT_PREFERENCES: StudyPreferences = {
   ttsProvider: 'edge',
   ttsVoice: DEFAULT_EDGE_VOICE,
   ttsRate: DEFAULT_TTS_RATE,
+  fontScale: 'default',
 };
 
 export function createEmptySnapshot(): StudyStoreSnapshot {

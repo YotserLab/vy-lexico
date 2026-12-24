@@ -12,7 +12,7 @@
 - **WordMemoryRecord**: wordId, stage, intervalDays, repetitions, lapses, manualStatus, firstStudiedDate, lastReviewedDate, nextReviewDate
 - **DailyActivityLog**: date, newWordsStudied, reviewsCompleted, correctCount
 - **StudySessionItem**: entry, record, queueType
-- **StudyPreferences**: dailyNewGoal, activeLevelFilter, studyDirection, exerciseMode, autoSpeak, showPronunciation, ttsProvider, ttsVoice, ttsRate
+- **StudyPreferences**: dailyNewGoal, activeLevelFilter, studyDirection, exerciseMode, autoSpeak, showPronunciation, ttsProvider, ttsVoice, ttsRate, fontScale
 - States WordMemoryRecord: new -> weekly(stage 0-3) -> monthly(stage 4) -> mastered(stage 5) | review_later(manual)
 - `STD-R01` Resposta 'forgot' retorna o registro ao stage 0 com intervalo de 1 dia e incrementa lapses; as demais qualidades incrementam apenas repetitions.
 - `STD-R02` Resposta 'good' progride stage 0→1 (+1d), 1→2 (+2d), 2→3 (+4d), 3→4 (+30d), 4→5 (+30d) e 5→5 (+60d); palavra nova sem registro inicia em stage 1 com +1d.
@@ -28,6 +28,7 @@
 - `STD-R12` A cota diária de palavras novas é dailyNewGoal (presets 3/5/7/10/15, padrão 5) somada ao extraNewAllowance da sessão em memória, descontando o que já foi estudado hoje.
 - `STD-R13` Palavra nova sorteada vem apenas do nível ativo em activeLevelFilter ('all' usa o catálogo inteiro), exclui qualquer palavra já registrada ou incluída na fila e prioriza maior importância na seleção.
 - `STD-R14` studyDirection alterna en-pt/pt-en e exerciseMode alterna flashcard/typing, ambos preferência do usuário sem alterar o agendamento.
+- `STD-R15` A preferência fontScale escolhe a escala tipográfica global entre presets nomeados (default=100%, large=115%, xlarge=130%) aplicados como font-size do elemento raiz, escalando de forma uniforme texto e espaçamento rem em todas as telas com efeito imediato, sem recarregar, e persistida junto às demais preferências.
 
 **Stories:**
 - `STD-UC01` [P1] Estudante abre a sessão do dia e estuda novas palavras intercaladas com revisões vencidas (STD-R07, STD-R08, STD-R10, STD-R12, STD-R13)
@@ -44,6 +45,9 @@
   - Given palavra marcada review_later, when marca de novo, then volta ao status auto ou sai do registro se nunca repetida
 - `STD-UC05` [P2] Estudante pede palavras extras ou reembaralha a sessão atual (STD-R12)
   - Given sessão montada, when pede 5 extras, then a cota de novas do dia aumenta em 5 somente nesta sessão
+- `STD-UC06` [P3] Estudante aumenta o tamanho da fonte para ler melhor no celular (STD-R15)
+  - Given preferência fontScale 'large', when o app abre ou a preferência muda, then o font-size raiz passa a 115% em todas as telas sem recarregar
+  - Given preferência fontScale alterada para 'default', when confirmada, then o font-size raiz volta a 100%
 
 ## lexicon (LEX) - Catálogo estático de 8.312 palavras e expressões EN-PT em 3 níveis com busca, filtros, paginação e transcrição fonética figurada.
 - **DictionaryEntry**: id, en, pt, pos, level
@@ -136,7 +140,7 @@
 - `PER-R08` Na importação/normalização, stage é limitado a 0–5, contagens a valores não negativos, intervalDays a no mínimo 1, manualStatus desconhecido vira 'auto' e importância fora de 1–5 é descartada.
 - `PER-R09` Exportação SQLite entrega o binário bruto do banco; importação de arquivo inválido é rejeitada com erro sem substituir o banco atual.
 - `PER-R10` Reset apaga todo o progresso e preferências com confirmação na interface e grava snapshot vazio; carregar dados demo substitui integralmente o snapshot atual.
-- `PER-R11` Preferências padrão: 5 palavras novas/dia, nível basic, direção en-pt, modo flashcard, autoSpeak e showPronunciation ativos, provider edge, voz Ava e rate 0,95.
+- `PER-R11` Preferências padrão: 5 palavras novas/dia, nível basic, direção en-pt, modo flashcard, autoSpeak e showPronunciation ativos, provider edge, voz Ava, rate 0,95 e fontScale default.
 - `PER-R12` A fila de palavras manuais (queued_words) preserva a ordem de inserção pela coluna position.
 - `PER-R13` Importâncias personalizadas são persistidas em word_importance como inteiros de 1 a 5 independentes de word_memory; palavras sem linha usam o padrão 3.
 
@@ -417,6 +421,7 @@
 - [x] `T106` Shared auth session module: Google ID token verification and signed session cookie (AUT-UC01, P1) **MVP**
 - [x] `T107` Auth endpoints and /api/tts session gating in Pages Function and Express (AUT-UC02, P1) **MVP**
 - [x] `T108` Client auth service, Settings login UI and audio login notice (AUT-UC03, P2)
+- [x] `T109` Font scale preference: model, root font-size effect and Settings selector (STD-UC06, P3)
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
@@ -512,11 +517,12 @@
 - `008-theme-image-assets` [done] Integra aos temas os assets visuais gerados no Google Flow, com recortes individuais por termo e fallback emoji. (adds: THM-R09, THM-R10)
 - `009-theme-menu-and-prompt-cleanup` [done] Refina a navegação temática com submenu desktop/mobile e remove da interface os prompts de geração de imagens. (adds: THM-R11; changes: THM-R07)
 - `010-daily-life-situations` [done] Expande /temas com 22 temas específicos de rotinas e situações cotidianas, combinando verbos/frases úteis e mini-diálogos em um catálogo agrupado emoji-first. (adds: THM-R12, THM-R13, THM-R14, THM-R15; changes: THM-R01, THM-R05, THM-R09, THM-R10)
-- `011-seo-friendly` [approved] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
+- `011-seo-friendly` [done] Torna páginas públicas indexáveis com pré-render estático em build, landing page, metadados por rota, robots, sitemap, imagem social e cobertura do dicionário por nível/letra; inclui carregamento enxuto essencial. (adds: SEO-R01, SEO-R02, SEO-R03, SEO-R04, SEO-R05, SEO-R06, SEO-R07, SEO-R08, SEO-R09, SEO-R10, SEO-R11, SEO-R12, SEO-R13, ENR-R07, LEX-R14)
 - `012-study-browser-tts` [done] Adiciona ao card de estudo um segundo botão de áudio que fala a palavra em inglês diretamente pela Web Speech API do navegador, ignorando o provider configurado, para ouvir sem depender do servidor TTS. (adds: AUD-R13)
 - `013-tts-cache-completion` [done] Corrige o cache de áudio TTS de frases/definições: sínteses em voo não são mais abortadas por um novo speak (concluem só para gravar no cache), o limite de texto do /api/tts sobe para 240 caracteres cobrindo todas as definições, e a abertura do IndexedDB re-tenta após falha em vez de ficar rejeitada para sempre. (changes: AUD-R06, AUD-R07)
 - `014-tts-abuse-protection` [done] Protege o endpoint /api/tts contra abuso: bloqueio 403 de origens externas via fetch metadata (Sec-Fetch-Site/Origin/Referer) e rate limit por IP com 429 + Retry-After que não consome upstream em hits de cache; as mesmas verificações valem para o Express local. (adds: AUD-R14, AUD-R15)
 - `015-google-auth` [done] Adiciona domínio auth: login opcional via Google Identity Services emite cookie de sessão HMAC de 30 dias que libera /api/tts (401 AUTH_REQUIRED sem sessão); deslogado o app segue completo com a voz do navegador. (adds: AUT-R01, AUT-R02, AUT-R03, AUT-R04, AUT-R05, AUT-R06, AUT-R07, AUT-R08, AUT-R09)
+- `016-font-scale` [done] Preferência fontScale em Ajustes com presets (default 100%, large 115%, xlarge 130%) aplicados ao font-size raiz para texto maior no mobile, com efeito imediato e persistida com as demais preferências. (adds: STD-R15; changes: PER-R11)
 
 ---
 Gate status: OK

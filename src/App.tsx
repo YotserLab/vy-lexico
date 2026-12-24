@@ -5,6 +5,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
 import { initAuth } from './services/authService';
+import { applyFontScale } from './services/fontScale';
 
 // SEO-R12: code splitting por rota — cada view vira um chunk carregado sob demanda
 const HomeView = lazy(() =>
@@ -70,6 +71,11 @@ export default function App() {
   useEffect(() => {
     void initAuth();
   }, []);
+
+  // STD-R15: aplica a escala tipográfica no elemento raiz — todos os rem escalam juntos
+  useEffect(() => {
+    applyFontScale(engine.snapshot.preferences.fontScale);
+  }, [engine.snapshot.preferences.fontScale]);
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A]">
@@ -246,10 +252,6 @@ export default function App() {
             VY Lexico v{appVersion} · Dicionário EN–PT (
             {engine.catalog.stats.total.toLocaleString('pt-BR')} palavras em 3
             níveis)
-          </span>
-          <span>
-            SQLite Wasm local · {engine.snapshot.preferences.dailyNewGoal} novas/dia
-            · Semanal (1d, 3d, 7d) · Mensal (30d)
           </span>
         </div>
       </footer>

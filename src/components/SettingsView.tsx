@@ -40,10 +40,12 @@ const TTS_RATE_PRESETS = [
   { value: 1.1, label: '1.1×' },
 ] as const;
 
-function formatBytes(bytes: number): string {
-  if (bytes < 1024) return `${bytes} B`;
-  return `${(bytes / 1024).toFixed(1)} KB`;
-}
+// STD-R15: presets da escala tipográfica global (font-size do elemento raiz)
+const FONT_SCALE_PRESETS = [
+  { value: 'default', label: 'Padrão' },
+  { value: 'large', label: 'Grande' },
+  { value: 'xlarge', label: 'Extra grande' },
+] as const;
 
 export const SettingsView: React.FC<SettingsViewProps> = ({
   preferences,
@@ -137,7 +139,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       URL.revokeObjectURL(url);
       setStatusMessage({
         type: 'ok',
-        text: 'Arquivo de banco SQLite (.sqlite) exportado com sucesso.',
+        text: 'Backup (.sqlite) exportado com sucesso.',
       });
     } catch (err) {
       setStatusMessage({
@@ -145,7 +147,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         text:
           err instanceof Error
             ? err.message
-            : 'Falha ao exportar banco SQLite.',
+            : 'Falha ao exportar o backup.',
       });
     }
   };
@@ -160,7 +162,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       await onImportSqlite(new Uint8Array(arrayBuffer));
       setStatusMessage({
         type: 'ok',
-        text: 'Banco de dados SQLite importado e ativado com sucesso.',
+        text: 'Backup importado e progresso restaurado com sucesso.',
       });
     } catch (err) {
       setStatusMessage({
@@ -168,7 +170,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         text:
           err instanceof Error
             ? err.message
-            : 'Arquivo SQLite inválido ou incompatível.',
+            : 'Arquivo de backup inválido ou incompatível.',
       });
     } finally {
       event.target.value = '';
@@ -202,7 +204,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       await onImportBackup(content);
       setStatusMessage({
         type: 'ok',
-        text: 'Progresso restaurado para o banco SQLite a partir do JSON.',
+        text: 'Progresso restaurado a partir do arquivo JSON.',
       });
     } catch (err) {
       setStatusMessage({
@@ -222,7 +224,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     setConfirmingReset(false);
     setStatusMessage({
       type: 'ok',
-      text: 'Histórico de demonstração gravado no SQLite (revisões semanais, mensais, aprendidas e revisar depois).',
+      text: 'Histórico de demonstração carregado (revisões semanais, mensais, aprendidas e revisar depois).',
     });
   };
 
@@ -231,7 +233,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     setConfirmingReset(false);
     setStatusMessage({
       type: 'ok',
-      text: 'Banco SQLite zerado. Ambiente limpo para um novo ciclo.',
+      text: 'Progresso apagado. Ambiente limpo para um novo ciclo.',
     });
   };
 
@@ -239,11 +241,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     <section className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
       <div className="mb-8">
         <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-          Ajustes de estudo e banco SQLite
+          Ajustes
         </h1>
         <p className="mt-1 text-sm text-slate-600">
-          Personalize sua meta diária e gerencie seu banco de dados local SQLite
-          WebAssembly.
+          Personalize sua rotina de estudo, pronúncia e dados.
         </p>
       </div>
 
@@ -420,23 +421,50 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         </div>
       </div>
 
+      {/* Aparência — STD-R15 */}
+      <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-base font-semibold text-slate-900">Aparência</h2>
+
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-sm font-medium text-slate-900">
+              Tamanho da fonte
+            </p>
+            <p className="text-xs text-slate-500">
+              Aumenta texto e espaçamento em todas as telas — útil no celular.
+            </p>
+          </div>
+          <div
+            className="inline-flex w-fit items-center gap-1 rounded-lg bg-slate-100 p-1"
+            aria-label="Tamanho da fonte"
+          >
+            {FONT_SCALE_PRESETS.map((preset) => (
+              <button
+                key={preset.value}
+                type="button"
+                onClick={() =>
+                  onUpdatePreferences({ fontScale: preset.value })
+                }
+                className={`cursor-pointer rounded-md px-3.5 py-2 text-xs font-medium transition-colors ${
+                  preferences.fontScale === preset.value
+                    ? 'bg-white text-slate-900 shadow-xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                {preset.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
       {/* Pronúncia Neural Edge TTS + Cache */}
       <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="text-base font-semibold text-slate-900">
-            Voz e cache de pronúncia (Edge Neural TTS)
-          </h2>
-          <span className="font-mono text-xs tabular-nums text-slate-500">
-            {audioCacheStats.count} áudios em cache ·{' '}
-            {formatBytes(audioCacheStats.totalBytes)}
-          </span>
-        </div>
+        <h2 className="text-base font-semibold text-slate-900">Pronúncia</h2>
         <p className="mt-1 text-xs text-slate-500">
-          Usa vozes neurais do Microsoft Edge via Cloudflare Function (
-          <span className="font-mono">/api/tts</span>) com cache automático no Edge e
-          no navegador (IndexedDB) para reprodução instantânea e offline. Exige
-          login com Google; sem sessão ou em caso de falha de rede, alterna
-          automaticamente para a voz do navegador.
+          Voz neural de alta qualidade para a pronúncia em inglês. Exige login
+          com Google; sem sessão ou sem internet, usa a voz do navegador
+          automaticamente.
         </p>
 
         <div className="mt-6 space-y-6 divide-y divide-slate-100">
@@ -493,7 +521,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                Edge Neural (Cloudflare)
+                Voz neural (online)
               </button>
               <button
                 type="button"
@@ -504,7 +532,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                Navegador (local)
+                Navegador (offline)
               </button>
             </div>
           </div>
@@ -592,22 +620,20 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       </div>
 
 
-      {/* Banco SQLite Wasm + Backup */}
+      {/* Backup e progresso */}
       <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-base font-semibold text-slate-900">
-            Banco de dados SQLite WebAssembly
+            Backup e progresso
           </h2>
-          <span className="font-mono text-xs tabular-nums text-slate-500">
-            SQLite 3 (Wasm + IndexedDB) · {formatBytes(engineInfo.byteLength)} ·{' '}
-            {engineInfo.wordMemoryRows} registros
+          <span className="text-xs tabular-nums text-slate-500">
+            {engineInfo.wordMemoryRows.toLocaleString('pt-BR')} palavras em
+            acompanhamento
           </span>
         </div>
         <p className="mt-1 text-xs text-slate-500">
-          Seu progresso, marcações de aprendido/revisar depois e histórico diário são
-          gravados em um banco relacional SQLite real dentro do navegador. Exporte o
-          arquivo <span className="font-mono">.sqlite</span> para abrir em qualquer
-          ferramenta SQL ou transferir de dispositivo.
+          Seu progresso fica salvo neste navegador. Exporte um backup para
+          guardar ou transferir para outro dispositivo.
         </p>
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -617,7 +643,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-lg bg-[#0F4C81] px-4 text-xs font-medium text-white whitespace-nowrap transition-colors hover:bg-[#0B3B66]"
           >
             <Database className="h-4 w-4" aria-hidden="true" />
-            Exportar banco (.sqlite)
+            Exportar backup (.sqlite)
           </button>
 
           <button
@@ -626,7 +652,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 text-xs font-medium text-slate-800 whitespace-nowrap transition-colors hover:bg-slate-50"
           >
             <Upload className="h-4 w-4" aria-hidden="true" />
-            Importar banco (.sqlite)
+            Importar backup (.sqlite)
           </button>
           <input
             ref={sqliteInputRef}
@@ -664,11 +690,11 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
         <div className="mt-10 border-t border-slate-100 pt-8">
           <h3 className="text-sm font-semibold text-slate-900">
-            Dados de demonstração e reinício
+            Demonstração e reinício
           </h3>
           <p className="mt-1 text-xs text-slate-500">
-            Carregue um histórico de exemplo isolado no SQLite para testar revisões
-            semanais, mensais e marcações, ou zere o banco para um início limpo.
+            Carregue um histórico de exemplo para testar as revisões, ou apague
+            todo o progresso para recomeçar do zero.
           </p>
 
           <div className="mt-4 flex flex-wrap items-center gap-3">
@@ -687,7 +713,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-lg border border-red-200 px-4 text-xs font-medium text-red-700 whitespace-nowrap transition-colors hover:bg-red-50"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-                Zerar banco SQLite
+                Apagar todo o progresso
               </button>
             ) : (
               <div className="inline-flex items-center gap-2">

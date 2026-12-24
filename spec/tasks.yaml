@@ -613,3 +613,9 @@ T108:
   rules: [AUT-R01, AUT-R06, AUT-R07]
   files: [src/services/authService.ts, src/services/authService.test.ts, src/hooks/useAuth.ts, src/components/SettingsView.tsx, src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx, src/services/speechService.ts, src/services/speechService.test.ts, src/App.tsx]
   status: done
+T109:
+  title: "Font scale preference: model, root font-size effect and Settings selector"
+  story: STD-UC06
+  rules: [STD-R15]
+  files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/App.tsx, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
+  status: done

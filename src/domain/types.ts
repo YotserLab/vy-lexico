@@ -66,6 +66,14 @@ export interface WordMemoryRecord {
 
 export type TtsProvider = 'edge' | 'browser';
 
+// STD-R15: escala tipográfica global aplicada ao font-size do elemento raiz
+export type FontScale = 'default' | 'large' | 'xlarge';
+export const FONT_SCALE_PERCENT: Record<FontScale, number> = {
+  default: 100,
+  large: 115,
+  xlarge: 130,
+};
+
 export interface StudyPreferences {
   readonly dailyNewGoal: number;
   readonly activeLevelFilter: DifficultyLevel | 'all';
@@ -76,6 +84,7 @@ export interface StudyPreferences {
   readonly ttsProvider: TtsProvider;
   readonly ttsVoice: EdgeTtsVoiceId;
   readonly ttsRate: number;
+  readonly fontScale: FontScale;
 }
 
 export interface DailyActivityLog {

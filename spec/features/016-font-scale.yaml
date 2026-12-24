@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 016-font-scale
+status: done
+summary: "Preferência fontScale em Ajustes com presets (default 100%, large 115%, xlarge 130%) aplicados ao font-size raiz para texto maior no mobile, com efeito imediato e persistida com as demais preferências."
+adds: [STD-R15]
+changes: [PER-R11]
+removes: []
+use_cases: [STD-UC06]
+tasks: [T109]

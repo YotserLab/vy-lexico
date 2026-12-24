@@ -69,6 +69,7 @@ function snapshot(partial: Partial<StudyStoreSnapshot> = {}): StudyStoreSnapshot
       ttsProvider: 'edge',
       ttsVoice: 'en-US-AvaMultilingualNeural',
       ttsRate: 0.95,
+      fontScale: 'default',
     },
     streakDays: 0,
     lastStudyDate: null,
