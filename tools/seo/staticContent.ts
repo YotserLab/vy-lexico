@@ -282,7 +282,7 @@ function legalContent(title: string, sections: readonly [string, string][]): str
   return `${navHeader()}<h1 style="${STYLE.h1}">${escapeHtml(title)}</h1>${sections
     .map(
       ([h2, body]) =>
-        `<h2 style="${STYLE.h2}">${escapeHtml(h2)}</h2><p style="${STYLE.lead}">${escapeHtml(body)}</p>`,
+        `<details style="border-bottom:1px solid #F1F5F9;padding:1rem 0"><summary style="cursor:pointer;font-size:1.125rem;font-weight:600;color:#1E293B">${escapeHtml(h2)}</summary><p style="${STYLE.lead}">${escapeHtml(body)}</p></details>`,
     )
     .join('')}`;
 }
