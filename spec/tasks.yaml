@@ -709,3 +709,21 @@ T124:
   rules: [SYN-R05, SYN-R08, SYN-R09]
   files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx, src/hooks/useStudyEngine.ts, src/App.tsx]
   status: done
+T125:
+  title: "Snapshot merge service: union merge per entity + pull decision without primary skip"
+  story: SYN-UC06
+  rules: [SYN-R03, SYN-R07, SYN-R10]
+  files: [src/services/snapshotMerge.ts, src/services/snapshotMerge.test.ts, src/services/driveSync.ts, src/services/driveSync.test.ts]
+  status: done
+T126:
+  title: "Engine wiring: pull merges remote and pushes convergent result; pull on app foreground"
+  story: SYN-UC06
+  rules: [SYN-R03, SYN-R09, SYN-R10, SYN-R11]
+  files: [src/hooks/useStudyEngine.ts, src/App.tsx]
+  status: done
+T127:
+  title: "Settings sync card: merge result wording"
+  story: SYN-UC05
+  rules: [SYN-R09]
+  files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
+  status: done

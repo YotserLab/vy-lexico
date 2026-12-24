@@ -999,7 +999,7 @@ test('SYN-R08/SYN-R09: painel mostra estado local e remoto e botão dispara a sy
       onDisableDriveSync: noop,
       onSyncNow: async () => {
         syncCalls.push('sync');
-        return 'received' as const;
+        return 'merged' as const;
       },
     }),
   );
@@ -1020,7 +1020,7 @@ test('SYN-R08/SYN-R09: painel mostra estado local e remoto e botão dispara a sy
   await vi.waitFor(() => assert.deepEqual(syncCalls, ['sync']));
   await vi.waitFor(() =>
     assert.ok(
-      view.getByText(/importado neste dispositivo/),
+      view.getByText(/mesclado — nada foi perdido/),
       'resultado da sync exibido na seção',
     ),
   );

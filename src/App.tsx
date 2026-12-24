@@ -259,12 +259,12 @@ export default function App() {
                 onEnableDriveSync={() => enableDriveSync(engine.snapshot)}
                 onDisableDriveSync={disableDriveSync}
                 onSyncNow={async () => {
-                  const remote = await pullIfNewer();
+                  const remote = await pullIfNewer(true);
                   if (remote) {
-                    await engine.importRemoteSnapshot(remote);
-                    return 'received';
+                    await engine.mergeRemoteSnapshot(remote);
+                    return 'merged';
                   }
-                  await pushNow(engine.snapshot);
+                  await pushNow(engine.snapshot, true);
                   return 'sent';
                 }}
               />

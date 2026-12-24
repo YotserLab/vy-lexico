@@ -129,7 +129,7 @@ function normalizeManualStatus(raw: unknown): ManualWordStatus {
 }
 
 // PER-R07/PER-R08: importação valida estrutura obrigatória e normaliza/clampa valores
-function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
+export function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
   if (!candidate || typeof candidate !== 'object') {
     throw new Error('Estrutura de backup inválida.');
   }

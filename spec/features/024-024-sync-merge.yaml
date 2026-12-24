@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 024-024-sync-merge
+status: done           # draft | approved | done
+summary: Sync por merge por união — pull mescla o snapshot remoto ao local por entidade (records por wordId, logs por data, fila/importância por união), push convergente envia o resultado; pull automático ao voltar ao app.
+adds: [SYN-R10, SYN-R11]             # new rule IDs (already written in domains/)
+changes: [SYN-R03, SYN-R07, SYN-R09] # rule IDs whose text changed
+removes: []                 # rule IDs deleted from domains/
+use_cases: [SYN-UC06]       # stories added or changed (e.g. ORD-UC03)
+tasks: [T125, T126, T127]   # tasks in tasks.yaml that implement this feature

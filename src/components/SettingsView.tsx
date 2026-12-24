@@ -36,7 +36,7 @@ interface SettingsViewProps {
   readonly onResetAllProgress: () => Promise<void>;
   readonly onEnableDriveSync: () => Promise<void>;
   readonly onDisableDriveSync: () => void;
-  readonly onSyncNow: () => Promise<'received' | 'sent'>;
+  readonly onSyncNow: () => Promise<'merged' | 'sent'>;
 }
 
 const DAILY_GOAL_PRESETS = [3, 5, 7, 10, 15] as const;
@@ -831,8 +831,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     void onSyncNow()
                       .then((result) =>
                         setSyncResult(
-                          result === 'received'
-                            ? 'Progresso do Drive importado neste dispositivo.'
+                          result === 'merged'
+                            ? 'Progresso do Drive mesclado — nada foi perdido.'
                             : 'Cópia enviada ao Drive agora.',
                         ),
                       )

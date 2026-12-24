@@ -217,14 +217,17 @@ async function requestToken(prompt: '' | 'consent'): Promise<string> {
   });
 }
 
-async function getAccessToken(): Promise<string> {
+// SYN-R04: consentimento visível só em ação explícita do estudante —
+// caminhos automáticos (pull no init, push debounced, status) são silent-only
+async function getAccessToken(interactive: boolean): Promise<string> {
   if (cachedToken && cachedToken.expiresAt > Date.now()) {
     return cachedToken.token;
   }
   try {
     return await requestToken('');
-  } catch {
-    // consentimento ainda não dado (primeira ativação) → prompt visível
+  } catch (error) {
+    if (!interactive) throw error;
+    // consentimento ainda não dado (ativação/sync manual) → prompt visível
     return requestToken('consent');
   }
 }
@@ -232,8 +235,9 @@ async function getAccessToken(): Promise<string> {
 async function driveFetch(
   path: string,
   init: RequestInit = {},
+  interactive = false,
 ): Promise<Response> {
-  const token = await getAccessToken();
+  const token = await getAccessToken(interactive);
   const response = await fetch(path, {
     ...init,
     headers: { Authorization: `Bearer ${token}`, ...init.headers },
@@ -244,18 +248,23 @@ async function driveFetch(
   return response;
 }
 
-async function findFile(): Promise<DriveFileMeta | null> {
+async function findFile(interactive = false): Promise<DriveFileMeta | null> {
   const query = encodeURIComponent(
     `name='${FILE_NAME}' and trashed=false`,
   );
   const response = await driveFetch(
     `${DRIVE_FILES_URL}?spaces=appDataFolder&fields=files(id,name,modifiedTime)&q=${query}`,
+    {},
+    interactive,
   );
   const data = (await response.json()) as { files?: DriveFileMeta[] };
   return data.files?.[0] ?? null;
 }
 
-async function createFile(payload: RemoteSnapshotPayload): Promise<string> {
+async function createFile(
+  payload: RemoteSnapshotPayload,
+  interactive = false,
+): Promise<string> {
   const boundary = 'vy_sync_boundary';
   const body = [
     `--${boundary}`,
@@ -268,11 +277,15 @@ async function createFile(payload: RemoteSnapshotPayload): Promise<string> {
     JSON.stringify(payload),
     `--${boundary}--`,
   ].join('\r\n');
-  const response = await driveFetch(`${DRIVE_UPLOAD_URL}?uploadType=multipart`, {
-    method: 'POST',
-    headers: { 'Content-Type': `multipart/related; boundary=${boundary}` },
-    body,
-  });
+  const response = await driveFetch(
+    `${DRIVE_UPLOAD_URL}?uploadType=multipart`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': `multipart/related; boundary=${boundary}` },
+      body,
+    },
+    interactive,
+  );
   const data = (await response.json()) as { id?: string };
   if (!data.id) throw new Error('Drive não devolveu o id do arquivo.');
   return data.id;
@@ -281,24 +294,32 @@ async function createFile(payload: RemoteSnapshotPayload): Promise<string> {
 async function updateFile(
   fileId: string,
   payload: RemoteSnapshotPayload,
+  interactive = false,
 ): Promise<void> {
-  await driveFetch(`${DRIVE_UPLOAD_URL}/${fileId}?uploadType=media`, {
-    method: 'PATCH',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
+  await driveFetch(
+    `${DRIVE_UPLOAD_URL}/${fileId}?uploadType=media`,
+    {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    },
+    interactive,
+  );
 }
 
 // SYN-R02: upload do snapshot exportado; falha de rede não bloqueia o save local
-async function upload(payload: RemoteSnapshotPayload): Promise<void> {
+async function upload(
+  payload: RemoteSnapshotPayload,
+  interactive = false,
+): Promise<void> {
   if (syncing) return;
   syncing = true;
   refreshStatus();
   notify();
   try {
-    const fileId = config.fileId ?? (await createFile(payload));
+    const fileId = config.fileId ?? (await createFile(payload, interactive));
     if (!config.fileId) saveConfig({ fileId });
-    else await updateFile(fileId, payload);
+    else await updateFile(fileId, payload, interactive);
     saveConfig({ lastSyncAt: payload.exportedAt, lastError: null });
   } catch (error) {
     saveConfig({
@@ -327,24 +348,24 @@ export function pushSnapshot(snapshot: unknown): void {
   }, PUSH_DEBOUNCE_MS);
 }
 
-// SYN-R03: remoto mais novo que o local → devolve o snapshot para importação
-export async function pullIfNewer(): Promise<unknown | null> {
+// SYN-R03: remoto mais novo que o local → devolve o snapshot para o merge (SYN-R10)
+export async function pullIfNewer(interactive = false): Promise<unknown | null> {
   if (!config.enabled) return null;
   try {
-    const fileId = config.fileId ?? (await findFile())?.id ?? null;
+    const fileId =
+      config.fileId ?? (await findFile(interactive))?.id ?? null;
     if (!fileId) return null;
     if (!config.fileId) saveConfig({ fileId });
-    const response = await driveFetch(`${DRIVE_FILES_URL}/${fileId}?alt=media`);
+    const response = await driveFetch(
+      `${DRIVE_FILES_URL}/${fileId}?alt=media`,
+      {},
+      interactive,
+    );
     const payload = (await response.json()) as RemoteSnapshotPayload;
     const remoteAt = Date.parse(payload.exportedAt ?? '');
     const localAt = Date.parse(config.lastLocalWriteAt ?? '');
     if (!Number.isFinite(remoteAt)) return null;
     if (Number.isFinite(localAt) && remoteAt <= localAt) return null;
-    // SYN-R07: principal em conflito (local gravou após a última sync) mantém o local
-    const lastSyncAt = Date.parse(config.lastSyncAt ?? '');
-    const localHasNewWrites =
-      Number.isFinite(localAt) && Number.isFinite(lastSyncAt) && localAt > lastSyncAt;
-    if (config.primary && localHasNewWrites) return null;
     saveConfig({ lastSyncAt: payload.exportedAt, lastError: null });
     return payload.snapshot;
   } catch (error) {
@@ -381,12 +402,18 @@ export async function getRemoteStatus(): Promise<RemoteFileInfo | null> {
 }
 
 // SYN-R09: envio imediato fora do debounce, disparado pela sync manual
-export async function pushNow(snapshot: unknown): Promise<void> {
+export async function pushNow(
+  snapshot: unknown,
+  interactive = false,
+): Promise<void> {
   if (!config.enabled) return;
-  await upload({
-    exportedAt: new Date().toISOString(),
-    snapshot,
-  });
+  await upload(
+    {
+      exportedAt: new Date().toISOString(),
+      snapshot,
+    },
+    interactive,
+  );
 }
 
 // SYN-R01: ativação exige sessão Google e consentimento incremental
@@ -395,8 +422,8 @@ export async function enableDriveSync(snapshot: unknown): Promise<void> {
     throw new Error('Entre com Google para sincronizar.');
   }
   try {
-    await getAccessToken();
-    const existing = config.fileId ?? (await findFile())?.id ?? null;
+    await getAccessToken(true);
+    const existing = config.fileId ?? (await findFile(true))?.id ?? null;
     saveConfig({ enabled: true, fileId: existing, lastError: null });
     if (!existing) {
       pendingPayload = {
@@ -405,7 +432,7 @@ export async function enableDriveSync(snapshot: unknown): Promise<void> {
       };
       const payload = pendingPayload;
       pendingPayload = null;
-      await upload(payload);
+      await upload(payload, true);
     }
   } catch (error) {
     saveConfig({

@@ -243,7 +243,7 @@ describe('driveSync', () => {
     );
   }
 
-  test('SYN-R07: dispositivo principal em conflito mantém o local em vez de importar', async () => {
+  test('SYN-R07/SYN-R10: em conflito o remoto é devolvido para merge (união não perde o local)', async () => {
     const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
     stubFetchWithRemote(remoteAt);
     await enableDriveSync({});
@@ -254,23 +254,14 @@ describe('driveSync', () => {
     remoteAt.value = '2026-12-24T12:00:00.000Z';
     setPrimaryDevice(true);
 
-    expect(await pullIfNewer()).toBeNull();
-  });
-
-  test('SYN-R07: principal sem gravações locais novas importa o remoto normalmente', async () => {
-    const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
-    stubFetchWithRemote(remoteAt);
-    await enableDriveSync({});
-    await pullIfNewer();
-    markLocalWrite('2026-12-24T09:00:00.000Z');
-    remoteAt.value = '2026-12-24T12:00:00.000Z';
-    setPrimaryDevice(true);
-
     const remote = await pullIfNewer();
-    expect(remote).toEqual({ records: { remote: true } });
+    expect(
+      remote,
+      'remoto vai para o merge — o principal só desempata registros',
+    ).toEqual({ records: { remote: true } });
   });
 
-  test('SYN-R07: dispositivo não principal sempre importa o remoto mais novo', async () => {
+  test('SYN-R03: dispositivo não principal recebe o remoto mais novo para merge', async () => {
     const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
     stubFetchWithRemote(remoteAt);
     await enableDriveSync({});
@@ -280,6 +271,51 @@ describe('driveSync', () => {
 
     const remote = await pullIfNewer();
     expect(remote).toEqual({ records: { remote: true } });
+  });
+
+  test('SYN-R04: falha silenciosa de token não abre consentimento em caminho automático', async () => {
+    const prompts: (string | undefined)[] = [];
+    (
+      globalThis as unknown as {
+        google: { accounts: { oauth2: { initTokenClient: unknown } } };
+      }
+    ).google = {
+      accounts: {
+        oauth2: {
+          initTokenClient: (config: {
+            callback: (r: {
+              access_token?: string;
+              expires_in?: number;
+              error?: string;
+            }) => void;
+          }) => ({
+            requestAccessToken: (opts?: { prompt?: string }) => {
+              prompts.push(opts?.prompt);
+              if (opts?.prompt === 'consent') {
+                config.callback({ access_token: 'tok', expires_in: 3600 });
+              } else {
+                config.callback({ error: 'interaction_required' });
+              }
+            },
+          }),
+        },
+      },
+    };
+    stubFetchWithRemote({ value: '2026-12-24T12:00:00.000Z' });
+    await enableDriveSync({}); // ativação é interativa: já consentiu 'consent'
+    prompts.length = 0;
+    // expira o cache do token para forçar nova renovação
+    await vi.advanceTimersByTimeAsync(3600 * 1000);
+
+    // caminho automático: silent-only — nenhum popup de consentimento
+    await pullIfNewer();
+    expect(prompts, 'pull automático nunca pede consentimento').toEqual(['']);
+    expect(getDriveSyncStatus().lastError).toBeTruthy();
+
+    // gesto explícito (sync manual): pode escalar para consentimento
+    const remote = await pullIfNewer(true);
+    expect(remote).toEqual({ records: { remote: true } });
+    expect(prompts).toEqual(['', '', 'consent']);
   });
 
   test('SYN-R08: getRemoteStatus devolve exportedAt e contagem de itens do snapshot remoto', async () => {

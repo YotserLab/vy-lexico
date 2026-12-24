@@ -25,11 +25,15 @@ import {
 } from '../services/spacedRepetitionStrategy';
 import { speechService } from '../services/speechService';
 import {
+  getDriveSyncStatus,
   isDriveSyncEnabled,
   markLocalWrite,
   pullIfNewer,
+  pushNow,
   pushSnapshot,
 } from '../services/driveSync';
+import { mergeSnapshots } from '../services/snapshotMerge';
+import { normalizeSnapshot } from '../repositories/studyProgressRepository';
 
 export interface LevelProgressSummary {
   readonly level: DifficultyLevel;
@@ -106,12 +110,19 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       .init()
       .then(async (loaded) => {
         if (!active) return;
-        // SYN-R03: sync ativa → snapshot remoto mais novo substitui o local
+        // SYN-R03/R10: sync ativa → snapshot remoto mais novo mescla com o local
         let effective = loaded;
         if (isDriveSyncEnabled()) {
           const remote = await pullIfNewer();
           if (remote && active) {
-            effective = await repository.importJson(JSON.stringify(remote));
+            const merged = mergeSnapshots(
+              loaded,
+              normalizeSnapshot(remote),
+              getDriveSyncStatus().primary,
+            );
+            effective = await repository.importJson(JSON.stringify(merged));
+            markLocalWrite();
+            void pushNow(effective);
           }
         }
         if (!active) return;
@@ -645,18 +656,38 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     [releaseImportancePin, repository],
   );
 
-  // SYN-R09: pull manual importa o remoto sem recarimbar nem reenviar o local
-  const importRemoteSnapshot = useCallback(
+  // SYN-R10: merge do remoto com o estado atual; o push convergente sobe a
+  // união para o Drive, deixando os dispositivos iguais (SYN-UC06)
+  const mergeRemoteSnapshot = useCallback(
     async (remote: unknown) => {
-      const imported = await repository.importJson(JSON.stringify(remote));
+      const merged = mergeSnapshots(
+        snapshot,
+        normalizeSnapshot(remote),
+        getDriveSyncStatus().primary,
+      );
+      const imported = await repository.importJson(JSON.stringify(merged));
       releaseImportancePin();
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
       setEngineInfo(repository.getEngineInfo());
+      markLocalWrite();
+      void pushNow(imported);
     },
-    [releaseImportancePin, repository],
+    [releaseImportancePin, repository, snapshot],
   );
+
+  // SYN-R11: voltar à aba com sync ativa → pull + merge automático
+  useEffect(() => {
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible' || !isDriveSyncEnabled()) return;
+      void pullIfNewer().then((remote) => {
+        if (remote) void mergeRemoteSnapshot(remote);
+      });
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [mergeRemoteSnapshot]);
 
   const exportSqliteBinary = useCallback(() => {
     return repository.exportSqliteBinary();
@@ -701,7 +732,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     resetAllProgress,
     exportBackupJson,
     importBackupJson,
-    importRemoteSnapshot,
+    mergeRemoteSnapshot,
     exportSqliteBinary,
     importSqliteBinary,
   };

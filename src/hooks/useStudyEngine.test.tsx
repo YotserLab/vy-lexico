@@ -7,6 +7,15 @@ vi.mock('../services/driveSync', () => ({
   markLocalWrite: vi.fn(),
   pullIfNewer: vi.fn(async () => null),
   pushSnapshot: vi.fn(),
+  pushNow: vi.fn(async () => {}),
+  getDriveSyncStatus: vi.fn(() => ({
+    enabled: false,
+    syncing: false,
+    lastSyncAt: null,
+    lastError: null,
+    primary: false,
+    lastLocalWriteAt: null,
+  })),
 }));
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
@@ -24,6 +33,7 @@ import {
   isDriveSyncEnabled,
   markLocalWrite,
   pullIfNewer,
+  pushNow,
   pushSnapshot,
 } from '../services/driveSync';
 
@@ -269,8 +279,77 @@ test('SYN-R03: snapshot remoto mais novo é importado na inicialização', async
   assert.equal(
     utils.result.current.snapshot.streakDays,
     42,
-    'estado local passa a refletir o snapshot remoto',
+    'estado local passa a refletir o merge com o remoto',
   );
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(false);
+  vi.mocked(pullIfNewer).mockResolvedValue(null);
+});
+
+test('SYN-R10: merge no init une registros dos dois lados sem perder o local', async () => {
+  const local = mutable(createEmptySnapshot());
+  local.records = {
+    w0: existingRecord('w0', { stage: 5, repetitions: 9 }),
+  };
+  const remoteSnapshot = {
+    ...mutable(createEmptySnapshot()),
+    records: {
+      w0: existingRecord('w0', { stage: 1, repetitions: 1 }),
+      w1: existingRecord('w1', { stage: 3 }),
+    },
+    streakDays: 7,
+  };
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(true);
+  vi.mocked(pullIfNewer).mockResolvedValue(remoteSnapshot);
+
+  const repo = mockRepo(local);
+  repo.importJson = async (raw: string) =>
+    JSON.parse(raw) as StudyStoreSnapshot;
+  const utils = renderHook(() =>
+    useStudyEngine({ catalog, repository: repo }),
+  );
+  await waitFor(() => assert.equal(utils.result.current.isReady, true));
+
+  const records = utils.result.current.snapshot.records;
+  assert.equal(records.w0.stage, 5, 'registro local mais avançado vence');
+  assert.equal(records.w1.stage, 3, 'registro novo do remoto entra no merge');
+  assert.equal(utils.result.current.snapshot.streakDays, 7);
+  assert.ok(
+    vi.mocked(pushNow).mock.calls.length >= 1,
+    'push convergente sobe a união ao Drive',
+  );
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(false);
+  vi.mocked(pullIfNewer).mockResolvedValue(null);
+  vi.mocked(pushNow).mockClear();
+});
+
+test('SYN-R11: voltar à aba com sync ativa dispara pull e merge automático', async () => {
+  const remoteSnapshot = {
+    ...mutable(createEmptySnapshot()),
+    streakDays: 21,
+  };
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(true);
+  vi.mocked(pullIfNewer).mockResolvedValue(null);
+
+  const repo = mockRepo();
+  repo.importJson = async (raw: string) =>
+    JSON.parse(raw) as StudyStoreSnapshot;
+  const utils = renderHook(() =>
+    useStudyEngine({ catalog, repository: repo }),
+  );
+  await waitFor(() => assert.equal(utils.result.current.isReady, true));
+
+  vi.mocked(pullIfNewer).mockResolvedValue(remoteSnapshot);
+  await act(async () => {
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await waitFor(() =>
+    assert.equal(
+      utils.result.current.snapshot.streakDays,
+      21,
+      'merge automático aplica o remoto ao voltar ao app',
+    ),
+  );
+
   vi.mocked(isDriveSyncEnabled).mockReturnValue(false);
   vi.mocked(pullIfNewer).mockResolvedValue(null);
 });
