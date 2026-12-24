@@ -302,7 +302,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                         <button
                           type="button"
                           onClick={() => navigateTheme(null)}
-                          className={`cursor-pointer rounded-xl px-3 py-3 text-left text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+                          className={`cursor-pointer border-b border-slate-100 px-3 py-3 text-left text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
                             isActive && activeThemeId === null
                               ? 'bg-blue-50 text-[#0F4C81]'
                               : 'text-slate-600 hover:bg-slate-50 hover:text-slate-950'
@@ -324,7 +324,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                                 key={theme.id}
                                 type="button"
                                 onClick={() => navigateTheme(theme.id)}
-                                className={`flex min-w-0 cursor-pointer items-center gap-2 rounded-xl px-3 py-3 text-left text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+                                className={`flex min-w-0 cursor-pointer items-center gap-2 border-b border-slate-100 px-3 py-3 text-left text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
                                   activeThemeId === theme.id
                                     ? 'bg-blue-50 text-[#0F4C81]'
                                     : 'text-slate-600 hover:bg-slate-50 hover:text-slate-950'
