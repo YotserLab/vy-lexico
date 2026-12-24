@@ -4,6 +4,7 @@ import { TopBar } from './components/TopBar';
 import { lazy, Suspense, useEffect } from 'react';
 import { useAppRouter } from './hooks/useAppRouter';
 import { useStudyEngine } from './hooks/useStudyEngine';
+import { disableDriveSync, enableDriveSync } from './services/driveSync';
 import { initAuth } from './services/authService';
 import { applyFontScale } from './services/fontScale';
 
@@ -240,6 +241,8 @@ export default function App() {
                 onImportBackup={engine.importBackupJson}
                 onLoadDemoData={engine.loadDemoData}
                 onResetAllProgress={engine.resetAllProgress}
+                onEnableDriveSync={() => enableDriveSync(engine.snapshot)}
+                onDisableDriveSync={disableDriveSync}
               />
             )}
           </Suspense>

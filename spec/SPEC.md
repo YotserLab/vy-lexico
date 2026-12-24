@@ -341,6 +341,27 @@
 - `AUT-UC03` [P2] Estudante sai da conta e volta ao modo anônimo (AUT-R04, AUT-R06, AUT-R07)
   - Given logado, when clica Sair, then o cookie expira, /api/auth/me passa a responder deslogado e o áudio volta ao fallback do navegador
 
+## sync (SYN) - Sincronização opcional do snapshot de progresso com a pasta oculta appDataFolder do Google Drive do usuário, last-write-wins, sem backend próprio.
+- **DriveSyncConfig**: enabled, fileId, lastSyncAt
+- **RemoteSnapshot**: exportedAt, snapshot
+- States DriveSyncConfig: desativado -> ativado (com arquivo criado) -> desativado | erro
+- `SYN-R01` A sincronização usa a pasta oculta appDataFolder do Google Drive via escopo incremental drive.appdata e exige sessão Google ativa; a ativação é opt-in e por dispositivo.
+- `SYN-R02` Após cada gravação local, o snapshot exportado em JSON é enviado ao arquivo único do app no Drive com debounce; falhas de rede não bloqueiam nem perdem o uso local.
+- `SYN-R03` Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local.
+- `SYN-R04` O token de acesso ao Drive é obtido pelo token client do Google Identity Services com renovação silenciosa; o escopo drive.appdata é pedido só na ativação da sync, não no login base.
+- `SYN-R05` Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente) e permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto.
+- `SYN-R06` Sem usuário autenticado, a seção de sincronização mostra orientação de login e permanece inativa.
+
+**Stories:**
+- `SYN-UC01` [P1] Estudante logado ativa a sincronização nos Ajustes e o primeiro upload cria o arquivo no appDataFolder (SYN-R01, SYN-R02, SYN-R04, SYN-R05)
+  - Given usuário autenticado, when ativa a sincronização, then o app pede consentimento drive.appdata e cria o arquivo remoto com o snapshot atual
+  - Given sync ativa, when o estudante responde um card, then um upload debounced envia o novo snapshot
+- `SYN-UC02` [P1] Estudante abre o app num segundo dispositivo e recebe o progresso mais recente (SYN-R01, SYN-R03, SYN-R04)
+  - Given remote exportedAt maior que a gravação local, when o app inicia, then o snapshot remoto é importado
+  - Given remote mais antigo que o local, when o app inicia, then o local prevalece e o próximo save atualiza o remoto
+- `SYN-UC03` [P2] Falha de rede durante a sincronização não afeta o estudo (SYN-R02, SYN-R05)
+  - Given sync ativa sem rede, when o estudante estuda, then tudo grava local e a seção mostra o erro na próxima leitura de estado
+
 ## Non-functional
 - `NF01` O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
 - `NF02` A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.
@@ -410,6 +431,8 @@
 - **ThemeItem**: en: string, pt: string, emoji: string, note: string opcional, kind: enum object|action|expression, default object para legado
 - **ThemeExample**: en: string, pt: string
 - **ThemeDialogue**: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
+- **DriveSyncConfig**: enabled: bool por dispositivo, fileId: string id do arquivo no appDataFolder, lastSyncAt: string iso do último upload/download aplicado
+- **RemoteSnapshot**: exportedAt: string iso de quando o snapshot foi exportado, snapshot: StudyStoreSnapshot exportado em json
 - **GoogleIdentity**: sub: string id Google único, email: string, name: string
 - **SessionPayload**: sub: string id Google, email: string, name: string, iat: timestamp emissão, exp: timestamp até 30 dias
 - **ClientAuthState**: authenticated: bool, email: string|null, name: string|null
@@ -466,7 +489,10 @@
 - [x] `T115` Domain filter in DictionaryView and domainFocus preference in Settings + sessionBuilder filtering (TAG-UC02, P1) **MVP**
 - [x] `T116` Multi-select domainFocus: preference as domain list, sessionBuilder union filter, Settings toggle UI (TAG-UC02, P1) **MVP**
 - [x] `T117` Add daily domain: label in DOMAIN_TAGS + classify everyday-conversation entries across levels (TAG-UC02, P1) **MVP**
+- [x] `T118` DriveSync service: GIS token client (drive.appdata), appDataFolder file CRUD, config store, timestamp compare (SYN-UC01, P1) **MVP**
+- [x] `T119` Wire sync into engine: pull newer remote on init, debounced push after save (SYN-UC02, P1) **MVP**
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
+- [x] `T120` Settings sync section: enable/disable toggle, status, last sync, login hint (SYN-UC03, P2)
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
 - [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
 - [x] `T15` Baseline: personalização de voz, velocidade e provedor TTS (AUD-UC03, P2) after T08
@@ -570,6 +596,7 @@
 - `018-domain-tags` [done] Domínios temáticos (tech/legal/business/medical/academic) marcados por wordId em arquivo de dados gerado, com filtro no dicionário e foco de domínio nas palavras novas da sessão de estudo. (adds: TAG-R01, TAG-R02, TAG-R03, TAG-R04, TAG-R05, TAG-R06)
 - `019-domain-focus-multi` [done] domainFocus passa de seleção única para multi-seleção de domínios (lista; vazia = todos) nos Ajustes e no filtro de palavras novas da sessão. (changes: TAG-R05, TAG-R06)
 - `020-domain-daily` [done] Novo domínio editorial daily (conversa do dia a dia — phrasal verbs, expressões cotidianas, vocabulário de interação) incorporado ao conjunto de tags e classificado no léxico. (changes: TAG-R01)
+- `021-drive-sync` [done] Sincronização opcional do progresso com Google Drive (appDataFolder, escopo drive.appdata incremental, last-write-wins), opt-in por dispositivo para usuário logado. (adds: SYN-R01, SYN-R02, SYN-R03, SYN-R04, SYN-R05, SYN-R06)
 
 ---
 Gate status: OK

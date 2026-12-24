@@ -1,0 +1,8 @@
+feature: 021-drive-sync
+status: done
+summary: Sincronização opcional do progresso com Google Drive (appDataFolder, escopo drive.appdata incremental, last-write-wins), opt-in por dispositivo para usuário logado.
+adds: [SYN-R01, SYN-R02, SYN-R03, SYN-R04, SYN-R05, SYN-R06]
+changes: []
+removes: []
+use_cases: [SYN-UC01, SYN-UC02, SYN-UC03]
+tasks: [T118, T119, T120]

@@ -25,7 +25,7 @@ out_of_scope:
   - páginas individuais para cada uma das 8.312 palavras do dicionário na feature inicial de SEO
   - hreflang, conteúdo multilíngue adicional ou artigos editoriais criados exclusivamente para SEO
   - dados estruturados JSON-LD específicos por tipo de conteúdo nesta primeira feature de SEO
-domains: [study, lexicon, speech, persistence, importance, enrichment, themes, themes-catalog, tags, seo, auth]
+domains: [study, lexicon, speech, persistence, importance, enrichment, themes, themes-catalog, tags, seo, auth, sync]
 non_functional:
   NF01: O app funciona offline-first como PWA; progresso e áudios já ouvidos ficam disponíveis sem rede.
   NF02: A síntese Edge TTS é cacheada em camadas (IndexedDB, edge cache, R2 opcional) com resposta imutável de 1 ano no edge.

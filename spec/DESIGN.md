@@ -189,6 +189,14 @@ Fields: en: string, pt: string
 
 Fields: id: slug unique dentro do tema, title: string pt-BR, lines: ThemeDialogueLine[] 4-8
 
+### DriveSyncConfig
+
+Fields: enabled: bool por dispositivo, fileId: string id do arquivo no appDataFolder, lastSyncAt: string iso do último upload/download aplicado
+
+### RemoteSnapshot
+
+Fields: exportedAt: string iso de quando o snapshot foi exportado, snapshot: StudyStoreSnapshot exportado em json
+
 ### GoogleIdentity
 
 Fields: sub: string id Google único, email: string, name: string

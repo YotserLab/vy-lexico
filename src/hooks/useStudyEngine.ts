@@ -24,6 +24,12 @@ import {
   ISpacedRepetitionStrategy,
 } from '../services/spacedRepetitionStrategy';
 import { speechService } from '../services/speechService';
+import {
+  isDriveSyncEnabled,
+  markLocalWrite,
+  pullIfNewer,
+  pushSnapshot,
+} from '../services/driveSync';
 
 export interface LevelProgressSummary {
   readonly level: DifficultyLevel;
@@ -98,9 +104,18 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     let active = true;
     repository
       .init()
-      .then((loaded) => {
+      .then(async (loaded) => {
         if (!active) return;
-        setSnapshot(loaded);
+        // SYN-R03: sync ativa → snapshot remoto mais novo substitui o local
+        let effective = loaded;
+        if (isDriveSyncEnabled()) {
+          const remote = await pullIfNewer();
+          if (remote && active) {
+            effective = await repository.importJson(JSON.stringify(remote));
+          }
+        }
+        if (!active) return;
+        setSnapshot(effective);
         setEngineInfo(repository.getEngineInfo());
         setIsReady(true);
       })
@@ -135,6 +150,9 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       setSnapshot(next);
       void repository.save(next).then(() => {
         setEngineInfo(repository.getEngineInfo());
+        // SYN-R02: gravação local carimba e dispara o push debounced pro Drive
+        markLocalWrite();
+        pushSnapshot(next);
       });
     },
     [repository],
@@ -605,6 +623,8 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     setCompletedRecallIdsToday(new Set());
     setSnapshot(empty);
     setEngineInfo(repository.getEngineInfo());
+    markLocalWrite();
+    pushSnapshot(empty);
   }, [releaseImportancePin, repository]);
 
   const exportBackupJson = useCallback(() => {
@@ -619,6 +639,8 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
       setEngineInfo(repository.getEngineInfo());
+      markLocalWrite();
+      pushSnapshot(imported);
     },
     [releaseImportancePin, repository],
   );
@@ -635,6 +657,8 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
       setEngineInfo(repository.getEngineInfo());
+      markLocalWrite();
+      pushSnapshot(imported);
     },
     [releaseImportancePin, repository],
   );

@@ -13,6 +13,7 @@ import { StudyMetrics } from '../hooks/useStudyEngine';
 import { WeeklyMonthlyRetentionStrategy } from '../services/spacedRepetitionStrategy';
 import { speechService } from '../services/speechService';
 import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
+import { setAuthState } from '../services/authService';
 import { DictionaryView } from './DictionaryView';
 import { RetentionView } from './RetentionView';
 import { SettingsView } from './SettingsView';
@@ -762,6 +763,8 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
       onImportBackup: async () => {},
       onLoadDemoData: noop,
       onResetAllProgress: async () => {},
+      onEnableDriveSync: async () => {},
+      onDisableDriveSync: noop,
     }),
   );
 
@@ -792,4 +795,77 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
   )!;
   fireEvent.click(legal);
   assert.deepEqual(calls, [{ domainFocus: ['legal'] }]);
+});
+
+test('SYN-R06: sem login a seção de sincronização mostra orientação e fica inativa', () => {
+  const view = render(
+    createElement(SettingsView, {
+      preferences: { ...DEFAULT_PREFERENCES },
+      engineInfo: {
+        engine: 'sqlite-wasm',
+        byteLength: 0,
+        wordMemoryRows: 0,
+        dailyLogRows: 0,
+      },
+      onUpdatePreferences: noop,
+      onExportSqlite: () => new Uint8Array(0),
+      onImportSqlite: async () => {},
+      onExportBackup: () => '{}',
+      onImportBackup: async () => {},
+      onLoadDemoData: noop,
+      onResetAllProgress: async () => {},
+      onEnableDriveSync: async () => {},
+      onDisableDriveSync: noop,
+    }),
+  );
+
+  assert.ok(
+    view.getByText('Sincronização'),
+    'seção de sincronização presente',
+  );
+  assert.ok(
+    view.getByText(/Entre com Google para sincronizar entre dispositivos/),
+    'orientação de login visível',
+  );
+  assert.ok(
+    !view.queryByRole('button', { name: /^Ativar$/ }),
+    'botão de ativar não aparece sem login',
+  );
+});
+
+test('SYN-R05: usuário logado ativa a sincronização pelo botão da seção', async () => {
+  const calls: string[] = [];
+  setAuthState({ authenticated: true, email: 'u@x.com', loading: false });
+  const view = render(
+    createElement(SettingsView, {
+      preferences: { ...DEFAULT_PREFERENCES },
+      engineInfo: {
+        engine: 'sqlite-wasm',
+        byteLength: 0,
+        wordMemoryRows: 0,
+        dailyLogRows: 0,
+      },
+      onUpdatePreferences: noop,
+      onExportSqlite: () => new Uint8Array(0),
+      onImportSqlite: async () => {},
+      onExportBackup: () => '{}',
+      onImportBackup: async () => {},
+      onLoadDemoData: noop,
+      onResetAllProgress: async () => {},
+      onEnableDriveSync: async () => {
+        calls.push('enable');
+      },
+      onDisableDriveSync: () => {
+        calls.push('disable');
+      },
+    }),
+  );
+
+  assert.ok(
+    view.getByText(/Inativa — ative para copiar/),
+    'estado inativo exibido para usuário logado',
+  );
+  fireEvent.click(view.getByRole('button', { name: /^Ativar$/ }));
+  assert.deepEqual(calls, ['enable']);
+  setAuthState({ authenticated: false });
 });

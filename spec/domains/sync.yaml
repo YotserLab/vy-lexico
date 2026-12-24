@@ -1,0 +1,44 @@
+# Cohesive business domain. Max. 15 rules; above that, split the domain.
+# Rules: 1 line, <= 500 characters, testable, 1 fact per rule, no repeating another rule.
+domain: sync
+prefix: SYN
+summary: Sincronização opcional do snapshot de progresso com a pasta oculta appDataFolder do Google Drive do usuário, last-write-wins, sem backend próprio.
+entities:
+  DriveSyncConfig: [enabled, fileId, lastSyncAt]
+  RemoteSnapshot: [exportedAt, snapshot]
+states:
+  DriveSyncConfig: "desativado -> ativado (com arquivo criado) -> desativado | erro"
+permissions:
+  student: [enable_drive_sync, disable_drive_sync, see_sync_status]
+rules:
+  SYN-R01: A sincronização usa a pasta oculta appDataFolder do Google Drive via escopo incremental drive.appdata e exige sessão Google ativa; a ativação é opt-in e por dispositivo.
+  SYN-R02: Após cada gravação local, o snapshot exportado em JSON é enviado ao arquivo único do app no Drive com debounce; falhas de rede não bloqueiam nem perdem o uso local.
+  SYN-R03: Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local.
+  SYN-R04: O token de acesso ao Drive é obtido pelo token client do Google Identity Services com renovação silenciosa; o escopo drive.appdata é pedido só na ativação da sync, não no login base.
+  SYN-R05: Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente) e permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto.
+  SYN-R06: Sem usuário autenticado, a seção de sincronização mostra orientação de login e permanece inativa.
+use_cases:
+  SYN-UC01:
+    priority: P1
+    story: Estudante logado ativa a sincronização nos Ajustes e o primeiro upload cria o arquivo no appDataFolder
+    rules: [SYN-R01, SYN-R02, SYN-R04, SYN-R05]
+    acceptance:
+      - "Given usuário autenticado, when ativa a sincronização, then o app pede consentimento drive.appdata e cria o arquivo remoto com o snapshot atual"
+      - "Given sync ativa, when o estudante responde um card, then um upload debounced envia o novo snapshot"
+  SYN-UC02:
+    priority: P1
+    story: Estudante abre o app num segundo dispositivo e recebe o progresso mais recente
+    rules: [SYN-R01, SYN-R03, SYN-R04]
+    acceptance:
+      - "Given remote exportedAt maior que a gravação local, when o app inicia, then o snapshot remoto é importado"
+      - "Given remote mais antigo que o local, when o app inicia, then o local prevalece e o próximo save atualiza o remoto"
+  SYN-UC03:
+    priority: P2
+    story: Falha de rede durante a sincronização não afeta o estudo
+    rules: [SYN-R02, SYN-R05]
+    acceptance:
+      - "Given sync ativa sem rede, when o estudante estuda, then tudo grava local e a seção mostra o erro na próxima leitura de estado"
+edge_cases:
+  - "Primeiro enable em dispositivo novo com remoto existente: remote mais novo vence e substitui o local vazio -> SYN-R03"
+  - "Token expirado no meio da sessão: requestAccessToken silencioso renova antes do próximo upload -> SYN-R04"
+  - "Dois saves em sequência rápida: debounce agrupa num upload só -> SYN-R02"

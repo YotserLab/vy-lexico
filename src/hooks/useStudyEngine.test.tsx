@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict';
 import { act, renderHook, waitFor } from '@testing-library/react';
-import { test } from 'vitest';
+import { test, vi } from 'vitest';
+
+vi.mock('../services/driveSync', () => ({
+  isDriveSyncEnabled: vi.fn(() => false),
+  markLocalWrite: vi.fn(),
+  pullIfNewer: vi.fn(async () => null),
+  pushSnapshot: vi.fn(),
+}));
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
   DictionaryEntry,
@@ -13,6 +20,12 @@ import {
 } from '../repositories/studyProgressRepository';
 import { addDaysIso, getTodayIso } from '../services/dateUtils';
 import { useStudyEngine } from './useStudyEngine';
+import {
+  isDriveSyncEnabled,
+  markLocalWrite,
+  pullIfNewer,
+  pushSnapshot,
+} from '../services/driveSync';
 
 function mutable<T>(o: T): { -readonly [K in keyof T]: T[K] } {
   return o as never;
@@ -229,5 +242,53 @@ test('IMP-R05/STD-R12: preservar o card atual não infla a cota visível de nova
     result.current.sessionQueue.filter((item) => item.queueType === 'new_today').length,
     beforeNewCount,
     'preservar o card não adiciona uma nova extra à sessão',
+  );
+});
+
+test('SYN-R03: snapshot remoto mais novo é importado na inicialização', async () => {
+  const remoteSnapshot = {
+    ...mutable(createEmptySnapshot()),
+    streakDays: 42,
+  };
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(true);
+  vi.mocked(pullIfNewer).mockResolvedValue(remoteSnapshot);
+
+  const repo = mockRepo();
+  const imported: string[] = [];
+  repo.importJson = async (raw: string) => {
+    imported.push(raw);
+    return JSON.parse(raw) as StudyStoreSnapshot;
+  };
+
+  const utils = renderHook(() =>
+    useStudyEngine({ catalog, repository: repo }),
+  );
+  await waitFor(() => assert.equal(utils.result.current.isReady, true));
+
+  assert.equal(imported.length, 1, 'remoto mais novo dispara importJson');
+  assert.equal(
+    utils.result.current.snapshot.streakDays,
+    42,
+    'estado local passa a refletir o snapshot remoto',
+  );
+  vi.mocked(isDriveSyncEnabled).mockReturnValue(false);
+  vi.mocked(pullIfNewer).mockResolvedValue(null);
+});
+
+test('SYN-R02: cada save local carimba e agenda o push pro Drive', async () => {
+  const { result } = await setup();
+  vi.mocked(markLocalWrite).mockClear();
+  vi.mocked(pushSnapshot).mockClear();
+
+  await act(async () => {
+    result.current.submitReview('w0', 'good', 'new_today');
+  });
+
+  assert.ok(vi.mocked(markLocalWrite).mock.calls.length >= 1);
+  assert.ok(vi.mocked(pushSnapshot).mock.calls.length >= 1);
+  assert.equal(
+    vi.mocked(pushSnapshot).mock.calls.at(-1)?.[0],
+    result.current.snapshot,
+    'push recebe o snapshot recém-salvo',
   );
 });

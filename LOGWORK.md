@@ -228,3 +228,13 @@
 - Classificação por 3 agentes (basic 508 / intermediate 486 / advanced 401 = 1.395 entradas, ~17% do léxico); merge em linha existente obrigatório (parser sobrescreve duplicata).
 - Lexicon intermediate não tem multi-word entries — phrasal verbs moram no basic/advanced.
 - 304/304 testes, FINISHED (117 tasks, 120 regras).
+
+## 2026-12-24 — feature 021: sync Google Drive (appDataFolder)
+
+- SYN-R01..R06 + domínio sync (SYN) criado; NF04 ajustada (progresso segue no device + cópia no Drive do usuário, nada em servidor próprio).
+- driveSync.ts: token client GIS com escopo drive.appdata incremental (consent prompt na 1ª ativação, renovação silenciosa); arquivo único vy-lexico-progress.json no appDataFolder; payload {exportedAt, snapshot}; last-write-wins por timestamp (exportedAt vs lastLocalWriteAt); push debounced 5s.
+- useSyncExternalStore exige referência estável — status cacheado em refreshStatus() (bug: objeto novo por chamada = loop infinito).
+- Wiring: pullIfNewer() no init do engine; markLocalWrite()+pushSnapshot() após cada save (persist, clear, importJson, importSqliteBinary).
+- Ajustes: card "Sincronização" — hint de login deslogado (SYN-R06), toggle, última sync, erro.
+- 316/316 testes, FINISHED (120 tasks, 126 regras, 12 domínios).
+- TODO prod: escopo drive.appdata precisa estar na lista de escopos do OAuth consent screen (Google Auth Platform); em testing só usuários de teste consentem.

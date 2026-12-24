@@ -667,3 +667,21 @@ T117:
   rules: [TAG-R01, TAG-R02]
   files: [src/data/tags/domainTags.ts, src/data/tags/basic.ts, src/data/tags/intermediate.ts, src/data/tags/advanced.ts, src/data/dictionaryCatalog.test.ts]
   status: done
+T118:
+  title: "DriveSync service: GIS token client (drive.appdata), appDataFolder file CRUD, config store, timestamp compare"
+  story: SYN-UC01
+  rules: [SYN-R01, SYN-R02, SYN-R03, SYN-R04]
+  files: [src/services/driveSync.ts, src/services/driveSync.test.ts]
+  status: done
+T119:
+  title: "Wire sync into engine: pull newer remote on init, debounced push after save"
+  story: SYN-UC02
+  rules: [SYN-R02, SYN-R03]
+  files: [src/hooks/useStudyEngine.ts, src/hooks/useStudyEngine.test.tsx]
+  status: done
+T120:
+  title: "Settings sync section: enable/disable toggle, status, last sync, login hint"
+  story: SYN-UC03
+  rules: [SYN-R05, SYN-R06]
+  files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
+  status: done

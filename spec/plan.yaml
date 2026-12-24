@@ -93,6 +93,8 @@ data_model:
   ThemeItem: ["en: string", "pt: string", "emoji: string", "note: string opcional", "kind: enum object|action|expression, default object para legado"]
   ThemeExample: ["en: string", "pt: string"]
   ThemeDialogue: ["id: slug unique dentro do tema", "title: string pt-BR", "lines: ThemeDialogueLine[] 4-8"]
+  DriveSyncConfig: ["enabled: bool por dispositivo", "fileId: string id do arquivo no appDataFolder", "lastSyncAt: string iso do último upload/download aplicado"]
+  RemoteSnapshot: ["exportedAt: string iso de quando o snapshot foi exportado", "snapshot: StudyStoreSnapshot exportado em json"]
   GoogleIdentity: ["sub: string id Google único", "email: string", "name: string"]
   SessionPayload: ["sub: string id Google", "email: string", "name: string", "iat: timestamp emissão", "exp: timestamp até 30 dias"]
   ClientAuthState: ["authenticated: bool", "email: string|null", "name: string|null"]

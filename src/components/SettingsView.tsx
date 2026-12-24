@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Database, Download, Loader2, LogOut, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
+import { CloudUpload, Database, Download, Loader2, LogOut, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
 import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
@@ -11,6 +11,7 @@ import {
   StudyPreferences,
 } from '../domain/types';
 import { useAuthState } from '../hooks/useAuth';
+import { useDriveSyncStatus } from '../hooks/useDriveSync';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { SqliteEngineInfo } from '../repositories/studyProgressRepository';
 import { AudioCacheStats } from '../repositories/ttsAudioCacheStore';
@@ -31,6 +32,8 @@ interface SettingsViewProps {
   readonly onImportBackup: (rawJson: string) => Promise<void>;
   readonly onLoadDemoData: () => void;
   readonly onResetAllProgress: () => Promise<void>;
+  readonly onEnableDriveSync: () => Promise<void>;
+  readonly onDisableDriveSync: () => void;
 }
 
 const DAILY_GOAL_PRESETS = [3, 5, 7, 10, 15] as const;
@@ -58,6 +61,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   onImportBackup,
   onLoadDemoData,
   onResetAllProgress,
+  onEnableDriveSync,
+  onDisableDriveSync,
 }) => {
   const jsonInputRef = useRef<HTMLInputElement>(null);
   const sqliteInputRef = useRef<HTMLInputElement>(null);
@@ -73,6 +78,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   } | null>(null);
   const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
   const auth = useAuthState();
+  const driveSync = useDriveSyncStatus();
   const googleButtonRef = useRef<HTMLDivElement>(null);
   const googleLoginAvailable = isGoogleLoginAvailable();
 
@@ -665,6 +671,71 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         </div>
       </div>
 
+
+      {/* Sincronização Google Drive */}
+      <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h2 className="text-base font-semibold text-slate-900">Sincronização</h2>
+        <p className="mt-1 text-xs text-slate-500">
+          Guarda uma cópia do seu progresso num arquivo oculto do seu Google
+          Drive, para continuar o estudo em outro dispositivo.
+        </p>
+
+        <div className="mt-6 space-y-6 divide-y divide-slate-100">
+          {/* SYN-R05/R06: estado e controle da sync por dispositivo; sem login fica inativa */}
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-sm font-medium text-slate-900">
+                Google Drive
+              </p>
+              <p className="text-xs text-slate-500">
+                {auth.authenticated
+                  ? driveSync.enabled
+                    ? driveSync.lastSyncAt
+                      ? `Ativa — última cópia em ${new Date(driveSync.lastSyncAt).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}.`
+                      : 'Ativa — primeira cópia será enviada em instantes.'
+                    : 'Inativa — ative para copiar o progresso ao seu Drive.'
+                  : 'Entre com Google para sincronizar entre dispositivos.'}
+              </p>
+              {driveSync.lastError && driveSync.enabled ? (
+                <p className="mt-1 text-xs text-amber-700">
+                  Última tentativa falhou: {driveSync.lastError}
+                </p>
+              ) : null}
+            </div>
+            {auth.authenticated ? (
+              <button
+                type="button"
+                disabled={driveSync.syncing}
+                onClick={() => {
+                  if (driveSync.enabled) {
+                    onDisableDriveSync();
+                  } else {
+                    void onEnableDriveSync().catch(() => {
+                      // erro registrado no estado da sync e exibido acima
+                    });
+                  }
+                }}
+                className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors disabled:opacity-60 ${
+                  driveSync.enabled
+                    ? 'border-slate-200 text-slate-700 hover:bg-slate-50'
+                    : 'border-[#0F4C81] bg-[#0F4C81] text-white hover:bg-[#0B3B66]'
+                }`}
+              >
+                {driveSync.syncing ? (
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
+                ) : (
+                  <CloudUpload className="h-3.5 w-3.5" aria-hidden="true" />
+                )}
+                {driveSync.syncing
+                  ? 'Sincronizando…'
+                  : driveSync.enabled
+                    ? 'Desativar'
+                    : 'Ativar'}
+              </button>
+            ) : null}
+          </div>
+        </div>
+      </div>
 
       {/* Backup e progresso */}
       <div className="mt-10 rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
