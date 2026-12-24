@@ -7,6 +7,7 @@ import {
   markLocalWrite,
   pullIfNewer,
   pushSnapshot,
+  setPrimaryDevice,
   __resetDriveSyncForTests,
 } from './driveSync';
 import { setAuthState } from './authService';
@@ -222,6 +223,61 @@ describe('driveSync', () => {
       JSON.stringify(prompts) === JSON.stringify(['']),
       'renovação silenciosa com prompt vazio',
     ).toBe(true);
+  });
+
+  function stubFetchWithRemote(exportedAtRef: { value: string }) {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        if (url.includes('alt=media')) {
+          return jsonResponse({
+            exportedAt: exportedAtRef.value,
+            snapshot: { records: { remote: true } },
+          });
+        }
+        if (url.includes('uploadType')) return jsonResponse({ id: 'f1' });
+        return jsonResponse({ files: [{ id: 'f1' }] });
+      }),
+    );
+  }
+
+  test('SYN-R07: dispositivo principal em conflito mantém o local em vez de importar', async () => {
+    const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
+    stubFetchWithRemote(remoteAt);
+    await enableDriveSync({});
+    // primeira sync: remoto 10h vence, lastSyncAt = 10h
+    await pullIfNewer();
+    // local grava depois da última sync; remoto avança para 12h (outro device)
+    markLocalWrite('2026-12-24T11:00:00.000Z');
+    remoteAt.value = '2026-12-24T12:00:00.000Z';
+    setPrimaryDevice(true);
+
+    expect(await pullIfNewer()).toBeNull();
+  });
+
+  test('SYN-R07: principal sem gravações locais novas importa o remoto normalmente', async () => {
+    const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
+    stubFetchWithRemote(remoteAt);
+    await enableDriveSync({});
+    await pullIfNewer();
+    markLocalWrite('2026-12-24T09:00:00.000Z');
+    remoteAt.value = '2026-12-24T12:00:00.000Z';
+    setPrimaryDevice(true);
+
+    const remote = await pullIfNewer();
+    expect(remote).toEqual({ records: { remote: true } });
+  });
+
+  test('SYN-R07: dispositivo não principal sempre importa o remoto mais novo', async () => {
+    const remoteAt = { value: '2026-12-24T10:00:00.000Z' };
+    stubFetchWithRemote(remoteAt);
+    await enableDriveSync({});
+    await pullIfNewer();
+    markLocalWrite('2026-12-24T11:00:00.000Z');
+    remoteAt.value = '2026-12-24T12:00:00.000Z';
+
+    const remote = await pullIfNewer();
+    expect(remote).toEqual({ records: { remote: true } });
   });
 
   test('SYN-R05: desativar limpa a config do dispositivo sem chamar o Drive', async () => {

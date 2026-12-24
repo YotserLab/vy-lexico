@@ -27,6 +27,7 @@ export interface DriveSyncConfig {
   readonly lastSyncAt: string | null;
   readonly lastLocalWriteAt: string | null;
   readonly lastError: string | null;
+  readonly primary: boolean;
 }
 
 export interface DriveSyncStatus {
@@ -34,6 +35,7 @@ export interface DriveSyncStatus {
   readonly syncing: boolean;
   readonly lastSyncAt: string | null;
   readonly lastError: string | null;
+  readonly primary: boolean;
 }
 
 export interface RemoteSnapshotPayload {
@@ -71,6 +73,7 @@ const EMPTY_CONFIG: DriveSyncConfig = {
   lastSyncAt: null,
   lastLocalWriteAt: null,
   lastError: null,
+  primary: false,
 };
 
 // referência estável para useSyncExternalStore — só muda quando o estado muda
@@ -79,6 +82,7 @@ const ANONYMOUS_STATUS: DriveSyncStatus = {
   syncing: false,
   lastSyncAt: null,
   lastError: null,
+  primary: false,
 };
 
 let config: DriveSyncConfig = loadConfig();
@@ -129,6 +133,7 @@ function refreshStatus(): void {
     syncing,
     lastSyncAt: config.lastSyncAt,
     lastError: config.lastError,
+    primary: config.primary,
   };
 }
 
@@ -142,6 +147,11 @@ export function getServerDriveSyncStatus(): DriveSyncStatus {
 
 export function isDriveSyncEnabled(): boolean {
   return config.enabled;
+}
+
+// SYN-R05/R07: marca o dispositivo como principal — vale só neste device
+export function setPrimaryDevice(primary: boolean): void {
+  saveConfig({ primary });
 }
 
 // SYN-R03: carimbo da última gravação local, comparado com o exportedAt remoto
@@ -317,6 +327,11 @@ export async function pullIfNewer(): Promise<unknown | null> {
     const localAt = Date.parse(config.lastLocalWriteAt ?? '');
     if (!Number.isFinite(remoteAt)) return null;
     if (Number.isFinite(localAt) && remoteAt <= localAt) return null;
+    // SYN-R07: principal em conflito (local gravou após a última sync) mantém o local
+    const lastSyncAt = Date.parse(config.lastSyncAt ?? '');
+    const localHasNewWrites =
+      Number.isFinite(localAt) && Number.isFinite(lastSyncAt) && localAt > lastSyncAt;
+    if (config.primary && localHasNewWrites) return null;
     saveConfig({ lastSyncAt: payload.exportedAt, lastError: null });
     return payload.snapshot;
   } catch (error) {

@@ -238,3 +238,12 @@
 - Ajustes: card "Sincronização" — hint de login deslogado (SYN-R06), toggle, última sync, erro.
 - 316/316 testes, FINISHED (120 tasks, 126 regras, 12 domínios).
 - TODO prod: escopo drive.appdata precisa estar na lista de escopos do OAuth consent screen (Google Auth Platform); em testing só usuários de teste consentem.
+
+## 2026-12-24 — OAuth consent screen configurado (feature 021 prod)
+
+- Google Auth Platform (projeto HomeLab): escopo `drive.appdata` adicionado via "Adicionar escopos manualmente" (Drive API já ativada). Google o classifica como **escopo não confidencial** — entrou em "Escopos não confidenciais", não dispara verificação.
+- Branding salvo: homepage `https://lexico.yotserlab.com`, privacidade `/privacidade`, termos `/termos`; `yotserlab.com` já era domínio autorizado; contato essencial veritasyotser@gmail.com.
+- Status "Testando" — console confirma "a verificação não é necessária"; 2 usuários de teste/limite 100. "Publicar app" disponível quando quiser abrir (requisitos já preenchidos).
+- Sync Drive liberado p/ usuários de teste em prod.
+
+- Feature 022 sync-primary-device: SYN-R07 — dispositivo principal (config.primary, por device) em conflito (remoto mais novo + gravações locais após lastSyncAt) mantém o local e o próximo push impõe ao remoto; sem writes novas ou sem histórico, pull normal. Toggle "Dispositivo principal" no card Sincronização (só quando sync ativa). 320/320 testes.

@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 022-022-sync-primary-device
+status: done           # draft | approved | done
+summary: Dispositivo marcado como principal prevalece em conflito de sync (mantém o local e o próximo push impõe ao remoto), em vez de sempre importar o remoto mais novo.
+adds: [SYN-R07]             # new rule IDs (already written in domains/)
+changes: [SYN-R03, SYN-R05] # rule IDs whose text changed
+removes: []                 # rule IDs deleted from domains/
+use_cases: [SYN-UC04]       # stories added or changed (e.g. ORD-UC03)
+tasks: [T121, T122]         # tasks in tasks.yaml that implement this feature

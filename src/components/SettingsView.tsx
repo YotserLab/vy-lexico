@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { CloudUpload, Database, Download, Loader2, LogOut, RotateCcw, Trash2, Upload, Volume2 } from 'lucide-react';
+import { CloudUpload, Database, Download, Loader2, LogOut, RotateCcw, Smartphone, Trash2, Upload, Volume2 } from 'lucide-react';
 import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
@@ -20,6 +20,7 @@ import {
   logout,
   renderGoogleSignInButton,
 } from '../services/authService';
+import { setPrimaryDevice } from '../services/driveSync';
 import { speechService } from '../services/speechService';
 
 interface SettingsViewProps {
@@ -734,6 +735,36 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               </button>
             ) : null}
           </div>
+
+          {/* SYN-R07: dispositivo principal prevalece em conflito de sync */}
+          {auth.authenticated && driveSync.enabled ? (
+            <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="text-sm font-medium text-slate-900">
+                  Dispositivo principal
+                </p>
+                <p className="text-xs text-slate-500">
+                  {driveSync.primary
+                    ? 'Este dispositivo mantém o progresso dele em caso de conflito.'
+                    : 'Em conflito, este dispositivo recebe a cópia mais recente do Drive.'}
+                </p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={driveSync.primary}
+                onClick={() => setPrimaryDevice(!driveSync.primary)}
+                className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
+                  driveSync.primary
+                    ? 'border-[#0F4C81] bg-[#0F4C81] text-white hover:bg-[#0B3B66]'
+                    : 'border-slate-200 text-slate-700 hover:bg-slate-50'
+                }`}
+              >
+                <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />
+                {driveSync.primary ? 'Principal' : 'Definir como principal'}
+              </button>
+            </div>
+          ) : null}
         </div>
       </div>
 

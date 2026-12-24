@@ -685,3 +685,15 @@ T120:
   rules: [SYN-R05, SYN-R06]
   files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T121:
+  title: "Drive sync: primary device keeps local on conflict and pushes it over remote"
+  story: SYN-UC04
+  rules: [SYN-R03, SYN-R07]
+  files: [src/services/driveSync.ts, src/services/driveSync.test.ts]
+  status: done
+T122:
+  title: "Settings sync card: primary device toggle per device"
+  story: SYN-UC04
+  rules: [SYN-R05]
+  files: [src/components/SettingsView.tsx, src/hooks/useDriveSync.ts, src/components/lexiconViews.test.tsx]
+  status: done

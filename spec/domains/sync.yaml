@@ -4,7 +4,7 @@ domain: sync
 prefix: SYN
 summary: Sincronização opcional do snapshot de progresso com a pasta oculta appDataFolder do Google Drive do usuário, last-write-wins, sem backend próprio.
 entities:
-  DriveSyncConfig: [enabled, fileId, lastSyncAt]
+  DriveSyncConfig: [enabled, fileId, lastSyncAt, lastLocalWriteAt, primary]
   RemoteSnapshot: [exportedAt, snapshot]
 states:
   DriveSyncConfig: "desativado -> ativado (com arquivo criado) -> desativado | erro"
@@ -13,10 +13,11 @@ permissions:
 rules:
   SYN-R01: A sincronização usa a pasta oculta appDataFolder do Google Drive via escopo incremental drive.appdata e exige sessão Google ativa; a ativação é opt-in e por dispositivo.
   SYN-R02: Após cada gravação local, o snapshot exportado em JSON é enviado ao arquivo único do app no Drive com debounce; falhas de rede não bloqueiam nem perdem o uso local.
-  SYN-R03: Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local.
+  SYN-R03: Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local, exceto no dispositivo principal em conflito (SYN-R07).
   SYN-R04: O token de acesso ao Drive é obtido pelo token client do Google Identity Services com renovação silenciosa; o escopo drive.appdata é pedido só na ativação da sync, não no login base.
-  SYN-R05: Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente) e permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto.
+  SYN-R05: Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente), permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto e marcar o dispositivo como principal.
   SYN-R06: Sem usuário autenticado, a seção de sincronização mostra orientação de login e permanece inativa.
+  SYN-R07: O dispositivo marcado como principal, ao detectar remoto mais novo e gravações locais após a última sincronização (conflito), mantém o estado local e o próximo push o impõe ao remoto em vez de importar; sem gravações locais novas ou sem histórico de sync, o pull normal do SYN-R03 acontece.
 use_cases:
   SYN-UC01:
     priority: P1
@@ -38,7 +39,17 @@ use_cases:
     rules: [SYN-R02, SYN-R05]
     acceptance:
       - "Given sync ativa sem rede, when o estudante estuda, then tudo grava local e a seção mostra o erro na próxima leitura de estado"
+  SYN-UC04:
+    priority: P1
+    story: Estudante marca o celular como dispositivo principal e o progresso dele prevalece em conflito com outro dispositivo
+    rules: [SYN-R03, SYN-R05, SYN-R07]
+    acceptance:
+      - "Given dispositivo principal com gravações locais após a última sync e remoto mais novo, when o app inicia, then o local é mantido e o próximo push sobrescreve o remoto"
+      - "Given dispositivo principal sem gravações locais novas e remoto mais novo, when o app inicia, then o snapshot remoto é importado normalmente"
+      - "Given dispositivo não marcado como principal, when remoto é mais novo, then o snapshot remoto é importado normalmente"
 edge_cases:
   - "Primeiro enable em dispositivo novo com remoto existente: remote mais novo vence e substitui o local vazio -> SYN-R03"
   - "Token expirado no meio da sessão: requestAccessToken silencioso renova antes do próximo upload -> SYN-R04"
   - "Dois saves em sequência rápida: debounce agrupa num upload só -> SYN-R02"
+  - "Dispositivo principal recém-ativado com remoto existente: sem histórico de sync, o pull normal importa o remoto primeiro -> SYN-R07"
+  - "Dois dispositivos principais marcados: cada um impõe o próprio local em conflito, último push vence no remoto -> SYN-R07"

@@ -342,15 +342,16 @@
   - Given logado, when clica Sair, then o cookie expira, /api/auth/me passa a responder deslogado e o áudio volta ao fallback do navegador
 
 ## sync (SYN) - Sincronização opcional do snapshot de progresso com a pasta oculta appDataFolder do Google Drive do usuário, last-write-wins, sem backend próprio.
-- **DriveSyncConfig**: enabled, fileId, lastSyncAt
+- **DriveSyncConfig**: enabled, fileId, lastSyncAt, lastLocalWriteAt, primary
 - **RemoteSnapshot**: exportedAt, snapshot
 - States DriveSyncConfig: desativado -> ativado (com arquivo criado) -> desativado | erro
 - `SYN-R01` A sincronização usa a pasta oculta appDataFolder do Google Drive via escopo incremental drive.appdata e exige sessão Google ativa; a ativação é opt-in e por dispositivo.
 - `SYN-R02` Após cada gravação local, o snapshot exportado em JSON é enviado ao arquivo único do app no Drive com debounce; falhas de rede não bloqueiam nem perdem o uso local.
-- `SYN-R03` Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local.
+- `SYN-R03` Na inicialização com sync ativo, um snapshot remoto com exportedAt mais recente que a gravação local substitui o estado local (last-write-wins); remoto mais antigo ou igual nunca sobrescreve o local, exceto no dispositivo principal em conflito (SYN-R07).
 - `SYN-R04` O token de acesso ao Drive é obtido pelo token client do Google Identity Services com renovação silenciosa; o escopo drive.appdata é pedido só na ativação da sync, não no login base.
-- `SYN-R05` Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente) e permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto.
+- `SYN-R05` Os Ajustes exibem o estado da sincronização (ativa, última sincronização, erro recente), permitem ativar ou desativar por dispositivo sem apagar o arquivo remoto e marcar o dispositivo como principal.
 - `SYN-R06` Sem usuário autenticado, a seção de sincronização mostra orientação de login e permanece inativa.
+- `SYN-R07` O dispositivo marcado como principal, ao detectar remoto mais novo e gravações locais após a última sincronização (conflito), mantém o estado local e o próximo push o impõe ao remoto em vez de importar; sem gravações locais novas ou sem histórico de sync, o pull normal do SYN-R03 acontece.
 
 **Stories:**
 - `SYN-UC01` [P1] Estudante logado ativa a sincronização nos Ajustes e o primeiro upload cria o arquivo no appDataFolder (SYN-R01, SYN-R02, SYN-R04, SYN-R05)
@@ -359,6 +360,10 @@
 - `SYN-UC02` [P1] Estudante abre o app num segundo dispositivo e recebe o progresso mais recente (SYN-R01, SYN-R03, SYN-R04)
   - Given remote exportedAt maior que a gravação local, when o app inicia, then o snapshot remoto é importado
   - Given remote mais antigo que o local, when o app inicia, then o local prevalece e o próximo save atualiza o remoto
+- `SYN-UC04` [P1] Estudante marca o celular como dispositivo principal e o progresso dele prevalece em conflito com outro dispositivo (SYN-R03, SYN-R05, SYN-R07)
+  - Given dispositivo principal com gravações locais após a última sync e remoto mais novo, when o app inicia, then o local é mantido e o próximo push sobrescreve o remoto
+  - Given dispositivo principal sem gravações locais novas e remoto mais novo, when o app inicia, then o snapshot remoto é importado normalmente
+  - Given dispositivo não marcado como principal, when remoto é mais novo, then o snapshot remoto é importado normalmente
 - `SYN-UC03` [P2] Falha de rede durante a sincronização não afeta o estudo (SYN-R02, SYN-R05)
   - Given sync ativa sem rede, when o estudante estuda, then tudo grava local e a seção mostra o erro na próxima leitura de estado
 
@@ -493,6 +498,8 @@
 - [x] `T119` Wire sync into engine: pull newer remote on init, debounced push after save (SYN-UC02, P1) **MVP**
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T120` Settings sync section: enable/disable toggle, status, last sync, login hint (SYN-UC03, P2)
+- [x] `T121` Drive sync: primary device keeps local on conflict and pushes it over remote (SYN-UC04, P1) **MVP**
+- [x] `T122` Settings sync card: primary device toggle per device (SYN-UC04, P1) **MVP**
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
 - [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
 - [x] `T15` Baseline: personalização de voz, velocidade e provedor TTS (AUD-UC03, P2) after T08
@@ -597,6 +604,7 @@
 - `019-domain-focus-multi` [done] domainFocus passa de seleção única para multi-seleção de domínios (lista; vazia = todos) nos Ajustes e no filtro de palavras novas da sessão. (changes: TAG-R05, TAG-R06)
 - `020-domain-daily` [done] Novo domínio editorial daily (conversa do dia a dia — phrasal verbs, expressões cotidianas, vocabulário de interação) incorporado ao conjunto de tags e classificado no léxico. (changes: TAG-R01)
 - `021-drive-sync` [done] Sincronização opcional do progresso com Google Drive (appDataFolder, escopo drive.appdata incremental, last-write-wins), opt-in por dispositivo para usuário logado. (adds: SYN-R01, SYN-R02, SYN-R03, SYN-R04, SYN-R05, SYN-R06)
+- `022-022-sync-primary-device` [done] Dispositivo marcado como principal prevalece em conflito de sync (mantém o local e o próximo push impõe ao remoto), em vez de sempre importar o remoto mais novo. (adds: SYN-R07; changes: SYN-R03, SYN-R05)
 
 ---
 Gate status: OK

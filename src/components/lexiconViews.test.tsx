@@ -14,6 +14,11 @@ import { WeeklyMonthlyRetentionStrategy } from '../services/spacedRepetitionStra
 import { speechService } from '../services/speechService';
 import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
 import { setAuthState } from '../services/authService';
+import {
+  __resetDriveSyncForTests,
+  enableDriveSync,
+  getDriveSyncStatus,
+} from '../services/driveSync';
 import { DictionaryView } from './DictionaryView';
 import { RetentionView } from './RetentionView';
 import { SettingsView } from './SettingsView';
@@ -868,4 +873,62 @@ test('SYN-R05: usuário logado ativa a sincronização pelo botão da seção', 
   fireEvent.click(view.getByRole('button', { name: /^Ativar$/ }));
   assert.deepEqual(calls, ['enable']);
   setAuthState({ authenticated: false });
+});
+
+test('SYN-R05/SYN-R07: card de sincronização permite marcar dispositivo principal', async () => {
+  (
+    globalThis as unknown as {
+      google: { accounts: { oauth2: { initTokenClient: unknown } } };
+    }
+  ).google = {
+    accounts: {
+      oauth2: {
+        initTokenClient: (config: {
+          callback: (r: { access_token: string; expires_in: number }) => void;
+        }) => ({
+          requestAccessToken: () =>
+            config.callback({ access_token: 'tok', expires_in: 3600 }),
+        }),
+      },
+    },
+  };
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(async () =>
+      new Response(JSON.stringify({ files: [{ id: 'f1' }] }), { status: 200 }),
+    ),
+  );
+  vi.stubEnv('VITE_GOOGLE_CLIENT_ID', 'test-client-id');
+  setAuthState({ authenticated: true, email: 'u@x.com', loading: false });
+  await enableDriveSync({});
+
+  const view = render(
+    createElement(SettingsView, {
+      preferences: { ...DEFAULT_PREFERENCES },
+      engineInfo: {
+        engine: 'sqlite-wasm',
+        byteLength: 0,
+        wordMemoryRows: 0,
+        dailyLogRows: 0,
+      },
+      onUpdatePreferences: noop,
+      onExportSqlite: () => new Uint8Array(0),
+      onImportSqlite: async () => {},
+      onExportBackup: () => '{}',
+      onImportBackup: async () => {},
+      onLoadDemoData: noop,
+      onResetAllProgress: async () => {},
+      onEnableDriveSync: async () => {},
+      onDisableDriveSync: noop,
+    }),
+  );
+
+  assert.ok(view.getByText('Dispositivo principal'), 'toggle de principal visível');
+  assert.equal(getDriveSyncStatus().primary, false);
+  fireEvent.click(view.getByRole('switch', { name: 'Definir como principal' }));
+  assert.equal(getDriveSyncStatus().primary, true);
+
+  __resetDriveSyncForTests();
+  setAuthState({ authenticated: false });
+  vi.unstubAllGlobals();
 });
