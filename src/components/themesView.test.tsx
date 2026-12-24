@@ -146,7 +146,7 @@ test('THM-R10: falha no recorte individual usa fallback emoji sem quebrar revela
 });
 
 // THM-R15: o hub exibe os grupos editoriais como seções descritivas com seus temas.
-test('THM-R12/THM-R15: hub agrupa os 33 temas por THEME_GROUPS com seções descritivas', () => {
+test('THM-R12/THM-R15/TCG-R01: hub agrupa os 41 temas por THEME_GROUPS com seções descritivas', () => {
   const { view } = renderThemes(null);
 
   const visualSection = view.getByLabelText('Vocabulário visual');
@@ -170,8 +170,8 @@ test('THM-R12/THM-R15: hub agrupa os 33 temas por THEME_GROUPS com seções desc
   );
   assert.deepEqual(
     grouped.map((entry) => entry.themes.length),
-    [11, 7, 4, 3, 3, 5],
-    '11 temas visuais + 22 temas editoriais distribuídos por grupo',
+    [12, 8, 5, 4, 3, 9],
+    '12 temas visuais + 29 temas editoriais distribuídos por grupo',
   );
   assert.equal(
     grouped.flatMap((entry) => entry.themes).length,

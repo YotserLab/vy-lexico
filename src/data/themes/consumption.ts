@@ -30,8 +30,9 @@ const consumptionTheme = (theme: Omit<StudyTheme, 'group' | 'assetStatus'>): Stu
 });
 
 // THM-R12c/THM-R13/THM-R14: lote editorial do grupo consumo — interações de restaurante,
-// compras/serviços e banco/dinheiro/documentos. O foco é a interação (pedir, pagar, trocar,
-// abrir conta), não vocabulário de comida/bebida, evitando duplicação com outros temas.
+// compras/serviços, banco/dinheiro/documentos e cidade/serviços. O foco é a interação
+// (pedir, pagar, trocar, abrir conta), não vocabulário de comida/bebida, evitando
+// duplicação com outros temas.
 // THM-R13: todo item declara kind explícito, majoritariamente action/expression.
 export const CONSUMPTION_THEMES: readonly StudyTheme[] = [
   consumptionTheme({
@@ -185,5 +186,66 @@ export const CONSUMPTION_THEMES: readonly StudyTheme[] = [
     ],
     practicePrompt:
       'Act as a bank clerk in an English-speaking country. Help me open a bank account: ask for my ID, proof of address, and guide me through the form. Then help me practice depositing, withdrawing, paying bills and transferring money. Correct my English after each turn and suggest one more natural banking phrase.',
+  }),
+  consumptionTheme({
+    id: 'cidade-servicos',
+    title: 'Cidade e serviços',
+    subtitle: 'Recados do bairro: correio, padaria, agência bancária e serviços na rua.',
+    emoji: '🏙️',
+    gradientClass: 'from-violet-600 to-purple-400',
+    sections: [
+      section('lugares-bairro', 'Lugares do bairro', [
+        item('bakery', 'padaria', '🥖', 'object'),
+        item('post office', 'correio', '📮', 'object'),
+        item('bank branch', 'agência bancária', '🏦', 'object'),
+        item('newsstand', 'banca de jornal', '🗞️', 'object'),
+        item('butcher shop', 'açougue', '🥩', 'object'),
+        item('city hall', 'prefeitura', '🏛️', 'object'),
+        item('square', 'praça', '⛲', 'object'),
+        item('Is there a bakery nearby?', 'Tem uma padaria por perto?', '🥐', 'expression'),
+        item('What time does the post office close?', 'A que horas o correio fecha?', '🕔', 'expression'),
+      ]),
+      section('servicos-recados', 'Serviços e recados', [
+        item('to send a package', 'enviar um pacote', '📦', 'action'),
+        item('to mail a letter', 'postar uma carta', '✉️', 'action'),
+        item('to buy stamps', 'comprar selos', '🎫', 'action'),
+        item('to buy bread', 'comprar pão', '🥖', 'action'),
+        item('to get a haircut', 'cortar o cabelo', '💇', 'action'),
+        item('to make a photocopy', 'tirar uma xerox', '📄', 'action'),
+        item('to pick up a prescription', 'retirar um remédio na farmácia', '💊', 'action'),
+        item('to pay a parking ticket', 'pagar uma multa de estacionamento', '🚗', 'action'),
+        item('Where do I sign?', 'Onde eu assino?', '✍️', 'expression'),
+      ]),
+      section('na-rua', 'Na rua', [
+        item('sidewalk', 'calçada', '🚶', 'object'),
+        item('crosswalk', 'faixa de pedestres', '🚸', 'object'),
+        item('traffic light', 'semáforo', '🚦', 'object'),
+        item('corner', 'esquina', '📐', 'object'),
+        item('block', 'quarteirão', '🏙️', 'object'),
+        item('neighborhood', 'bairro', '🏘️', 'object'),
+        item('to wait at the crosswalk', 'esperar na faixa de pedestres', '🚸', 'action'),
+        item('to turn the corner', 'dobrar a esquina', '↪️', 'action'),
+        item('It is two blocks away', 'fica a dois quarteirões daqui', '📍', 'expression'),
+      ]),
+    ],
+    examples: [
+      example('I stop by the bakery every morning to buy fresh bread.', 'Eu passo na padaria toda manhã para comprar pão fresco.'),
+      example('She went to the post office to send a package and buy stamps.', 'Ela foi ao correio enviar um pacote e comprar selos.'),
+      example('The pharmacy is on the corner, two blocks away.', 'A farmácia fica na esquina, a dois quarteirões daqui.'),
+      example('He picked up his prescription and then got a haircut.', 'Ele retirou o remédio na farmácia e depois cortou o cabelo.'),
+    ],
+    dialogues: [
+      dialogue('no-correio', 'Enviando um pacote no correio', [
+        { speaker: 'Clerk', en: 'Next, please! How can I help you?', pt: 'Próximo, por favor! Em que posso ajudar?' },
+        { speaker: 'Customer', en: 'Hi, I would like to send this package to São Paulo.', pt: 'Oi, gostaria de enviar este pacote para São Paulo.' },
+        { speaker: 'Clerk', en: 'Let me weigh it. Standard or express delivery?', pt: 'Deixe-me pesá-lo. Entrega padrão ou expressa?' },
+        { speaker: 'Customer', en: 'Standard, please. How much will it cost?', pt: 'Padrão, por favor. Quanto vai custar?' },
+        { speaker: 'Clerk', en: 'Fifteen reais, and it arrives in five days. Do you need stamps too?', pt: 'Quinze reais, e chega em cinco dias. Precisa de selos também?' },
+        { speaker: 'Customer', en: 'No, thanks. Where do I sign?', pt: 'Não, obrigado. Onde eu assino?' },
+        { speaker: 'Clerk', en: 'Right here at the bottom. Here is your receipt.', pt: 'Aqui embaixo. Aqui está seu recibo.' },
+      ]),
+    ],
+    practicePrompt:
+      'Act as a friendly neighbor in an English-speaking town. Help me run errands around the neighborhood: sending a package at the post office, buying bread at the bakery and asking about services near my block. Correct my English after each reply and suggest a more natural phrase.',
   }),
 ];

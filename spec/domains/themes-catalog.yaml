@@ -1,0 +1,23 @@
+domain: themes-catalog
+prefix: TCG
+summary: Expansão editorial do catálogo /temas com temas novos de vocabulário prático, falsos cognatos e situações cotidianas.
+entities:
+  StudyTheme: [id, title, subtitle, emoji, group, assetStatus, sections, examples, dialogues, practicePrompt]
+  ThemeItem: [en, pt, emoji, note, kind]
+states: "na: conteudo editorial estatico sem ciclo de vida de negocio"
+permissions:
+  student: [browse_themes, view_theme_detail]
+rules:
+  TCG-R01: "O catálogo inclui 8 temas novos: roupas-calcados no grupo visual (emoji-first, 12º tema visual), aeroporto-aviao em mobilidade, cidade-servicos em consumo, trabalho-moderno em rotinas, e falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema em relacoes; cada um com seções, pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo."
+  TCG-R02: "No tema falsos-cognatos, cada item registra em note o par enganoso: o falso amigo em inglês, o significado real em PT-BR e o termo PT que ele simula; o card ensina a diferença em vez de só traduzir."
+use_cases:
+  TCG-UC01:
+    priority: P1
+    story: "Estudante encontra os 8 temas novos do catálogo expandido agrupados nos grupos existentes"
+    rules: [TCG-R01, TCG-R02]
+    acceptance:
+      - "Given o app em /temas, when a central renderiza, then Vocabulário visual inclui roupas-calcados e os grupos editoriais incluem aeroporto-aviao, cidade-servicos, trabalho-moderno, falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema"
+      - "Given a URL direta /temas/falsos-cognatos, when o app carrega, then cada item exibe note com o par enganoso (o que parece e o que significa)"
+      - "Given qualquer um dos 8 temas novos, when a subpágina renderiza, then há seções com pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo"
+edge_cases:
+  - "Tema emoji-first sem recorte usa emoji como visual principal -> THM-R09, THM-R10"

@@ -22,8 +22,8 @@ const visualTheme = (theme: Omit<StudyTheme, 'group' | 'assetStatus'>): StudyThe
   assetStatus: 'generated',
 });
 
-// THM-R01/THM-R03: 11 temas editoriais, cada um com seções e pelo menos 12 itens EN-PT.
-export const VISUAL_THEMES: readonly StudyTheme[] = [
+// THM-R01/THM-R03: 11 temas visuais com sprites gerados, cada um com seções e pelo menos 12 itens EN-PT.
+const GENERATED_VISUAL_THEMES: readonly StudyTheme[] = [
   {
     id: 'corpo-externo',
     title: 'Corpo humano externo',
@@ -540,3 +540,73 @@ export const VISUAL_THEMES: readonly StudyTheme[] = [
     practicePrompt: 'Act as a barista. Practice a café conversation with me in English: greeting, drink choice, size, milk type, sugar, temperature, and payment. Correct me after each turn.',
   },
 ].map(visualTheme);
+
+// TCG-R01/THM-R10: 'roupas-calcados' é o 12º tema visual e entra como emoji-first —
+// ainda não há sprites gerados, então o emoji é o visual oficial até um lote futuro de assets.
+export const VISUAL_THEMES: readonly StudyTheme[] = [
+  ...GENERATED_VISUAL_THEMES,
+  {
+    id: 'roupas-calcados',
+    title: 'Roupas e calçados',
+    subtitle: 'Peças de roupa, calçados e acessórios para compras, provador e descrever looks.',
+    emoji: '👕',
+    gradientClass: 'from-indigo-500 to-purple-400',
+    group: 'visual',
+    assetStatus: 'emoji-first',
+    sections: [
+      section('parte-de-cima', 'Parte de cima', [
+        item('t-shirt', 'camiseta', '👕'),
+        item('shirt', 'camisa social', '👔'),
+        item('sweater', 'suéter', '🧶'),
+        item('hoodie', 'moletom com capuz', '🧥'),
+        item('jacket', 'jaqueta', '🧥'),
+        item('coat', 'casaco', '🧥'),
+        item('blouse', 'blusa feminina', '👚'),
+        item('tank top', 'regata', '🎽'),
+      ]),
+      section('parte-de-baixo', 'Parte de baixo', [
+        item('pants', 'calça', '👖'),
+        item('jeans', 'calça jeans', '👖'),
+        item('shorts', 'bermuda/shorts', '🩳'),
+        item('skirt', 'saia', '👗'),
+        item('dress', 'vestido', '👗'),
+        item('leggings', 'legging', '🦵'),
+        item('underwear', 'roupa íntima', '🩲'),
+      ]),
+      section('pes-e-acessorios', 'Pés e acessórios', [
+        item('shoes', 'sapatos', '👞'),
+        item('sneakers', 'tênis', '👟'),
+        item('boots', 'botas', '🥾'),
+        item('sandals', 'sandálias', '👡'),
+        item('flip-flops', 'chinelos', '🩴'),
+        item('socks', 'meias', '🧦'),
+        item('belt', 'cinto', '🪢'),
+        item('cap', 'boné', '🧢'),
+        item('hat', 'chapéu', '👒'),
+        item('glasses', 'óculos', '👓'),
+        item('backpack', 'mochila', '🎒'),
+      ]),
+    ],
+    examples: [
+      example('I need a new pair of jeans for the trip.', 'Preciso de uma calça jeans nova para a viagem.'),
+      example('She wore a red dress to the party.', 'Ela usou um vestido vermelho na festa.'),
+      example('These sneakers are very comfortable.', 'Estes tênis são muito confortáveis.'),
+      example('He put on a jacket because it was cold.', 'Ele colocou uma jaqueta porque estava frio.'),
+    ],
+    dialogues: [
+      {
+        id: 'na-loja-de-roupas',
+        title: 'Na loja de roupas',
+        lines: [
+          { speaker: 'Clerk', en: 'Can I help you find anything?', pt: 'Posso ajudar a encontrar alguma coisa?' },
+          { speaker: 'Customer', en: 'I am looking for a jacket and a pair of jeans.', pt: 'Estou procurando uma jaqueta e uma calça jeans.' },
+          { speaker: 'Clerk', en: 'What size do you wear?', pt: 'Qual tamanho você usa?' },
+          { speaker: 'Customer', en: 'Medium for jackets and thirty-two for pants.', pt: 'Médio para jaquetas e trinta e dois para calças.' },
+          { speaker: 'Clerk', en: 'The fitting room is over there if you want to try them on.', pt: 'O provador fica ali se você quiser experimentar.' },
+          { speaker: 'Customer', en: 'Great, I will also take these sneakers.', pt: 'Ótimo, também vou levar estes tênis.' },
+        ],
+      },
+    ],
+    practicePrompt: 'Aja como um vendedor de loja de roupas. Converse comigo em inglês sobre tamanhos, cores, provar peças no provador, preços e formas de pagamento. Corrija minhas frases a cada resposta e sugira vocabulário novo de roupas e calçados.',
+  },
+];

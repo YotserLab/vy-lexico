@@ -67,6 +67,7 @@ const EXPECTED_GROUP_IDS = {
     'verduras-legumes',
     'comidas',
     'bebidas',
+    'roupas-calcados',
   ],
   rotinas: [
     'rotina-diaria',
@@ -76,14 +77,21 @@ const EXPECTED_GROUP_IDS = {
     'escola-estudo',
     'lazer-brincadeiras',
     'academia-esportes',
+    'trabalho-moderno',
   ],
   mobilidade: [
     'transporte-transito',
     'passeios-parque',
     'viagem-hospedagem',
     'informacoes-direcoes',
+    'aeroporto-aviao',
   ],
-  consumo: ['restaurante-refeicoes', 'compras-servicos', 'dinheiro-banco-documentos'],
+  consumo: [
+    'restaurante-refeicoes',
+    'compras-servicos',
+    'dinheiro-banco-documentos',
+    'cidade-servicos',
+  ],
   saude: ['emergencias', 'hospital-saude', 'farmacia-remedios'],
   relacoes: [
     'familia-visitas',
@@ -91,11 +99,15 @@ const EXPECTED_GROUP_IDS = {
     'solidariedade-voluntariado',
     'tecnologia-comunicacao',
     'clima-tempo',
+    'falsos-cognatos',
+    'numeros-datas-horas',
+    'sentimentos-emocoes',
+    'small-talk-telefonema',
   ],
 } as const;
 
-test('THM-R12/THM-R15: catálogo completo registra os 33 temas nos seis grupos editoriais', () => {
-  assert.equal(STUDY_THEMES.length, 33, 'catálogo deve ter 11 visuais + 22 editoriais');
+test('THM-R12/THM-R15/TCG-R01: catálogo completo registra os 41 temas nos seis grupos editoriais', () => {
+  assert.equal(STUDY_THEMES.length, 41, 'catálogo deve ter 12 visuais + 29 editoriais');
   for (const [group, expectedIds] of Object.entries(EXPECTED_GROUP_IDS)) {
     const actualIds = STUDY_THEMES.filter((theme) => theme.group === group).map((theme) => theme.id);
     assert.deepEqual(actualIds, expectedIds, `grupo ${group} fora da ordem ou incompleto`);
@@ -105,9 +117,9 @@ test('THM-R12/THM-R15: catálogo completo registra os 33 temas nos seis grupos e
   assert.equal(routine.group, 'rotinas');
 });
 
-test('THM-R12/THM-R13/THM-R14: os 22 temas editoriais são emoji-first, têm kind e mini-diálogos', () => {
+test('THM-R12/THM-R13/THM-R14/TCG-R01: os 29 temas editoriais são emoji-first, têm kind e mini-diálogos', () => {
   const editorialThemes = STUDY_THEMES.filter((theme) => theme.group !== 'visual');
-  assert.equal(editorialThemes.length, 22, 'expansão editorial deve ter 22 temas');
+  assert.equal(editorialThemes.length, 29, 'expansão editorial deve ter 29 temas');
   for (const theme of editorialThemes) {
     assert.equal(theme.assetStatus, 'emoji-first', `${theme.id} deveria ser emoji-first`);
     assert.ok(theme.dialogues && theme.dialogues.length >= 1, `${theme.id} sem mini-diálogo`);
@@ -182,9 +194,12 @@ test('THM-R09: temas generated têm main, sprite e um recorte webp por item na o
 });
 
 
-test('THM-R13: temas visuais usam grupo visual, assets gerados e kind object por default', () => {
+test('THM-R13/TCG-R01: temas visuais usam grupo visual, assets gerados ou emoji-first e kind object por default', () => {
   for (const theme of STUDY_THEMES.filter((entry) => entry.group === 'visual')) {
-    assert.equal(theme.assetStatus, 'generated', `${theme.id} sem assets gerados`);
+    assert.ok(
+      theme.assetStatus === 'generated' || theme.assetStatus === 'emoji-first',
+      `${theme.id} assetStatus inválido para tema visual`,
+    );
     for (const entry of theme.sections.flatMap((themeSection) => themeSection.items)) {
       assert.equal(getThemeItemKind(entry), 'object', `${theme.id}/${entry.en} deveria usar kind object por default`);
     }

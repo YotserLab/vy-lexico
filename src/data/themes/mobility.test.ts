@@ -5,9 +5,10 @@ import type { ThemeItemKind } from '../studyThemes';
 
 const VALID_KINDS: readonly ThemeItemKind[] = ['object', 'action', 'expression'];
 
-test('THM-R12b: lote de mobilidade contém exatamente os 4 ids esperados', () => {
+test('THM-R12b: lote de mobilidade contém exatamente os 5 ids esperados', () => {
   const ids = MOBILITY_THEMES.map((theme) => theme.id);
   assert.deepEqual(ids.sort(), [
+    'aeroporto-aviao',
     'informacoes-direcoes',
     'passeios-parque',
     'transporte-transito',

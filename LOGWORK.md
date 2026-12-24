@@ -200,3 +200,11 @@
 - Correção pós-deploy da feature 011: `public/_redirects` com splat `/* /shell.html 200` tinha precedência sobre TODOS os assets estáticos no Cloudflare Pages e o target `.html` era normalizado para `/shell` com 308 — o site inteiro (home, páginas pré-renderizadas, JS, sitemap) redirecionava para o shell. Substituído pelo mecanismo nativo `dist/404.html` (shell noindex), que o Pages serve apenas quando nenhum arquivo estático casa a rota: rotas internas do SPA (`/estudar`, `/progresso`, `/ajustes`) e URLs desconhecidas carregam o app com status 404; páginas públicas e assets servem seus arquivos. Achado durável: no Pages, `_redirects` vence assets e não tem condicional "se não existir arquivo" — fallback SPA que coexiste com páginas estáticas deve usar 404.html. Os 308 quebrados ficaram cacheados no edge por ~2 min antes de expirar.
 
 - T109 concluída (STD-R15, feature 016-font-scale): preferência `fontScale` adicionada ao `StudyPreferences` (presets `default`/`large`/`xlarge` → 100%/115%/130% no `font-size` do elemento raiz via `applyFontScale` em `src/services/fontScale.ts`, chamado por `useEffect` no `App.tsx` — escala texto e espaçamento rem uniformemente em todas as telas com efeito imediato). Defaults mesclam na carga de snapshots antigos (PER-R11), sem migração explícita. Seção "Aparência → Tamanho da fonte" em `SettingsView.tsx` com seletor segmentado no mesmo padrão dos presets de meta/voz. `vitest` 287/287, `tsc --noEmit` limpo; `check.py finish` → FINISHED (109 tasks, 112 regras).
+
+## 2026-12-24 — Feature 017 theme-catalog-expansion (FINISHED)
+
+- 8 novos temas editoriais: roupas-calcados (visual, emoji-first 12º), aeroporto-aviao (mobilidade), cidade-servicos (consumo), trabalho-moderno (rotinas), falsos-cognatos + numeros-datas-horas + sentimentos-emocoes + small-talk-telefonema (relacoes). Catálogo 33→41 temas.
+- themes.yaml estava no limite de 15 regras base; regras novas foram para o domínio themes-catalog (prefixo TCG). THM-R12 a–e atualizadas com os novos ids.
+- TCG-R02: falsos-cognatos usa note "parece X; não é" em todos os itens.
+- Desvio: falsos-cognatos ganhou 3 itens extras p/ satisfazer THM-R13 (>50% action/expression). practicePrompt segue o padrão EN dos demais temas.
+- themesView.test.tsx e studyThemes.test.ts atualizados (41 temas, grupos [12,8,5,4,3,9]); visualThemes.test.ts criado. 295/295 testes.

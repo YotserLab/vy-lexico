@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 017-theme-catalog-expansion
+status: done
+summary: Expande o catálogo de /temas com 8 novos temas editoriais — falsos cognatos, números/datas/horas, sentimentos, roupas, aeroporto, trabalho moderno, small talk e cidade — distribuídos nos seis grupos existentes.
+adds: [TCG-R01, TCG-R02]
+changes: [THM-R12]
+removes: []
+use_cases: [TCG-UC01]
+tasks: [T110, T111, T112]

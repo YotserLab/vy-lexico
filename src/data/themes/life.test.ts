@@ -9,6 +9,10 @@ const EXPECTED_IDS = [
   'solidariedade-voluntariado',
   'tecnologia-comunicacao',
   'clima-tempo',
+  'falsos-cognatos',
+  'numeros-datas-horas',
+  'sentimentos-emocoes',
+  'small-talk-telefonema',
 ] as const;
 
 const VALID_KINDS: readonly ThemeItemKind[] = ['object', 'action', 'expression'];
@@ -17,8 +21,8 @@ const allItems = (themeIndex: number) =>
   LIFE_THEMES[themeIndex].sections.flatMap((themeSection) => themeSection.items);
 
 describe('life themes editorial batch', () => {
-  // THM-R12e: o grupo Relações e vida prática contém exatamente os cinco ids editoriais do lote.
-  test('THM-R12e: contém exatamente os cinco temas de relações e vida prática', () => {
+  // THM-R12e: o grupo Relações e vida prática contém exatamente os nove ids editoriais do lote.
+  test('THM-R12e: contém exatamente os nove temas de relações e vida prática', () => {
     assert.deepEqual(
       LIFE_THEMES.map((theme) => theme.id),
       EXPECTED_IDS,
@@ -116,6 +120,18 @@ describe('life themes editorial batch', () => {
           assert.ok(line.en.trim(), `${theme.id}/${themeDialogue.id} fala sem inglês`);
           assert.ok(line.pt.trim(), `${theme.id}/${themeDialogue.id} fala sem tradução`);
         }
+      }
+    }
+  });
+
+  // TCG-R02: em falsos cognatos, todo item precisa de note dizendo o que parece em PT vs. o que é.
+  test('TCG-R02: todo item de falsos-cognatos tem note não vazio', () => {
+    const falseFriends = LIFE_THEMES.find((theme) => theme.id === 'falsos-cognatos');
+    assert.ok(falseFriends, 'tema falsos-cognatos ausente');
+
+    for (const themeSection of falseFriends.sections) {
+      for (const entry of themeSection.items) {
+        assert.ok(entry.note?.trim(), `falsos-cognatos/${entry.en} sem note (TCG-R02)`);
       }
     }
   });

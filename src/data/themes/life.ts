@@ -35,7 +35,7 @@ const dialogue = (
   lines: readonly ThemeDialogue['lines'][number][],
 ): ThemeDialogue => ({ id, title, lines });
 
-// THM-R12e/THM-R15: estes cinco temas formam o lote editorial de Relações e vida prática.
+// THM-R12e/THM-R15: estes nove temas formam o lote editorial de Relações e vida prática.
 const lifeTheme = (theme: Omit<StudyTheme, 'group' | 'assetStatus'>): StudyTheme => ({
   ...theme,
   group: 'relacoes',
@@ -272,5 +272,212 @@ export const LIFE_THEMES: readonly StudyTheme[] = [
       ]),
     ],
     practicePrompt: 'Act as an English conversation partner. Start weather small talk with me, compare the weather in different cities, discuss the forecast, and help me change plans because of rain, heat, cold, or storms. Correct my grammar and pronunciation notes after each turn.',
+  }),
+  lifeTheme({
+    id: 'falsos-cognatos',
+    title: 'Falsos cognatos',
+    subtitle: 'Palavras parecidas entre inglês e português que enganam na tradução.',
+    emoji: '⚠️',
+    gradientClass: 'from-purple-500 to-fuchsia-400',
+    sections: [
+      // TCG-R02: todo item carrega note dizendo o que parece em PT vs. o que significa de verdade.
+      section('armadilhas-classicas', 'Armadilhas clássicas', [
+        item('expression', 'actually', 'na verdade', '⚠️', 'parece "atualmente"; não é'),
+        item('action', 'pretend', 'fingir', '🎭', 'parece "pretender"; não é'),
+        item('action', 'push', 'empurrar', '👉', 'parece "puxe"; não é'),
+        item('object', 'parents', 'pais', '👪', 'parece "parentes"; não é'),
+        item('object', 'library', 'biblioteca', '📚', 'parece "livraria"; não é'),
+        item('expression', 'eventually', 'no fim das contas', '🕰️', 'parece "eventualmente" (às vezes); não é'),
+      ]),
+      section('palavras-parecidas', 'Palavras parecidas', [
+        item('object', 'fabric', 'tecido', '🧵', 'parece "fábrica"; não é'),
+        item('object', 'college', 'faculdade', '🎓', 'parece "colégio"; não é'),
+        item('object', 'novel', 'romance literário', '📖', 'parece "novela"; não é'),
+        item('action', 'intend', 'ter intenção', '🎯', 'parece "entender"; não é'),
+        item('object', 'exit', 'saída', '🚪', 'parece "êxito"; não é'),
+        item('object', 'pasta', 'massa', '🍝', 'parece "pasta" (de papel ou de dente); não é'),
+      ]),
+      section('mais-armadilhas', 'Mais armadilhas', [
+        item('object', 'jar', 'pote', '🫙', 'parece "jarro"; não é'),
+        item('expression', 'sensible', 'sensato', '🧠', 'parece "sensível"; não é'),
+        item('action', 'assist', 'ajudar', '🤝', 'parece "assistir" (ver); não é'),
+        item('object', 'data', 'dados', '📊', 'parece "data do calendário"; não é'),
+        item('expression', 'constipated', 'com o intestino preso', '🚽', 'parece "constipado" (resfriado); não é'),
+        item('expression', 'comprehensive', 'abrangente', '🌐', 'parece "compreensivo" (que compreende); não é'),
+        item('expression', 'exquisite', 'requintado', '✨', 'parece "esquisito"; não é'),
+      ]),
+    ],
+    examples: [
+      example('I do not actually live downtown; I live in the suburbs.', 'Na verdade eu não moro no centro; moro no subúrbio.'),
+      example('She pretended to be asleep when I entered the room.', 'Ela fingiu estar dormindo quando entrei no quarto.'),
+      example('Push the door; it does not pull.', 'Empurre a porta; ela não abre puxando.'),
+      example('He eventually apologized for the mistake.', 'No fim das contas, ele se desculpou pelo erro.'),
+    ],
+    dialogues: [
+      // TCG-R02: dois amigos, um confundido por um falso amigo.
+      dialogue('falso-amigo-festa', 'Confusão com falso amigo', [
+        { speaker: 'Bia', en: 'The party was actually really fun!', pt: 'A festa foi, na verdade, muito divertida!' },
+        { speaker: 'Leo', en: 'Wait — you mean the party is happening right now?', pt: 'Espera — quer dizer que a festa está acontecendo agora?' },
+        { speaker: 'Bia', en: 'No! "Actually" means "na verdade", not "atualmente".', pt: 'Não! "Actually" quer dizer "na verdade", não "atualmente".' },
+        { speaker: 'Leo', en: 'Oh! And yesterday a sign told me to push the door.', pt: 'Ah! E ontem uma placa me mandou dar "push" na porta.' },
+        { speaker: 'Bia', en: 'Right — "push" is empurrar, not puxe!', pt: 'Isso — "push" é empurrar, não puxe!' },
+        { speaker: 'Leo', en: 'English is full of false friends. I need to study them.', pt: 'O inglês está cheio de falsos amigos. Preciso estudá-los.' },
+      ]),
+    ],
+    practicePrompt: 'Act as an English teacher who specializes in false friends between English and Portuguese. Quiz me with tricky words like "actually", "pretend", "push" and "library", ask me to translate and use each in a sentence, and correct my mistakes with the real meaning.',
+  }),
+  lifeTheme({
+    id: 'numeros-datas-horas',
+    title: 'Números, datas e horas',
+    subtitle: 'Números, dias, meses, horários e frequência para marcar e combinar compromissos.',
+    emoji: '🔢',
+    gradientClass: 'from-orange-500 to-amber-400',
+    sections: [
+      // THM-R13: expressões de quantidade, calendário e relógio dominam o tema.
+      section('numeros', 'Números e quantidades', [
+        item('object', 'twenty-five', 'vinte e cinco', '🔢'),
+        item('object', 'first', 'primeiro', '🥇'),
+        item('object', 'second', 'segundo', '🥈'),
+        item('expression', 'a couple of', 'alguns, uns poucos', '✌️'),
+        item('expression', 'dozens of', 'dezenas de', '📦'),
+        item('expression', 'half', 'metade', '➗'),
+      ]),
+      section('dias-meses', 'Dias e meses', [
+        item('expression', 'on Monday', 'na segunda-feira', '📅'),
+        item('expression', 'in July', 'em julho', '🗓️'),
+        item('expression', 'at the weekend', 'no fim de semana', '🌴'),
+        item('expression', 'yesterday', 'ontem', '⏪'),
+        item('expression', 'the day after tomorrow', 'depois de amanhã', '⏩'),
+      ]),
+      section('horas-frequencia', 'Horas e frequência', [
+        item('expression', 'half past three', 'três e meia', '🕞'),
+        item('expression', 'quarter to five', 'quinze para as cinco', '🕓'),
+        item('expression', 'at noon', 'ao meio-dia', '🌞'),
+        item('expression', 'every other day', 'dia sim, dia não', '🔁'),
+        item('expression', 'twice a week', 'duas vezes por semana', '2️⃣'),
+        item('expression', 'once a month', 'uma vez por mês', '1️⃣'),
+      ]),
+    ],
+    examples: [
+      example('The meeting is at half past nine.', 'A reunião é às nove e meia.'),
+      example('We play soccer twice a week.', 'Jogamos futebol duas vezes por semana.'),
+      example('Her birthday is in July, on a Monday this year.', 'O aniversário dela é em julho, numa segunda-feira este ano.'),
+      example('I will see you the day after tomorrow.', 'Vejo você depois de amanhã.'),
+    ],
+    dialogues: [
+      // THM-R14: combinar horário e dia em seis falas.
+      dialogue('marcando-aula', 'Marcando um horário', [
+        { speaker: 'Ana', en: 'What time does the class start?', pt: 'A que horas a aula começa?' },
+        { speaker: 'Ben', en: 'At half past three. Can you come?', pt: 'Às três e meia. Você consegue vir?' },
+        { speaker: 'Ana', en: 'Not today. Is there a class at the weekend?', pt: 'Hoje não. Tem aula no fim de semana?' },
+        { speaker: 'Ben', en: 'Yes, on Saturday at noon.', pt: 'Sim, no sábado ao meio-dia.' },
+        { speaker: 'Ana', en: 'Perfect. And how often do you go?', pt: 'Perfeito. E com que frequência você vai?' },
+        { speaker: 'Ben', en: 'Twice a week, every Monday and Thursday.', pt: 'Duas vezes por semana, toda segunda e quinta.' },
+      ]),
+    ],
+    practicePrompt: 'Act as an English conversation partner. Practice scheduling with me: ask about times (half past, quarter to), days and months, and how often I do things (once a week, every other day). Correct my answers and teach more natural ways to say dates and times in English.',
+  }),
+  lifeTheme({
+    id: 'sentimentos-emocoes',
+    title: 'Sentimentos e emoções',
+    subtitle: 'Como nomear e conversar sobre emoções positivas, difíceis e estados do dia a dia.',
+    emoji: '💗',
+    gradientClass: 'from-rose-500 to-pink-400',
+    sections: [
+      // THM-R13: vocabulário de emoções como expressões para falar de si e dos outros.
+      section('emocoes-positivas', 'Emoções positivas', [
+        item('expression', 'happy', 'feliz', '😊'),
+        item('expression', 'excited', 'empolgado', '🤩'),
+        item('expression', 'proud', 'orgulhoso', '🏆'),
+        item('expression', 'grateful', 'grato', '🙏'),
+        item('expression', 'relieved', 'aliviado', '😮‍💨'),
+        item('expression', 'calm', 'calmo', '🧘'),
+      ]),
+      section('emocoes-dificeis', 'Emoções difíceis', [
+        item('expression', 'sad', 'triste', '😢'),
+        item('expression', 'angry', 'bravo', '😠'),
+        item('expression', 'worried', 'preocupado', '😟'),
+        item('expression', 'frustrated', 'frustrado', '😤'),
+        item('expression', 'disappointed', 'decepcionado', '😞'),
+        item('expression', 'embarrassed', 'envergonhado', '🙈'),
+        item('expression', 'lonely', 'sozinho', '🥺'),
+      ]),
+      section('estados-nuances', 'Estados e nuances', [
+        item('expression', 'tired', 'cansado', '😴'),
+        item('expression', 'bored', 'entediado', '🥱'),
+        item('expression', 'confused', 'confuso', '😕'),
+        item('expression', 'surprised', 'surpreso', '😲'),
+        item('expression', 'jealous', 'com ciúmes', '😒'),
+        item('expression', 'homesick', 'com saudade de casa', '🏡'),
+        item('expression', 'nervous', 'nervoso', '😬'),
+      ]),
+    ],
+    examples: [
+      example('I am so proud of you for finishing the course.', 'Estou tão orgulhoso de você por terminar o curso.'),
+      example('She felt relieved when the exam ended.', 'Ela se sentiu aliviada quando a prova terminou.'),
+      example('He gets nervous before speaking in public.', 'Ele fica nervoso antes de falar em público.'),
+      example('I was embarrassed when I forgot her name.', 'Fiquei envergonhado quando esqueci o nome dela.'),
+    ],
+    dialogues: [
+      // THM-R14: amigo perguntando se está tudo bem em seis falas.
+      dialogue('voce-esta-bem', 'Você está bem?', [
+        { speaker: 'Mia', en: 'Hey, are you okay? You seem worried.', pt: 'Ei, você está bem? Você parece preocupado.' },
+        { speaker: 'Dan', en: 'I am a little nervous about my interview today.', pt: 'Estou um pouco nervoso com minha entrevista hoje.' },
+        { speaker: 'Mia', en: 'I understand. Try to stay calm and breathe.', pt: 'Eu entendo. Tente ficar calmo e respirar.' },
+        { speaker: 'Dan', en: 'Thanks. I am also excited — it is a great job.', pt: 'Obrigado. Também estou empolgado — é um ótimo emprego.' },
+        { speaker: 'Mia', en: 'You will do great. I am already proud of you.', pt: 'Você vai se sair muito bem. Já estou orgulhosa de você.' },
+        { speaker: 'Dan', en: 'That makes me feel relieved and grateful.', pt: 'Isso me faz sentir aliviado e grato.' },
+      ]),
+    ],
+    practicePrompt: 'Act as an empathetic English-speaking friend. Ask me how I feel today and why, help me name emotions like excited, frustrated, homesick or relieved, and respond naturally. Correct my sentences and show me more natural ways to express feelings.',
+  }),
+  lifeTheme({
+    id: 'small-talk-telefonema',
+    title: 'Small talk e telefonema',
+    subtitle: 'Cumprimentos, apresentações, conversa fiada e frases para ligações e mensagens.',
+    emoji: '📞',
+    gradientClass: 'from-teal-500 to-cyan-400',
+    sections: [
+      // THM-R13: expressões sociais e de telefonema são o núcleo editorial do tema.
+      section('cumprimentos-papo', 'Cumprimentos e papo', [
+        item('expression', 'How is it going?', 'Como vai? Como estão as coisas?', '👋'),
+        item('expression', 'Long time no see!', 'Quanto tempo sem te ver!', '⏳'),
+        item('expression', 'What have you been up to?', 'O que você tem feito?', '🤔'),
+        item('object', 'small talk', 'conversa fiada', '💬'),
+        item('action', 'catch up', 'colocar o papo em dia', '☕'),
+      ]),
+      section('apresentacoes', 'Apresentações', [
+        item('expression', 'Nice to meet you.', 'Prazer em conhecer você.', '🤝'),
+        item('expression', 'This is my friend, Carla.', 'Esta é minha amiga, Carla.', '🧑‍🤝‍🧑'),
+        item('expression', 'Let me introduce myself.', 'Deixe-me me apresentar.', '🙋'),
+        item('expression', 'I have heard a lot about you.', 'Ouvi falar muito de você.', '👂'),
+      ]),
+      section('telefone-mensagens', 'Telefone e mensagens', [
+        item('expression', 'Speaking.', 'Sou eu. É ele/ela falando.', '📞'),
+        item('expression', 'Can you hear me?', 'Você está me ouvindo?', '🔊'),
+        item('expression', 'I will call you back.', 'Eu te ligo de volta.', '🔁'),
+        item('object', 'bad signal', 'sinal ruim', '📶'),
+        item('action', 'leave a voicemail', 'deixar um recado de voz', '📩'),
+        item('action', 'text me', 'me mandar mensagem', '💬'),
+      ]),
+    ],
+    examples: [
+      example('Long time no see! What have you been up to?', 'Quanto tempo sem te ver! O que você tem feito?'),
+      example('This is Ana speaking. Can you hear me?', 'É a Ana falando. Você está me ouvindo?'),
+      example('The signal is bad; I will call you back later.', 'O sinal está ruim; eu te ligo de volta mais tarde.'),
+      example('He was not home, so I left a voicemail.', 'Ele não estava em casa, então deixei um recado de voz.'),
+    ],
+    dialogues: [
+      // THM-R14: ligação telefônica entre duas pessoas em seis falas.
+      dialogue('ligacao-amiga', 'Ligação para uma amiga', [
+        { speaker: 'Sara', en: 'Hello? Hi, it is Sara. Can you hear me?', pt: 'Alô? Oi, é a Sara. Você está me ouvindo?' },
+        { speaker: 'Rui', en: 'Yes, hi! Long time no see!', pt: 'Sim, oi! Quanto tempo sem te ver!' },
+        { speaker: 'Sara', en: 'What have you been up to lately?', pt: 'O que você tem feito ultimamente?' },
+        { speaker: 'Rui', en: 'Working a lot. Sorry, the signal is bad here.', pt: 'Trabalhando muito. Desculpa, o sinal está ruim aqui.' },
+        { speaker: 'Sara', en: 'No problem. I will text you the address.', pt: 'Sem problema. Vou te mandar o endereço por mensagem.' },
+        { speaker: 'Rui', en: 'Great. Let us catch up properly this weekend.', pt: 'Ótimo. Vamos colocar o papo em dia direito neste fim de semana.' },
+      ]),
+    ],
+    practicePrompt: 'Act as an English-speaking friend calling me on the phone. Start with small talk (how is it going, what have you been up to), include phone situations like bad signal, calling back and leaving a voicemail, and correct my phrasing after each turn.',
   }),
 ];

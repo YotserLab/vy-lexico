@@ -4,12 +4,13 @@ import { CONSUMPTION_THEMES } from './consumption';
 const VALID_KINDS = new Set(['object', 'action', 'expression']);
 
 describe('consumption themes', () => {
-  // THM-R12c: o lote consumo publica exatamente os três temas editoriais previstos.
-  it('contains exactly the three expected theme ids (THM-R12c)', () => {
+  // THM-R12c: o lote consumo publica exatamente os quatro temas editoriais previstos.
+  it('contains exactly the four expected theme ids (THM-R12c)', () => {
     expect(CONSUMPTION_THEMES.map((theme) => theme.id)).toEqual([
       'restaurante-refeicoes',
       'compras-servicos',
       'dinheiro-banco-documentos',
+      'cidade-servicos',
     ]);
   });
 

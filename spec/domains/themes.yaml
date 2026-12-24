@@ -25,13 +25,13 @@ rules:
   THM-R10: Temas com assetStatus emoji-first usam emoji como visual principal sem requisitar recortes; se um recorte de tema generated falhar, o emoji aparece com role img e aria-label do termo sem quebrar áudio nem revelação.
   THM-R11: O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
   THM-R12:
-    summary: O catálogo inclui 22 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.
+    summary: O catálogo inclui 29 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.
     parts:
-      THM-R12a: Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes.
-      THM-R12b: Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem e informacoes-direcoes.
-      THM-R12c: Consumo e serviços inclui restaurante-refeicoes, compras-servicos e dinheiro-banco-documentos.
+      THM-R12a: Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras, academia-esportes e trabalho-moderno.
+      THM-R12b: Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem, informacoes-direcoes e aeroporto-aviao.
+      THM-R12c: Consumo e serviços inclui restaurante-refeicoes, compras-servicos, dinheiro-banco-documentos e cidade-servicos.
       THM-R12d: Saúde e emergências inclui emergencias, hospital-saude e farmacia-remedios.
-      THM-R12e: Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao e clima-tempo.
+      THM-R12e: Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao, clima-tempo, falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema.
   THM-R13: Todo item possui kind object, action ou expression; itens legados sem kind usam object como default, enquanto temas de rotina/situação usam principalmente verbos, frases de ação e expressões práticas EN-PT.
   THM-R14: Cada tema de rotina/situação contém pelo menos um mini-diálogo situacional EN-PT de 4 a 8 falas com pelo menos dois interlocutores, áudio nas falas inglesas e tradução PT-BR revelável.
   THM-R15: O campo group usa visual, rotinas, mobilidade, consumo, saude ou relacoes; hub e menus exibem esses grupos como Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências e Relações e vida prática.

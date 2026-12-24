@@ -51,7 +51,7 @@ const routineTheme = (theme: Omit<StudyTheme, 'group' | 'assetStatus'>): StudyTh
   assetStatus: 'emoji-first',
 });
 
-// THM-R12a/THM-R13/THM-R14: 7 temas de rotinas, cada um com 12+ itens EN-PT em seções
+// THM-R12a/THM-R13/THM-R14: 8 temas de rotinas, cada um com 12+ itens EN-PT em seções
 // significativas, exemplos naturais, mini-diálogo situacional e practicePrompt em inglês.
 export const ROUTINE_THEMES: readonly StudyTheme[] = [
   routineTheme({
@@ -417,5 +417,64 @@ export const ROUTINE_THEMES: readonly StudyTheme[] = [
       ]),
     ],
     practicePrompt: "Act as an English-speaking gym buddy. Chat with me about workouts, sports and healthy habits. Make me describe my exercise routine using at least 8 fitness actions, correct my grammar, and teach one sports expression per exchange.",
+  }),
+  routineTheme({
+    id: 'trabalho-moderno',
+    title: 'Trabalho moderno',
+    subtitle: 'Reuniões online, e-mails e carreira no mundo do trabalho remoto.',
+    emoji: '💻',
+    gradientClass: 'from-indigo-600 to-purple-400',
+    sections: [
+      section('reunioes-chamadas', 'Reuniões e chamadas', [
+        item('schedule a meeting', 'agendar uma reunião', '📅', 'action'),
+        item('join the call', 'entrar na chamada', '🎧', 'action'),
+        item('share my screen', 'compartilhar minha tela', '🖥️', 'action'),
+        item('mute the mic', 'silenciar o microfone', '🔇', 'action'),
+        item('action items', 'itens de ação', '✅', 'object'),
+        item('follow up after the meeting', 'dar retorno depois da reunião', '🔁', 'action'),
+        item('reschedule a meeting', 'remarcar uma reunião', '📆', 'action'),
+        item('Can everyone hear me?', 'Todos conseguem me ouvir?', '🎙️', 'expression'),
+        item("You're on mute", 'você está no mudo', '🔇', 'expression'),
+      ]),
+      section('emails-mensagens', 'E-mails e mensagens', [
+        item('subject line', 'linha de assunto', '✉️', 'object'),
+        item('attachment', 'anexo', '📎', 'object'),
+        item('reply all', 'responder a todos', '↩️', 'action'),
+        item('forward an email', 'encaminhar um e-mail', '➡️', 'action'),
+        item('CC someone', 'colocar alguém em cópia', '📋', 'action'),
+        item('deadline', 'prazo final', '🗓️', 'object', 'a frase meet a deadline já está no tema Trabalho'),
+        item('ASAP', 'o quanto antes', '⚡', 'expression', 'sigla de "as soon as possible"'),
+        item('draft an email', 'rascunhar um e-mail', '✍️', 'action'),
+      ]),
+      section('entrevista-carreira', 'Entrevista e carreira', [
+        item('job interview', 'entrevista de emprego', '💼', 'object'),
+        item('resume', 'currículo', '📄', 'object'),
+        item('position', 'cargo / vaga', '🧑‍💼', 'object'),
+        item('apply for a job', 'candidatar-se a uma vaga', '📨', 'action'),
+        item('get hired', 'ser contratado', '🤝', 'action'),
+        item('promotion', 'promoção', '📈', 'object'),
+        item('performance review', 'avaliação de desempenho', '📊', 'object'),
+        item('remote work', 'trabalho remoto', '🏠', 'object'),
+        item('When can I start?', 'Quando posso começar?', '🚀', 'expression'),
+      ]),
+    ],
+    examples: [
+      example('I muted the mic while my dog barked during the call.', 'Eu silenciei o microfone enquanto meu cachorro latia durante a chamada.'),
+      example('She scheduled a meeting and CCed the whole team.', 'Ela agendou uma reunião e colocou o time todo em cópia.'),
+      example('He updated his resume before the job interview.', 'Ele atualizou o currículo antes da entrevista de emprego.'),
+      example('Please reply all with the action items before the deadline.', 'Por favor responda a todos com os itens de ação antes do prazo.'),
+    ],
+    dialogues: [
+      dialogue('trabalho-moderno-entrevista', 'Entrevista de emprego', [
+        line('Interviewer', 'Thanks for coming today. Can you tell me about your experience?', 'Obrigado por vir hoje. Pode me falar sobre sua experiência?'),
+        line('Candidate', 'Of course. I have worked remotely for three years and led small teams.', 'Claro. Trabalho remotamente há três anos e liderei pequenas equipes.'),
+        line('Interviewer', 'Great. This position requires strong communication on video calls.', 'Ótimo. Esta vaga exige boa comunicação em videochamadas.'),
+        line('Candidate', 'I run our daily stand-up, share my screen and track the action items.', 'Eu conduzo nossa reunião diária, compartilho a tela e acompanho os itens de ação.'),
+        line('Interviewer', 'Nice. We also do a performance review every six months.', 'Legal. Também fazemos avaliação de desempenho a cada seis meses.'),
+        line('Candidate', 'That works for me. When can I start?', 'Funciona para mim. Quando posso começar?'),
+        line('Interviewer', 'We will follow up by email next week.', 'Vamos dar retorno por e-mail na próxima semana.'),
+      ]),
+    ],
+    practicePrompt: "Act as a hiring manager interviewing me for a remote position. Ask interview questions one at a time, then switch to a daily stand-up meeting where I report my tasks. Correct my English after each answer and teach me one workplace expression per turn.",
   }),
 ];

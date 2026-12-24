@@ -14,12 +14,13 @@ const EXPECTED_IDS = [
   'escola-estudo',
   'lazer-brincadeiras',
   'academia-esportes',
+  'trabalho-moderno',
 ] as const;
 
 const VALID_KINDS = new Set(['action', 'expression', 'object']);
 
 describe('ROUTINE_THEMES — THM-R12a (estrutura do lote)', () => {
-  it('contém exatamente os 7 ids editoriais previstos', () => {
+  it('contém exatamente os 8 ids editoriais previstos', () => {
     expect(ROUTINE_THEMES.map((theme) => theme.id)).toEqual([...EXPECTED_IDS]);
   });
 

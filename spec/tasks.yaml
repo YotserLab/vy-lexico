@@ -619,3 +619,21 @@ T109:
   rules: [STD-R15]
   files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/App.tsx, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T110:
+  title: "Relações themes: falsos-cognatos (THM-R17 notes), numeros-datas-horas, sentimentos-emocoes, small-talk-telefonema"
+  story: TCG-UC01
+  rules: [TCG-R01, TCG-R02, THM-R03, THM-R06, THM-R14]
+  files: [src/data/themes/life.ts, src/data/themes/life.test.ts]
+  status: done
+T111:
+  title: "Editorial themes: aeroporto-aviao (mobilidade), cidade-servicos (consumo), trabalho-moderno (rotinas)"
+  story: TCG-UC01
+  rules: [THM-R12, THM-R03, THM-R06, THM-R14]
+  files: [src/data/themes/mobility.ts, src/data/themes/mobility.test.ts, src/data/themes/consumption.ts, src/data/themes/consumption.test.ts, src/data/themes/routines.ts, src/data/themes/routines.test.ts]
+  status: done
+T112:
+  title: "Visual theme roupas-calcados emoji-first (12th visual theme)"
+  story: TCG-UC01
+  rules: [TCG-R01, THM-R03, THM-R06]
+  files: [src/data/themes/visualThemes.ts, src/data/themes/visualThemes.test.ts]
+  status: done

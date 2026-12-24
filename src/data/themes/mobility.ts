@@ -27,7 +27,8 @@ const section = (id: string, title: string, items: readonly ThemeItem[]): ThemeS
 const example = (en: string, pt: string): ThemeExample => ({ en, pt });
 
 // THM-R12b: lote editorial do grupo mobilidade, emoji-first, cobrindo
-// transporte-transito, passeios-parque, viagem-hospedagem e informacoes-direcoes.
+// transporte-transito, passeios-parque, viagem-hospedagem, informacoes-direcoes
+// e aeroporto-aviao.
 export const MOBILITY_THEMES: readonly StudyTheme[] = [
   {
     id: 'transporte-transito',
@@ -249,5 +250,74 @@ export const MOBILITY_THEMES: readonly StudyTheme[] = [
     ],
     practicePrompt:
       'Act as a helpful local in an English-speaking city. I am a tourist who needs directions. Answer my questions in natural English using landmarks, blocks, left/right and distances; then quiz me by asking me to repeat or follow directions on an imaginary map.',
+  },
+  {
+    id: 'aeroporto-aviao',
+    title: 'Aeroporto e avião',
+    subtitle: 'Do balcão de check-in à esteira de bagagem: toda a viagem de avião.',
+    emoji: '✈️',
+    gradientClass: 'from-sky-600 to-slate-400',
+    group: 'mobilidade',
+    assetStatus: 'emoji-first',
+    sections: [
+      section('check-in-bagagem', 'Check-in e bagagem', [
+        objectItem('checked baggage', 'bagagem despachada', '🧳'),
+        objectItem('carry-on bag', 'bagagem de mão', '🎒'),
+        objectItem('check-in counter', 'balcão de check-in', '🛫'),
+        objectItem('window seat', 'assento na janela', '🪟'),
+        action('drop off my bags', 'despachar as malas', '🛄'),
+        expression('I would like an aisle seat', 'eu gostaria de um assento no corredor', '💺'),
+        expression('How many bags can I check?', 'Quantas malas posso despachar?', '⚖️'),
+      ]),
+      section('seguranca-embarque', 'Segurança e embarque', [
+        objectItem('security checkpoint', 'controle de segurança', '🛂'),
+        objectItem('gate', 'portão de embarque', '🚪'),
+        objectItem('departure board', 'painel de partidas', '📋'),
+        action('take off my shoes at security', 'tirar os sapatos na segurança', '👟'),
+        action('line up to board', 'entrar na fila de embarque', '🧍'),
+        expression('The gate has changed', 'o portão de embarque mudou', '🔄'),
+        expression('My connection leaves in thirty minutes', 'minha conexão sai em trinta minutos', '⏱️'),
+      ]),
+      section('no-aviao', 'No avião', [
+        action('fasten your seatbelt', 'afivelar o cinto de segurança', '🔗'),
+        objectItem('overhead bin', 'compartimento de bagagem', '🧳'),
+        objectItem('flight attendant', 'comissário(a) de bordo', '👩‍✈️'),
+        action('take off', 'decolar', '🛫'),
+        action('land', 'pousar', '🛬'),
+        objectItem('turbulence', 'turbulência', '🌬️'),
+        expression('Could I have some water, please?', 'Você poderia me trazer água, por favor?', '🥤'),
+      ]),
+      section('chegada', 'Chegada e imigração', [
+        action('go through immigration', 'passar pela imigração', '🛂'),
+        action('go through customs', 'passar pela alfândega', '🔍'),
+        objectItem('baggage claim', 'esteira de bagagem', '🛄'),
+        action('pick someone up at the airport', 'buscar alguém no aeroporto', '🚗'),
+        expression('Do you have anything to declare?', 'Você tem algo a declarar?', '📦'),
+        action('show my passport', 'apresentar o passaporte', '📘'),
+      ]),
+    ],
+    examples: [
+      example('We dropped off our bags and went straight to the gate.', 'Despachamos as malas e fomos direto para o portão.'),
+      example('The plane took off on time despite the rain.', 'O avião decolou no horário apesar da chuva.'),
+      example('Please fasten your seatbelt — we are expecting turbulence.', 'Por favor afivele o cinto — esperamos turbulência.'),
+      example('She grabbed her suitcase at baggage claim and went through customs.', 'Ela pegou a mala na esteira de bagagem e passou pela alfândega.'),
+    ],
+    dialogues: [
+      {
+        id: 'dialogo-checkin',
+        title: 'No balcão de check-in',
+        lines: [
+          { speaker: 'Agent', en: 'Good morning! Where are you flying today?', pt: 'Bom dia! Para onde você está voando hoje?' },
+          { speaker: 'Passenger', en: 'Good morning. I am flying to New York.', pt: 'Bom dia. Estou voando para Nova York.' },
+          { speaker: 'Agent', en: 'May I see your passport, please?', pt: 'Posso ver seu passaporte, por favor?' },
+          { speaker: 'Passenger', en: 'Here you go. Can I get a window seat?', pt: 'Aqui está. Posso ficar com um assento na janela?' },
+          { speaker: 'Agent', en: 'Of course. How many bags are you checking?', pt: 'Claro. Quantas malas você vai despachar?' },
+          { speaker: 'Passenger', en: 'Just this one. The other is my carry-on bag.', pt: 'Só esta. A outra é minha bagagem de mão.' },
+          { speaker: 'Agent', en: 'Perfect. Your flight boards at gate twelve. Have a nice trip!', pt: 'Perfeito. Seu voo embarca no portão doze. Boa viagem!' },
+        ],
+      },
+    ],
+    practicePrompt:
+      'Act as an airline check-in agent at a busy airport. Role-play the whole airport experience in English: checking bags, choosing a seat, going through security, finding the gate, boarding and arrival procedures. Correct my English gently after each reply and teach me one useful travel phrase per turn.',
   },
 ];
