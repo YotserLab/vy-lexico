@@ -212,3 +212,11 @@
 - T115 done (TAG-R04/R05/R06): sessionBuilder filtra só `new_today` por `domainFocus` (revisões/reforços/fila manual globais); select "Filtrar por domínio" no DictionaryView compõe com busca/nível e mostra labels de tag nos metadados da linha; select "Foco de domínio" em Ajustes → `onUpdatePreferences({domainFocus})`. Testes TAG-R04/R05/R06 em sessionBuilder.test.ts e lexiconViews.test.tsx; makeCatalog do teste ficou fiel (getByLevel/getByDomain reais). vitest 64/64 nos arquivos-alvo, tsc limpo.
 - T114 done (agentes por nível): 1.058 wordIds tagueados — basic 215 (business 65, academic 57, medical 53, tech 27, legal 13), intermediate 405 (academic 119, business 102, medical 81, legal 80, tech 29), advanced 438 (academic 155, legal 104, medical 98, business 57, tech 24). 0 órfãs; cobertura esparsa ~13% do léxico por decisão editorial (só associação clara).
 - 018-domain-tags FINISHED: TAG-R01–R06. Decisão: dicionário permanece em dados raw gerados (diffável/extensível) — migração SQLite rejeitada (read-only não precisa de índices/transações; join sync é instantâneo).
+
+## 2026-12-24 — feature 019: domainFocus multi-seleção + menu mobile
+
+- TAG-R05/R06 alteradas: domainFocus vira lista de domínios (vazia = todos); união de tags no filtro de palavras novas; revisões globais preservadas.
+- Migração transparente: `normalizeDomainFocus` converte 'all'/string legado; aplicada no load SQLite e no importJson.
+- UI Ajustes: select → chips toggle (aria-pressed) no padrão dos presets de meta diária.
+- Menu hambúrguer: itens viraram cartões com borda, ícone lucide e chevron — antes pareciam texto solto.
+- 304 testes, tsc limpo, FINISHED (116 tasks, 120 regras).

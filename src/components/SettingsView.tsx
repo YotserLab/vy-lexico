@@ -8,7 +8,6 @@ import { DOMAIN_TAGS } from '../data/tags/domainTags';
 import {
   DIFFICULTY_LABELS,
   DifficultyLevel,
-  DomainTagId,
   StudyPreferences,
 } from '../domain/types';
 import { useAuthState } from '../hooks/useAuth';
@@ -325,34 +324,49 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             </select>
           </div>
 
-          {/* TAG-R06: foco de domínio persistido com as preferências; revisões seguem globais (TAG-R05) */}
+          {/* TAG-R06: foco de domínio multi-seleção persistido com as preferências; revisões seguem globais (TAG-R05) */}
           <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-sm font-medium text-slate-900">
                 Foco de domínio
               </p>
               <p className="text-xs text-slate-500">
-                Palavras novas só de um contexto (TI, jurídico…); revisões
-                continuam globais.
+                Palavras novas só dos contextos marcados (TI, jurídico…);
+                nenhum marcado = todos. Revisões continuam globais.
               </p>
             </div>
-            <select
-              value={preferences.domainFocus}
-              onChange={(e) =>
-                onUpdatePreferences({
-                  domainFocus: e.target.value as DomainTagId | 'all',
-                })
-              }
+            <div
+              role="group"
               aria-label="Foco de domínio das palavras novas"
-              className="h-10 rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+              className="flex w-fit max-w-xs flex-wrap items-center gap-1 rounded-lg bg-slate-100 p-1"
             >
-              <option value="all">Todos os domínios</option>
-              {DOMAIN_TAGS.map((tag) => (
-                <option key={tag.id} value={tag.id}>
-                  {tag.label}
-                </option>
-              ))}
-            </select>
+              {DOMAIN_TAGS.map((tag) => {
+                const active = preferences.domainFocus.includes(tag.id);
+                return (
+                  <button
+                    key={tag.id}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() =>
+                      onUpdatePreferences({
+                        domainFocus: active
+                          ? preferences.domainFocus.filter(
+                              (id) => id !== tag.id,
+                            )
+                          : [...preferences.domainFocus, tag.id],
+                      })
+                    }
+                    className={`cursor-pointer rounded-md px-2.5 py-2 text-xs font-medium transition-colors ${
+                      active
+                        ? 'bg-white text-slate-900 shadow-xs'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {tag.label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between">

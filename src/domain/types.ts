@@ -95,8 +95,8 @@ export interface StudyPreferences {
   readonly ttsVoice: EdgeTtsVoiceId;
   readonly ttsRate: number;
   readonly fontScale: FontScale;
-  // TAG-R05: foco de domínio das palavras novas; 'all' não restringe
-  readonly domainFocus: DomainTagId | 'all';
+  // TAG-R05: foco de domínio das palavras novas; lista vazia não restringe
+  readonly domainFocus: readonly DomainTagId[];
 }
 
 export interface DailyActivityLog {

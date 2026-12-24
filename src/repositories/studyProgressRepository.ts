@@ -14,6 +14,7 @@ import {
   DEFAULT_TTS_RATE,
 } from '../../shared/edgeTtsCore';
 import { IBinaryBlobStore, sqliteBlobStore } from './indexedDbBlobStore';
+import { normalizeDomainFocus } from '../data/tags/domainTags';
 
 export const STORE_VERSION = 3;
 const LEGACY_LOCAL_STORAGE_KEY = 'lexico_en_pt_progress_v1';
@@ -30,7 +31,7 @@ export const DEFAULT_PREFERENCES: StudyPreferences = {
   ttsVoice: DEFAULT_EDGE_VOICE,
   ttsRate: DEFAULT_TTS_RATE,
   fontScale: 'default',
-  domainFocus: 'all',
+  domainFocus: [],
 };
 
 export function createEmptySnapshot(): StudyStoreSnapshot {
@@ -200,6 +201,7 @@ function normalizeSnapshot(candidate: unknown): StudyStoreSnapshot {
     preferences: {
       ...DEFAULT_PREFERENCES,
       ...rawPrefs,
+      domainFocus: normalizeDomainFocus(rawPrefs.domainFocus),
     },
     streakDays: Math.max(0, Number(obj.streakDays ?? 0)),
     lastStudyDate:
@@ -365,9 +367,11 @@ export class SqliteWasmProgressRepository
     const rawPrefs = meta.get('preferences');
     if (rawPrefs) {
       try {
+        const stored = JSON.parse(rawPrefs) as Partial<StudyPreferences>;
         preferences = {
           ...DEFAULT_PREFERENCES,
-          ...(JSON.parse(rawPrefs) as Partial<StudyPreferences>),
+          ...stored,
+          domainFocus: normalizeDomainFocus(stored.domainFocus),
         };
       } catch {
         preferences = { ...DEFAULT_PREFERENCES };

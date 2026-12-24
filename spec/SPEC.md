@@ -268,17 +268,18 @@
 - `TAG-R02` As atribuições vivem em arquivo de dados gerado no formato wordId|tag[,tag...] cobrindo apenas wordIds existentes no catálogo; uma palavra pode ter várias tags e entradas sem linha no arquivo não têm domínio.
 - `TAG-R03` O catálogo junta as tags por wordId na entrada (entry.tags) e expõe listagem por domínio, reutilizando o mesmo padrão de join do enriquecimento.
 - `TAG-R04` O dicionário oferece filtro por domínio que exibe somente entradas com a tag escolhida, combinável com a busca textual e o filtro de nível existentes.
-- `TAG-R05` A preferência domainFocus (all ou um domínio) restringe as palavras novas da sessão de estudo às entradas com a tag; revisões já agendadas permanecem globais e não são suprimidas pelo filtro.
-- `TAG-R06` O seletor de foco por domínio aparece nos Ajustes com rótulos PT-BR e persiste com as demais preferências (default all).
+- `TAG-R05` A preferência domainFocus (lista de domínios; vazia equivale a todos) restringe as palavras novas da sessão de estudo às entradas com qualquer uma das tags selecionadas; revisões já agendadas permanecem globais e não são suprimidas pelo filtro.
+- `TAG-R06` O seletor de foco por domínio nos Ajustes permite marcar vários domínios com rótulos PT-BR e persiste com as demais preferências (default = todos).
 
 **Stories:**
 - `TAG-UC01` [P1] Estudante filtra o dicionário por domínio profissional e vê só palavras daquela área (TAG-R01, TAG-R04)
   - Given o dicionário aberto, when o estudante escolhe o domínio tech, then a lista mostra apenas entradas com a tag tech em qualquer nível
   - Given o filtro de domínio ativo, when o estudante também digita na busca, then a busca aplica sobre o subconjunto do domínio
-- `TAG-UC02` [P1] Estudante define foco de domínio nos Ajustes e as palavras novas da sessão vêm só daquele contexto (TAG-R05, TAG-R06)
-  - Given domainFocus tech salvo, when a sessão monta palavras novas, then todas têm a tag tech
-  - Given domainFocus tech e revisões agendadas de outros domínios, when a sessão abre, then as revisões vencidas aparecem normalmente
-  - Given domainFocus all, when a sessão monta palavras novas, then o domínio não restringe a seleção
+- `TAG-UC02` [P1] Estudante marca um ou mais domínios de foco nos Ajustes e as palavras novas da sessão vêm só desses contextos (TAG-R05, TAG-R06)
+  - Given domainFocus [tech] salvo, when a sessão monta palavras novas, then todas têm a tag tech
+  - Given domainFocus [tech, legal] salvo, when a sessão monta palavras novas, then cada nova palavra tem tech ou legal
+  - Given domainFocus [tech] e revisões agendadas de outros domínios, when a sessão abre, then as revisões vencidas aparecem normalmente
+  - Given domainFocus vazio, when a sessão monta palavras novas, then o domínio não restringe a seleção
 
 ## seo (SEO) - Descoberta pública do app com páginas estáticas indexáveis, metadados por rota, imagens sociais e cobertura escalável do dicionário.
 - **PublicRoute**: path, title, description, canonicalUrl, ogImage, robotsPolicy, inSitemap
@@ -463,6 +464,7 @@
 - [x] `T113` DomainTag model, generated tags file parser and catalog join (entry.tags, getByDomain) (TAG-UC01, P1) **MVP**
 - [x] `T114` Tag attribution: agents classify 8.312 lexicon entries into the 5 domains (sparse coverage) (TAG-UC01, P1) **MVP**
 - [x] `T115` Domain filter in DictionaryView and domainFocus preference in Settings + sessionBuilder filtering (TAG-UC02, P1) **MVP**
+- [x] `T116` Multi-select domainFocus: preference as domain list, sessionBuilder union filter, Settings toggle UI (TAG-UC02, P1) **MVP**
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
 - [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
@@ -565,6 +567,7 @@
 - `016-font-scale` [done] Preferência fontScale em Ajustes com presets (default 100%, large 115%, xlarge 130%) aplicados ao font-size raiz para texto maior no mobile, com efeito imediato e persistida com as demais preferências. (adds: STD-R15; changes: PER-R11)
 - `017-theme-catalog-expansion` [done] Expande o catálogo de /temas com 8 novos temas editoriais — falsos cognatos, números/datas/horas, sentimentos, roupas, aeroporto, trabalho moderno, small talk e cidade — distribuídos nos seis grupos existentes. (adds: TCG-R01, TCG-R02; changes: THM-R12)
 - `018-domain-tags` [done] Domínios temáticos (tech/legal/business/medical/academic) marcados por wordId em arquivo de dados gerado, com filtro no dicionário e foco de domínio nas palavras novas da sessão de estudo. (adds: TAG-R01, TAG-R02, TAG-R03, TAG-R04, TAG-R05, TAG-R06)
+- `019-domain-focus-multi` [done] domainFocus passa de seleção única para multi-seleção de domínios (lista; vazia = todos) nos Ajustes e no filtro de palavras novas da sessão. (changes: TAG-R05, TAG-R06)
 
 ---
 Gate status: OK

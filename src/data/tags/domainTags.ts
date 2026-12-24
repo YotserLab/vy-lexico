@@ -50,3 +50,19 @@ export function parseDomainTags(raw: string): Map<string, readonly DomainTagId[]
   }
   return map;
 }
+
+// TAG-R06: normaliza valores salvos ('all', string única ou lista) para a lista
+// de domínios; legado 'all' e entradas inválidas viram lista vazia (= todos)
+export function normalizeDomainFocus(value: unknown): DomainTagId[] {
+  if (Array.isArray(value)) {
+    return [
+      ...new Set(
+        value.filter((token): token is DomainTagId => VALID_TAGS.has(String(token))),
+      ),
+    ];
+  }
+  if (typeof value === 'string' && VALID_TAGS.has(value)) {
+    return [value as DomainTagId];
+  }
+  return [];
+}

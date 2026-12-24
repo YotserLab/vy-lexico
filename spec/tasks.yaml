@@ -655,3 +655,9 @@ T115:
   rules: [TAG-R04, TAG-R05, TAG-R06]
   files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/services/sessionBuilder.ts, src/services/sessionBuilder.test.ts, src/components/DictionaryView.tsx, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T116:
+  title: "Multi-select domainFocus: preference as domain list, sessionBuilder union filter, Settings toggle UI"
+  story: TAG-UC02
+  rules: [TAG-R05, TAG-R06]
+  files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/services/sessionBuilder.ts, src/services/sessionBuilder.test.ts, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
+  status: done

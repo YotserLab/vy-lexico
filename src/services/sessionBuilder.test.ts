@@ -83,7 +83,7 @@ function snapshot(partial: Partial<StudyStoreSnapshot> = {}): StudyStoreSnapshot
       ttsVoice: 'en-US-AvaMultilingualNeural',
       ttsRate: 0.95,
       fontScale: 'default',
-      domainFocus: 'all',
+      domainFocus: [],
     },
     streakDays: 0,
     lastStudyDate: null,
@@ -250,7 +250,7 @@ test('TAG-R05: domainFocus restringe as palavras novas às entradas com a tag', 
     taggedEntry('multi', 'basic', ['legal', 'tech']),
   ];
   const snap = snapshot({
-    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+    preferences: { ...snapshot().preferences, domainFocus: ['tech'] },
   });
   const queue = build(entries, snap);
   const newOnes = queue.filter((i) => i.queueType === 'new_today');
@@ -265,6 +265,23 @@ test('TAG-R05: domainFocus restringe as palavras novas às entradas com a tag', 
   );
 });
 
+test('TAG-R05: domainFocus com vários domínios aceita qualquer tag marcada (união)', () => {
+  const entries = [
+    ...Array.from({ length: 6 }, (_, i) => entry(`plain${i}`, 'basic')),
+    taggedEntry('tech1', 'basic', ['tech']),
+    taggedEntry('legal1', 'basic', ['legal']),
+    taggedEntry('med1', 'basic', ['medical']),
+    taggedEntry('multi', 'basic', ['business', 'medical']),
+  ];
+  const snap = snapshot({
+    preferences: { ...snapshot().preferences, domainFocus: ['tech', 'legal'] },
+  });
+  const newIds = build(entries, snap)
+    .filter((i) => i.queueType === 'new_today')
+    .map((i) => i.entry.id);
+  assert.deepEqual(newIds.sort(), ['legal1', 'tech1'], 'só união tech+legal entra');
+});
+
 test('TAG-R05: revisões agendadas e reforços de outros domínios permanecem globais', () => {
   const entries = [
     taggedEntry('tech1', 'basic', ['tech']),
@@ -273,7 +290,7 @@ test('TAG-R05: revisões agendadas e reforços de outros domínios permanecem gl
     entry('dueplain', 'basic'),
   ];
   const snap = snapshot({
-    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+    preferences: { ...snapshot().preferences, domainFocus: ['tech'] },
     records: {
       duelegal: memRecord('duelegal'),
       dueplain: memRecord('dueplain'),
@@ -308,16 +325,16 @@ test('TAG-R05: revisões agendadas e reforços de outros domínios permanecem gl
   assert.ok(newOnes.some((i) => i.entry.id === 'tech1'));
 });
 
-test('TAG-R05: domainFocus all mantém a seleção de novas sem filtro de domínio', () => {
+test('TAG-R05: domainFocus vazio mantém a seleção de novas sem filtro de domínio', () => {
   const entries = [
     ...Array.from({ length: 6 }, (_, i) => entry(`plain${i}`, 'basic')),
     taggedEntry('tech1', 'basic', ['tech']),
   ];
   const snapAll = snapshot({
-    preferences: { ...snapshot().preferences, domainFocus: 'all' },
+    preferences: { ...snapshot().preferences, domainFocus: [] },
   });
   const snapTech = snapshot({
-    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+    preferences: { ...snapshot().preferences, domainFocus: ['tech'] },
   });
   const allNew = build(entries, snapAll).filter(
     (i) => i.queueType === 'new_today',
@@ -325,7 +342,7 @@ test('TAG-R05: domainFocus all mantém a seleção de novas sem filtro de domín
   const techNew = build(entries, snapTech).filter(
     (i) => i.queueType === 'new_today',
   );
-  assert.equal(allNew.length, 5, 'all não reduz o pool de novas');
+  assert.equal(allNew.length, 5, 'lista vazia não reduz o pool de novas');
   assert.equal(techNew.length, 1, 'foco reduz o pool às marcadas');
   assert.equal(techNew[0].entry.id, 'tech1');
 });

@@ -1,5 +1,17 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import {
+  BookOpen,
+  ChevronDown,
+  ChevronRight,
+  GraduationCap,
+  History,
+  Menu,
+  Palette,
+  Settings,
+  TrendingUp,
+  X,
+} from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { PWAInstallButton } from './PWAInstallButton';
 import { countThemeItems, STUDY_THEMES, THEME_GROUPS } from '../data/studyThemes';
 import type { StudyTheme, ThemeGroupId } from '../data/studyThemes';
@@ -30,13 +42,13 @@ interface TopBarProps {
   readonly onNavigateTheme: (themeId: string | null) => void;
 }
 
-const NAV_ITEMS: readonly { id: AppView; label: string }[] = [
-  { id: 'study', label: 'Estudar' },
-  { id: 'dictionary', label: 'Dicionário' },
-  { id: 'retention', label: 'Progresso' },
-  { id: 'past-verbs', label: 'Verbos' },
-  { id: 'themes', label: 'Temas' },
-  { id: 'settings', label: 'Ajustes' },
+const NAV_ITEMS: readonly { id: AppView; label: string; icon: LucideIcon }[] = [
+  { id: 'study', label: 'Estudar', icon: GraduationCap },
+  { id: 'dictionary', label: 'Dicionário', icon: BookOpen },
+  { id: 'retention', label: 'Progresso', icon: TrendingUp },
+  { id: 'past-verbs', label: 'Verbos', icon: History },
+  { id: 'themes', label: 'Temas', icon: Palette },
+  { id: 'settings', label: 'Ajustes', icon: Settings },
 ];
 
 export const TopBar: React.FC<TopBarProps> = ({
@@ -108,12 +120,16 @@ export const TopBar: React.FC<TopBarProps> = ({
         : 'text-slate-600 hover:text-slate-900'
     }`;
 
+  // Itens mobile em cartões com ícone + chevron: leem como menu, não como texto solto
   const mobileItemClass = (isActive: boolean) =>
-    `cursor-pointer rounded-xl px-4 py-3 text-left text-sm font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
+    `flex cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81] ${
       isActive
-        ? 'bg-blue-50 text-[#0F4C81]'
-        : 'text-slate-700 hover:bg-slate-50 hover:text-slate-950'
+        ? 'border-[#0F4C81]/40 bg-blue-50 text-[#0F4C81]'
+        : 'border-slate-200 bg-slate-50/60 text-slate-700 hover:border-slate-300 hover:bg-slate-100 hover:text-slate-950'
     }`;
+
+  const mobileIconClass = (isActive: boolean) =>
+    `h-5 w-5 shrink-0 ${isActive ? 'text-[#0F4C81]' : 'text-slate-400'}`;
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
@@ -267,9 +283,10 @@ export const TopBar: React.FC<TopBarProps> = ({
                       aria-label={mobileThemesOpen ? 'Recolher lista de temas' : 'Expandir lista de temas'}
                       aria-expanded={mobileThemesOpen}
                       aria-controls="mobile-themes-list"
-                      className={`${mobileItemClass(isActive)} flex w-full items-center justify-between gap-3`}
+                      className={`${mobileItemClass(isActive)} w-full`}
                     >
-                      <span>{item.label}</span>
+                      <item.icon className={mobileIconClass(isActive)} aria-hidden="true" />
+                      <span className="flex-1">{item.label}</span>
                       <ChevronDown
                         className={`h-4 w-4 transition-transform ${mobileThemesOpen ? 'rotate-180' : ''}`}
                         aria-hidden="true"
@@ -332,7 +349,12 @@ export const TopBar: React.FC<TopBarProps> = ({
                   onClick={() => navigate(item.id)}
                   className={mobileItemClass(isActive)}
                 >
-                  {item.label}
+                  <item.icon className={mobileIconClass(isActive)} aria-hidden="true" />
+                  <span className="flex-1">{item.label}</span>
+                  <ChevronRight
+                    className={`h-4 w-4 shrink-0 ${isActive ? 'text-[#0F4C81]' : 'text-slate-300'}`}
+                    aria-hidden="true"
+                  />
                 </button>
               );
             })}

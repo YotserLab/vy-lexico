@@ -765,11 +765,9 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
     }),
   );
 
-  const select = view.getByLabelText(
-    'Foco de domínio das palavras novas',
-  ) as HTMLSelectElement;
-  assert.equal(select.value, 'all', 'padrão é todos os domínios');
-  assert.ok(select.textContent?.includes('Todos os domínios'));
+  const group = view.getByLabelText('Foco de domínio das palavras novas');
+  const buttons = group.querySelectorAll('button');
+  assert.equal(buttons.length, 5, 'um chip por domínio');
   for (const label of [
     'Tecnologia e TI',
     'Jurídico',
@@ -777,9 +775,20 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
     'Saúde e medicina',
     'Acadêmico',
   ]) {
-    assert.ok(select.textContent?.includes(label), `opção ${label} presente`);
+    const chip = Array.from(buttons).find((b) =>
+      b.textContent?.includes(label),
+    );
+    assert.ok(chip, `chip ${label} presente`);
+    assert.equal(
+      chip.getAttribute('aria-pressed'),
+      'false',
+      `chip ${label} desmarcado por padrão (vazio = todos)`,
+    );
   }
 
-  fireEvent.change(select, { target: { value: 'legal' } });
-  assert.deepEqual(calls, [{ domainFocus: 'legal' }]);
+  const legal = Array.from(buttons).find((b) =>
+    b.textContent?.includes('Jurídico'),
+  )!;
+  fireEvent.click(legal);
+  assert.deepEqual(calls, [{ domainFocus: ['legal'] }]);
 });

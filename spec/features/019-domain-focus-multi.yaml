@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 019-domain-focus-multi
+status: done
+summary: domainFocus passa de seleção única para multi-seleção de domínios (lista; vazia = todos) nos Ajustes e no filtro de palavras novas da sessão.
+adds: []
+changes: [TAG-R05, TAG-R06]
+removes: []
+use_cases: [TAG-UC02]
+tasks: [T116]

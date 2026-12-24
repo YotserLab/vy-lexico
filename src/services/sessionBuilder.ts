@@ -169,9 +169,11 @@ export function buildRandomizedSessionQueue(
     // vencidas, reforços e a fila manual (seções 1–3) permanecem globais
     const domainFocus = snapshot.preferences.domainFocus;
     const focusedPool =
-      domainFocus === 'all'
+      domainFocus.length === 0
         ? pool
-        : pool.filter((entry) => entry.tags?.includes(domainFocus));
+        : pool.filter((entry) =>
+            entry.tags?.some((tag) => domainFocus.includes(tag)),
+          );
 
     const unstudiedPool = focusedPool.filter(
       (entry) => !snapshot.records[entry.id] && !includedIds.has(entry.id),
