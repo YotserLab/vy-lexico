@@ -45,6 +45,12 @@ const SettingsView = lazy(() =>
     default: m.SettingsView,
   })),
 );
+const PrivacyView = lazy(() =>
+  import('./components/LegalView').then((m) => ({ default: m.PrivacyView })),
+);
+const TermsView = lazy(() =>
+  import('./components/LegalView').then((m) => ({ default: m.TermsView })),
+);
 
 // SEO-R02/SEO-R09: áreas internas e rotas desconhecidas marcam noindex no cliente;
 // o HTML inicial já sai noindex do shell estático
@@ -230,6 +236,10 @@ export default function App() {
               <ThemesView activeThemeId={activeThemeId} onOpenTheme={navigateToTheme} />
             )}
 
+            {activeView === 'privacy' && <PrivacyView />}
+
+            {activeView === 'terms' && <TermsView />}
+
             {activeView === 'settings' && (
               <SettingsView
                 preferences={engine.snapshot.preferences}
@@ -255,6 +265,28 @@ export default function App() {
             VY Lexico v{appVersion} · Dicionário EN–PT (
             {engine.catalog.stats.total.toLocaleString('pt-BR')} palavras em 3
             níveis)
+          </span>
+          <span className="flex items-center gap-4">
+            <a
+              href="/privacidade"
+              onClick={(e) => {
+                e.preventDefault();
+                navigateToView('privacy');
+              }}
+              className="hover:text-slate-700"
+            >
+              Privacidade
+            </a>
+            <a
+              href="/termos"
+              onClick={(e) => {
+                e.preventDefault();
+                navigateToView('terms');
+              }}
+              className="hover:text-slate-700"
+            >
+              Termos
+            </a>
           </span>
         </div>
       </footer>

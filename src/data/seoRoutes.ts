@@ -28,7 +28,9 @@ export type PublicRouteKind =
   | 'past-verbs'
   | 'dictionary'
   | 'dictionary-level'
-  | 'dictionary-letter';
+  | 'dictionary-letter'
+  | 'privacy'
+  | 'terms';
 
 export interface SeoRoute {
   readonly path: string;
@@ -178,6 +180,20 @@ export function buildPublicRouteInventory(
       title: 'Verbos no passado em inglês — VY Lexico',
       description:
         'Guia dos verbos no passado em inglês: regulares com -ed e os irregulares mais usados, com exemplos EN–PT.',
+    },
+    {
+      path: '/privacidade',
+      kind: 'privacy',
+      title: 'Política de Privacidade — VY Lexico',
+      description:
+        'Como o VY Lexico trata seus dados: progresso no dispositivo, login Google opcional e sincronização no seu Drive.',
+    },
+    {
+      path: '/termos',
+      kind: 'terms',
+      title: 'Termos de Uso — VY Lexico',
+      description:
+        'Termos de uso do VY Lexico: app gratuito de estudo de vocabulário inglês-português, sem garantias.',
     },
   ];
 

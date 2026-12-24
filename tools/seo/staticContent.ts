@@ -278,6 +278,15 @@ export interface StaticContentContext {
   readonly dictionaryEntries?: readonly DictionaryEntry[];
 }
 
+function legalContent(title: string, sections: readonly [string, string][]): string {
+  return `${navHeader()}<h1 style="${STYLE.h1}">${escapeHtml(title)}</h1>${sections
+    .map(
+      ([h2, body]) =>
+        `<h2 style="${STYLE.h2}">${escapeHtml(h2)}</h2><p style="${STYLE.lead}">${escapeHtml(body)}</p>`,
+    )
+    .join('')}`;
+}
+
 // SEO-R01/SEO-R10: corpo legível sem JS por tipo de rota pública
 export function fallbackContentFor(
   route: SeoRoute,
@@ -294,6 +303,24 @@ export function fallbackContentFor(
     }
     case 'past-verbs':
       return pastVerbsContent();
+    case 'privacy':
+      return legalContent('Política de Privacidade', [
+        ['O que o app guarda', 'Seu progresso de estudo fica salvo apenas no seu dispositivo, em banco local (SQLite WebAssembly + IndexedDB). Nada disso é enviado a servidores nossos.'],
+        ['Login com Google (opcional)', 'O login serve para liberar a voz neural de pronúncia. Recebemos e-mail e nome apenas para criar um cookie de sessão válido por até 30 dias.'],
+        ['Sincronização com Google Drive (opcional)', 'Se ativada, o app grava uma cópia do progresso num arquivo oculto na pasta de dados de aplicativo do seu próprio Google Drive (escopo drive.appdata), sem acesso aos seus arquivos.'],
+        ['Pronúncia (TTS)', 'O texto das palavras é enviado à API de voz da Microsoft Edge por uma função do site; os áudios ficam em cache no seu dispositivo.'],
+        ['O que o app não faz', 'Sem analytics, rastreadores, cookies de terceiros ou publicidade. Nenhum dado é vendido ou compartilhado.'],
+        ['Retenção e exclusão', 'Apague o progresso em Ajustes → Apagar todo o progresso ou limpando os dados do site. O arquivo do Drive pode ser removido na sua conta Google.'],
+        ['Contato', 'veritasyotser@gmail.com'],
+      ]);
+    case 'terms':
+      return legalContent('Termos de Uso', [
+        ['O serviço', 'App gratuito de estudo de vocabulário inglês-português, oferecido como está, sem garantias.'],
+        ['Uso permitido', 'Uso pessoal e não comercial. O login Google é opcional e libera recursos específicos.'],
+        ['Conteúdo', 'Dicionário, temas e exemplos são curadoria editorial própria para fins educacionais, podendo conter imprecisões.'],
+        ['Serviços de terceiros', 'O app depende de Google (login/Drive) e Microsoft (voz neural), regidos pelos próprios termos.'],
+        ['Mudanças e contato', 'Os termos podem ser atualizados; a versão vigente fica nesta página. Contato: veritasyotser@gmail.com.'],
+      ]);
     case 'dictionary':
       return dictionaryHubContent(context.indexLetters);
     case 'dictionary-level': {

@@ -8,6 +8,8 @@ export type AppView =
   | 'past-verbs'
   | 'themes'
   | 'settings'
+  | 'privacy'
+  | 'terms'
   | 'notfound';
 
 export interface AppRouteState {
@@ -25,6 +27,8 @@ const PATH_BY_VIEW: Partial<Record<AppView, string>> = {
   'past-verbs': '/verbos-passado',
   themes: '/temas',
   settings: '/ajustes',
+  privacy: '/privacidade',
+  terms: '/termos',
 };
 
 export function pathForView(view: AppView): string {
