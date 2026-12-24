@@ -172,6 +172,14 @@ function loadGoogleIdentityServices(): Promise<GoogleAccountsId> {
   return gsiPromise;
 }
 
+// SYN-R04: consumidores fora do fluxo de login (driveSync) garantem o script GIS
+export function ensureGoogleScriptLoaded(): Promise<void> {
+  const accounts = (globalThis as { google?: { accounts?: unknown } }).google
+    ?.accounts;
+  if (accounts) return Promise.resolve();
+  return loadGoogleIdentityServices().then(() => undefined);
+}
+
 // AUT-R01: botão oficial do Google renderizado dentro do container dado
 export async function renderGoogleSignInButton(
   container: HTMLElement,

@@ -697,7 +697,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     : 'Inativa — ative para copiar o progresso ao seu Drive.'
                   : 'Entre com Google para sincronizar entre dispositivos.'}
               </p>
-              {driveSync.lastError && driveSync.enabled ? (
+              {driveSync.lastError ? (
                 <p className="mt-1 text-xs text-amber-700">
                   Última tentativa falhou: {driveSync.lastError}
                 </p>

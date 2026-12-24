@@ -11,7 +11,7 @@
  * save; remoto mais novo substitui o local, mais antigo nunca sobrescreve.
  */
 
-import { isAuthenticated } from './authService';
+import { ensureGoogleScriptLoaded, isAuthenticated } from './authService';
 
 const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const DRIVE_FILES_URL = 'https://www.googleapis.com/drive/v3/files';
@@ -58,6 +58,7 @@ interface GoogleOauth2 {
     client_id: string;
     scope: string;
     callback: (response: TokenResponse) => void;
+    error_callback?: (error: { type?: string; message?: string }) => void;
   }): TokenClient;
 }
 
@@ -166,7 +167,9 @@ function getClientId(): string {
 }
 
 // SYN-R04: consentimento na primeira vez (prompt visível); renovação silenciosa depois
-function requestToken(prompt: '' | 'consent'): Promise<string> {
+async function requestToken(prompt: '' | 'consent'): Promise<string> {
+  await ensureGoogleScriptLoaded();
+  const clientId = getClientId();
   return new Promise((resolve, reject) => {
     const oauth2 = (
       globalThis as unknown as {
@@ -175,13 +178,6 @@ function requestToken(prompt: '' | 'consent'): Promise<string> {
     ).google?.accounts?.oauth2;
     if (!oauth2) {
       reject(new Error('Google Identity Services não carregado.'));
-      return;
-    }
-    let clientId: string;
-    try {
-      clientId = getClientId();
-    } catch (error) {
-      reject(error);
       return;
     }
     const client = oauth2.initTokenClient({
@@ -198,6 +194,11 @@ function requestToken(prompt: '' | 'consent'): Promise<string> {
           expiresAt: Date.now() + ttl,
         };
         resolve(response.access_token);
+      },
+      error_callback: (error) => {
+        reject(
+          new Error(error.message ?? error.type ?? 'Consentimento Google falhou.'),
+        );
       },
     });
     client.requestAccessToken({ prompt });
