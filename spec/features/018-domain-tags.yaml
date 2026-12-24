@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 018-domain-tags
+status: done
+summary: Domínios temáticos (tech/legal/business/medical/academic) marcados por wordId em arquivo de dados gerado, com filtro no dicionário e foco de domínio nas palavras novas da sessão de estudo.
+adds: [TAG-R01, TAG-R02, TAG-R03, TAG-R04, TAG-R05, TAG-R06]
+changes: []
+removes: []
+use_cases: [TAG-UC01, TAG-UC02]
+tasks: [T113, T114, T115]

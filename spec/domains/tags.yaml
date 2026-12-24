@@ -1,0 +1,36 @@
+domain: tags
+prefix: TAG
+summary: Domínios temáticos (TI, jurídico, negócios, saúde, acadêmico) atribuídos a entradas do léxico para filtrar dicionário e focar o estudo em contexto profissional.
+entities:
+  DomainTag: [id, label]
+  DomainTagAssignment: [wordId, tags]
+  StudyPreferences: [domainFocus]
+states: "na: atribuicao editorial estatica; filtro e preferencia do estudante sem ciclo de vida proprio"
+permissions:
+  student: [filter_dictionary_by_domain, set_domain_focus]
+rules:
+  TAG-R01: O conjunto editorial de domínios é tech (Tecnologia/TI), legal (Jurídico), business (Negócios e finanças), medical (Saúde) e academic (Acadêmico); novos domínios entram por dados sem alterar código.
+  TAG-R02: As atribuições vivem em arquivo de dados gerado no formato wordId|tag[,tag...] cobrindo apenas wordIds existentes no catálogo; uma palavra pode ter várias tags e entradas sem linha no arquivo não têm domínio.
+  TAG-R03: O catálogo junta as tags por wordId na entrada (entry.tags) e expõe listagem por domínio, reutilizando o mesmo padrão de join do enriquecimento.
+  TAG-R04: O dicionário oferece filtro por domínio que exibe somente entradas com a tag escolhida, combinável com a busca textual e o filtro de nível existentes.
+  TAG-R05: A preferência domainFocus (all ou um domínio) restringe as palavras novas da sessão de estudo às entradas com a tag; revisões já agendadas permanecem globais e não são suprimidas pelo filtro.
+  TAG-R06: O seletor de foco por domínio aparece nos Ajustes com rótulos PT-BR e persiste com as demais preferências (default all).
+use_cases:
+  TAG-UC01:
+    priority: P1
+    story: Estudante filtra o dicionário por domínio profissional e vê só palavras daquela área
+    rules: [TAG-R01, TAG-R04]
+    acceptance:
+      - "Given o dicionário aberto, when o estudante escolhe o domínio tech, then a lista mostra apenas entradas com a tag tech em qualquer nível"
+      - "Given o filtro de domínio ativo, when o estudante também digita na busca, then a busca aplica sobre o subconjunto do domínio"
+  TAG-UC02:
+    priority: P1
+    story: Estudante define foco de domínio nos Ajustes e as palavras novas da sessão vêm só daquele contexto
+    rules: [TAG-R05, TAG-R06]
+    acceptance:
+      - "Given domainFocus tech salvo, when a sessão monta palavras novas, then todas têm a tag tech"
+      - "Given domainFocus tech e revisões agendadas de outros domínios, when a sessão abre, then as revisões vencidas aparecem normalmente"
+      - "Given domainFocus all, when a sessão monta palavras novas, then o domínio não restringe a seleção"
+edge_cases:
+  - "Dominio sem entradas marcadas num nivel resulta em selecao de novas palavras vazia -> sessao usa apenas revisoes e reforco -> TAG-R05"
+  - "Palavra com multiplas tags aparece em qualquer filtro correspondente -> TAG-R02, TAG-R04"

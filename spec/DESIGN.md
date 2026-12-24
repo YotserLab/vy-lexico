@@ -119,11 +119,11 @@ Fields: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum w
 
 ### StudyPreferences
 
-Fields: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
+Fields: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5, fontScale: enum default|large|xlarge, domainFocus: enum all|tech|legal|business|medical|academic
 
 ### DictionaryEntry
 
-Fields: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced
+Fields: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced, tags: lista opcional de domínios TAG-R01
 
 ### WordEnrichment
 
@@ -136,6 +136,14 @@ Fields: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
 ### WordImportance
 
 Fields: wordId: string pk, importance: int 1-5, ausente significa padrão 3
+
+### DomainTag
+
+Fields: id: enum tech|legal|business|medical|academic pk, label: string PT-BR
+
+### DomainTagAssignment
+
+Fields: wordId: string fk DictionaryEntry.id, tags: lista de DomainTag.id, multi-tag permitida
 
 ### WordImportanceTable
 

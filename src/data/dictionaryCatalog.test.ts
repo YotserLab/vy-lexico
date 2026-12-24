@@ -1,3 +1,4 @@
+import { DOMAIN_TAGS, DOMAIN_TAGS_RAW, DOMAIN_TAG_LABELS, parseDomainTags } from './tags/domainTags';
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
 import { dictionaryCatalog, normalizeText, parseRawEnrichment, parseRawLexicon } from './dictionaryCatalog';
@@ -220,4 +221,51 @@ test('LEX-R10: exceções de importação usam tradução lexical neutra', () =>
   assert.equal(dictionaryCatalog.getById('may')?.pt, 'maio');
   assert.equal(dictionaryCatalog.getById('read')?.pt, 'ler');
   assert.equal(dictionaryCatalog.getById('miss')?.pt, 'perder, sentir falta');
+});
+
+test('TAG-R02: parser de tags valida ids de domínio, deduplica e ignora linhas inválidas', () => {
+  const raw = `
+    server|tech,business
+    verdict|legal, legal
+    broker|bogus,business
+    |tech
+    lonely|
+    lawsuit|legal
+  `;
+  const map = parseDomainTags(raw);
+  assert.deepEqual(map.get('server'), ['tech', 'business']);
+  assert.deepEqual(map.get('verdict'), ['legal']);
+  assert.deepEqual(map.get('broker'), ['business']);
+  assert.deepEqual(map.get('lawsuit'), ['legal']);
+  assert.equal(map.size, 4);
+});
+
+test('TAG-R03: catálogo une tags por wordId e getByDomain retorna só entradas marcadas', () => {
+  for (const entry of dictionaryCatalog.all) {
+    if (entry.tags) {
+      assert.ok(entry.tags.length > 0, `${entry.id}: tags vazia não deveria estar atribuída`);
+      for (const tag of entry.tags) {
+        assert.ok(DOMAIN_TAGS.some((dt) => dt.id === tag), `${entry.id}: tag inválida ${tag}`);
+      }
+      assert.ok(
+        dictionaryCatalog.getByDomain(entry.tags[0]).includes(entry),
+        `${entry.id}: deveria aparecer em getByDomain`,
+      );
+    }
+  }
+  // TAG-R02: toda wordId atribuída no arquivo existe no catálogo
+  for (const wordId of parseDomainTags(DOMAIN_TAGS_RAW).keys()) {
+    assert.ok(dictionaryCatalog.getById(wordId), `tag orfã: ${wordId} não existe no catálogo`);
+  }
+});
+
+test('TAG-R01: registro editorial tem os 5 domínios com rótulos PT-BR', () => {
+  assert.deepEqual(
+    DOMAIN_TAGS.map((t) => t.id),
+    ['tech', 'legal', 'business', 'medical', 'academic'],
+  );
+  for (const tag of DOMAIN_TAGS) {
+    assert.ok(tag.label.length > 0, `${tag.id}: rótulo PT-BR ausente`);
+    assert.equal(DOMAIN_TAG_LABELS[tag.id], tag.label);
+  }
 });

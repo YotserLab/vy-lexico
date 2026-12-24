@@ -15,6 +15,10 @@ import {
   Volume2,
 } from 'lucide-react';
 import { IDictionaryCatalog, normalizeText } from '../data/dictionaryCatalog';
+import {
+  DOMAIN_TAGS,
+  DOMAIN_TAG_LABELS,
+} from '../data/tags/domainTags';
 import { ImportanceSelector } from './ImportanceSelector';
 import { WordEnrichment } from './WordEnrichment';
 import {
@@ -22,6 +26,7 @@ import {
   DIFFICULTY_LABELS,
   DictionaryEntry,
   DifficultyLevel,
+  DomainTagId,
   DEFAULT_WORD_IMPORTANCE,
   PartOfSpeech,
   POS_LABELS,
@@ -122,6 +127,8 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
       new URLSearchParams(window.location.search).get('busca') ?? '',
   );
   const [levelFilter, setLevelFilter] = useState<DifficultyLevel | 'all'>('all');
+  // TAG-R04: filtro local por domínio; 'all' não restringe a listagem
+  const [domainFilter, setDomainFilter] = useState<DomainTagId | 'all'>('all');
   const [posFilters, setPosFilters] = useState<PartOfSpeech[]>([]);
   const [statusFilters, setStatusFilters] = useState<DictionaryStatusValue[]>([]);
   const [page, setPage] = useState(1);
@@ -137,6 +144,11 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
       levelFilter === 'all' ? catalog.all : catalog.getByLevel(levelFilter);
 
     return source.filter((entry) => {
+      // TAG-R04: filtro de domínio compõe com busca textual, nível, classe e status
+      if (domainFilter !== 'all' && !entry.tags?.includes(domainFilter)) {
+        return false;
+      }
+
       // LEX-R05: filtro de classe retém a entrada quando qualquer pos selecionada corresponde
       if (
         posFilters.length > 0 &&
@@ -159,7 +171,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
         entry.en.includes(query) || normalizeText(entry.pt).includes(query)
       );
     });
-  }, [catalog, levelFilter, posFilters, records, searchQuery, statusFilters, strategy]);
+  }, [catalog, domainFilter, levelFilter, posFilters, records, searchQuery, statusFilters, strategy]);
 
   const totalPages = Math.max(1, Math.ceil(filteredEntries.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -169,6 +181,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
   const handleResetFilters = () => {
     setSearchQuery('');
     setLevelFilter('all');
+    setDomainFilter('all');
     setPosFilters([]);
     setStatusFilters([]);
     setPage(1);
@@ -293,6 +306,24 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
               </button>
             ))}
           </div>
+
+          {/* TAG-R04: filtro por domínio combinável com busca, nível, classe e status */}
+          <select
+            value={domainFilter}
+            onChange={(e) => {
+              setDomainFilter(e.target.value as DomainTagId | 'all');
+              setPage(1);
+            }}
+            aria-label="Filtrar por domínio"
+            className="h-11 w-fit rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+          >
+            <option value="all">Todos os domínios</option>
+            {DOMAIN_TAGS.map((tag) => (
+              <option key={tag.id} value={tag.id}>
+                {tag.label}
+              </option>
+            ))}
+          </select>
         </div>
 
         <div className="border-t border-slate-100 pt-4">
@@ -365,6 +396,7 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
             <div>
               {(searchQuery ||
                 levelFilter !== 'all' ||
+                domainFilter !== 'all' ||
                 posFilters.length > 0 ||
                 statusFilters.length > 0) && (
                 <button
@@ -463,6 +495,14 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                             <p className="text-xs text-slate-500 lg:hidden">
                               {DIFFICULTY_LABELS[entry.level]} ·{' '}
                               {entry.pos.map((p) => POS_LABELS[p]).join(', ')}
+                              {entry.tags && entry.tags.length > 0 && (
+                                <>
+                                  {' · '}
+                                  {entry.tags
+                                    .map((t) => DOMAIN_TAG_LABELS[t])
+                                    .join(', ')}
+                                </>
+                              )}
                             </p>
                           </div>
                         </div>
@@ -487,6 +527,21 @@ export const DictionaryView: React.FC<DictionaryViewProps> = ({
                           ·
                         </span>
                         <span>{entry.pos.map((p) => POS_LABELS[p]).join(', ')}</span>
+                        {entry.tags && entry.tags.length > 0 && (
+                          <>
+                            <span
+                              className="mx-1.5 text-slate-300"
+                              aria-hidden="true"
+                            >
+                              ·
+                            </span>
+                            <span className="text-[#0F4C81]">
+                              {entry.tags
+                                .map((t) => DOMAIN_TAG_LABELS[t])
+                                .join(', ')}
+                            </span>
+                          </>
+                        )}
                       </td>
 
                       <td data-label="Status" className="hidden px-3 py-3.5 text-xs sm:table-cell whitespace-nowrap">

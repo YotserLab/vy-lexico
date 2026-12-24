@@ -213,7 +213,7 @@
 - `THM-R09` Temas com assetStatus generated têm assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item; o nome usa slug lowercase com palavras separadas por hífen e pontuação removida.
 - `THM-R10` Temas com assetStatus emoji-first usam emoji como visual principal sem requisitar recortes; se um recorte de tema generated falhar, o emoji aparece com role img e aria-label do termo sem quebrar áudio nem revelação.
 - `THM-R11` O item Temas da navegação desktop abre um dropdown com links para o hub e cada tema; no mobile, o item expande a lista de temas dentro do menu hambúrguer.
-- `THM-R12` {'summary': 'O catálogo inclui 22 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.', 'parts': {'THM-R12a': 'Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras e academia-esportes.', 'THM-R12b': 'Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem e informacoes-direcoes.', 'THM-R12c': 'Consumo e serviços inclui restaurante-refeicoes, compras-servicos e dinheiro-banco-documentos.', 'THM-R12d': 'Saúde e emergências inclui emergencias, hospital-saude e farmacia-remedios.', 'THM-R12e': 'Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao e clima-tempo.'}}
+- `THM-R12` {'summary': 'O catálogo inclui 29 temas específicos de rotina/situação distribuídos nos cinco grupos não visuais.', 'parts': {'THM-R12a': 'Rotinas e ações inclui rotina-diaria, higiene-pessoal, tarefas-domesticas, trabalho, escola-estudo, lazer-brincadeiras, academia-esportes e trabalho-moderno.', 'THM-R12b': 'Mobilidade e passeios inclui transporte-transito, passeios-parque, viagem-hospedagem, informacoes-direcoes e aeroporto-aviao.', 'THM-R12c': 'Consumo e serviços inclui restaurante-refeicoes, compras-servicos, dinheiro-banco-documentos e cidade-servicos.', 'THM-R12d': 'Saúde e emergências inclui emergencias, hospital-saude e farmacia-remedios.', 'THM-R12e': 'Relações e vida prática inclui familia-visitas, igreja-fe, solidariedade-voluntariado, tecnologia-comunicacao, clima-tempo, falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema.'}}
 - `THM-R13` Todo item possui kind object, action ou expression; itens legados sem kind usam object como default, enquanto temas de rotina/situação usam principalmente verbos, frases de ação e expressões práticas EN-PT.
 - `THM-R14` Cada tema de rotina/situação contém pelo menos um mini-diálogo situacional EN-PT de 4 a 8 falas com pelo menos dois interlocutores, áudio nas falas inglesas e tradução PT-BR revelável.
 - `THM-R15` O campo group usa visual, rotinas, mobilidade, consumo, saude ou relacoes; hub e menus exibem esses grupos como Vocabulário visual, Rotinas e ações, Mobilidade e passeios, Consumo e serviços, Saúde e emergências e Relações e vida prática.
@@ -247,6 +247,38 @@
 - `THM-UC03` [P2] Estudante copia prompt de prática para usar em IA externa, enquanto prompts de arte ficam documentados fora da interface (THM-R06, THM-R07)
   - Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável
   - Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês
+
+## themes-catalog (TCG) - Expansão editorial do catálogo /temas com temas novos de vocabulário prático, falsos cognatos e situações cotidianas.
+- **StudyTheme**: id, title, subtitle, emoji, group, assetStatus, sections, examples, dialogues, practicePrompt
+- **ThemeItem**: en, pt, emoji, note, kind
+- `TCG-R01` O catálogo inclui 8 temas novos: roupas-calcados no grupo visual (emoji-first, 12º tema visual), aeroporto-aviao em mobilidade, cidade-servicos em consumo, trabalho-moderno em rotinas, e falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema em relacoes; cada um com seções, pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo.
+- `TCG-R02` No tema falsos-cognatos, cada item registra em note o par enganoso: o falso amigo em inglês, o significado real em PT-BR e o termo PT que ele simula; o card ensina a diferença em vez de só traduzir.
+
+**Stories:**
+- `TCG-UC01` [P1] Estudante encontra os 8 temas novos do catálogo expandido agrupados nos grupos existentes (TCG-R01, TCG-R02)
+  - Given o app em /temas, when a central renderiza, then Vocabulário visual inclui roupas-calcados e os grupos editoriais incluem aeroporto-aviao, cidade-servicos, trabalho-moderno, falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema
+  - Given a URL direta /temas/falsos-cognatos, when o app carrega, then cada item exibe note com o par enganoso (o que parece e o que significa)
+  - Given qualquer um dos 8 temas novos, when a subpágina renderiza, then há seções com pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo
+
+## tags (TAG) - Domínios temáticos (TI, jurídico, negócios, saúde, acadêmico) atribuídos a entradas do léxico para filtrar dicionário e focar o estudo em contexto profissional.
+- **DomainTag**: id, label
+- **DomainTagAssignment**: wordId, tags
+- **StudyPreferences**: domainFocus
+- `TAG-R01` O conjunto editorial de domínios é tech (Tecnologia/TI), legal (Jurídico), business (Negócios e finanças), medical (Saúde) e academic (Acadêmico); novos domínios entram por dados sem alterar código.
+- `TAG-R02` As atribuições vivem em arquivo de dados gerado no formato wordId|tag[,tag...] cobrindo apenas wordIds existentes no catálogo; uma palavra pode ter várias tags e entradas sem linha no arquivo não têm domínio.
+- `TAG-R03` O catálogo junta as tags por wordId na entrada (entry.tags) e expõe listagem por domínio, reutilizando o mesmo padrão de join do enriquecimento.
+- `TAG-R04` O dicionário oferece filtro por domínio que exibe somente entradas com a tag escolhida, combinável com a busca textual e o filtro de nível existentes.
+- `TAG-R05` A preferência domainFocus (all ou um domínio) restringe as palavras novas da sessão de estudo às entradas com a tag; revisões já agendadas permanecem globais e não são suprimidas pelo filtro.
+- `TAG-R06` O seletor de foco por domínio aparece nos Ajustes com rótulos PT-BR e persiste com as demais preferências (default all).
+
+**Stories:**
+- `TAG-UC01` [P1] Estudante filtra o dicionário por domínio profissional e vê só palavras daquela área (TAG-R01, TAG-R04)
+  - Given o dicionário aberto, when o estudante escolhe o domínio tech, then a lista mostra apenas entradas com a tag tech em qualquer nível
+  - Given o filtro de domínio ativo, when o estudante também digita na busca, then a busca aplica sobre o subconjunto do domínio
+- `TAG-UC02` [P1] Estudante define foco de domínio nos Ajustes e as palavras novas da sessão vêm só daquele contexto (TAG-R05, TAG-R06)
+  - Given domainFocus tech salvo, when a sessão monta palavras novas, then todas têm a tag tech
+  - Given domainFocus tech e revisões agendadas de outros domínios, when a sessão abre, then as revisões vencidas aparecem normalmente
+  - Given domainFocus all, when a sessão monta palavras novas, then o domínio não restringe a seleção
 
 ## seo (SEO) - Descoberta pública do app com páginas estáticas indexáveis, metadados por rota, imagens sociais e cobertura escalável do dicionário.
 - **PublicRoute**: path, title, description, canonicalUrl, ogImage, robotsPolicy, inSitemap
@@ -359,11 +391,13 @@
 - **WordMemoryRecord**: wordId: string pk (palavra inglesa minúscula), stage: int 0-5, intervalDays: int >=1, repetitions: int >=0, lapses: int >=0, manualStatus: enum auto|learned|review_later, firstStudiedDate: date iso, lastReviewedDate: date iso, nextReviewDate: date iso
 - **DailyActivityLog**: date: date iso pk, newWordsStudied: int >=0, reviewsCompleted: int >=0, correctCount: int >=0
 - **StudySessionItem**: entry: DictionaryEntry, record: WordMemoryRecord|null, queueType: enum weekly_review|monthly_review|random_recall|new_today|queued
-- **StudyPreferences**: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5
-- **DictionaryEntry**: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced
+- **StudyPreferences**: dailyNewGoal: int preset 3|5|7|10|15, activeLevelFilter: enum basic|intermediate|advanced|all, studyDirection: enum en-pt|pt-en, exerciseMode: enum flashcard|typing, autoSpeak: bool, showPronunciation: bool, ttsProvider: enum edge|browser, ttsVoice: enum 6 vozes Edge, ttsRate: number 0.5-1.5, fontScale: enum default|large|xlarge, domainFocus: enum all|tech|legal|business|medical|academic
+- **DictionaryEntry**: id: string lowercase unique, en: string grafia canônica de exibição, pt: string tradução curta, pos: lista ordenada de classes n|v|adj|adv|prep|conj|pron|int|det|num (primeira = primária), level: enum basic|intermediate|advanced, tags: lista opcional de domínios TAG-R01
 - **WordEnrichment**: wordId: string fk DictionaryEntry.id, definition: string inglês simples, examples: lista de 3 frases em inglês
 - **WordMemoryTable**: projeção SQL de WordMemoryRecord: colunas snake_case, word_id pk
 - **WordImportance**: wordId: string pk, importance: int 1-5, ausente significa padrão 3
+- **DomainTag**: id: enum tech|legal|business|medical|academic pk, label: string PT-BR
+- **DomainTagAssignment**: wordId: string fk DictionaryEntry.id, tags: lista de DomainTag.id, multi-tag permitida
 - **WordImportanceTable**: word_id: text pk, importance: integer 1-5
 - **DailyLogTable**: projeção SQL de DailyActivityLog: date pk
 - **QueuedWordsTable**: word_id: text pk, position: int ordem de inserção
@@ -423,6 +457,12 @@
 - [x] `T108` Client auth service, Settings login UI and audio login notice (AUT-UC03, P2)
 - [x] `T109` Font scale preference: model, root font-size effect and Settings selector (STD-UC06, P3)
 - [x] `T11` Baseline: streak diário visível no painel de progresso (STD-UC03, P1) **MVP** after T04
+- [x] `T110` Relações themes: falsos-cognatos (THM-R17 notes), numeros-datas-horas, sentimentos-emocoes, small-talk-telefonema (TCG-UC01, P1) **MVP**
+- [x] `T111` Editorial themes: aeroporto-aviao (mobilidade), cidade-servicos (consumo), trabalho-moderno (rotinas) (TCG-UC01, P1) **MVP**
+- [x] `T112` Visual theme roupas-calcados emoji-first (12th visual theme) (TCG-UC01, P1) **MVP**
+- [x] `T113` DomainTag model, generated tags file parser and catalog join (entry.tags, getByDomain) (TAG-UC01, P1) **MVP**
+- [x] `T114` Tag attribution: agents classify 8.312 lexicon entries into the 5 domains (sparse coverage) (TAG-UC01, P1) **MVP**
+- [x] `T115` Domain filter in DictionaryView and domainFocus preference in Settings + sessionBuilder filtering (TAG-UC02, P1) **MVP**
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
 - [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
@@ -523,6 +563,8 @@
 - `014-tts-abuse-protection` [done] Protege o endpoint /api/tts contra abuso: bloqueio 403 de origens externas via fetch metadata (Sec-Fetch-Site/Origin/Referer) e rate limit por IP com 429 + Retry-After que não consome upstream em hits de cache; as mesmas verificações valem para o Express local. (adds: AUD-R14, AUD-R15)
 - `015-google-auth` [done] Adiciona domínio auth: login opcional via Google Identity Services emite cookie de sessão HMAC de 30 dias que libera /api/tts (401 AUTH_REQUIRED sem sessão); deslogado o app segue completo com a voz do navegador. (adds: AUT-R01, AUT-R02, AUT-R03, AUT-R04, AUT-R05, AUT-R06, AUT-R07, AUT-R08, AUT-R09)
 - `016-font-scale` [done] Preferência fontScale em Ajustes com presets (default 100%, large 115%, xlarge 130%) aplicados ao font-size raiz para texto maior no mobile, com efeito imediato e persistida com as demais preferências. (adds: STD-R15; changes: PER-R11)
+- `017-theme-catalog-expansion` [done] Expande o catálogo de /temas com 8 novos temas editoriais — falsos cognatos, números/datas/horas, sentimentos, roupas, aeroporto, trabalho moderno, small talk e cidade — distribuídos nos seis grupos existentes. (adds: TCG-R01, TCG-R02; changes: THM-R12)
+- `018-domain-tags` [done] Domínios temáticos (tech/legal/business/medical/academic) marcados por wordId em arquivo de dados gerado, com filtro no dicionário e foco de domínio nas palavras novas da sessão de estudo. (adds: TAG-R01, TAG-R02, TAG-R03, TAG-R04, TAG-R05, TAG-R06)
 
 ---
 Gate status: OK

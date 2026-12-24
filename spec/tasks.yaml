@@ -637,3 +637,21 @@ T112:
   rules: [TCG-R01, THM-R03, THM-R06]
   files: [src/data/themes/visualThemes.ts, src/data/themes/visualThemes.test.ts]
   status: done
+T113:
+  title: "DomainTag model, generated tags file parser and catalog join (entry.tags, getByDomain)"
+  story: TAG-UC01
+  rules: [TAG-R01, TAG-R02, TAG-R03]
+  files: [src/domain/types.ts, src/data/tags/domainTags.ts, src/data/dictionaryCatalog.ts, src/data/dictionaryCatalog.test.ts]
+  status: done
+T114:
+  title: "Tag attribution: agents classify 8.312 lexicon entries into the 5 domains (sparse coverage)"
+  story: TAG-UC01
+  rules: [TAG-R02]
+  files: [src/data/tags/domainTags.ts]
+  status: done
+T115:
+  title: "Domain filter in DictionaryView and domainFocus preference in Settings + sessionBuilder filtering"
+  story: TAG-UC02
+  rules: [TAG-R04, TAG-R05, TAG-R06]
+  files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/services/sessionBuilder.ts, src/services/sessionBuilder.test.ts, src/components/DictionaryView.tsx, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
+  status: done

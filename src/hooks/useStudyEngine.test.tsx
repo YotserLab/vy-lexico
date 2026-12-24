@@ -28,6 +28,7 @@ const catalog: IDictionaryCatalog = {
   stats: { total: entries.length, byLevel: { basic: entries.length, intermediate: 0, advanced: 0 } },
   getById: (id) => entries.find((e) => e.id === id),
   getByLevel: () => entries,
+  getByDomain: () => entries,
 };
 
 function mockRepo(initial?: StudyStoreSnapshot): IAsyncStudyProgressRepository & { saved: StudyStoreSnapshot[] } {

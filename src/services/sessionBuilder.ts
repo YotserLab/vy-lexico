@@ -165,7 +165,15 @@ export function buildRandomizedSessionQueue(
         ? catalog.all
         : catalog.getByLevel(snapshot.preferences.activeLevelFilter);
 
-    const unstudiedPool = pool.filter(
+    // TAG-R05: domainFocus restringe somente as palavras novas; revisões
+    // vencidas, reforços e a fila manual (seções 1–3) permanecem globais
+    const domainFocus = snapshot.preferences.domainFocus;
+    const focusedPool =
+      domainFocus === 'all'
+        ? pool
+        : pool.filter((entry) => entry.tags?.includes(domainFocus));
+
+    const unstudiedPool = focusedPool.filter(
       (entry) => !snapshot.records[entry.id] && !includedIds.has(entry.id),
     );
 

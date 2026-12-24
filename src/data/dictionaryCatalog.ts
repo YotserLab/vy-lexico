@@ -1,4 +1,5 @@
-import { DictionaryEntry, DifficultyLevel, PartOfSpeech, WordEnrichment } from '../domain/types';
+import { DictionaryEntry, DifficultyLevel, DomainTagId, PartOfSpeech, WordEnrichment } from '../domain/types';
+import { DOMAIN_TAGS_RAW, parseDomainTags } from './tags/domainTags';
 import { BASIC_LEXICON_RAW } from './lexicon/basic';
 import { BASIC_LEXICON_EXPANSION_RAW } from './lexicon/basicExpansion';
 import { INTERMEDIATE_LEXICON_RAW } from './lexicon/intermediate';
@@ -103,6 +104,7 @@ export interface IDictionaryCatalog {
   readonly stats: DictionaryCatalogStats;
   getById(id: string): DictionaryEntry | undefined;
   getByLevel(level: DifficultyLevel): readonly DictionaryEntry[];
+  getByDomain(domain: DomainTagId): readonly DictionaryEntry[];
 }
 
 // LEX-R01: catálogo de 8.312 entradas em 3 níveis; LEX-R04: ordenação alfabética por nível
@@ -134,7 +136,14 @@ class InMemoryDictionaryCatalog implements IDictionaryCatalog {
 
     // ENR-R07: o enriquecimento não é mais unido aqui — os dados raw são
     // carregados assincronamente por nível via enrichmentLoader
-    this.all = [...basic, ...intermediate, ...advanced];
+    // TAG-R03: tags de domínio são unidas por wordId na construção (arquivo pequeno, sync)
+    const tagsById = parseDomainTags(DOMAIN_TAGS_RAW);
+    const withTags = (entries: DictionaryEntry[]): DictionaryEntry[] =>
+      entries.map((entry) => {
+        const tags = tagsById.get(entry.id);
+        return tags ? { ...entry, tags } : entry;
+      });
+    this.all = withTags([...basic, ...intermediate, ...advanced]);
     this.groupedByLevel = {
       basic: this.all.filter((entry) => entry.level === 'basic'),
       intermediate: this.all.filter((entry) => entry.level === 'intermediate'),
@@ -157,6 +166,10 @@ class InMemoryDictionaryCatalog implements IDictionaryCatalog {
 
   public getByLevel(level: DifficultyLevel): readonly DictionaryEntry[] {
     return this.groupedByLevel[level];
+  }
+
+  public getByDomain(domain: DomainTagId): readonly DictionaryEntry[] {
+    return this.all.filter((entry) => entry.tags?.includes(domain));
   }
 }
 

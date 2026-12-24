@@ -1,6 +1,17 @@
 # HANDOFF
 
-## Estado atual — 2026-12-23
+## Estado atual — 2026-12-24
+
+- **v0.6.0 em produção (`lexico.yotserlab.com` + `vy-lexico.pages.dev`).** Google OAuth ativo (client `vy-lexico` no GCP projeto HomeLab; `GOOGLE_CLIENT_ID`/`SESSION_SECRET` nos secrets do Pages; `VITE_GOOGLE_CLIENT_ID` assado no build) — login em Ajustes libera a voz neural no `/api/tts`; deslogado usa voz do navegador.
+- **PWA update fix (`public/_headers`):** `sw.js` vai com `max-age=0, must-revalidate` — antes o cache HTTP de 4h fazia o Chrome concluir "sem update" e servir precache de meses (v0.2.2 travado). Service workers presos resolvem com Unregister no DevTools; nunca "Clear site data" (apaga progresso do IndexedDB).
+- **Catálogo de temas: 41** (11 visuais generated + 1 visual emoji-first + 29 editoriais), incl. falsos-cognatos com note "parece X". Domínio `themes-catalog` (TCG) criado quando `themes` bateu 15 regras.
+- **Domain tags (feature 018):** 1.058 das 8.312 entradas marcadas em `src/data/tags/<level>.ts` (`wordId|tag[,tag]` — tech/legal/business/medical/academic). Filtro no Dicionário + `domainFocus` nos Ajustes restringe palavras NOVAS; revisões continuam globais. Dicionário segue em dados raw gerados — SQLite do progresso não absorve o léxico (read-only).
+- Preferências novas: `fontScale` (100/115/130%) e `domainFocus` — merge defaults no repositório absorve snapshots antigos.
+- `vitest` 303/303, `tsc` limpo, 18 features FINISHED (115 tasks, 120 regras, 11 domínios).
+- Push exige `GIT_SSH_COMMAND="ssh"` ou `git config --unset core.sshcommand` (o config aponta pro socket do root).
+- Deploy: `npx wrangler pages deploy dist --project-name vy-lexico --commit-dirty=true` (auth OAuth do wrangler ok na conta Candido); build = `pnpm run build` (vite + prerender SEO).
+
+## Histórico — 2026-12-23
 
 - **Feature `011-seo-friendly` implementada (T94-T102, FINISHED) e em produção.** Build gera 66 páginas estáticas (home, temas, verbos-passado, dicionário + níveis + índices por letra) com metadados únicos e conteúdo legível sem JS; `dist/404.html` (shell noindex) é o fallback nativo do Pages para rotas internas do SPA e URLs desconhecidas — **não usar `_redirects` splat**, que tem precedência sobre todos os assets e quebrou o site no primeiro deploy (fix `16987d6`). robots.txt + sitemap.xml + og-image gerados em `tools/seo/`; code splitting por rota (`React.lazy`) cortou o bundle inicial de ~2,5MB para ~400KB — enriquecimento passou a carregar por nível sob demanda (`enrichmentLoader`/`useWordEnrichment`). `vitest` 285/285, `tsc` limpo, `check`/`finish` OK (108 tasks, 111 regras). Deploy `2c4e1e50` ativo em `vy-lexico.pages.dev`.
 - **Features `014-tts-abuse-protection` e `015-google-auth` em produção, mas auth desligado até configurar envs.** `/api/tts` bloqueia origens externas (403), rate-limita por IP (429+Retry-After) e exige sessão Google válida (401 `AUTH_REQUIRED`); como `GOOGLE_CLIENT_ID`/`SESSION_SECRET` não estão nas env vars do Pages, o endpoint falha fechado e todos usam a voz do navegador. Para ativar: criar OAuth Client (Web) no Google Cloud com origens `https://vy-lexico.pages.dev` e `https://vy-lexico.yotserlab.com`, definir `GOOGLE_CLIENT_ID` + `SESSION_SECRET` nas env vars do projeto Pages e `VITE_GOOGLE_CLIENT_ID` no `.env` do build local (e re-deploy).

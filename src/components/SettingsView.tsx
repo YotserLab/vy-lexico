@@ -4,9 +4,11 @@ import {
   EDGE_TTS_VOICES,
   EdgeTtsVoiceId,
 } from '../../shared/edgeTtsCore';
+import { DOMAIN_TAGS } from '../data/tags/domainTags';
 import {
   DIFFICULTY_LABELS,
   DifficultyLevel,
+  DomainTagId,
   StudyPreferences,
 } from '../domain/types';
 import { useAuthState } from '../hooks/useAuth';
@@ -320,6 +322,36 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               </option>
               <option value="advanced">{DIFFICULTY_LABELS.advanced} (C1–C2)</option>
               <option value="all">Todos os níveis</option>
+            </select>
+          </div>
+
+          {/* TAG-R06: foco de domínio persistido com as preferências; revisões seguem globais (TAG-R05) */}
+          <div className="flex flex-col gap-3 pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-sm font-medium text-slate-900">
+                Foco de domínio
+              </p>
+              <p className="text-xs text-slate-500">
+                Palavras novas só de um contexto (TI, jurídico…); revisões
+                continuam globais.
+              </p>
+            </div>
+            <select
+              value={preferences.domainFocus}
+              onChange={(e) =>
+                onUpdatePreferences({
+                  domainFocus: e.target.value as DomainTagId | 'all',
+                })
+              }
+              aria-label="Foco de domínio das palavras novas"
+              className="h-10 rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-800 focus:border-[#0F4C81] focus:outline-none"
+            >
+              <option value="all">Todos os domínios</option>
+              {DOMAIN_TAGS.map((tag) => (
+                <option key={tag.id} value={tag.id}>
+                  {tag.label}
+                </option>
+              ))}
             </select>
           </div>
 

@@ -30,6 +30,7 @@ export const DEFAULT_PREFERENCES: StudyPreferences = {
   ttsVoice: DEFAULT_EDGE_VOICE,
   ttsRate: DEFAULT_TTS_RATE,
   fontScale: 'default',
+  domainFocus: 'all',
 };
 
 export function createEmptySnapshot(): StudyStoreSnapshot {

@@ -15,6 +15,7 @@ import { speechService } from '../services/speechService';
 import { DEFAULT_PREFERENCES } from '../repositories/studyProgressRepository';
 import { DictionaryView } from './DictionaryView';
 import { RetentionView } from './RetentionView';
+import { SettingsView } from './SettingsView';
 import { StudyWorkspace } from './StudyWorkspace';
 import { WordEnrichment } from './WordEnrichment';
 
@@ -28,14 +29,24 @@ function entry(en: string): DictionaryEntry {
 }
 
 function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {
+  const byLevel = {
+    basic: entries.filter((e) => e.level === 'basic'),
+    intermediate: entries.filter((e) => e.level === 'intermediate'),
+    advanced: entries.filter((e) => e.level === 'advanced'),
+  };
   return {
     all: entries,
     stats: {
       total: entries.length,
-      byLevel: { basic: entries.length, intermediate: 0, advanced: 0 },
+      byLevel: {
+        basic: byLevel.basic.length,
+        intermediate: byLevel.intermediate.length,
+        advanced: byLevel.advanced.length,
+      },
     },
     getById: (id) => entries.find((e) => e.id === id),
-    getByLevel: () => entries,
+    getByLevel: (level) => byLevel[level],
+    getByDomain: (domain) => entries.filter((e) => e.tags?.includes(domain)),
   };
 }
 
@@ -649,4 +660,126 @@ test('UI mobile-first: tabelas de dicionário e agenda usam layout responsivo co
   );
   assert.ok(retention.container.querySelector('table.responsive-table'));
   assert.ok(retention.container.querySelector('td[data-label="Palavra"]'));
+});
+
+test('TAG-R04: filtro de domínio exibe só entradas marcadas e compõe com busca e nível', () => {
+  const techEntry: DictionaryEntry = {
+    id: 'deploy',
+    en: 'deploy',
+    pt: 'implantar',
+    pos: ['v'],
+    level: 'basic',
+    tags: ['tech'],
+  };
+  const legalEntry: DictionaryEntry = {
+    id: 'lawsuit',
+    en: 'lawsuit',
+    pt: 'processo judicial',
+    pos: ['n'],
+    level: 'intermediate',
+    tags: ['legal'],
+  };
+  const view = render(
+    createElement(DictionaryView, {
+      catalog: makeCatalog([techEntry, legalEntry, entry('cat')]),
+      records: {},
+      queuedWordIds: [],
+      reviewLaterCount: 0,
+      strategy,
+      todayIso: TODAY,
+      onQueueWord: noop,
+      onRemoveQueuedWord: noop,
+      onToggleLearned: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onGoToStudy: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+    }),
+  );
+
+  const domainSelect = view.getByLabelText('Filtrar por domínio');
+  assert.ok(domainSelect.textContent?.includes('Todos os domínios'));
+  assert.ok(domainSelect.textContent?.includes('Tecnologia e TI'));
+
+  // chip do domínio aparece nos metadados da linha
+  const levelCell = view.container.querySelector('td[data-label="Nível"]');
+  assert.ok(
+    levelCell?.textContent?.includes('Tecnologia e TI'),
+    'rótulo do domínio visível nos metadados da linha',
+  );
+
+  fireEvent.change(domainSelect, { target: { value: 'tech' } });
+  let text = view.container.textContent ?? '';
+  assert.ok(text.includes('deploy'), 'entrada do domínio permanece');
+  assert.ok(!text.includes('lawsuit'), 'entrada de outro domínio some');
+  assert.ok(!text.includes('pt-cat'), 'entrada sem tag some');
+
+  // compõe com a busca textual: termo fora do domínio esvazia a listagem
+  fireEvent.change(view.getByLabelText('Buscar no dicionário'), {
+    target: { value: 'lawsuit' },
+  });
+  text = view.container.textContent ?? '';
+  assert.ok(
+    text.includes('Nenhuma palavra encontrada'),
+    'busca fora do domínio não retorna resultados',
+  );
+
+  // compõe com o filtro de nível: o domínio só lista o nível ativo
+  fireEvent.change(view.getByLabelText('Buscar no dicionário'), {
+    target: { value: '' },
+  });
+  const levelGroup = within(
+    view.getByRole('group', { name: 'Filtrar por nível de dificuldade' }),
+  );
+  fireEvent.click(levelGroup.getByRole('button', { name: /Intermediário/ }));
+  text = view.container.textContent ?? '';
+  assert.ok(
+    !text.includes('deploy'),
+    'nível intermediário exclui entrada básica do domínio',
+  );
+  fireEvent.click(levelGroup.getByRole('button', { name: /Todos/ }));
+  text = view.container.textContent ?? '';
+  assert.ok(text.includes('deploy'), 'entrada do domínio volta ao nível Todos');
+});
+
+test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
+  const calls: Array<Partial<StudyPreferences>> = [];
+  const view = render(
+    createElement(SettingsView, {
+      preferences: { ...DEFAULT_PREFERENCES },
+      engineInfo: {
+        engine: 'sqlite-wasm',
+        byteLength: 0,
+        wordMemoryRows: 0,
+        dailyLogRows: 0,
+      },
+      onUpdatePreferences: (patch: Partial<StudyPreferences>) =>
+        calls.push(patch),
+      onExportSqlite: () => new Uint8Array(0),
+      onImportSqlite: async () => {},
+      onExportBackup: () => '{}',
+      onImportBackup: async () => {},
+      onLoadDemoData: noop,
+      onResetAllProgress: async () => {},
+    }),
+  );
+
+  const select = view.getByLabelText(
+    'Foco de domínio das palavras novas',
+  ) as HTMLSelectElement;
+  assert.equal(select.value, 'all', 'padrão é todos os domínios');
+  assert.ok(select.textContent?.includes('Todos os domínios'));
+  for (const label of [
+    'Tecnologia e TI',
+    'Jurídico',
+    'Negócios e finanças',
+    'Saúde e medicina',
+    'Acadêmico',
+  ]) {
+    assert.ok(select.textContent?.includes(label), `opção ${label} presente`);
+  }
+
+  fireEvent.change(select, { target: { value: 'legal' } });
+  assert.deepEqual(calls, [{ domainFocus: 'legal' }]);
 });

@@ -25,6 +25,7 @@ const CATALOG: IDictionaryCatalog = {
   },
   getById: (id) => ALL.find((e) => e.id === id),
   getByLevel: (level) => ALL.filter((e) => e.level === level),
+  getByDomain: (domain) => ALL.filter((e) => e.tags?.includes(domain)),
 };
 
 const noop = () => {};

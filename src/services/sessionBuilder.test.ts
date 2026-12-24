@@ -3,6 +3,7 @@ import { test } from 'vitest';
 import { IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
   DictionaryEntry,
+  DomainTagId,
   StudyStoreSnapshot,
   WordMemoryRecord,
 } from '../domain/types';
@@ -14,6 +15,14 @@ const strategy = new WeeklyMonthlyRetentionStrategy();
 
 function entry(en: string, level: 'basic' | 'intermediate' | 'advanced'): DictionaryEntry {
   return { id: en, en, pt: `pt-${en}`, pos: ['n'], level };
+}
+
+function taggedEntry(
+  en: string,
+  level: 'basic' | 'intermediate' | 'advanced',
+  tags: readonly DomainTagId[],
+): DictionaryEntry {
+  return { ...entry(en, level), tags };
 }
 
 function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {
@@ -34,6 +43,10 @@ function makeCatalog(entries: DictionaryEntry[]): IDictionaryCatalog {
     },
     getById: (id) => entries.find((e) => e.id === id),
     getByLevel: (level) => byLevel[level],
+    getByDomain: (domain) =>
+      [...byLevel.basic, ...byLevel.intermediate, ...byLevel.advanced].filter((e) =>
+        e.tags?.includes(domain),
+      ),
   };
 }
 
@@ -70,6 +83,7 @@ function snapshot(partial: Partial<StudyStoreSnapshot> = {}): StudyStoreSnapshot
       ttsVoice: 'en-US-AvaMultilingualNeural',
       ttsRate: 0.95,
       fontScale: 'default',
+      domainFocus: 'all',
     },
     streakDays: 0,
     lastStudyDate: null,
@@ -224,4 +238,94 @@ test('IMP-R02/STD-R10: reforço aleatório prioriza candidatos de maior importâ
   assert.equal(recallIds.length, 3);
   assert.ok(recallIds.includes('basic3'), 'importância 5 é selecionada');
   assert.ok(!recallIds.includes('basic0'), 'importância 1 fica fora quando há 3 candidatos mais prioritários');
+});
+
+test('TAG-R05: domainFocus restringe as palavras novas às entradas com a tag', () => {
+  const entries = [
+    ...Array.from({ length: 8 }, (_, i) => entry(`plain${i}`, 'basic')),
+    taggedEntry('tech1', 'basic', ['tech']),
+    taggedEntry('tech2', 'basic', ['tech']),
+    taggedEntry('tech3', 'basic', ['tech']),
+    taggedEntry('legal1', 'basic', ['legal']),
+    taggedEntry('multi', 'basic', ['legal', 'tech']),
+  ];
+  const snap = snapshot({
+    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+  });
+  const queue = build(entries, snap);
+  const newOnes = queue.filter((i) => i.queueType === 'new_today');
+  assert.ok(
+    newOnes.every((i) => i.entry.tags?.includes('tech')),
+    'todas as novas carregam a tag do domínio',
+  );
+  assert.equal(newOnes.length, 4, 'só as 4 entradas marcadas com tech entram');
+  assert.ok(
+    newOnes.some((i) => i.entry.id === 'multi'),
+    'entrada multi-tag é elegível pelo domínio',
+  );
+});
+
+test('TAG-R05: revisões agendadas e reforços de outros domínios permanecem globais', () => {
+  const entries = [
+    taggedEntry('tech1', 'basic', ['tech']),
+    taggedEntry('duelegal', 'basic', ['legal']),
+    taggedEntry('recallmed', 'basic', ['medical']),
+    entry('dueplain', 'basic'),
+  ];
+  const snap = snapshot({
+    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+    records: {
+      duelegal: memRecord('duelegal'),
+      dueplain: memRecord('dueplain'),
+      recallmed: memRecord('recallmed', {
+        nextReviewDate: '2025-02-01',
+        lastReviewedDate: '2025-01-05',
+      }),
+    },
+  });
+  const queue = build(entries, snap);
+  const types = new Map(queue.map((i) => [i.entry.id, i.queueType]));
+  assert.equal(
+    types.get('duelegal'),
+    'weekly_review',
+    'revisão de outro domínio não é suprimida',
+  );
+  assert.equal(
+    types.get('dueplain'),
+    'weekly_review',
+    'revisão sem tag não é suprimida',
+  );
+  assert.equal(
+    types.get('recallmed'),
+    'random_recall',
+    'reforço de outro domínio continua global',
+  );
+  const newOnes = queue.filter((i) => i.queueType === 'new_today');
+  assert.ok(
+    newOnes.every((i) => i.entry.tags?.includes('tech')),
+    'novas continuam restritas ao domínio',
+  );
+  assert.ok(newOnes.some((i) => i.entry.id === 'tech1'));
+});
+
+test('TAG-R05: domainFocus all mantém a seleção de novas sem filtro de domínio', () => {
+  const entries = [
+    ...Array.from({ length: 6 }, (_, i) => entry(`plain${i}`, 'basic')),
+    taggedEntry('tech1', 'basic', ['tech']),
+  ];
+  const snapAll = snapshot({
+    preferences: { ...snapshot().preferences, domainFocus: 'all' },
+  });
+  const snapTech = snapshot({
+    preferences: { ...snapshot().preferences, domainFocus: 'tech' },
+  });
+  const allNew = build(entries, snapAll).filter(
+    (i) => i.queueType === 'new_today',
+  );
+  const techNew = build(entries, snapTech).filter(
+    (i) => i.queueType === 'new_today',
+  );
+  assert.equal(allNew.length, 5, 'all não reduz o pool de novas');
+  assert.equal(techNew.length, 1, 'foco reduz o pool às marcadas');
+  assert.equal(techNew[0].entry.id, 'tech1');
 });

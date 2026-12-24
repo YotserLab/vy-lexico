@@ -14,6 +14,14 @@ export type PartOfSpeech =
   | 'det'
   | 'num';
 
+// TAG-R01: domínios temáticos editoriais; novos domínios entram por dados, sem código novo
+export type DomainTagId = 'tech' | 'legal' | 'business' | 'medical' | 'academic';
+
+export interface DomainTag {
+  readonly id: DomainTagId;
+  readonly label: string;
+}
+
 export interface DictionaryEntry {
   readonly id: string;
   readonly en: string;
@@ -22,6 +30,8 @@ export interface DictionaryEntry {
   readonly pos: readonly PartOfSpeech[];
   readonly level: DifficultyLevel;
   readonly enrichment?: WordEnrichment;
+  // TAG-R03: domínios atribuídos por wordId no arquivo de dados gerado; ausente = sem domínio
+  readonly tags?: readonly DomainTagId[];
 }
 
 export interface WordEnrichment {
@@ -85,6 +95,8 @@ export interface StudyPreferences {
   readonly ttsVoice: EdgeTtsVoiceId;
   readonly ttsRate: number;
   readonly fontScale: FontScale;
+  // TAG-R05: foco de domínio das palavras novas; 'all' não restringe
+  readonly domainFocus: DomainTagId | 'all';
 }
 
 export interface DailyActivityLog {
