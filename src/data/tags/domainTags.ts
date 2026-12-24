@@ -10,6 +10,7 @@ export const DOMAIN_TAGS: readonly DomainTag[] = [
   { id: 'business', label: 'Negócios e finanças' },
   { id: 'medical', label: 'Saúde e medicina' },
   { id: 'academic', label: 'Acadêmico' },
+  { id: 'daily', label: 'Dia a dia' },
 ];
 
 const VALID_TAGS = new Set<string>(DOMAIN_TAGS.map((tag) => tag.id));

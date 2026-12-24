@@ -264,7 +264,7 @@
 - **DomainTag**: id, label
 - **DomainTagAssignment**: wordId, tags
 - **StudyPreferences**: domainFocus
-- `TAG-R01` O conjunto editorial de domínios é tech (Tecnologia/TI), legal (Jurídico), business (Negócios e finanças), medical (Saúde) e academic (Acadêmico); novos domínios entram por dados sem alterar código.
+- `TAG-R01` O conjunto editorial de domínios é tech (Tecnologia/TI), legal (Jurídico), business (Negócios e finanças), medical (Saúde), academic (Acadêmico) e daily (Conversa do dia a dia — phrasal verbs, expressões e vocabulário de interação cotidiana); novos domínios entram por dados sem alterar código.
 - `TAG-R02` As atribuições vivem em arquivo de dados gerado no formato wordId|tag[,tag...] cobrindo apenas wordIds existentes no catálogo; uma palavra pode ter várias tags e entradas sem linha no arquivo não têm domínio.
 - `TAG-R03` O catálogo junta as tags por wordId na entrada (entry.tags) e expõe listagem por domínio, reutilizando o mesmo padrão de join do enriquecimento.
 - `TAG-R04` O dicionário oferece filtro por domínio que exibe somente entradas com a tag escolhida, combinável com a busca textual e o filtro de nível existentes.
@@ -465,6 +465,7 @@
 - [x] `T114` Tag attribution: agents classify 8.312 lexicon entries into the 5 domains (sparse coverage) (TAG-UC01, P1) **MVP**
 - [x] `T115` Domain filter in DictionaryView and domainFocus preference in Settings + sessionBuilder filtering (TAG-UC02, P1) **MVP**
 - [x] `T116` Multi-select domainFocus: preference as domain list, sessionBuilder union filter, Settings toggle UI (TAG-UC02, P1) **MVP**
+- [x] `T117` Add daily domain: label in DOMAIN_TAGS + classify everyday-conversation entries across levels (TAG-UC02, P1) **MVP**
 - [x] `T12` Baseline: migração única do localStorage legado (PER-UC03, P2) after T01
 - [x] `T13` Baseline: reset de progresso com confirmação (PER-UC04, P2) after T01
 - [x] `T14` Baseline: exibição condicional da pronúncia figurada (LEX-UC03, P2) after T06
@@ -568,6 +569,7 @@
 - `017-theme-catalog-expansion` [done] Expande o catálogo de /temas com 8 novos temas editoriais — falsos cognatos, números/datas/horas, sentimentos, roupas, aeroporto, trabalho moderno, small talk e cidade — distribuídos nos seis grupos existentes. (adds: TCG-R01, TCG-R02; changes: THM-R12)
 - `018-domain-tags` [done] Domínios temáticos (tech/legal/business/medical/academic) marcados por wordId em arquivo de dados gerado, com filtro no dicionário e foco de domínio nas palavras novas da sessão de estudo. (adds: TAG-R01, TAG-R02, TAG-R03, TAG-R04, TAG-R05, TAG-R06)
 - `019-domain-focus-multi` [done] domainFocus passa de seleção única para multi-seleção de domínios (lista; vazia = todos) nos Ajustes e no filtro de palavras novas da sessão. (changes: TAG-R05, TAG-R06)
+- `020-domain-daily` [done] Novo domínio editorial daily (conversa do dia a dia — phrasal verbs, expressões cotidianas, vocabulário de interação) incorporado ao conjunto de tags e classificado no léxico. (changes: TAG-R01)
 
 ---
 Gate status: OK

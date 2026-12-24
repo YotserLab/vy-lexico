@@ -767,13 +767,14 @@ test('TAG-R06: ajustes persistem o foco de domínio com padrão todos', () => {
 
   const group = view.getByLabelText('Foco de domínio das palavras novas');
   const buttons = group.querySelectorAll('button');
-  assert.equal(buttons.length, 5, 'um chip por domínio');
+  assert.equal(buttons.length, 6, 'um chip por domínio');
   for (const label of [
     'Tecnologia e TI',
     'Jurídico',
     'Negócios e finanças',
     'Saúde e medicina',
     'Acadêmico',
+    'Dia a dia',
   ]) {
     const chip = Array.from(buttons).find((b) =>
       b.textContent?.includes(label),

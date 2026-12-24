@@ -220,3 +220,11 @@
 - UI Ajustes: select → chips toggle (aria-pressed) no padrão dos presets de meta diária.
 - Menu hambúrguer: itens viraram cartões com borda, ícone lucide e chevron — antes pareciam texto solto.
 - 304 testes, tsc limpo, FINISHED (116 tasks, 120 regras).
+- T117 (daily basic): tag `daily` aplicada a 508 entradas do nível basic (17,1% de 2.976) em src/data/tags/basic.ts — 471 linhas novas `wordId|daily` + 37 merges (tech/medical/business/academic → +daily). Critério editorial: fórmulas sociais/interjeições, verbos e substantivos de conversa cotidiana, tarefas de casa, recados, compromissos, tempo do dia, small talk de clima; excluídos objetos genéricos (apple/dog/table) e termos só formais/profissionais. 686 linhas únicas ordenadas; dictionaryCatalog.test.ts 21/21.
+
+## 2026-12-24 — feature 020: domínio daily
+
+- TAG-R01 alterada: sexto domínio `daily` (Dia a dia) — phrasal verbs, expressões cotidianas, interação informal, vocabulário de situações diárias.
+- Classificação por 3 agentes (basic 508 / intermediate 486 / advanced 401 = 1.395 entradas, ~17% do léxico); merge em linha existente obrigatório (parser sobrescreve duplicata).
+- Lexicon intermediate não tem multi-word entries — phrasal verbs moram no basic/advanced.
+- 304/304 testes, FINISHED (117 tasks, 120 regras).

@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 020-domain-daily
+status: done
+summary: Novo domínio editorial daily (conversa do dia a dia — phrasal verbs, expressões cotidianas, vocabulário de interação) incorporado ao conjunto de tags e classificado no léxico.
+adds: []
+changes: [TAG-R01]
+removes: []
+use_cases: [TAG-UC02]
+tasks: [T117]

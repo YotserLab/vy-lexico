@@ -661,3 +661,9 @@ T116:
   rules: [TAG-R05, TAG-R06]
   files: [src/domain/types.ts, src/repositories/studyProgressRepository.ts, src/services/sessionBuilder.ts, src/services/sessionBuilder.test.ts, src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T117:
+  title: "Add daily domain: label in DOMAIN_TAGS + classify everyday-conversation entries across levels"
+  story: TAG-UC02
+  rules: [TAG-R01, TAG-R02]
+  files: [src/data/tags/domainTags.ts, src/data/tags/basic.ts, src/data/tags/intermediate.ts, src/data/tags/advanced.ts, src/data/dictionaryCatalog.test.ts]
+  status: done

@@ -259,10 +259,10 @@ test('TAG-R03: catálogo une tags por wordId e getByDomain retorna só entradas 
   }
 });
 
-test('TAG-R01: registro editorial tem os 5 domínios com rótulos PT-BR', () => {
+test('TAG-R01: registro editorial tem os 6 domínios com rótulos PT-BR', () => {
   assert.deepEqual(
     DOMAIN_TAGS.map((t) => t.id),
-    ['tech', 'legal', 'business', 'medical', 'academic'],
+    ['tech', 'legal', 'business', 'medical', 'academic', 'daily'],
   );
   for (const tag of DOMAIN_TAGS) {
     assert.ok(tag.label.length > 0, `${tag.id}: rótulo PT-BR ausente`);

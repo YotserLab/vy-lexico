@@ -15,7 +15,13 @@ export type PartOfSpeech =
   | 'num';
 
 // TAG-R01: domínios temáticos editoriais; novos domínios entram por dados, sem código novo
-export type DomainTagId = 'tech' | 'legal' | 'business' | 'medical' | 'academic';
+export type DomainTagId =
+  | 'tech'
+  | 'legal'
+  | 'business'
+  | 'medical'
+  | 'academic'
+  | 'daily';
 
 export interface DomainTag {
   readonly id: DomainTagId;
