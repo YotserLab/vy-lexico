@@ -97,6 +97,10 @@ const ANONYMOUS_STATUS: DriveSyncStatus = {
 let config: DriveSyncConfig = loadConfig();
 let syncing = false;
 let cachedToken: { token: string; expiresAt: number } | null = null;
+// SYN-R04: o token client do GIS abre uma janela do accounts.google.com até
+// no pedido silencioso — sem token nesta sessão, caminhos automáticos nem
+// tentam (evita o popup de login a cada reload do PWA)
+let hadTokenThisSession = false;
 let pushTimer: ReturnType<typeof setTimeout> | null = null;
 let pendingPayload: RemoteSnapshotPayload | null = null;
 const listeners = new Set<() => void>();
@@ -205,6 +209,7 @@ async function requestToken(prompt: '' | 'consent'): Promise<string> {
           token: response.access_token,
           expiresAt: Date.now() + ttl,
         };
+        hadTokenThisSession = true;
         resolve(response.access_token);
       },
       error_callback: (error) => {
@@ -222,6 +227,11 @@ async function requestToken(prompt: '' | 'consent'): Promise<string> {
 async function getAccessToken(interactive: boolean): Promise<string> {
   if (cachedToken && cachedToken.expiresAt > Date.now()) {
     return cachedToken.token;
+  }
+  if (!interactive && !hadTokenThisSession) {
+    throw new Error(
+      'Drive precisa de reautorização — toque em Sincronizar agora.',
+    );
   }
   try {
     return await requestToken('');
@@ -458,6 +468,7 @@ export function __resetDriveSyncForTests(): void {
   pushTimer = null;
   pendingPayload = null;
   cachedToken = null;
+  hadTokenThisSession = false;
   syncing = false;
   config = { ...EMPTY_CONFIG };
   status = ANONYMOUS_STATUS;

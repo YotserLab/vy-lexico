@@ -318,6 +318,39 @@ describe('driveSync', () => {
     expect(prompts).toEqual(['', '', 'consent']);
   });
 
+  test('SYN-R04: sem token na sessão, caminho automático nem chama o GIS (sem popup no reload)', async () => {
+    const prompts: (string | undefined)[] = [];
+    (
+      globalThis as unknown as {
+        google: { accounts: { oauth2: { initTokenClient: unknown } } };
+      }
+    ).google = {
+      accounts: {
+        oauth2: {
+          initTokenClient: () => ({
+            requestAccessToken: (opts?: { prompt?: string }) => {
+              prompts.push(opts?.prompt);
+            },
+          }),
+        },
+      },
+    };
+    stubFetchWithRemote({ value: '2026-12-24T12:00:00.000Z' });
+    // sync ativada numa sessão anterior fica persistida no localStorage
+    localStorage.setItem(
+      'vy-drive-sync',
+      JSON.stringify({ enabled: true, fileId: 'f1' }),
+    );
+    // simula cold start: módulo novo lê a config, mas nunca obteve token
+    vi.resetModules();
+    const fresh = await import('./driveSync');
+
+    const remote = await fresh.pullIfNewer();
+    expect(remote).toBeNull();
+    expect(prompts, 'zero chamadas ao GIS — nenhum popup possível').toEqual([]);
+    expect(fresh.getDriveSyncStatus().lastError).toContain('reautorização');
+  });
+
   test('SYN-R08: getRemoteStatus devolve exportedAt e contagem de itens do snapshot remoto', async () => {
     vi.stubGlobal(
       'fetch',
