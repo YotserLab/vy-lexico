@@ -19,3 +19,10 @@ test('LEX-R07: entrada vazia retorna string vazia e caixa é irrelevante', () =>
   assert.equal(getPortuguesePronunciation('   '), '');
   assert.equal(getPortuguesePronunciation('ABOUT'), 'a-báut');
 });
+
+test('LEX-R07: u longo do magic-e não amolece o c (cute = kiút, não siút)', () => {
+  assert.equal(getPortuguesePronunciation('cute'), 'kiút');
+  assert.equal(getPortuguesePronunciation('cube'), 'kiúb');
+  assert.equal(getPortuguesePronunciation('mute'), 'miút');
+  assert.equal(getPortuguesePronunciation('flute'), 'fliút');
+});

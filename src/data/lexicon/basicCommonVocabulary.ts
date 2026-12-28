@@ -227,7 +227,7 @@ somebody|alguém|pron
 someone|alguém|pron
 sometimes|às vezes|adv
 son|filho|n
-soon|em breve|adv
+soon|em breve, logo|adv
 sorry|arrependido, desculpe|adj
 sound|som, soar|n
 south|sul|adj

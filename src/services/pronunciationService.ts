@@ -1795,7 +1795,8 @@ function convertSegment(
         e: 'í',
         i: 'ái',
         o: 'ôu',
-        u: 'iú',
+        // '~' protege o iú do u_e das regras de c/g suaves (cute = kiút, não siút)
+        u: '~iú',
       };
       const softCons =
         cons === 'c' ? 's' : cons === 'g' ? 'dj' : cons === 's' ? 'z' : cons;
@@ -1872,7 +1873,7 @@ function convertSegment(
   // 'u' curto fechado entre consoantes -> â (ex.: cup -> kâp, sun -> sân)
   s = s.replace(/(^|[bcdfghklmnprstvz])u([bcdfghklmnprstvz]+$)/g, '$1â$2');
 
-  return s;
+  return s.replace(/~/g, '');
 }
 
 function hyphenateIfLong(text: string): string {
