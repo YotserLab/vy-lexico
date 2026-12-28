@@ -462,14 +462,23 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               </div>
 
               <div className="mt-8 mb-8 border-b border-slate-100 pb-10">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                  <div className="min-w-0">
                     <p className="text-xs text-slate-500">
                       {preferences.studyDirection === 'en-pt'
                         ? 'Inglês'
                         : 'Português'}
                     </p>
-                    <h2 className="font-display mt-2 text-4xl font-semibold tracking-tight text-slate-900 [overflow-wrap:anywhere] sm:text-5xl">
+                    <h2
+                      className={`font-display mt-2 font-semibold tracking-tight text-slate-900 [overflow-wrap:anywhere] ${
+                        (preferences.studyDirection === 'en-pt'
+                          ? currentItem.entry.en
+                          : currentItem.entry.pt
+                        ).length > 14
+                          ? 'text-3xl sm:text-4xl'
+                          : 'text-4xl sm:text-5xl'
+                      }`}
+                    >
                       {preferences.studyDirection === 'en-pt'
                         ? currentItem.entry.en
                         : currentItem.entry.pt}
