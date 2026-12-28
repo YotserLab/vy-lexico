@@ -20,6 +20,12 @@ test('LEX-R07: entrada vazia retorna string vazia e caixa é irrelevante', () =>
   assert.equal(getPortuguesePronunciation('ABOUT'), 'a-báut');
 });
 
+test('LEX-R07: ch não deixa o c escapar para k (cheat = tchít, não tkhít)', () => {
+  assert.equal(getPortuguesePronunciation('cheat'), 'tchít');
+  assert.equal(getPortuguesePronunciation('beach'), 'bítch');
+  assert.equal(getPortuguesePronunciation('coach'), 'kôutch');
+});
+
 test('LEX-R07: estrangeirismos com ie dissílabo vêm do dicionário curado', () => {
   assert.equal(getPortuguesePronunciation('siesta'), 'si-és-ta');
   assert.equal(getPortuguesePronunciation('fiesta'), 'fi-és-ta');

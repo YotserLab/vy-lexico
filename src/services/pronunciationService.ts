@@ -511,6 +511,7 @@ const IRREGULAR_PRONUNCIATIONS: Record<string, string> = {
   hawk: 'hók',
   he: 'hí',
   head: 'héd',
+  headache: 'hé-dêik',
   heal: 'híl',
   health: 'hélth',
   healthy: 'hél-thi',
@@ -1349,6 +1350,7 @@ const IRREGULAR_PRONUNCIATIONS: Record<string, string> = {
   team: 'tím',
   tear: 'tír / tér',
   tease: 'tíz',
+  technical: 'ték-ni-kôu',
   technique: 'tek-ník',
   technology: 'tek-nó-lo-dji',
   teen: 'tín',
@@ -1416,6 +1418,7 @@ const IRREGULAR_PRONUNCIATIONS: Record<string, string> = {
   too: 'tú',
   tool: 'túl',
   tooth: 'túth',
+  toothache: 'tú-thêik',
   tortoise: 'tór-tâs',
   torture: 'tór-tchêr',
   total: 'tôu-tôu',
@@ -1815,12 +1818,13 @@ function convertSegment(
   }
 
   // Padrões consonantais e vocálicos em ordem de precedência
-  s = s.replace(/tch/g, 'tch');
+  // '§' protege o ch/tch das regras de c/g suaves (cheat = tchít, não tkhít)
+  s = s.replace(/tch/g, '§');
   s = s.replace(/dge/g, 'dj');
   s = s.replace(/ph/g, 'f');
   s = s.replace(/qu/g, 'ku');
   s = s.replace(/ck/g, 'k');
-  s = s.replace(/ch/g, 'tch');
+  s = s.replace(/ch/g, '§');
   s = s.replace(/sh/g, 'sh');
   s = s.replace(/th/g, 'th');
   s = s.replace(/oar/g, 'ór');
@@ -1852,6 +1856,7 @@ function convertSegment(
   s = s.replace(/c(?=[eiyí])/g, 's');
   s = s.replace(/c/g, 'k');
   s = s.replace(/g(?=[eiyí])/g, 'dj');
+  s = s.replace(/§/g, 'tch');
 
   // J em inglês tem som de "dj"
   s = s.replace(/(?<!d)j/g, 'dj');
