@@ -134,6 +134,11 @@ function renderWorkspace(showPronunciation: boolean) {
       onOpenSettings: noop,
       importanceByWordId: {},
       onSetWordImportance: noop,
+      practicableCount: 0,
+      practice: null,
+      onStartPractice: noop,
+      onAdvancePractice: noop,
+      onEndPractice: noop,
     }),
   );
 }
@@ -170,6 +175,11 @@ test('ENR-R02/ENR-UC01: card de estudo mostra definição antes das 3 frases e o
       onOpenSettings: noop,
       importanceByWordId: {},
       onSetWordImportance: noop,
+      practicableCount: 0,
+      practice: null,
+      onStartPractice: noop,
+      onAdvancePractice: noop,
+      onEndPractice: noop,
     }),
   );
   const text = view.container.textContent ?? '';
@@ -238,6 +248,11 @@ test('ENR-R05/ENR-R06: definição e traduções voltam mascaradas ao trocar a p
     onOpenSettings: noop,
     importanceByWordId: {},
     onSetWordImportance: noop,
+    practicableCount: 0,
+    practice: null,
+    onStartPractice: noop,
+    onAdvancePractice: noop,
+    onEndPractice: noop,
   };
   const view = render(
     createElement(StudyWorkspace, { ...sharedProps, sessionQueue: [firstItem] }),
@@ -374,6 +389,11 @@ test('IMP-R04/IMP-R06: controle de importância no estudo chama ação e confirm
       onOpenSettings: noop,
       importanceByWordId: { about: 3 },
       onSetWordImportance: (wordId: string, importance: number) => calls.push([wordId, importance]),
+      practicableCount: 0,
+      practice: null,
+      onStartPractice: noop,
+      onAdvancePractice: noop,
+      onEndPractice: noop,
     }),
   );
 
@@ -1028,4 +1048,153 @@ test('SYN-R08/SYN-R09: painel mostra estado local e remoto e botão dispara a sy
   __resetDriveSyncForTests();
   setAuthState({ authenticated: false });
   vi.unstubAllGlobals();
+});
+
+test('PRC-R04: botão Treinar de novo visível no card só quando há palavra treinável', () => {
+  const item: StudySessionItem = { entry: entry('about'), record: null, queueType: 'new_today' };
+  const baseProps = {
+    sessionQueue: [item],
+    metrics: metrics(),
+    preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+    strategy,
+    todayIso: TODAY,
+    onSubmitReview: noop,
+    onMarkAsKnown: noop,
+    onToggleReviewLater: noop,
+    onStudyReviewLater: noop,
+    onReshuffleSession: noop,
+    onUpdatePreferences: noop,
+    onRequestExtraWords: noop,
+    onOpenDictionary: noop,
+    onOpenSettings: noop,
+    importanceByWordId: {},
+    onSetWordImportance: noop,
+    practice: null,
+    onStartPractice: noop,
+    onAdvancePractice: noop,
+    onEndPractice: noop,
+  };
+
+  const without = render(
+    createElement(StudyWorkspace, { ...baseProps, practicableCount: 0 }),
+  );
+  assert.equal(
+    within(without.container).queryByRole('button', { name: /Treinar de novo/ }),
+    null,
+    'sem treináveis o botão não aparece',
+  );
+  cleanup();
+
+  const calls: string[] = [];
+  const with_ = render(
+    createElement(StudyWorkspace, {
+      ...baseProps,
+      practicableCount: 3,
+      onStartPractice: () => calls.push('start'),
+    }),
+  );
+  const btn = within(with_.container).getByRole('button', {
+    name: /Treinar de novo/,
+  });
+  fireEvent.click(btn);
+  assert.deepEqual(calls, ['start']);
+  cleanup();
+});
+
+test('PRC-R03/R04: modo treino mostra só revelar+avançar, sem controles de progresso; fim volta ao estudo', () => {
+  const practiceItem = { entry: entry('about'), record: null };
+  const calls: string[] = [];
+  const practice = { items: [practiceItem], index: 0, round: 1 };
+  const view = render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [],
+      metrics: metrics(),
+      preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+      onOpenSettings: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+      practicableCount: 1,
+      practice,
+      onStartPractice: () => calls.push('start'),
+      onAdvancePractice: () => calls.push('next'),
+      onEndPractice: () => calls.push('end'),
+    }),
+  );
+
+  assert.ok(view.getByText(/Treino livre · não conta no progresso/));
+  assert.ok(view.getByText('about'), 'palavra do treino exibida');
+  assert.equal(
+    view.queryByRole('button', { name: /Já aprendi/ }),
+    null,
+    'já aprendi oculto no treino',
+  );
+  assert.equal(
+    view.queryByRole('button', { name: /Revisar depois/ }),
+    null,
+    'revisar depois oculto no treino',
+  );
+  assert.equal(
+    view.queryByRole('button', { name: /Esqueci|Fácil|Difícil|Boa/i }),
+    null,
+    'botões de qualidade ocultos no treino',
+  );
+
+  fireEvent.click(view.getByRole('button', { name: /Revelar resposta/ }));
+  assert.ok(view.getByText('pt-about'), 'tradução revelada');
+  fireEvent.click(view.getByRole('button', { name: /Próxima palavra/ }));
+  assert.deepEqual(calls, ['next']);
+
+  fireEvent.click(view.getByRole('button', { name: /Sair do treino/ }));
+  assert.deepEqual(calls, ['next', 'end']);
+  cleanup();
+});
+
+test('PRC-R04: fim do treino oferece repetir ou voltar ao estudo', () => {
+  const calls: string[] = [];
+  const practice = {
+    items: [{ entry: entry('about'), record: null }],
+    index: 1,
+    round: 1,
+  };
+  const view = render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [],
+      metrics: metrics(),
+      preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+      onOpenSettings: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+      practicableCount: 1,
+      practice,
+      onStartPractice: () => calls.push('start'),
+      onAdvancePractice: () => calls.push('next'),
+      onEndPractice: () => calls.push('end'),
+    }),
+  );
+
+  assert.ok(view.getByText('Treino concluído'));
+  fireEvent.click(view.getByRole('button', { name: /^Treinar de novo$/ }));
+  fireEvent.click(view.getByRole('button', { name: /Voltar ao estudo/ }));
+  assert.deepEqual(calls, ['start', 'end']);
+  cleanup();
 });

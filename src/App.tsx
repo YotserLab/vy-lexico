@@ -176,6 +176,11 @@ export default function App() {
                 onOpenSettings={() => navigateToView('settings')}
                 importanceByWordId={engine.snapshot.importanceByWordId}
                 onSetWordImportance={engine.setWordImportance}
+                practicableCount={engine.practicableCount}
+                practice={engine.practice}
+                onStartPractice={engine.startPractice}
+                onAdvancePractice={engine.advancePractice}
+                onEndPractice={engine.endPractice}
               />
             )}
 

@@ -8,6 +8,7 @@ import {
   Eye,
   Loader2,
   Lock,
+  Repeat,
   RotateCcw,
   Shuffle,
   Speech,
@@ -31,7 +32,7 @@ import {
 } from '../domain/types';
 import { useAuthState } from '../hooks/useAuth';
 import { useWordEnrichment } from '../hooks/useWordEnrichment';
-import { StudyMetrics } from '../hooks/useStudyEngine';
+import { PracticeSession, StudyMetrics } from '../hooks/useStudyEngine';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { formatIntervalLabel, formatShortDatePt } from '../services/dateUtils';
 import { getPortuguesePronunciation } from '../services/pronunciationService';
@@ -62,6 +63,11 @@ interface StudyWorkspaceProps {
   readonly onOpenSettings: () => void;
   readonly importanceByWordId: Record<string, WordImportanceLevel>;
   readonly onSetWordImportance: (wordId: string, importance: WordImportanceLevel) => void;
+  readonly practicableCount: number;
+  readonly practice: PracticeSession | null;
+  readonly onStartPractice: () => void;
+  readonly onAdvancePractice: () => void;
+  readonly onEndPractice: () => void;
 }
 
 const LEVEL_OPTIONS: readonly { id: DifficultyLevel | 'all'; label: string }[] = [
@@ -134,8 +140,17 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   onOpenSettings,
   importanceByWordId,
   onSetWordImportance,
+  practicableCount,
+  practice,
+  onStartPractice,
+  onAdvancePractice,
+  onEndPractice,
 }) => {
   const currentItem = sessionQueue[0] ?? null;
+  const practiceItem =
+    practice && practice.index < practice.items.length
+      ? practice.items[practice.index]
+      : null;
   // ENR-R07: enriquecimento do card atual carregado sob demanda por nível
   const currentEnrichment = useWordEnrichment(currentItem?.entry ?? null);
   const upcomingItems = sessionQueue.slice(1, 5);
@@ -150,7 +165,9 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   const { speak: speakWithLoading, isLoading: isSpeechLoading } = useSpeechPlayback();
   const auth = useAuthState();
 
-  const currentWordId = currentItem?.entry.id ?? null;
+  const currentWordId = practice
+    ? (practiceItem?.entry.id ?? null)
+    : (currentItem?.entry.id ?? null);
   const currentImportance = currentItem
     ? importanceByWordId[currentItem.entry.id] ?? DEFAULT_WORD_IMPORTANCE
     : DEFAULT_WORD_IMPORTANCE;
@@ -179,18 +196,20 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
     setRevealed(false);
     setTypedInput('');
     setTypingVerdict(null);
+    const speakEntry = practice ? practiceItem?.entry : currentItem?.entry;
     if (
-      currentItem &&
+      speakEntry &&
       preferences.autoSpeak &&
       preferences.studyDirection === 'en-pt' &&
       speechService.isSupported
     ) {
-      speechService.speakEnglish(currentItem.entry.en);
+      speechService.speakEnglish(speakEntry.en);
     }
     if (preferences.exerciseMode === 'typing') {
       requestAnimationFrame(() => inputRef.current?.focus());
     }
-  }, [currentWordId, preferences.autoSpeak, preferences.exerciseMode, preferences.studyDirection]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentWordId, practice, preferences.autoSpeak, preferences.exerciseMode, preferences.studyDirection]);
 
   const previewSchedules = useMemo(() => {
     if (!currentItem) return null;
@@ -401,13 +420,229 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
                 </button>
               )}
 
+              {/* PRC-R04: treino do dia sempre visível no card quando há palavra treinável */}
+              {practicableCount > 0 && !practice && (
+                <button
+                  type="button"
+                  onClick={onStartPractice}
+                  className="inline-flex cursor-pointer items-center gap-1.5 font-medium text-slate-700 transition-colors hover:text-[#0F4C81]"
+                >
+                  <Repeat className="h-3.5 w-3.5" aria-hidden="true" />
+                  Treinar de novo
+                </button>
+              )}
+
               <span className="font-mono tabular-nums text-slate-500">
                 {queueCounts.newCount} novas · {queueCounts.recallCount} p/ lembrar
               </span>
             </div>
           </div>
 
-          {currentItem && previewSchedules ? (
+          {practice ? (
+            <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-10">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 text-xs text-slate-500">
+                <span className="font-medium text-[#0F4C81]">
+                  Treino livre · não conta no progresso
+                </span>
+                <div className="flex items-center gap-3">
+                  <span className="font-mono tabular-nums text-slate-500">
+                    {Math.min(practice.index + 1, practice.items.length)}/
+                    {practice.items.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={onEndPractice}
+                    className="inline-flex cursor-pointer items-center gap-1.5 font-medium text-slate-700 transition-colors hover:text-[#0F4C81]"
+                  >
+                    Sair do treino
+                  </button>
+                </div>
+              </div>
+
+              {practiceItem ? (
+                <>
+                  <div className="mt-8 mb-8 border-b border-slate-100 pb-10">
+                    <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                      <div className="min-w-0">
+                        <p className="text-xs text-slate-500">
+                          {preferences.studyDirection === 'en-pt'
+                            ? 'Inglês'
+                            : 'Português'}
+                        </p>
+                        <h2
+                          className={`font-display mt-2 font-semibold tracking-tight text-slate-900 [overflow-wrap:anywhere] ${
+                            (preferences.studyDirection === 'en-pt'
+                              ? practiceItem.entry.en
+                              : practiceItem.entry.pt
+                            ).length > 14
+                              ? 'text-3xl sm:text-4xl'
+                              : 'text-4xl sm:text-5xl'
+                          }`}
+                        >
+                          {preferences.studyDirection === 'en-pt'
+                            ? practiceItem.entry.en
+                            : practiceItem.entry.pt}
+                        </h2>
+                        {preferences.studyDirection === 'en-pt' &&
+                          preferences.showPronunciation && (
+                            <p className="mt-2 font-mono text-sm text-[#0F4C81]/85 [overflow-wrap:anywhere]">
+                              <span className="font-sans text-xs text-slate-500">
+                                Como falar:{' '}
+                              </span>
+                              /
+                              {getPortuguesePronunciation(
+                                practiceItem.entry.en,
+                              )}
+                              /
+                            </p>
+                          )}
+                      </div>
+
+                      {speechService.isSupported &&
+                        (preferences.studyDirection === 'en-pt' || revealed) && (
+                          <div className="flex shrink-0 items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                speakWithLoading(
+                                  'practice-word',
+                                  practiceItem.entry.en,
+                                )
+                              }
+                              aria-label={`Ouvir pronúncia de ${practiceItem.entry.en}`}
+                              aria-busy={isSpeechLoading('practice-word')}
+                              className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                            >
+                              {isSpeechLoading('practice-word') ? (
+                                <Loader2
+                                  className="h-5 w-5 animate-spin"
+                                  aria-hidden="true"
+                                />
+                              ) : (
+                                <Volume2
+                                  className="h-5 w-5"
+                                  aria-hidden="true"
+                                />
+                              )}
+                            </button>
+                            {speechService.isBrowserSpeechSupported && (
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  speakWithLoading(
+                                    'practice-word-browser',
+                                    practiceItem.entry.en,
+                                    undefined,
+                                    true,
+                                  )
+                                }
+                                aria-label={`Ouvir ${practiceItem.entry.en} com a voz do navegador`}
+                                title="Ouvir com a voz do navegador (não usa o servidor)"
+                                aria-busy={isSpeechLoading(
+                                  'practice-word-browser',
+                                )}
+                                className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                              >
+                                {isSpeechLoading('practice-word-browser') ? (
+                                  <Loader2
+                                    className="h-5 w-5 animate-spin"
+                                    aria-hidden="true"
+                                  />
+                                ) : (
+                                  <Speech
+                                    className="h-5 w-5"
+                                    aria-hidden="true"
+                                  />
+                                )}
+                              </button>
+                            )}
+                          </div>
+                        )}
+                    </div>
+                  </div>
+
+                  {/* PRC-R03: só revelar + avançar; nenhum controle que escreve progresso */}
+                  {revealed ? (
+                    <div className="mt-8 transition-opacity duration-150">
+                      <p className="text-xs text-slate-500">
+                        {preferences.studyDirection === 'en-pt'
+                          ? 'Português'
+                          : 'Inglês'}
+                      </p>
+                      <p className="mt-1 text-2xl font-semibold text-slate-900 [overflow-wrap:anywhere] sm:text-3xl">
+                        {preferences.studyDirection === 'en-pt'
+                          ? practiceItem.entry.pt
+                          : practiceItem.entry.en}
+                      </p>
+                      {preferences.studyDirection === 'pt-en' &&
+                        preferences.showPronunciation && (
+                          <p className="mt-1.5 font-mono text-sm text-[#0F4C81]/85 [overflow-wrap:anywhere]">
+                            <span className="font-sans text-xs text-slate-500">
+                              Como falar:{' '}
+                            </span>
+                            /
+                            {getPortuguesePronunciation(practiceItem.entry.en)}
+                            /
+                          </p>
+                        )}
+
+                      <div className="mt-6">
+                        <button
+                          type="button"
+                          onClick={onAdvancePractice}
+                          className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-lg bg-[#0F4C81] px-5 text-sm font-medium text-white whitespace-nowrap transition-colors duration-150 hover:bg-[#0B3B66]"
+                        >
+                          Próxima palavra
+                          <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="mt-8">
+                      <button
+                        type="button"
+                        onClick={() => setRevealed(true)}
+                        className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 text-sm font-medium text-slate-800 whitespace-nowrap transition-colors duration-150 hover:border-[#0F4C81] hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                      >
+                        <Eye className="h-4 w-4" aria-hidden="true" />
+                        Revelar resposta
+                      </button>
+                    </div>
+                  )}
+                </>
+              ) : (
+                <div className="mt-8">
+                  <h2 className="font-display text-3xl font-semibold tracking-tight text-slate-900">
+                    Treino concluído
+                  </h2>
+                  <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-600">
+                    Você repassou{' '}
+                    <span className="font-mono font-medium tabular-nums text-slate-900">
+                      {practice.items.length}
+                    </span>{' '}
+                    palavras — sem alterar estágios, revisões nem sequência.
+                  </p>
+                  <div className="mt-6 flex flex-wrap items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={onStartPractice}
+                      className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-lg bg-[#0F4C81] px-5 text-sm font-medium text-white whitespace-nowrap transition-colors duration-150 hover:bg-[#0B3B66]"
+                    >
+                      <Repeat className="h-4 w-4" aria-hidden="true" />
+                      Treinar de novo
+                    </button>
+                    <button
+                      type="button"
+                      onClick={onEndPractice}
+                      className="inline-flex h-11 cursor-pointer items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-5 text-sm font-medium text-slate-700 whitespace-nowrap transition-colors duration-150 hover:border-slate-400 hover:text-slate-900"
+                    >
+                      Voltar ao estudo
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
+          ) : currentItem && previewSchedules ? (
             <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-10">
               <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 text-xs text-slate-500">
                 <div className="flex flex-wrap items-center gap-2">
@@ -818,6 +1053,17 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
+                {/* PRC-R04: treino do dia também na tela de conclusão */}
+                {practicableCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={onStartPractice}
+                    className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-lg border border-[#0F4C81] bg-white px-5 text-sm font-medium text-[#0F4C81] whitespace-nowrap transition-colors duration-150 hover:bg-[#0F4C81]/5"
+                  >
+                    <Repeat className="h-4 w-4" aria-hidden="true" />
+                    Treinar de novo ({practicableCount})
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => onRequestExtraWords(5)}

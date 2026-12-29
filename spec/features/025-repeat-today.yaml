@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 025-repeat-today
+status: done
+summary: Novo domínio practice — botão 'Treinar de novo' repete as palavras do dia a qualquer hora como treino livre que não altera o progresso.
+adds: [PRC-R01, PRC-R02, PRC-R03, PRC-R04]
+changes: []
+removes: []
+use_cases: [PRC-UC01]
+tasks: [T128, T129]

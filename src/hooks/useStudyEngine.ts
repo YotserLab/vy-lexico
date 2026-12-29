@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { dictionaryCatalog, IDictionaryCatalog } from '../data/dictionaryCatalog';
 import {
   DEFAULT_WORD_IMPORTANCE,
+  DictionaryEntry,
   DifficultyLevel,
   RecallQuality,
   StudyPreferences,
@@ -18,7 +19,10 @@ import {
   studyProgressRepository,
 } from '../repositories/studyProgressRepository';
 import { addDaysIso, diffDaysIso, getTodayIso } from '../services/dateUtils';
-import { buildRandomizedSessionQueue } from '../services/sessionBuilder';
+import {
+  buildRandomizedSessionQueue,
+  stableShuffleByKey,
+} from '../services/sessionBuilder';
 import {
   defaultRetentionStrategy,
   ISpacedRepetitionStrategy,
@@ -70,6 +74,17 @@ export interface StudyMetrics {
   readonly forecastNext30Days: readonly ForecastDay[];
 }
 
+export interface PracticeRoundItem {
+  readonly entry: DictionaryEntry;
+  readonly record: WordMemoryRecord | null;
+}
+
+export interface PracticeSession {
+  readonly items: readonly PracticeRoundItem[];
+  readonly index: number;
+  readonly round: number;
+}
+
 export interface UseStudyEngineDeps {
   readonly catalog?: IDictionaryCatalog;
   readonly repository?: IAsyncStudyProgressRepository;
@@ -96,6 +111,8 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   >(() => new Set());
   const [importancePinnedItem, setImportancePinnedItem] =
     useState<StudySessionItem | null>(null);
+  const [practice, setPractice] = useState<PracticeSession | null>(null);
+  const [practiceRoundCount, setPracticeRoundCount] = useState(0);
 
   const [engineInfo, setEngineInfo] = useState<SqliteEngineInfo>({
     engine: 'sqlite-wasm',
@@ -223,6 +240,51 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       ...baseSessionQueue.slice(pinnedIndex + 1),
     ];
   }, [baseSessionQueue, importancePinnedItem]);
+
+  // PRC-R01: treináveis do dia = fila pendente ∪ registros tocados hoje (sobrevive a reload e sync)
+  const practicableItems = useMemo<readonly PracticeRoundItem[]>(() => {
+    const items = new Map<string, PracticeRoundItem>();
+    for (const item of sessionQueue) {
+      items.set(item.entry.id, { entry: item.entry, record: item.record });
+    }
+    for (const record of Object.values(snapshot.records)) {
+      if (record.lastReviewedDate !== todayIso || items.has(record.wordId))
+        continue;
+      const entry = catalog.getById(record.wordId);
+      if (entry) items.set(record.wordId, { entry, record });
+    }
+    return [...items.values()];
+  }, [sessionQueue, snapshot.records, catalog, todayIso]);
+
+  const startPractice = useCallback(() => {
+    if (practicableItems.length === 0) return;
+    const round = practiceRoundCount + 1;
+    setPracticeRoundCount(round);
+    // PRC-R01: seed estável por data+nº da rodada
+    setPractice({
+      items: stableShuffleByKey(
+        practicableItems,
+        `${todayIso}:practice:${round}`,
+        (item) => item.entry.id,
+      ),
+      index: 0,
+      round,
+    });
+  }, [practicableItems, practiceRoundCount, todayIso]);
+
+  // PRC-R02: avançar no treino só mexe em estado React — nada persiste
+  const advancePractice = useCallback(() => {
+    setPractice((current) =>
+      current
+        ? {
+            ...current,
+            index: Math.min(current.index + 1, current.items.length),
+          }
+        : current,
+    );
+  }, []);
+
+  const endPractice = useCallback(() => setPractice(null), []);
 
   const metrics = useMemo<StudyMetrics>(() => {
     const byLevel: Record<DifficultyLevel, LevelProgressSummary> = {
@@ -622,6 +684,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   const loadDemoData = useCallback(() => {
     const demo = createDemoSnapshot(catalog, todayIso);
     releaseImportancePin();
+    setPractice(null);
     setExtraNewAllowance(0);
     setCompletedRecallIdsToday(new Set());
     persist(demo);
@@ -630,6 +693,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
   const resetAllProgress = useCallback(async () => {
     const empty = await repository.clear();
     releaseImportancePin();
+    setPractice(null);
     setExtraNewAllowance(0);
     setCompletedRecallIdsToday(new Set());
     setSnapshot(empty);
@@ -646,6 +710,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     async (rawJson: string) => {
       const imported = await repository.importJson(rawJson);
       releaseImportancePin();
+      setPractice(null);
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
@@ -667,6 +732,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
       );
       const imported = await repository.importJson(JSON.stringify(merged));
       releaseImportancePin();
+      setPractice(null);
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
@@ -697,6 +763,7 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     async (bytes: Uint8Array) => {
       const imported = await repository.importSqliteBinary(bytes);
       releaseImportancePin();
+      setPractice(null);
       setExtraNewAllowance(0);
       setCompletedRecallIdsToday(new Set());
       setSnapshot(imported);
@@ -717,6 +784,11 @@ export function useStudyEngine(deps: UseStudyEngineDeps = {}) {
     engineInfo,
     sessionQueue,
     metrics,
+    practicableCount: practicableItems.length,
+    practice,
+    startPractice,
+    advancePractice,
+    endPractice,
     submitReview,
     markAsKnown,
     toggleLearned,

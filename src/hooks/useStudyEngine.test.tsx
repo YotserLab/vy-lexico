@@ -371,3 +371,59 @@ test('SYN-R02: cada save local carimba e agenda o push pro Drive', async () => {
     'push recebe o snapshot recém-salvo',
   );
 });
+
+test('PRC-R01: treino do dia reúne fila pendente + registros tocados hoje, sem duplicatas', async () => {
+  const today = getTodayIso();
+  const initial = mutable(createEmptySnapshot());
+  initial.records.w8 = existingRecord('w8', { lastReviewedDate: today });
+  initial.records.w9 = existingRecord('w9', {
+    lastReviewedDate: addDaysIso(today, -1),
+    nextReviewDate: addDaysIso(today, 5),
+    manualStatus: 'learned',
+  });
+  const { result } = await setup(initial);
+
+  assert.ok(result.current.practicableCount >= 6);
+  assert.equal(result.current.practice, null);
+
+  act(() => result.current.startPractice());
+  const session = result.current.practice!;
+  assert.equal(session.index, 0);
+  assert.equal(session.round, 1);
+  const ids = session.items.map((item) => item.entry.id);
+  assert.ok(ids.includes('w8'), 'registro revisado hoje entra no treino');
+  assert.ok(!ids.includes('w9'), 'registro de ontem fica fora');
+  assert.equal(new Set(ids).size, ids.length, 'sem duplicatas');
+
+  act(() => result.current.endPractice());
+  assert.equal(result.current.practice, null);
+  act(() => result.current.startPractice());
+  assert.equal(result.current.practice!.round, 2, 'nova rodada usa nova seed');
+});
+
+test('PRC-R02: avançar no treino não altera registros, logs, streak, fila nem repositório', async () => {
+  const { result, repo } = await setup();
+  const recordsBefore = JSON.stringify(result.current.snapshot.records);
+  const queueBefore = result.current.sessionQueue
+    .map((item) => item.entry.id)
+    .join(',');
+  const savesBefore = repo.saved.length;
+
+  act(() => result.current.startPractice());
+  const total = result.current.practice!.items.length;
+  for (let i = 0; i < total; i++) act(() => result.current.advancePractice());
+
+  assert.equal(result.current.practice!.index, total, 'índice para no fim');
+  assert.equal(
+    JSON.stringify(result.current.snapshot.records),
+    recordsBefore,
+  );
+  assert.equal(result.current.snapshot.dailyLogs[getTodayIso()], undefined);
+  assert.equal(result.current.snapshot.streakDays, 0);
+  assert.equal(
+    result.current.sessionQueue.map((item) => item.entry.id).join(','),
+    queueBefore,
+    'fila diária intacta após o treino',
+  );
+  assert.equal(repo.saved.length, savesBefore, 'nada persistido');
+});

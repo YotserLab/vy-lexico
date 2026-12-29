@@ -727,3 +727,15 @@ T127:
   rules: [SYN-R09]
   files: [src/components/SettingsView.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T128:
+  title: "Engine: practice round derivation (today's trained words) + practice mode state without persistence"
+  story: PRC-UC01
+  rules: [PRC-R01, PRC-R02]
+  files: [src/hooks/useStudyEngine.ts, src/hooks/useStudyEngine.test.tsx]
+  status: done
+T129:
+  title: "UI: 'Treinar de novo' button on study card and completion screen; practice card with reveal+next only"
+  story: PRC-UC01
+  rules: [PRC-R03, PRC-R04]
+  files: [src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx]
+  status: done

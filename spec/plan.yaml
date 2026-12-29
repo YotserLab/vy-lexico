@@ -98,6 +98,7 @@ data_model:
   RemoteSnapshot: ["exportedAt: string iso de quando o snapshot foi exportado", "snapshot: StudyStoreSnapshot exportado em json"]
   GoogleIdentity: ["sub: string id Google único", "email: string", "name: string"]
   SessionPayload: ["sub: string id Google", "email: string", "name: string", "iat: timestamp emissão", "exp: timestamp até 30 dias"]
+  PracticeRound: ["wordIds: lista de DictionaryEntry.id treináveis hoje (fila pendente ∪ registros com lastReviewedDate=hoje)", "roundNumber: int >=1", "seed: string data+roundNumber para embaralhar estável"]
   ClientAuthState: ["authenticated: bool", "email: string|null", "name: string|null"]
   ThemeDialogueLine: ["speaker: string curto", "en: string", "pt: string"]
   ThemeVisualAssets: ["mainImage: /img/themes/<id>/main.jpg", "spriteImage: /img/themes/<id>/sprite.jpg", "itemImages: /img/themes/<id>/items/<slug>.webp"]

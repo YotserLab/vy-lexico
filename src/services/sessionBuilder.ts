@@ -36,6 +36,20 @@ function stablePriorityShuffleByKey<T>(
     .map((x) => x.item);
 }
 
+// PRC-R01: embaralhamento estável por seed sem prioridade de importância (treino livre)
+export function stableShuffleByKey<T>(
+  items: readonly T[],
+  keyPrefix: string,
+  getId: (item: T) => string,
+): T[] {
+  return stablePriorityShuffleByKey(
+    items,
+    keyPrefix,
+    getId,
+    () => DEFAULT_WORD_IMPORTANCE,
+  );
+}
+
 export interface BuildSessionQueueParams {
   readonly catalog: IDictionaryCatalog;
   readonly snapshot: StudyStoreSnapshot;

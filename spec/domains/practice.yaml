@@ -1,0 +1,25 @@
+domain: practice
+prefix: PRC
+summary: Treino livre das mesmas palavras do dia, disponível a qualquer momento, sem efeito no progresso (repetição espaçada intacta).
+entities:
+  PracticeRound: [wordIds, roundNumber, seed]
+states: "na: rodada de treino é transitória em memória, sem ciclo de vida persistido"
+permissions:
+  student: [practice_today]
+rules:
+  PRC-R01: "As palavras treináveis do dia são a união sem duplicatas dos itens pendentes da fila da sessão atual com os registros cujo lastReviewedDate é a data de hoje, embaralhadas por seed de data+número da rodada de treino."
+  PRC-R02: "Respostas no modo treino não alteram registros, dailyLogs, streak, fila nem preferências — o treino é só prática e nada é persistido."
+  PRC-R03: "No modo treino o card mostra apenas revelar resposta e avançar para a próxima; os controles que escrevem progresso (qualidade de recordação, já aprendi, revisar depois) ficam ocultos."
+  PRC-R04: "O botão 'Treinar de novo' fica visível no card de estudo e na tela de conclusão sempre que existir ao menos 1 palavra treinável; ao terminar o treino o app volta ao estado normal de estudo."
+use_cases:
+  PRC-UC01:
+    priority: P2
+    story: Estudante repete o treino das palavras do dia a qualquer momento, sem afetar o progresso
+    rules: [PRC-R01, PRC-R02, PRC-R03, PRC-R04]
+    acceptance:
+      - "Given 5 palavras estudadas hoje e 2 pendentes na fila, when toca em 'Treinar de novo', then o treino embaralha essas 7 palavras"
+      - "Given treino em andamento, when responde uma palavra, then nenhum registro, log ou streak é alterado"
+      - "Given sessão do dia ainda não iniciada e nenhum estudo hoje, when a tela de estudo renderiza, then o botão 'Treinar de novo' não aparece"
+edge_cases:
+  - "Treino iniciado no meio da sessão mantém a fila diária intacta ao sair -> PRC-R02"
+  - "App recarregado após concluir a sessão ainda oferece o treino, derivado dos registros tocados hoje -> PRC-R01"
