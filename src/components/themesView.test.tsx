@@ -103,7 +103,18 @@ test('THM-R06/THM-R07: exemplos aparecem e prompts de imagem ficam fora da subp�
   const { view } = renderThemes('frutas');
 
   assert.ok(view.getByText('I eat an apple every morning.'), 'exemplo em inglês visível');
-  assert.ok(view.getByText('Eu como uma maçã toda manhã.'), 'tradução do exemplo visível');
+  assert.equal(
+    view.queryByText('Eu como uma maçã toda manhã.'),
+    null,
+    'tradução do exemplo começa oculta',
+  );
+  fireEvent.click(
+    view.getByLabelText('Revelar tradução do exemplo 1 de Frutas'),
+  );
+  assert.ok(
+    view.getByText('Eu como uma maçã toda manhã.'),
+    'tradução do exemplo revelada após toque',
+  );
   assert.ok(view.getByLabelText('Ouvir exemplo 1 de Frutas'), 'exemplo tem botão de áudio');
 
   assert.equal(view.queryByText('Prompts para gerar imagens'), null, 'bloco de prompts de imagem removido');
@@ -345,4 +356,33 @@ test('THM-R11: menu mobile expande a lista de temas dentro do hambúrguer', () =
   fireEvent.click(within(mobileMenu).getByText('Cores'));
   assert.deepEqual(onNavigateTheme.mock.calls, [['cores']]);
   assert.equal(view.queryByLabelText('Menu de navegação mobile'), null, 'menu mobile fecha após navegar');
+});
+
+test('THM-R06: tradução PT da frase de exemplo oculta até toque explícito', () => {
+  const { view } = renderThemes('frutas');
+  const exampleCard = view
+    .getByText('I eat an apple every morning.')
+    .closest('article');
+  const otherCard = view
+    .getByText('This mango is very sweet.')
+    .closest('article');
+  assert.ok(exampleCard && otherCard, 'cards de exemplo encontrados');
+  assert.equal(
+    within(exampleCard).queryByText('Eu como uma maçã toda manhã.'),
+    null,
+    'tradução do exemplo começa oculta',
+  );
+
+  fireEvent.click(
+    within(exampleCard).getByLabelText('Revelar tradução do exemplo 1 de Frutas'),
+  );
+  assert.ok(
+    within(exampleCard).getByText('Eu como uma maçã toda manhã.'),
+    'tradução revelada após toque',
+  );
+  assert.equal(
+    within(otherCard).queryByText('Esta manga está muito doce.'),
+    null,
+    'tradução de outro exemplo continua oculta',
+  );
 });

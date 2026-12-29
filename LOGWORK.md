@@ -259,3 +259,8 @@
 - PRC-R02: treino só mexe em estado React; `advancePractice`/`endPractice` nunca chamam persist — testado que nada é salvo no repositório.
 - Desvio de design: rodada de treino conta em `practiceRoundCount` separado do objeto practice, senão endPractice zeraria a seed da próxima rodada.
 - Durante o treino, o botão do cabeçalho do card fica oculto (a view própria tem "Treinar de novo"/"Sair").
+
+## 2026-12-28 — Feature 026: tradução mascarada nos exemplos de temas
+
+- THM-R06 alterada (changes): frases de exemplo ganham reveal por toque, mesmo padrão THM-R04 dos itens — novo componente `ThemeExampleCard` com state próprio.
+- Teste antigo THM-R06/THM-R07 atualizado (esperava PT visível).

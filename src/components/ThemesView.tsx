@@ -18,6 +18,7 @@ import {
   STUDY_THEMES,
   StudyTheme,
   THEME_GROUPS,
+  ThemeExample,
   ThemeItem,
   ThemeItemKind,
 } from '../data/studyThemes';
@@ -140,6 +141,47 @@ export function ThemeItemCard({ theme, item }: { readonly theme: StudyTheme; rea
             Mostrar tradução
           </button>
         )}
+      </div>
+    </article>
+  );
+}
+
+// THM-R06: tradução PT da frase de exemplo oculta até toque explícito (mesmo padrão do item)
+export function ThemeExampleCard({
+  theme,
+  entry,
+  index,
+}: {
+  readonly theme: StudyTheme;
+  readonly entry: ThemeExample;
+  readonly index: number;
+}) {
+  const [revealed, setRevealed] = useState(false);
+  return (
+    <article className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 flex-1">
+          <p className="text-sm font-semibold leading-6 text-slate-900">
+            {entry.en}
+          </p>
+          {revealed ? (
+            <p className="mt-1 text-sm leading-6 text-slate-600">{entry.pt}</p>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setRevealed(true)}
+              aria-label={`Revelar tradução do exemplo ${index + 1} de ${theme.title}`}
+              className="mt-1.5 inline-flex cursor-pointer items-center gap-1.5 text-sm font-medium text-slate-500 transition-colors hover:text-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+            >
+              <Eye className="h-4 w-4" aria-hidden="true" />
+              Mostrar tradução
+            </button>
+          )}
+        </div>
+        <ThemeSpeakButton
+          text={entry.en}
+          label={`Ouvir exemplo ${index + 1} de ${theme.title}`}
+        />
       </div>
     </article>
   );
@@ -379,15 +421,12 @@ function ThemeDetail({
         </div>
         <div className="mt-5 grid gap-3 lg:grid-cols-2">
           {theme.examples.map((entry, index) => (
-            <article key={entry.en} className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-              <div className="flex items-start justify-between gap-3">
-                <div>
-                  <p className="text-sm font-semibold leading-6 text-slate-900">{entry.en}</p>
-                  <p className="mt-1 text-sm leading-6 text-slate-600">{entry.pt}</p>
-                </div>
-                <ThemeSpeakButton text={entry.en} label={`Ouvir exemplo ${index + 1} de ${theme.title}`} />
-              </div>
-            </article>
+            <ThemeExampleCard
+              key={entry.en}
+              theme={theme}
+              entry={entry}
+              index={index}
+            />
           ))}
         </div>
       </section>

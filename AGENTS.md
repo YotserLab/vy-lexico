@@ -15,3 +15,4 @@ Small bugfixes and visual tweaks do not need a spec.
 - Use harness-reported token counts when available. If the harness does not expose counts, record `unknown` for token fields and state the source in `context` (never skip the row).
 - `context` should be a short label of the request (no secrets, no full prompt).
 - Purpose: enable future comparison of token usage across sessions/models/tasks/agents.
+- bump version after each session.

@@ -739,3 +739,9 @@ T129:
   rules: [PRC-R03, PRC-R04]
   files: [src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T130:
+  title: "Theme examples: PT translation hidden until tap (per-example reveal)"
+  story: THM-UC03
+  rules: [THM-R06]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
+  status: done

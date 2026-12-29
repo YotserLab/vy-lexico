@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 026-theme-masked-examples
+status: done
+summary: THM-R06 passa a exigir tradução PT oculta nas frases de exemplo até toque explícito, alinhando com itens de vocabulário (THM-R04) e enriquecimento (ENR-R06).
+adds: []
+changes: [THM-R06]
+removes: []
+use_cases: [THM-UC03]
+tasks: [T130]

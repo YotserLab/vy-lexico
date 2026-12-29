@@ -18,7 +18,7 @@ rules:
   THM-R03: Cada subpágina organiza o vocabulário em seções e contém pelo menos 12 itens EN-PT no total.
   THM-R04: Cada item tem visual próprio, termo em inglês com botão de áudio e tradução PT-BR inicialmente oculta até toque/clique explícito.
   THM-R05: Todo botão de áudio de item, exemplo ou fala de diálogo usa speechService e mostra spinner com aria-busy até a reprodução começar.
-  THM-R06: Cada subpágina contém pelo menos 3 frases de exemplo EN-PT e um prompt de prática com IA copiável.
+  THM-R06: Cada subpágina contém pelo menos 3 frases de exemplo EN-PT com tradução PT inicialmente oculta até toque/clique explícito, e um prompt de prática com IA copiável.
   THM-R07: Os prompts usados para gerar sprite/ilustrações ficam documentados fora da interface do app em tools/themes/PROMPTS_SPRITES_TEMAS.md, sem bloco de prompts de imagem nas subpáginas.
   THM-R08: O item Temas aparece na navegação desktop e no menu hambúrguer mobile, e a navegação interna atualiza a URL sem recarregar o app.
   THM-R09: Temas com assetStatus generated têm assets visuais em /img/themes/<id>/ com ilustração principal, sprite sheet completo e um recorte individual por item; o nome usa slug lowercase com palavras separadas por hífen e pontuação removida.
@@ -62,6 +62,7 @@ use_cases:
     acceptance:
       - "Given uma subpágina temática, when a página renderiza, then não há bloco de prompts de imagem, mas há prompt de prática copiável"
       - "Given uma subpágina temática, when a área de frases renderiza, then há pelo menos 3 exemplos EN-PT com áudio em inglês"
+      - "Given uma frase de exemplo, when a página renderiza, then a tradução PT aparece oculta até toque explícito, e depois do toque fica visível"
   THM-UC04:
     priority: P1
     story: Estudante navega pelo catálogo expandido agrupado e abre um tema específico de rotina ou situação
