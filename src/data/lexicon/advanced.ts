@@ -394,7 +394,7 @@ dais|estrado, palanque|n
 dank|úmido e frio|adj
 dappled|malhado, sarapintado|adj
 dawdle|enrolar, demorar|v
-debacle|debacle, fracasso total|n
+debacle|fiasco, fracasso total|n
 debauchery|devassidão|n
 debonair|elegante, encantador|adj
 decadence|decadência|n
