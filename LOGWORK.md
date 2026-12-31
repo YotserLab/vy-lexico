@@ -264,3 +264,11 @@
 
 - THM-R06 alterada (changes): frases de exemplo ganham reveal por toque, mesmo padrão THM-R04 dos itens — novo componente `ThemeExampleCard` com state próprio.
 - Teste antigo THM-R06/THM-R07 atualizado (esperava PT visível).
+
+## 2025-12-29 — feat 027: sinônimos (ENR-R08..R11, ENR-UC03)
+- Pipeline: `tools/synonyms/generateSynonyms.mjs` consulta Datamuse rel_syn (4 workers, cache resumível), gera `src/data/synonyms/{level}Synonyms.ts` raw `id|s1|s2|s3`.
+- Filtro de qualidade: descarta sinônimos com espaço, iguais à palavra, ou com prefixo comum >=5 (variante morfológica, ex.: active->activated). 7 pares legítimos revisados à mão estão como exceções curadas no teste ENR-R09.
+- Fallback IA: 7 subagentes cobriram 924 dos 1596 sem Datamuse (`tools/synonyms/batches/`, `mergeBatches.mjs` resolve id por índice de linha quando o lote sai numerado).
+- Cobertura final: 7647/8312 (92%); os 665 restantes não têm sinônimo real (function words, substantivos concretos) — linha omitida por design.
+- UI: `SynonymsLine` mascarada (reveal por toque) dentro de `WordEnrichment` ou standalone via `WordSynonyms` quando a entrada só tem sinônimo; em pt-en fica oculta até revelar a resposta, como o enriquecimento.
+- Loader `loadSynonymsForLevel` + hook `useWordSynonyms` espelham o padrão ENR-R07 (async por nível, fora do bundle inicial).

@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 027-synonyms
+status: done
+summary: Sinônimos em inglês (1-3 mais conhecidos) por palavra, gerados via Datamuse com fallback IA, exibidos mascarados no estudo e no dicionário.
+adds: [ENR-R08, ENR-R09, ENR-R10, ENR-R11]
+changes: []
+removes: []
+use_cases: [ENR-UC03]
+tasks: [T131, T132, T133, T134]

@@ -20,7 +20,7 @@ import {
   DOMAIN_TAG_LABELS,
 } from '../data/tags/domainTags';
 import { ImportanceSelector } from './ImportanceSelector';
-import { WordEnrichment } from './WordEnrichment';
+import { WordEnrichment, WordSynonyms } from './WordEnrichment';
 import {
   DIFFICULTY_CEFR,
   DIFFICULTY_LABELS,
@@ -35,6 +35,7 @@ import {
 } from '../domain/types';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { useWordEnrichment } from '../hooks/useWordEnrichment';
+import { useWordSynonyms } from '../hooks/useWordSynonyms';
 import { formatRelativeDuePt } from '../services/dateUtils';
 import { getPortuguesePronunciation } from '../services/pronunciationService';
 import { ISpacedRepetitionStrategy } from '../services/spacedRepetitionStrategy';
@@ -101,8 +102,17 @@ const STATUS_OPTIONS = Object.keys(STATUS_META) as DictionaryStatusValue[];
 // ENR-R03/ENR-R07: a linha expandida carrega o nível da entrada sob demanda
 const EntryEnrichmentRow: React.FC<{ entry: DictionaryEntry }> = ({ entry }) => {
   const enrichment = useWordEnrichment(entry);
-  if (!enrichment) return null;
-  return <WordEnrichment key={enrichment.wordId} enrichment={enrichment} />;
+  const synonyms = useWordSynonyms(entry);
+  // ENR-R11: sinônimos aparecem na seção de enriquecimento ou sozinhos
+  if (!enrichment && (!synonyms || synonyms.length === 0)) return null;
+  if (!enrichment) return <WordSynonyms key={entry.id} synonyms={synonyms!} />;
+  return (
+    <WordEnrichment
+      key={enrichment.wordId}
+      enrichment={enrichment}
+      synonyms={synonyms}
+    />
+  );
 };
 
 export const DictionaryView: React.FC<DictionaryViewProps> = ({

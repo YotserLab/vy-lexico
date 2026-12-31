@@ -1,0 +1,228 @@
+dvd|DVD|dvd|n
+it|it|isso|n
+july|July|julho|n
+june|June|junho|n
+have to|have to|ter que, precisar|v
+ice cream|ice cream|sorvete|n
+next to|next to|ao lado|prep
+no one|no one|ninguém|pron
+such|such|tal|pron
+whose|whose|cujo|pron
+ah|ah|ah|int
+among|among|entre|prep
+app|app|aplicativo|n
+army|army|exército|n
+businessman|businessman|empresário|n
+chemistry|chemistry|química|n
+digital|digital|digitais|adj
+download|download|download, baixar|n,v
+electrical|electrical|elétrica|adj
+electronic|electronic|eletrônico|adj
+employee|employee|funcionário|n
+fishing|fishing|pesca|n
+herself|herself|ela mesma|pron
+including|including|incluindo|prep
+itself|itself|em si|pron
+jewellery|jewellery|jóias|n
+lamp|lamp|lâmpada|n
+laughter|laughter|riso|n
+leader|leader|líder|n
+media|media|mídia|n
+medicine|medicine|remédio|n
+metal|metal|metálico|n
+neither|neither|nem|adv
+nowhere|nowhere|lugar nenhum|adv
+onto|onto|para|prep
+physics|physics|física|n
+prison|prison|prisão|n
+recording|recording|gravação|n
+sale|sale|venda|n
+secondly|secondly|em segundo lugar|adv
+shoulder|shoulder|ombro|n
+since|since|desde|adv
+skiing|skiing|esquiar|v
+smartphone|smartphone|smartphone|n
+soldier|soldier|soldado|n
+symbol|symbol|símbolo|n
+themselves|themselves|eles mesmos|pron
+tourism|tourism|turismo|n
+towards|towards|em direção|prep
+traveller|traveller|viajante|n
+worse|worse|pior|adj
+yours|yours|seu|pron
+according to|according to|de acordo com|prep
+all right|all right|tudo bem|adj
+any more|any more|mais|adv
+per cent|per cent|por cento|adj
+used to|used to|costumava|v
+adore|adore|adorar|v
+album|album|álbum|n
+alley|alley|beco, viela|n
+ankle|ankle|tornozelo|n
+apology|apology|desculpa, pedido de desculpas|n
+applicant|applicant|candidato|n
+artery|artery|artéria|n
+attendance|attendance|presença, frequência|n
+barber|barber|barbeiro|n
+behalf|behalf|em nome de|n
+beyond|beyond|além de|prep
+bracket|bracket|suporte, colchete|n
+briefcase|briefcase|pasta executiva|n
+budget|budget|orçamento|n
+cabin|cabin|cabine, cabana|n
+cafeteria|cafeteria|refeitório|n
+campus|campus|campus universitário|n
+cancer|cancer|câncer|n
+canoe|canoe|canoa|n
+canteen|canteen|cantil, cantina|n
+cardinal|cardinal|cardeal, fundamental|adj
+cathedral|cathedral|catedral|n
+celery|celery|aipo, salsão|n
+chemical|chemical|químico, produto químico|adj
+cigar|cigar|charuto|n
+citizenship|citizenship|cidadania|n
+clinic|clinic|clínica|n
+cockpit|cockpit|cabine de pilotagem|n
+cognitive|cognitive|cognitivo|adj
+colonel|colonel|coronel|n
+consolidate|consolidate|consolidar|v
+consumer|consumer|consumidor|n
+container|container|recipiente, contêiner|n
+contractor|contractor|empreiteiro, contratado|n
+convention|convention|convenção|n
+corridor|corridor|corredor|n
+countryside|countryside|zona rural, interior|n
+courtyard|courtyard|pátio interno|n
+crane|crane|guindaste, grou|n
+creativity|creativity|criatividade|n
+criticism|criticism|crítica|n
+cylinder|cylinder|cilindro|n
+debt|debt|dívida|n
+descendant|descendant|descendente|n
+diagnosis|diagnosis|diagnóstico|n
+diesel|diesel|diesel|n
+dinosaur|dinosaur|dinossauro|n
+diplomat|diplomat|diplomata|n
+disappoint|disappoint|decepcionar|v
+donate|donate|doar|v
+duchess|duchess|duquesa|n
+duke|duke|duque|n
+dwindle|dwindle|diminuir gradualmente|v
+earl|earl|conde|n
+election|election|eleição|n
+electricity|electricity|eletricidade|n
+emerald|emerald|esmeralda|n
+emigrate|emigrate|emigrar|v
+emperor|emperor|imperador|n
+employer|employer|empregador|n
+enrage|enrage|enfurecer|v
+ensemble|ensemble|conjunto, grupo|n
+equator|equator|equador|n
+euphoria|euphoria|euforia|n
+excellence|excellence|excelência|n
+experiment|experiment|experimento, experimentar|n,v
+eyewitness|eyewitness|testemunha ocular|n
+fertilizer|fertilizer|fertilizante|n
+feud|feud|rixa, disputa antiga|n
+folklore|folklore|folclore|n
+foothill|foothill|sopé de montanha|n
+fulfillment|fulfillment|realização, cumprimento|n
+funnel|funnel|funil|n
+gale|gale|ventania|n
+geometry|geometry|geometria|n
+girder|girder|viga metálica|n
+glassware|glassware|vidraria|n
+graffiti|graffiti|grafite|n
+granite|granite|granito|n
+gratitude|gratitude|gratidão|n
+gravitate|gravitate|gravitar|v
+grenade|grenade|granada|n
+grocer|grocer|merceeiro|n
+guideline|guideline|diretriz|n
+habitat|habitat|habitat|n
+herbal|herbal|de ervas|adj
+heroine|heroine|heroína|n
+hierarchy|hierarchy|hierarquia|n
+hilt|hilt|punho de espada|n
+hinge|hinge|dobradiça, depender de|n
+hippopotamus|hippopotamus|hipopótamo|n
+holistic|holistic|holístico|adj
+hormone|hormone|hormônio|n
+hull|hull|casco de navio|n
+humidity|humidity|umidade|n
+hurricane|hurricane|furacão|n
+hypnosis|hypnosis|hipnose|n
+immigrant|immigrant|imigrante|n
+indict|indict|indiciar, acusar formalmente|v
+inherit|inherit|herdar|v
+interaction|interaction|interação|n
+interlude|interlude|interlúdio, intervalo|n
+intervene|intervene|intervir|v
+investment|investment|investimento|n
+isotope|isotope|isótopo|n
+knuckle|knuckle|nó dos dedos|n
+landmark|landmark|marco histórico, ponto de referência|n
+lantern|lantern|lanterna|n
+laser|laser|laser|n
+leisure|leisure|lazer|n
+linkage|linkage|vínculo, ligação|n
+litigation|litigation|litígio judicial|n
+logistics|logistics|logística|n
+lotus|lotus|lótus|n
+machinery|machinery|maquinário|n
+mammal|mammal|mamífero|n
+manhood|manhood|masculinidade, maioridade|n
+mast|mast|mastro|n
+matrix|matrix|matriz|n
+mechanism|mechanism|mecanismo|n
+medication|medication|medicação, remédio|n
+membrane|membrane|membrana|n
+memoir|memoir|memórias (livro)|n
+metaphor|metaphor|metáfora|n
+mink|mink|vison|n
+mismatch|mismatch|desencontro, incompatibilidade|n
+molasses|molasses|melaço|n
+monopoly|monopoly|monopólio|n
+moss|moss|musgo|n
+mourn|mourn|lamentar, guardar luto|v
+mucus|mucus|muco|n
+mulch|mulch|cobertura morta (jardim)|n
+mural|mural|mural|n
+nadir|nadir|nadir, ponto mais baixo|n
+obfuscate|obfuscate|ofuscar, tornar confuso|v
+ogle|ogle|olhar cobiçosamente|v
+opt|opt|optar, escolher|v
+oratory|oratory|oratória|n
+ossify|ossify|ossificar, cristalizar|v
+oxymoron|oxymoron|oxímoro|n
+palatable|palatable|palatável, aceitável|adj
+papyrus|papyrus|papiro|n
+parity|parity|paridade, igualdade|n
+parquet|parquet|assoalho de taco|n
+perigee|perigee|perigeu|n
+perjury|perjury|perjúrio, falso testemunho|n
+phalanx|phalanx|falange|n
+philatelist|philatelist|filatelista|n
+phoenix|phoenix|fênix|n
+photosynthesis|photosynthesis|fotossíntese|n
+piscine|piscine|relativo a peixes|adj
+pittance|pittance|quantia irrisória|n
+plagiarism|plagiarism|plágio|n
+plebiscite|plebiscite|plebiscito|n
+pneumatic|pneumatic|pneumático|adj
+polymer|polymer|polímero|n
+porcelain|porcelain|porcelana|n
+portico|portico|pórtico|n
+preamble|preamble|preâmbulo|n
+precinct|precinct|distrito, delegacia|n
+precision|precision|precisão|n
+premeditate|premeditate|premeditar|v
+presuppose|presuppose|pressupor|v
+probation|probation|estágio probatório, condicional|n
+proliferate|proliferate|proliferar|v
+proposal|proposal|proposta|n
+prose|prose|prosa|n
+protocol|protocol|protocolo|n
+psychology|psychology|psicologia|n
+pulchritude|pulchritude|beleza física|n
+quarantine|quarantine|quarentena|n

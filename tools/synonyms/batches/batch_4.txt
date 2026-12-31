@@ -1,0 +1,228 @@
+quintessential|quintessential|quintessencial, típico|adj
+quorum|quorum|quórum|n
+ration|ration|ração, racionar|n,v
+refinery|refinery|refinaria|n
+repertoire|repertoire|repertório|n
+reservoir|reservoir|reservatório|n
+retrench|retrench|reduzir despesas|v
+retroactive|retroactive|retroativo|adj
+rhapsody|rhapsody|rapsódia, entusiasmo|n
+riven|riven|fendido, dividido|adj
+saga|saga|saga|n
+scabbard|scabbard|bainha de espada|n
+scalpel|scalpel|bisturi|n
+screed|screed|discurso longo e enfadonho|n
+shunt|shunt|desviar, colocar de lado|v
+sibyl|sibyl|sibila, profetisa|n
+siesta|siesta|sesta|n
+simile|simile|símile, comparação|n
+slant|slant|inclinação, viés|n
+solder|solder|solda, soldar|n,v
+solstice|solstice|solstício|n
+sonata|sonata|sonata|n
+sophistry|sophistry|sofisticação enganosa, sofisma|n
+spore|spore|esporo|n
+stance|stance|postura, posição|n
+stasis|stasis|estase, imobilidade|n
+stoke|stoke|alimentar fogo, incitar|v
+stucco|stucco|estuque|n
+stultify|stultify|inutilizar, entediar|v
+supervene|supervene|sobrevir|v
+surveillance|surveillance|vigilância|n
+suspense|suspense|suspense|n
+suture|suture|sutura|n
+symbiosis|symbiosis|simbiose|n
+symphony|symphony|sinfonia|n
+syndrome|syndrome|síndrome|n
+tambourine|tambourine|pandeiro|n
+telepathy|telepathy|telepatia|n
+temporize|temporize|contemporizar, ganhar tempo|v
+theorem|theorem|teorema|n
+therapy|therapy|terapia|n
+tiara|tiara|tiara|n
+toga|toga|toga|n
+topography|topography|topografia|n
+transpire|transpire|transpirar, acontecer|v
+treatise|treatise|tratado (obra)|n
+tureen|tureen|sopeira|n
+turret|turret|torreão|n
+ulcer|ulcer|úlcera|n
+ultimatum|ultimatum|ultimato|n
+vellum|vellum|pergaminho fino|n
+vendetta|vendetta|vingança prolongada|n
+venison|venison|carne de cervo|n
+verisimilitude|verisimilitude|verossimilhança|n
+viand|viand|iguaria, alimento|n
+vintage|vintage|safra, clássico|adj
+waif|waif|criança abandonada|n
+wean|wean|desmamar, desacostumar|v
+writ|writ|mandado judicial|n
+xenophobia|xenophobia|xenofobia|n
+abbey|abbey|abadia|n
+absence|absence|ausência|n
+academy|academy|academia|n
+acre|acre|acre (medida de área)|n
+admiral|admiral|almirante|n
+aircraft|aircraft|aeronave|n
+alabaster|alabaster|alabastro|n
+alchemy|alchemy|alquimia|n
+algorithm|algorithm|algoritmo|n
+allergy|allergy|alergia|n
+almanac|almanac|almanaque|n
+aloft|aloft|no alto, no ar|adv
+altar|altar|altar|n
+alumni|alumni|ex-alunos|n
+amid|amid|em meio a|prep
+anniversary|anniversary|aniversário de data|n
+anode|anode|ânodo|n
+antibiotic|antibiotic|antibiótico|n
+appendix|appendix|apêndice|n
+appetizer|appetizer|aperitivo, entrada|n
+aptitude|aptitude|aptidão|n
+aqueduct|aqueduct|aqueduto|n
+arbiter|arbiter|árbitro|n
+archive|archive|arquivo histórico, arquivar|n,v
+ark|ark|arca|n
+armadillo|armadillo|tatu|n
+arrears|arrears|atrasados, dívida vencida|n
+ascend|ascend|ascender, subir|v
+ashore|ashore|em terra, na praia|adv
+asthma|asthma|asma|n
+astrology|astrology|astrologia|n
+atoll|atoll|atol|n
+auditorium|auditorium|auditório|n
+aural|aural|auditivo|adj
+autism|autism|autismo|n
+axle|axle|eixo (de roda)|n
+baboon|baboon|babuíno|n
+backyard|backyard|quintal|n
+ballistic|ballistic|balístico|adj
+ballroom|ballroom|salão de baile|n
+baluster|baluster|balaústre|n
+bandwidth|bandwidth|largura de banda|n
+baptism|baptism|batismo|n
+barley|barley|cevada|n
+barmaid|barmaid|garçonete de bar|n
+barnyard|barnyard|terreiro do celeiro|n
+basilica|basilica|basílica|n
+bathrobe|bathrobe|roupão de banho|n
+bayou|bayou|pântano lento, igarapé|n
+beaker|beaker|béquer, copo graduado|n
+beech|beech|faia (árvore)|n
+behest|behest|ordem, solicitação|n
+belabor|belabor|insistir demais em|v
+beret|beret|boina|n
+billiards|billiards|bilhar|n
+binoculars|binoculars|binóculo|n
+biplane|biplane|biplano|n
+bishop|bishop|bispo|n
+bison|bison|bisão|n
+blacksmith|blacksmith|ferreiro|n
+blazer|blazer|blazer|n
+bleary|bleary|turvo, cansado (olhos)|adj
+blitz|blitz|ofensiva relâmpago|n
+bloat|bloat|inchar, inflar|v
+blog|blog|blog|n
+boar|boar|javali|n
+boardroom|boardroom|sala de diretoria|n
+bog|bog|pântano, brejo|n
+borax|borax|bórax|n
+borough|borough|distrito, município|n
+botanical|botanical|botânico|adj
+boudoir|boudoir|quarto íntimo feminino|n
+bourbon|bourbon|uísque bourbon|n
+boxcar|boxcar|vagão de carga fechado|n
+boycott|boycott|boicotar, boicote|v
+braise|braise|refogar, cozinhar lentamente|v
+bramble|bramble|silva, sarça|n
+brandy|brandy|conhaque|n
+breech|breech|culatra, parte traseira|n
+breeder|breeder|criador de animais|n
+brewery|brewery|cervejaria|n
+bricklayer|bricklayer|pedreiro|n
+brigade|brigade|brigada|n
+brokerage|brokerage|corretora, corretagem|n
+bronco|bronco|cavalo selvagem|n
+brooklet|brooklet|pequeno riacho|n
+browser|browser|navegador web|n
+brushoff|brushoff|desprezo, fora|n
+buckwheat|buckwheat|trigo-sarraceno|n
+buildup|buildup|acúmulo, preparação|n
+bullion|bullion|ouro em barras|n
+bullseye|bullseye|alvo central, na mosca|n
+bunion|bunion|joanete|n
+bunkhouse|bunkhouse|alojamento coletivo|n
+bunting|bunting|bandeirolas|n
+burgeon|burgeon|florescer, crescer rápido|v
+burglar|burglar|ladrão de residências|n
+burglary|burglary|arrombamento, furto|n
+burnout|burnout|esgotamento profissional|n
+bushing|bushing|bucha mecânica|n
+busker|busker|músico de rua|n
+butane|butane|butano|n
+butte|butte|morro isolado de topo plano|n
+buttermilk|buttermilk|leitelho|n
+butterscotch|butterscotch|caramelo amanteigado|n
+buyout|buyout|compra total de controle|n
+byline|byline|assinatura de artigo|n
+byproduct|byproduct|subproduto|n
+cacao|cacao|cacau|n
+caffeine|caffeine|cafeína|n
+cam|cam|came mecânico, câmera|n
+camphor|camphor|cânfora|n
+cancan|cancan|cancã|n
+cannery|cannery|fábrica de conservas|n
+canopy|canopy|dossel, cobertura, copa das árvores|n
+cantaloupe|cantaloupe|melão cantaloupe|n
+canticle|canticle|cântico|n
+capitalism|capitalism|capitalismo|n
+capon|capon|frango capão|n
+capsize|capsize|emborcar, virar barco|v
+captor|captor|captor|n
+carbide|carbide|carbeto|n
+carbine|carbine|carabina|n
+carburetor|carburetor|carburador|n
+cardiac|cardiac|cardíaco|adj
+cardigan|cardigan|cardigã|n
+caretaker|caretaker|zelador, caseiro|n
+carpool|carpool|carona solidária|n
+carrion|carrion|carniça|n
+cartwheel|cartwheel|estrela (acrobacia), roda de carroça|n
+casework|casework|assistência social|n
+cassock|cassock|batina|n
+castoff|castoff|descartado|adj
+casualty|casualty|vítima, baixa|n
+catalog|catalog|catálogo, catalogar|n,v
+catamaran|catamaran|catamarã|n
+catcall|catcall|vaia, assobio provocador|n
+catechism|catechism|catecismo|n
+catheter|catheter|cateter|n
+cathode|cathode|cátodo|n
+catwalk|catwalk|passarela|n
+cavern|cavern|caverna grande|n
+caviar|caviar|caviar|n
+caw|caw|grasnar (corvo)|v
+ceasefire|ceasefire|cessar-fogo|n
+cellulose|cellulose|celulose|n
+cenotaph|cenotaph|cenotáfio|n
+centenary|centenary|centenário|n
+centurion|centurion|centurião|n
+certainty|certainty|certeza|n
+cervical|cervical|cervical|adj
+chainsaw|chainsaw|motosserra|n
+chairlift|chairlift|teleférico de cadeira|n
+chancery|chancery|chancelaria|n
+chandler|chandler|fornecedor naval|n
+chaplain|chaplain|capelão|n
+chariot|chariot|carruagem de guerra|n
+charity|charity|caridade|n
+chateau|chateau|castelo francês|n
+chatterbox|chatterbox|tagarela|n
+checkmate|checkmate|xeque-mate|n
+checkpoint|checkpoint|posto de controle|n
+cheddar|cheddar|queijo cheddar|n
+cheesecake|cheesecake|torta de queijo|n
+chenille|chenille|chenile|n
+chihuahua|chihuahua|chihuahua|n
+chimpanzee|chimpanzee|chimpanzé|n
+chintz|chintz|chita|n

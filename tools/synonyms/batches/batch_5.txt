@@ -1,0 +1,228 @@
+chipmunk|chipmunk|esquilo-listrado|n
+chiropractor|chiropractor|quiroprático|n
+cholera|cholera|cólera|n
+choreograph|choreograph|coreografar|v
+chowder|chowder|sopa cremosa de mariscos|n
+chromosome|chromosome|cromossomo|n
+chrysalis|chrysalis|crisálida|n
+chug|chug|beber de um gole, avançar bufando|v
+churchyard|churchyard|cemitério de igreja|n
+cinematic|cinematic|cinematográfico|adj
+circa|circa|por volta de|prep
+circumflex|circumflex|circunflexo|n
+cirrhosis|cirrhosis|cirrose|n
+citizen|citizen|cidadão|n
+citron|citron|cidra (fruta)|n
+claret|claret|vinho tinto seco|n
+claustrophobia|claustrophobia|claustrofobia|n
+clef|clef|clave musical|n
+clergy|clergy|clero|n
+clipboard|clipboard|prancheta|n
+closeup|closeup|close, foto de perto|n
+clothespin|clothespin|pregador de roupa|n
+clueless|clueless|sem noção, desorientado|adj
+coarsen|coarsen|engrossar, tornar áspero|v
+coaster|coaster|porta-copos|n
+cobra|cobra|naja, cobra|n
+cockerel|cockerel|frango galo|n
+cocktail|cocktail|coquetel|n
+cocoon|cocoon|casulo|n
+codex|codex|códice|n
+codify|codify|codificar|v
+coefficient|coefficient|coeficiente|n
+cohort|cohort|coorte, grupo|n
+collegial|collegial|colegial, cooperativo|adj
+collie|collie|cão collie|n
+colon|colon|dois-pontos, cólon|n
+colorblind|colorblind|daltônico|adj
+combo|combo|combinação, combo|n
+comedown|comedown|queda de nível, decepção|n
+commander|commander|comandante|n
+commandment|commandment|mandamento|n
+commissary|commissary|cantina militar|n
+committee|committee|comitê|n
+commodore|commodore|comodoro|n
+commoner|commoner|plebeu|n
+commune|commune|comuna, comungar|n,v
+communism|communism|comunismo|n
+comparison|comparison|comparação|n
+compatriot|compatriot|compatriota|n
+composer|composer|compositor|n
+compost|compost|adubo orgânico|n
+compote|compote|compota|n
+concierge|concierge|porteiro de hotel, concierge|n
+condo|condo|condomínio, apartamento|n
+consensus|consensus|consenso|n
+consul|consul|cônsul|n
+convection|convection|convecção|n
+convoy|convoy|comboio|n
+admire|admire|admirar|v
+bee|bee|abelha|n
+communication|communication|comunicação|n
+definition|definition|definição|n
+despite|despite|apesar|prep
+editor|editor|editor|n
+emotion|emotion|emoção|n
+environmental|environmental|ambiental|adj
+export|export|exportar|v
+headline|headline|manchete|n
+investigate|investigate|investigar|v
+keyboard|keyboard|teclado|n
+literature|literature|literatura|n
+ours|ours|nosso|pron
+personally|personally|pessoalmente|adv
+photographer|photographer|fotógrafo|n
+photography|photography|fotografia|n
+portrait|portrait|retrato|n
+priest|priest|padre|n
+princess|princess|princesa|n
+racing|racing|corrida|n
+regularly|regularly|regularmente|adv
+similarity|similarity|semelhança|n
+specifically|specifically|especificamente|adv
+statistic|statistic|estatística|n
+statue|statue|estátua|n
+successfully|successfully|com sucesso|adv
+theirs|theirs|deles|pron
+typically|typically|normalmente|adv
+unemployment|unemployment|desemprego|n
+unless|unless|a menos que|conj
+update|update|atualizar|v
+whenever|whenever|sempre que|conj
+whether|whether|se|conj
+acoustic|acoustic|acústico|adj
+acronym|acronym|acrônimo, sigla|n
+affliction|affliction|aflição, sofrimento|n
+alias|alias|pseudônimo, codinome|n
+allusion|allusion|alusão|n
+amortize|amortize|amortizar|v
+anecdote|anecdote|anedota, relato breve|n
+anomaly|anomaly|anomalia|n
+anthology|anthology|antologia|n
+antibody|antibody|anticorpo|n
+aperture|aperture|abertura, fenda|n
+apostle|apostle|apóstolo|n
+approbation|approbation|aprovação, louvor|n
+arboreal|arboreal|arbóreo|adj
+ascendancy|ascendancy|ascendência, domínio|n
+attune|attune|sintonizar, harmonizar|v
+augment|augment|aumentar, ampliar|v
+avalanche|avalanche|avalanche|n
+ballast|ballast|lastro|n
+basalt|basalt|basalto|n
+behold|behold|contemplar, ver|v
+benchmark|benchmark|referência, padrão de comparação|n
+bevy|bevy|bando, grupo grande|n
+bigot|bigot|intolerante, fanático|n
+biodiversity|biodiversity|biodiversidade|n
+bliss|bliss|êxtase, felicidade plena|n
+brocade|brocade|brocado|n
+brunt|brunt|maior peso, impacto principal|n
+bureaucracy|bureaucracy|burocracia|n
+bursar|bursar|tesoureiro universitário|n
+buttress|buttress|contraforte, sustentar|n,v
+bylaw|bylaw|estatuto, regulamento|n
+bystander|bystander|espectador, transeunte|n
+cameo|cameo|participação especial, camafeu|n
+canard|canard|boato falso|n
+canker|canker|úlcera, corrosão|n
+canto|canto|canto (poema)|n
+capitulate|capitulate|capitular, render-se|v
+cardiology|cardiology|cardiologia|n
+carnivore|carnivore|carnívoro|n
+casserole|casserole|caçarola|n
+catacomb|catacomb|catacumba|n
+causal|causal|causal|adj
+centennial|centennial|centenário|n
+chanteuse|chanteuse|cantora|n
+chasm|chasm|abismo, fenda profunda|n
+chattel|chattel|bem móvel|n
+choreography|choreography|coreografia|n
+claque|claque|claque|n
+cloister|cloister|claustro, isolar|n,v
+collagen|collagen|colágeno|n
+colloquium|colloquium|colóquio|n
+complicity|complicity|cumplicidade|n
+concatenate|concatenate|concatenar, encadear|v
+conclave|conclave|conclave|n
+condiment|condiment|condimento|n
+conifer|conifer|conífera|n
+constable|constable|policial, condestável|n
+continence|continence|continência, moderação|n
+convulsion|convulsion|convulsão|n
+corsair|corsair|corsário|n
+crag|crag|penhasco escarpado|n
+criteria|criteria|critérios|n
+crucible|crucible|cadinho, provação|n
+crux|crux|cerne, ponto crucial|n
+culinary|culinary|culinário|adj
+curfew|curfew|toque de recolher|n
+cybernetic|cybernetic|cibernético|adj
+cyclone|cyclone|ciclone|n
+cynosure|cynosure|centro das atenções|n
+decadence|decadence|decadência|n
+declamation|declamation|declamação|n
+decorum|decorum|decoro, etiqueta|n
+delusion|delusion|delírio, ilusão|n
+demographic|demographic|demográfico|adj
+denouement|denouement|desfecho|n
+deprecate|deprecate|desaprovar, desvalorizar|v
+deride|deride|escarnecer, ridicularizar|v
+dialectic|dialectic|dialética|n
+dichotomy|dichotomy|dicotomia|n
+discomfit|discomfit|desconcertar, frustrar|v
+dismember|dismember|desmembrar|v
+disparity|disparity|disparidade|n
+dossier|dossier|dossiê|n
+dote|dote|mimar excessivamente|v
+dystopia|dystopia|distopia|n
+elocution|elocution|elocução, dicção|n
+emend|emend|corrigir texto|v
+epistle|epistle|epístola, carta|n
+estuary|estuary|estuário|n
+ethos|ethos|ethos, caráter moral|n
+eugenics|eugenics|eugenia|n
+euphemism|euphemism|eufemismo|n
+euthanasia|euthanasia|eutanásia|n
+exorcise|exorcise|exorcizar|v
+fallacy|fallacy|falácia|n
+franchiser|franchiser|franqueador|n
+frugality|frugality|frugalidade|n
+gamut|gamut|gama completa, espectro|n
+generality|generality|generalidade|n
+genocide|genocide|genocídio|n
+gentrify|gentrify|gentrificar|v
+gerrymandering|gerrymandering|manipulação eleitoral distrital|n
+gustatory|gustatory|gustativo|adj
+hamstring|hamstring|paralisar, prejudicar|v
+hegemony|hegemony|hegemonia|n
+heraldry|heraldry|heráldica|n
+hubris|hubris|húbris, arrogância excessiva|n
+ideologue|ideologue|ideólogo|n
+impunity|impunity|impunidade|n
+incognito|incognito|incógnito|adv
+ingratiate|ingratiate|conquistar favor bajulando|v
+inquisition|inquisition|inquisição|n
+insignia|insignia|insígnia|n
+leviathan|leviathan|leviatã, gigante|n
+mendacity|mendacity|falsidade, mentira|n
+mete|mete|distribuir (justiça/punição)|v
+microcosm|microcosm|microcosmo|n
+misnomer|misnomer|nome impróprio, erro de designação|n
+mnemonic|mnemonic|mnemônico|adj
+monolith|monolith|monólito|n
+mores|mores|costumes morais|n
+necromancy|necromancy|necromancia|n
+nepotism|nepotism|nepotismo|n
+nonsequitur|nonsequitur|conclusão ilógica|n
+nouveau|nouveau|novo-rico|adj
+odyssey|odyssey|odisseia|n
+olfactory|olfactory|olfativo|adj
+onomatopoeia|onomatopoeia|onomatopeia|n
+oration|oration|oração, discurso solene|n
+orthography|orthography|ortografia|n
+pageant|pageant|espetáculo, desfile|n
+pantheon|pantheon|panteão|n
+paranoia|paranoia|paranoia|n
+pathogen|pathogen|patógeno|n
+pauper|pauper|indigente, pobre|n

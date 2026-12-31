@@ -1,0 +1,228 @@
+anything|anything|qualquer coisa, algo|pron
+apron|apron|avental|n
+armchair|armchair|poltrona|n
+bacon|bacon|bacon|n
+badge|badge|distintivo, crachá|n
+baker|baker|padeiro|n
+balcony|balcony|varanda, sacada|n
+banjo|banjo|banjo|n
+barbecue|barbecue|churrasco|n
+barn|barn|celeiro|n
+because|because|porque|conj
+bedsheet|bedsheet|lençol|n
+bedtime|bedtime|hora de dormir|n
+blackberry|blackberry|amora|n
+blueberry|blueberry|mirtilo|n
+bookcase|bookcase|estante de livros|n
+bookmark|bookmark|marcador de página|n
+broccoli|broccoli|brócolis|n
+bunny|bunny|coelhinho|n
+cactus|cactus|cacto|n
+camper|camper|campista, trailer|n
+carpenter|carpenter|carpinteiro|n
+carton|carton|caixa de papelão|n
+carve|carve|esculpir, trinchar|v
+cash|cash|dinheiro em espécie|n
+cauliflower|cauliflower|couve-flor|n
+cement|cement|cimento|n
+chalk|chalk|giz|n
+chapter|chapter|capítulo|n
+chef|chef|chef de cozinha|n
+chopstick|chopstick|hashi (palito oriental)|n
+cinnamon|cinnamon|canela|n
+clamp|clamp|grampo, braçadeira|n
+clove|clove|cravo-da-índia, dente de alho|n
+college|college|faculdade|n
+colt|colt|potro|n
+comet|comet|cometa|n
+cooker|cooker|fogão, panela elétrica|n
+costume|costume|fantasia, traje|n
+county|county|condado|n
+cranberry|cranberry|oxicoco, cranberry|n
+crate|crate|engradado, caixote|n
+cricket|cricket|grilo, críquete|n
+crocodile|crocodile|crocodilo|n
+crosswalk|crosswalk|faixa de pedestres|n
+cupcake|cupcake|bolinho, cupcake|n
+custard|custard|creme de ovos, pudim|n
+daffodil|daffodil|narciso (flor)|n
+dairy|dairy|laticínios|n
+daisy|daisy|margarida|n
+dancer|dancer|dançarino|n
+depend|depend|depender|v
+desk|desk|escrivaninha, carteira escolar|n
+dew|dew|orvalho|n
+dial|dial|discar, mostrador|v
+dill|dill|endro|n
+dimple|dimple|covinha|n
+diner|diner|lanchonete, cliente|n
+doe|doe|corça|n
+dome|dome|cúpula, domo|n
+donkey|donkey|burro, jumento|n
+downtown|downtown|centro da cidade|n
+drake|drake|pato macho|n
+driveway|driveway|entrada de garagem|n
+duckling|duckling|patinho|n
+dumpling|dumpling|bolinho cozido|n
+dustpan|dustpan|pá de lixo|n
+eaves|eaves|beiral do telhado|n
+eel|eel|enguia|n
+either|either|qualquer um dos dois, também não|pron
+elephant|elephant|elefante|n
+eraser|eraser|borracha escolar|n
+everywhere|everywhere|em todo lugar|adv
+fact|fact|fato|n
+falcon|falcon|falcão|n
+faucet|faucet|torneira|n
+fern|fern|samambaia|n
+fingernail|fingernail|unha da mão|n
+fir|fir|abeto|n
+firefly|firefly|vaga-lume|n
+firewood|firewood|lenha|n
+fisherman|fisherman|pescador|n
+fist|fist|punho fechado|n
+flask|flask|frasco, cantil|n
+flea|flea|pulga|n
+florist|florist|florista|n
+floss|floss|fio dental|n
+foal|foal|potro|n
+fodder|fodder|forragem|n
+forgive|forgive|perdoar|v
+friendship|friendship|amizade|n
+funeral|funeral|funeral, enterro|n
+garage|garage|garagem, oficina|n
+garden|garden|jardim|n
+gecko|gecko|lagartixa|n
+glacier|glacier|geleira|n
+goatee|goatee|cavanhaque|n
+goggles|goggles|óculos de proteção|n
+gorilla|gorilla|gorila|n
+granola|granola|granola|n
+grape|grape|uva|n
+grapefruit|grapefruit|toranja|n
+graph|graph|gráfico|n
+grasshopper|grasshopper|gafanhoto|n
+griddle|griddle|chapa de cozinha|n
+grill|grill|grelha, churrasqueira, grelhar|n,v
+gruel|gruel|mingau ralo|n
+grunt|grunt|grunhir, grunhido|v
+guacamole|guacamole|guacamole|n
+guava|guava|goiaba|n
+guidebook|guidebook|guia turístico|n
+guitar|guitar|violão, guitarra|n
+guitarist|guitarist|guitarrista, violonista|n
+gulf|gulf|golfo, abismo|n
+gully|gully|vala, ravina|n
+gumdrop|gumdrop|bala de goma|n
+guppy|guppy|lebiste (peixe)|n
+gymnast|gymnast|ginasta|n
+hacksaw|hacksaw|serra de metal|n
+haddock|haddock|hadoque (peixe)|n
+haircut|haircut|corte de cabelo|n
+hairline|hairline|linha do cabelo, finíssimo|n
+hairpin|hairpin|grampo de cabelo|n
+hamster|hamster|hamster|n
+handlebar|handlebar|guidão|n
+hanger|hanger|cabide|n
+hardwood|hardwood|madeira de lei|n
+harpoon|harpoon|arpão|n
+hatchback|hatchback|carro hatch|n
+headlight|headlight|farol de carro|n
+headset|headset|fone com microfone|n
+headwind|headwind|vento contrário|n
+health|health|saúde|n
+hearse|hearse|carro funerário|n
+heath|heath|charneca, urzal|n
+heifer|heifer|novilha|n
+held|held|segurou (passado de hold)|v
+helm|helm|leme, comando|n
+helmet|helmet|capacete|n
+hem|hem|bainha de roupa, fazer bainha|n
+henna|henna|hena|n
+hernia|hernia|hérnia|n
+heron|heron|garça|n
+hew|hew|talhar, cortar com machado|v
+hexagon|hexagon|hexágono|n
+hibernate|hibernate|hibernar|v
+hibiscus|hibiscus|hibisco|n
+hickory|hickory|nogueira americana|n
+hiker|hiker|caminhante, trilheiro|n
+hillside|hillside|encosta de morro|n
+hindsight|hindsight|visão retrospectiva|n
+hippo|hippo|hipopótamo|n
+hobnob|hobnob|conviver intimamente|v
+holder|holder|suporte, titular|n
+holly|holly|azevinho|n
+hometown|hometown|cidade natal|n
+hominy|hominy|canjica|n
+honeycomb|honeycomb|favo de mel|n
+honeydew|honeydew|melão verde|n
+honeysuckle|honeysuckle|madressilva|n
+hopscotch|hopscotch|amarelinha (brincadeira)|n
+horoscope|horoscope|horóscopo|n
+horseradish|horseradish|raiz-forte|n
+hospice|hospice|casa de cuidados paliativos|n
+hotel|hotel|hotel|n
+houseboat|houseboat|casa flutuante|n
+houseplant|houseplant|planta de interior|n
+housewife|housewife|dona de casa|n
+hub|hub|eixo central, centro|n
+hubcap|hubcap|calota de roda|n
+humanity|humanity|humanidade|n
+humidifier|humidifier|umidificador|n
+hummingbird|hummingbird|beija-flor|n
+hummus|hummus|homus (pasta de grão-de-bico)|n
+hurrah|hurrah|viva, hurra|int
+hydraulic|hydraulic|hidráulico|adj
+hyper|hyper|hiperativo, agitado|adj
+again|again|de novo|adv
+and|and|e|conj
+every|every|cada|det
+her|her|dela, seu/sua|pron
+him|him|dele|pron
+my|my|meu|det
+not|not|não|adv
+she|she|ela|pron
+than|than|do que|conj
+the|the|o|det
+their|their|seu|det
+to|to|para|prep
+with|with|com|prep
+would|would|faria|v
+apple|apple|maçã|n
+beach|beach|praia|n
+birthday|birthday|aniversário|n
+bottle|bottle|garrafa|n
+breakfast|breakfast|café da manhã|n
+cannot|cannot|não poder|v
+chart|chart|gráfico, registrar|n,v
+cousin|cousin|primo|n
+description|description|descrição|n
+during|during|durante|prep
+euro|euro|euro|n
+island|island|ilha|n
+jeans|jeans|jeans|n
+money|money|dinheiro|n
+museum|museum|museu|n
+never|never|nunca|adv
+o'clock|o'clock|horas|adv
+oh|oh|ah|int
+onion|onion|cebola|n
+paragraph|paragraph|parágrafo|n
+restaurant|restaurant|restaurante|n
+rice|rice|arroz|n
+river|river|rio|n
+salad|salad|salada|n
+sometimes|sometimes|às vezes|adv
+spelling|spelling|ortografia|n
+supermarket|supermarket|supermercado|n
+tennis|tennis|tênis|n
+thanks|thanks|obrigado|n
+tomato|tomato|tomate|n
+tonight|tonight|esta noite|adv
+upstairs|upstairs|lá em cima|adj
+vegetable|vegetable|vegetal|n
+website|website|site|n
+weekend|weekend|fim de semana|n
+window|window|janela|n
+yesterday|yesterday|ontem|adv

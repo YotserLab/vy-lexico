@@ -3,6 +3,7 @@ prefix: ENR
 summary: Definição curta em inglês e 3 frases de exemplo por palavra, geradas em lotes e exibidas no estudo e no dicionário com pronúncia via TTS.
 entities:
   WordEnrichment: [wordId, definition, examples, examplesPt]
+  WordSynonyms: [wordId, synonyms]
 states: "na: conteúdo estático sem ciclo de vida de negócio"
 permissions:
   student: [view_enrichment, hear_examples]
@@ -14,6 +15,10 @@ rules:
   ENR-R05: "A definição começa oculta (mascarada) em todas as superfícies que a exibem e é revelada apenas por toque/clique explícito; as frases de exemplo permanecem visíveis. O estado de revelação não persiste entre navegações. Em modo pt-en não revelado a seção inteira segue oculta conforme ENR-R02."
   ENR-R06: "Cada frase de exemplo tem tradução em português armazenada como campos 6-8 do raw, exibida oculta sob a frase e revelada por toque/clique explícito (mesmo padrão da definição); cada frase também tem um link que abre o Google Translate com o texto em inglês preenchido. Frase sem tradução armazenada omite apenas o controle de tradução."
   ENR-R07: "Os dados raw de enriquecimento são carregados assíncronamente por nível fora do bundle inicial; ao abrir uma superfície de enriquecimento, o app carrega o nível correspondente e só então exibe definição e exemplos preservando mascaramento, traduções, áudio e sem exibir conteúdo de uma palavra anterior após troca de card."
+  ENR-R08: "Cada entrada pode ter 1 a 3 sinônimos em inglês armazenados em arquivos raw por nível no formato id|sin1|sin2|sin3 (1 a 3 campos após o id, mínimo 1); linhas sem sinônimo ou com id inexistente no catálogo são ignoradas."
+  ENR-R09: "Os sinônimos escolhidos são os mais conhecidos e frequentes da palavra; são gerados offline por script versionado via API Datamuse (rel_syn ordenado por relevância, descartando termos iguais à palavra ou com espaço) e, para entradas sem cobertura da API, por lotes gerados por IA — ambos commitados nos arquivos raw."
+  ENR-R10: "A linha 'Sinônimos' começa mascarada no estudo e no dicionário e é revelada por toque/clique explícito, mesmo padrão da definição (ENR-R05); ao revelar, os sinônimos aparecem como lista curta separada por vírgula; entrada sem sinônimos omite o controle."
+  ENR-R11: "Os dados raw de sinônimos são carregados assíncronamente por nível fora do bundle inicial, pelo mesmo mecanismo de cache por nível do enriquecimento (ENR-R07); a linha de sinônimos aparece na seção de enriquecimento ou sozinha quando a entrada só tem sinônimos."
 use_cases:
   ENR-UC01:
     priority: P2
@@ -32,9 +37,19 @@ use_cases:
       - "Given definição mascarada, when o estudante toca nela, then o texto completo é revelado"
       - "Given frase de exemplo com tradução, when o estudante toca no controle de tradução, then a tradução em português aparece sob a frase"
       - "Given frase de exemplo, when o link de tradução é clicado, then o Google Translate abre em nova aba com a frase em inglês preenchida"
+  ENR-UC03:
+    priority: P2
+    story: Estudante revela os sinônimos mais conhecidos da palavra que está estudando
+    rules: [ENR-R08, ENR-R09, ENR-R10, ENR-R11]
+    acceptance:
+      - "Given entrada com sinônimos, when o card ou o dicionário abre, then a linha 'Sinônimos' aparece mascarada"
+      - "Given linha de sinônimos mascarada, when o estudante toca nela, then os sinônimos aparecem separados por vírgula"
+      - "Given entrada sem sinônimos no raw, when a seção renderiza, then nenhum controle de sinônimos aparece"
 edge_cases:
   - "Entrada sem enriquecimento não mostra a seção -> ENR-R01"
   - "Linha de enriquecimento com id desconhecido é ignorada sem quebrar o catálogo -> ENR-R01"
   - "Falha do /api/tts cai no fallback de voz do navegador -> ENR-R02"
   - "Falha no carregamento assíncrono de enriquecimento omite a seção sem quebrar estudo ou dicionário -> ENR-R07"
   - "Carregamento concluído depois da troca de palavra não exibe enriquecimento da palavra anterior -> ENR-R07"
+  - "Palavra sem cobertura na Datamuse e ainda não preenchida por lote de IA simplesmente não tem linha de sinônimos -> ENR-R08, ENR-R09"
+  - "Entrada com sinônimos mas sem definição/exemplos mostra só a linha de sinônimos mascarada -> ENR-R11"

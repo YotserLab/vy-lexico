@@ -6,6 +6,7 @@ import { speechService } from '../services/speechService';
 
 interface WordEnrichmentProps {
   readonly enrichment: WordEnrichmentData;
+  readonly synonyms?: readonly string[];
 }
 
 function maskText(text: string): string {
@@ -40,10 +41,54 @@ function SpeakButton({ text, label }: { readonly text: string; readonly label: s
   );
 }
 
+// ENR-R10: linha de sinônimos mascarada até toque explícito; revela lista separada
+// por vírgula. O caller deve montar com key=wordId para zerar o reveal na troca.
+export function SynonymsLine({ synonyms }: { readonly synonyms: readonly string[] }) {
+  const [revealed, setRevealed] = useState(false);
+  const text = synonyms.join(', ');
+  return (
+    <div className="mt-3 border-t border-slate-200/80 pt-3">
+      {revealed ? (
+        <p className="text-sm leading-relaxed text-slate-800 [overflow-wrap:anywhere]">
+          <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-[#0F4C81]">
+            Sinônimos
+          </span>
+          {text}
+        </p>
+      ) : (
+        <button
+          type="button"
+          onClick={() => setRevealed(true)}
+          aria-label="Revelar sinônimos"
+          title="Toque para revelar os sinônimos"
+          className="cursor-pointer text-left text-sm leading-relaxed text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+        >
+          <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-[#0F4C81]">
+            Sinônimos
+          </span>
+          <span aria-hidden="true" className="select-none tracking-[0.14em] text-slate-400">
+            {maskText(text)}
+          </span>
+        </button>
+      )}
+    </div>
+  );
+}
+
+// ENR-R11: quando a entrada só tem sinônimos (sem enriquecimento), a linha
+// aparece sozinha na mesma moldura da seção de enriquecimento
+export function WordSynonyms({ synonyms }: { readonly synonyms: readonly string[] }) {
+  return (
+    <section className="mt-6 rounded-lg border border-slate-200 bg-slate-50/70 p-4 text-left">
+      <SynonymsLine synonyms={synonyms} />
+    </section>
+  );
+}
+
 // ENR-R02/ENR-R03: definição em inglês antes das 3 frases, cada texto com botão TTS
 // ENR-R05: definição começa mascarada e só é revelada por toque/clique explícito
 // ENR-R06: tradução PT de cada frase mascarada até toque + link Google Translate
-export function WordEnrichment({ enrichment }: WordEnrichmentProps) {
+export function WordEnrichment({ enrichment, synonyms }: WordEnrichmentProps) {
   const [definitionRevealed, setDefinitionRevealed] = useState(false);
   const [revealedTranslations, setRevealedTranslations] = useState<ReadonlySet<number>>(
     new Set(),
@@ -142,6 +187,9 @@ export function WordEnrichment({ enrichment }: WordEnrichmentProps) {
           );
         })}
       </ul>
+      {synonyms && synonyms.length > 0 && (
+        <SynonymsLine key={enrichment.wordId} synonyms={synonyms} />
+      )}
     </section>
   );
 }

@@ -23,7 +23,7 @@ import { DictionaryView } from './DictionaryView';
 import { RetentionView } from './RetentionView';
 import { SettingsView } from './SettingsView';
 import { StudyWorkspace } from './StudyWorkspace';
-import { WordEnrichment } from './WordEnrichment';
+import { WordEnrichment, WordSynonyms } from './WordEnrichment';
 
 const strategy = new WeeklyMonthlyRetentionStrategy();
 const TODAY = '2025-01-10';
@@ -1197,4 +1197,86 @@ test('PRC-R04: fim do treino oferece repetir ou voltar ao estudo', () => {
   fireEvent.click(view.getByRole('button', { name: /Voltar ao estudo/ }));
   assert.deepEqual(calls, ['start', 'end']);
   cleanup();
+});
+
+test('ENR-R10: sinônimos começam mascarados na seção de enriquecimento e revelam por toque', () => {
+  const enrichment = {
+    wordId: 'happy',
+    definition: 'feeling joy',
+    examples: ['She is happy.', 'A happy child.', 'Happy ending.'] as [string, string, string],
+  };
+  const view = render(
+    createElement(WordEnrichment, { enrichment, synonyms: ['glad', 'pleased'] }),
+  );
+  const text = view.container.textContent ?? '';
+  assert.ok(text.includes('Sinônimos'), 'rótulo Sinônimos presente');
+  assert.ok(!text.includes('glad'), 'sinônimos reais não aparecem antes do toque');
+  const reveal = view.getByLabelText('Revelar sinônimos');
+  assert.ok(reveal.textContent?.includes('•••'), 'linha mascarada com bullets');
+  fireEvent.click(reveal);
+  const revealed = view.container.textContent ?? '';
+  assert.ok(revealed.includes('glad, pleased'), 'sinônimos visíveis separados por vírgula');
+  assert.equal(view.queryByLabelText('Revelar sinônimos'), null, 'botão some após revelar');
+});
+
+test('ENR-R10/ENR-R11: sem sinônimos nenhum controle aparece; sozinhos renderizam seção própria', () => {
+  const enrichment = {
+    wordId: 'cat',
+    definition: 'a furry animal',
+    examples: ['The cat sleeps.', 'My cat.', 'A cat ran.'] as [string, string, string],
+  };
+  const view = render(createElement(WordEnrichment, { enrichment }));
+  assert.equal(view.queryByLabelText('Revelar sinônimos'), null, 'sem sinônimos, sem controle');
+  assert.ok(!(view.container.textContent ?? '').includes('Sinônimos'));
+  view.unmount();
+
+  const solo = render(createElement(WordSynonyms, { synonyms: ['big', 'large'] }));
+  const reveal = solo.getByLabelText('Revelar sinônimos');
+  assert.ok(reveal, 'linha de sinônimos renderiza sozinha');
+  fireEvent.click(reveal);
+  assert.ok((solo.container.textContent ?? '').includes('big, large'));
+});
+
+test('ENR-R10: card de estudo mostra sinônimos mascarados junto ao enriquecimento', () => {
+  const enriched: DictionaryEntry = {
+    id: 'happy',
+    en: 'happy',
+    pt: 'feliz',
+    pos: ['adj'],
+    level: 'basic',
+    synonyms: ['glad', 'joyful'],
+    enrichment: {
+      wordId: 'happy',
+      definition: 'feeling joy',
+      examples: ['She is happy.', 'A happy child.', 'Happy ending.'],
+    },
+  };
+  const item: StudySessionItem = { entry: enriched, record: null, queueType: 'new_today' };
+  const view = render(
+    createElement(StudyWorkspace, {
+      sessionQueue: [item],
+      metrics: metrics(),
+      preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+      strategy,
+      todayIso: TODAY,
+      onSubmitReview: noop,
+      onMarkAsKnown: noop,
+      onToggleReviewLater: noop,
+      onStudyReviewLater: noop,
+      onReshuffleSession: noop,
+      onUpdatePreferences: noop,
+      onRequestExtraWords: noop,
+      onOpenDictionary: noop,
+      onOpenSettings: noop,
+      importanceByWordId: {},
+      onSetWordImportance: noop,
+      practicableCount: 0,
+      practice: null,
+      onStartPractice: noop,
+      onAdvancePractice: noop,
+      onEndPractice: noop,
+    }),
+  );
+  assert.ok(view.getByLabelText('Revelar sinônimos'), 'linha de sinônimos mascarada no card');
+  assert.ok(!(view.container.textContent ?? '').includes('glad'), 'sinônimos ocultos antes do toque');
 });

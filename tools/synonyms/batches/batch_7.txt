@@ -1,0 +1,228 @@
+awl|awl|sovela, furador|n
+ayatollah|ayatollah|aiatolá|n
+aye|aye|sim (voto)|adv
+azalea|azalea|azaleia|n
+aztec|aztec|asteca|adj
+babushka|babushka|lenço de cabeça russo|n
+baccalaureate|baccalaureate|bacharelado|n
+backache|backache|dor nas costas|n
+backbite|backbite|falar mal pelas costas|v
+backdate|backdate|retroagir data|v
+backdoor|backdoor|porta dos fundos|n
+backgammon|backgammon|gamão|n
+backhoe|backhoe|retroescavadeira|n
+backpacker|backpacker|mochileiro|n
+backpedal|backpedal|voltar atrás, recuar|v
+backslap|backslap|tapinha nas costas|v
+backspace|backspace|tecla retrocesso|n
+backstop|backstop|rede de proteção|n
+backstretch|backstretch|reta oposta da pista|n
+backstroke|backstroke|nado de costas|n
+backwater|backwater|lugar isolado e atrasado|n
+bacterial|bacterial|bacteriano|adj
+badinage|badinage|brincadeira espirituosa|n
+badlands|badlands|terras áridas erodidas|n
+badminton|badminton|badminton|n
+baguette|baguette|baguete|n
+bailiwick|bailiwick|jurisdição, especialidade|n
+bairn|bairn|criança (escocês)|n
+baize|baize|baeta (tecido de mesa)|n
+bakelite|bakelite|baquelite|n
+balaclava|balaclava|balaclava, touca ninja|n
+balalaika|balalaika|balalaica|n
+baling|baling|enfardamento|n
+ballistics|ballistics|balística|n
+balloonist|balloonist|balonista|n
+balsa|balsa|madeira balsa|n
+balsam|balsam|bálsamo|n
+balsamic|balsamic|balsâmico|adj
+bandbox|bandbox|caixa de chapéu|n
+bandicoot|bandicoot|bandicoot (marsupial)|n
+bandoleer|bandoleer|cartucheira|n
+bandsman|bandsman|músico de banda|n
+bankruptcy|bankruptcy|falência|n
+banshee|banshee|banshee (espírito celta)|n
+baptismal|baptismal|batismal|adj
+barberry|barberry|bérberis|n
+barbiturate|barbiturate|barbitúrico|n
+barcode|barcode|código de barras|n
+bardic|bardic|bárdico, poético|adj
+barista|barista|barista|n
+barker|barker|chamador de feira|n
+barometric|barometric|barométrico|adj
+barony|barony|baronia|n
+barratry|barratry|barataria, litigância abusiva|n
+barrette|barrette|presilha de cabelo|n
+baryon|baryon|bárion|n
+bascule|bascule|ponte basculante|n
+bashing|bashing|ataque verbal severo|n
+basilisk|basilisk|basilisco|n
+basque|basque|basco|adj
+bassinet|bassinet|berço portátil|n
+bassist|bassist|baixista|n
+bastard|bastard|bastardo|n
+bastardize|bastardize|descaracterizar, corromper|v
+bastinado|bastinado|chibatada nos pés|n
+bathyscaphe|bathyscaphe|batiscafo|n
+bathysphere|bathysphere|batisfera|n
+batiste|batiste|batista (tecido fino)|n
+bauxite|bauxite|bauxita|n
+bazooka|bazooka|bazuca|n
+beachcomber|beachcomber|catador de praia|n
+beachfront|beachfront|à beira-mar|adj
+beadle|beadle|bedel|n
+beagle|beagle|cão beagle|n
+beanbag|beanbag|pufe de bolinhas|n
+beanpole|beanpole|pessoa muito alta e magra|n
+beanstalk|beanstalk|pé de feijão|n
+beatnik|beatnik|beatnik|n
+bedfellow|bedfellow|companheiro de cama ou causa|n
+bedpan|bedpan|comadre (hospital)|n
+bedpost|bedpost|coluna da cama|n
+bedside|bedside|cabeceira da cama|n
+bedsore|bedsore|escara|n
+beefcake|beefcake|homem musculoso|n
+beefsteak|beefsteak|bife|n
+beeper|beeper|pager, bipe|n
+begonia|begonia|begônia|n
+beheld|beheld|contemplou|v
+beholden|beholden|em dívida moral, grato|adj
+beleaguered|beleaguered|sitiado, pressionado|adj
+belladonna|belladonna|beladona|n
+bellicosity|bellicosity|belicosidade|n
+bellyful|bellyful|mais do que o suficiente|n
+beltline|beltline|linha da cintura|n
+beneficence|beneficence|beneficência|n
+benison|benison|bênção|n
+bequeathal|bequeathal|legado|n
+bergamot|bergamot|bergamota|n
+beriberi|beriberi|beribéri|n
+beryl|beryl|berilo|n
+bestiary|bestiary|bestiário|n
+bestseller|bestseller|livro mais vendido|n
+betake|betake|dirigir-se a|v
+betel|betel|bétele|n
+bethel|bethel|casa de culto|n
+bezel|bezel|moldura de relógio ou tela|n
+bicarbonate|bicarbonate|bicarbonato|n
+biceps|biceps|bíceps|n
+bidet|bidet|bidê|n
+bier|bier|esquife, suporte de caixão|n
+bigamist|bigamist|bígamo|n
+bigamy|bigamy|bigamia|n
+bight|bight|enseada, volta de corda|n
+bilge|bilge|porão de navio, bobagem|n
+bindery|bindery|oficina de encadernação|n
+binocular|binocular|binocular|adj
+binomial|binomial|binomial|adj
+biochemical|biochemical|bioquímico|adj
+biochemistry|biochemistry|bioquímica|n
+bioethics|bioethics|bioética|n
+biofuel|biofuel|biocombustível|n
+biographer|biographer|biógrafo|n
+biologist|biologist|biólogo|n
+biomass|biomass|biomassa|n
+biomedical|biomedical|biomédico|adj
+biometric|biometric|biométrico|adj
+bionic|bionic|biônico|adj
+biosphere|biosphere|biosfera|n
+biotech|biotech|biotecnologia|n
+birchbark|birchbark|casca de bétula|n
+birdbath|birdbath|banheira de pássaros|n
+birdseed|birdseed|alpiste|n
+birdwatcher|birdwatcher|observador de aves|n
+bisque|bisque|sopa cremosa, porcelana fosca|n
+bitmap|bitmap|mapa de bits|n
+bitumen|bitumen|betume|n
+bituminous|bituminous|betuminoso|adj
+blackface|blackface|maquiagem caricatural|n
+blacklist|blacklist|lista negra, banir|n,v
+bladdernut|bladdernut|estafiléia|n
+blenny|blenny|peixe-babosa|n
+blindside|blindside|pegar de surpresa|v
+blitzkrieg|blitzkrieg|guerra relâmpago|n
+blockbuster|blockbuster|sucesso de bilheteria|n
+blockhouse|blockhouse|casamata|n
+bloodlust|bloodlust|sede de sangue|n
+bloodstain|bloodstain|mancha de sangue|n
+blotter|blotter|mata-borrão, livro de ocorrências|n
+blouson|blouson|jaqueta abalonada|n
+blowdry|blowdry|secar com secador|v
+bludgeoning|bludgeoning|espancamento|n
+blueblood|blueblood|sangue azul, aristocrata|n
+bluebonnet|bluebonnet|tremoço-azul|n
+bluefish|bluefish|enchova|n
+bluejay|bluejay|gaio-azul|n
+bluestocking|bluestocking|mulher intelectual|n
+bluet|bluet|flor azul silvestre|n
+blunderbuss|blunderbuss|bacamarte|n
+boa|boa|jiboia, estola de plumas|n
+boatel|boatel|hotel para barcos|n
+boathouse|boathouse|garagem de barcos|n
+bock|bock|cerveja bock|n
+bodywork|bodywork|lataria de carro|n
+bogle|bogle|fantasma, duende|n
+boilermaker|boilermaker|caldeireiro|n
+boilerplate|boilerplate|texto padrão reutilizável|n
+boldface|boldface|negrito|n
+bolero|bolero|bolero|n
+boll|boll|cápsula de algodão|n
+bologna|bologna|mortadela bolonha|n
+bolus|bolus|bolo alimentar ou medicinal|n
+bombardier|bombardier|bombardeiro (tripulante)|n
+bonbon|bonbon|bombom|n
+boneyard|boneyard|cemitério, ferro-velho|n
+bongo|bongo|bongô|n
+bonito|bonito|bonito (peixe)|n
+booboo|booboo|arranhão, erro bobo|n
+bookbinder|bookbinder|encadernador|n
+bookend|bookend|apoio de livros|n
+bookmobile|bookmobile|biblioteca itinerante|n
+bookseller|bookseller|livreiro|n
+boomer|boomer|geração baby boomer|n
+boondock|boondock|lugar remoto|n
+boondoggle|boondoggle|projeto inútil e caro|n
+bootstrap|bootstrap|iniciar com recursos próprios|v
+borzoi|borzoi|galgo russo|n
+botfly|botfly|mosca-berneira|n
+bouclé|bouclé|tecido bouclê|n
+bouillabaisse|bouillabaisse|sopa de peixes francesa|n
+bouillon|bouillon|caldo concentrado|n
+bourgeoisie|bourgeoisie|burguesia|n
+bourn|bourn|riacho, limite|n
+bourse|bourse|bolsa de valores|n
+bowie|bowie|faca bowie|n
+bowline|bowline|nó lais de guia|n
+bowsprit|bowsprit|gurupés de navio|n
+bowtie|bowtie|gravata-borboleta|n
+ashamed|ashamed|vergonha|adj
+bacteria|bacteria|bactérias|n
+chairman|chairman|presidente|n
+complicated|complicated|complicado|adj
+council|council|conselho|n
+crisis|crisis|crise|n
+criticize|criticize|criticar|v
+defence|defence|defesa|n
+edition|edition|edição|n
+elsewhere|elsewhere|em outro lugar|adv
+enable|enable|habilitar|v
+exploration|exploration|exploração|n
+feedback|feedback|comentários|n
+finance|finance|finanças|n
+genre|genre|gênero|n
+gradually|gradually|gradualmente|adv
+impressed|impressed|impressionado|adj
+inform|inform|informar|v
+initially|initially|inicialmente|adv
+landscape|landscape|paisagem|n
+obey|obey|obedecer|v
+occasionally|occasionally|ocasionalmente|adv
+owe|owe|dever|v
+phenomenon|phenomenon|fenômeno|n
+popularity|popularity|popularidade|n
+psychologist|psychologist|psicólogo|n
+specialist|specialist|especialista|adj
+transform|transform|transformar|v
+vitamin|vitamin|vitamina|n
+whereas|whereas|enquanto|conj
+wildlife|wildlife|vida selvagem|n

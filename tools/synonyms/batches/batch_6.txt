@@ -1,0 +1,228 @@
+pendulum|pendulum|pêndulo|n
+peregrination|peregrination|peregrinação|n
+perpetuate|perpetuate|perpetuar|v
+peruse|peruse|examinar atentamente|v
+pharmaceutical|pharmaceutical|farmacêutico|adj
+philanthropy|philanthropy|filantropia|n
+phobia|phobia|fobia|n
+pigment|pigment|pigmento|n
+plutocracy|plutocracy|plutocracia|n
+polarize|polarize|polarizar|v
+polity|polity|sistema político, Estado|n
+polygon|polygon|polígono|n
+portfolio|portfolio|portfólio, pasta|n
+predecessor|predecessor|predecessor|n
+probity|probity|probidade, integridade|n
+proviso|proviso|ressalva, condição|n
+purgatory|purgatory|purgatório|n
+purveyor|purveyor|fornecedor|n
+putrefy|putrefy|putrefazer|v
+quack|quack|charlatão|n
+quasi|quasi|quase, semi-|adj
+queue|queue|fila|n
+quota|quota|cota|n
+reciprocate|reciprocate|retribuir|v
+recrimination|recrimination|recriminação|n
+refract|refract|refratar|v
+reprisal|reprisal|represália|n
+resonate|resonate|ressoar|v
+revelry|revelry|folia, festança|n
+rote|rote|memorização mecânica|n
+scald|scald|escaldar|v
+scythe|scythe|foice grande|n
+sepulcher|sepulcher|sepulcro|n
+serendipity|serendipity|serendipidade, descoberta feliz|n
+sidereal|sidereal|sideral|adj
+silt|silt|limo, sedimento|n
+sinecure|sinecure|sinecura, cargo fácil|n
+sojourn|sojourn|estadia temporária|n
+sonnet|sonnet|soneto|n
+sophism|sophism|sofisma|n
+sophomoric|sophomoric|imaturo, pretensioso|adj
+sorcery|sorcery|feitiçaria|n
+spectrum|spectrum|espectro, faixa|n
+stampede|stampede|debandada|n
+stanza|stanza|estrofe|n
+stealth|stealth|furtividade|n
+stencil|stencil|estêncil, molde|n
+stipend|stipend|estipêndio, bolsa|n
+stockade|stockade|paliçada, cerca|n
+stratum|stratum|estrato, camada|n
+streamline|streamline|racionalizar, modernizar|v
+striated|striated|estriado|adj
+subsidy|subsidy|subsídio|n
+superimpose|superimpose|sobrepor|v
+superstition|superstition|superstição|n
+swelter|swelter|sofrer calor intenso|v
+syllable|syllable|sílaba|n
+synapse|synapse|sinapse|n
+synonym|synonym|sinônimo|n
+talon|talon|garra de ave de rapina|n
+tautology|tautology|tautologia|n
+taxonomy|taxonomy|taxonomia|n
+testimony|testimony|testemunho, depoimento|n
+theocracy|theocracy|teocracia|n
+tome|tome|tomo, livro volumoso|n
+totem|totem|totem|n
+toxin|toxin|toxina|n
+transact|transact|transacionar|v
+transept|transept|transepto|n
+transmute|transmute|transmutar|v
+trestle|trestle|cavalete|n
+truism|truism|truísmo, verdade óbvia|n
+tuber|tuber|tubérculo|n
+tundra|tundra|tundra|n
+turbine|turbine|turbina|n
+typhoon|typhoon|tufão|n
+underlie|underlie|estar na base de|v
+unearth|unearth|desenterrar, descobrir|v
+valediction|valediction|despedida|n
+viaduct|viaduct|viaduto|n
+vicar|vicar|vigário|n
+viper|viper|víbora|n
+votary|votary|devoto, adepto|n
+weasel|weasel|doninha, esquivar-se|n
+wend|wend|seguir caminho|v
+wrest|wrest|arrancar à força|v
+abacus|abacus|ábaco|n
+abnegate|abnegate|abnegar, renunciar|v
+abrogate|abrogate|ab-rogar, revogar|v
+abscess|abscess|abscesso|n
+absentee|absentee|ausente, faltoso|n
+absinthe|absinthe|absinto|n
+acacia|acacia|acácia|n
+acclimate|acclimate|aclimatar|v
+acetate|acetate|acetato|n
+acne|acne|acne|n
+acoustics|acoustics|acústica|n
+acquittal|acquittal|absolvição|n
+acrylic|acrylic|acrílico|n
+adobe|adobe|adobe|n
+adulate|adulate|adular, bajular|v
+aerosol|aerosol|aerossol|n
+aerospace|aerospace|aeroespacial|adj
+afar|afar|de longe|adv
+aficionado|aficionado|aficionado, entusiasta|n
+agate|agate|ágata|n
+agonize|agonize|agonizar, atormentar-se|v
+agronomy|agronomy|agronomia|n
+aground|aground|encalhado|adv
+airdrop|airdrop|lançamento aéreo|n
+airfare|airfare|passagem aérea|n
+airspace|airspace|espaço aéreo|n
+ajar|ajar|entreaberto|adj
+akimbo|akimbo|mãos na cintura|adv
+alarmist|alarmist|alarmista|n
+albino|albino|albino|n
+alchemist|alchemist|alquimista|n
+alderman|alderman|vereador|n
+ale|ale|cerveja ale|n
+allergen|allergen|alérgeno|n
+alligator|alligator|jacaré|n
+alliteration|alliteration|aliteração|n
+almoner|almoner|esmoler|n
+aloe|aloe|babosa, aloés|n
+alpaca|alpaca|alpaca|n
+amalgam|amalgam|amálgama|n
+amaranth|amaranth|amaranto|n
+amaryllis|amaryllis|amarílis|n
+ambidexterity|ambidexterity|ambidestria|n
+amendment|amendment|emenda|n
+ammeter|ammeter|amperímetro|n
+amphora|amphora|ânfora|n
+anaerobic|anaerobic|anaeróbico|adj
+anagram|anagram|anagrama|n
+anathema|anathema|anátema, algo detestado|n
+anchorage|anchorage|ancoradouro|n
+anchoret|anchoret|anacoreta, eremita|n
+anchovy|anchovy|anchova|n
+androgen|androgen|andrógeno|n
+anemometer|anemometer|anemômetro|n
+angina|angina|angina|n
+angora|angora|angorá|n
+angst|angst|angústia existencial|n
+animism|animism|animismo|n
+annals|annals|anais, registros históricos|n
+anorexia|anorexia|anorexia|n
+antelope|antelope|antílope|n
+anther|anther|antera|n
+anthill|anthill|formigueiro|n
+anthracite|anthracite|antracito|n
+anthropology|anthropology|antropologia|n
+anticyclone|anticyclone|anticiclone|n
+antifreeze|antifreeze|anticongelante|n
+antigen|antigen|antígeno|n
+antihistamine|antihistamine|anti-histamínico|n
+antimatter|antimatter|antimatéria|n
+antiquarian|antiquarian|antiquário, estudioso de antiguidades|n
+antithesis|antithesis|antítese|n
+antitoxin|antitoxin|antitoxina|n
+aorta|aorta|aorta|n
+apartheid|apartheid|apartheid|n
+aperitif|aperitif|aperitivo|n
+aphasia|aphasia|afasia|n
+aphelion|aphelion|afélio|n
+apiary|apiary|apiário|n
+apocrypha|apocrypha|textos apócrifos|n
+apostrophe|apostrophe|apóstrofo|n
+appendicitis|appendicitis|apendicite|n
+applique|applique|aplique de tecido|n
+apposition|apposition|aposição|n
+approx|approx|aproximadamente|adv
+apriorism|apriorism|apriorismo|n
+aquaplane|aquaplane|aquaplanar|v
+aquarelle|aquarelle|aquarela|n
+arbalest|arbalest|besta medieval|n
+arbitrage|arbitrage|arbitragem financeira|n
+arbitrament|arbitrament|decisão arbitral|n
+arboretum|arboretum|arboreto|n
+arbutus|arbutus|medronheiro|n
+archangel|archangel|arcanjo|n
+archbishop|archbishop|arcebispo|n
+archdiocese|archdiocese|arquidiocese|n
+archduke|archduke|arquiduque|n
+archenemy|archenemy|arqui-inimigo|n
+archipelago|archipelago|arquipélago|n
+architrave|architrave|arquitrave|n
+archivist|archivist|arquivista|n
+argosy|argosy|navio mercante rico|n
+aria|aria|ária de ópera|n
+armature|armature|armadura, induzido|n
+armful|armful|braçada|n
+armlet|armlet|bracelete de braço|n
+armoire|armoire|guarda-roupa grande|n
+arpeggio|arpeggio|arpejo|n
+arrowhead|arrowhead|ponta de flecha|n
+arthropod|arthropod|artrópode|n
+artichoke|artichoke|alcachofra|n
+asbestos|asbestos|amianto|n
+ascorbic|ascorbic|ascórbico|adj
+ashtray|ashtray|cinzeiro|n
+asp|asp|víbora, áspide|n
+asparagus|asparagus|aspargo|n
+asphyxia|asphyxia|asfixia|n
+aspic|aspic|geleia salgada|n
+aspirate|aspirate|aspirar|v
+assassinate|assassinate|assassinar|v
+assessor|assessor|avaliador|n
+assonance|assonance|assonância|n
+aster|aster|áster (flor)|n
+astrolabe|astrolabe|astrolábio|n
+astrologer|astrologer|astrólogo|n
+asymptote|asymptote|assíntota|n
+atheist|atheist|ateu|n
+atherosclerosis|atherosclerosis|aterosclerose|n
+atmospheric|atmospheric|atmosférico|adj
+atrium|atrium|átrio|n
+attorneyship|attorneyship|procuração|n
+auctioneer|auctioneer|leiloeiro|n
+augmentation|augmentation|aumento|n
+auk|auk|alca (ave marinha)|n
+autobahn|autobahn|autoestrada alemã|n
+autobiography|autobiography|autobiografia|n
+autoimmune|autoimmune|autoimune|adj
+autopilot|autopilot|piloto automático|n
+avant|avant|de vanguarda|adj
+avast|avast|alto lá (náutico)|int
+ave|ave|ave, saudação|int
+awardee|awardee|premiado|n

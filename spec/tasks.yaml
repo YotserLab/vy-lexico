@@ -745,3 +745,29 @@ T130:
   rules: [THM-R06]
   files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
   status: done
+T131:
+  title: "Synonyms pipeline: Datamuse script generates raw files per level + coverage report"
+  story: ENR-UC03
+  rules: [ENR-R08, ENR-R09]
+  files: [tools/synonyms/generateSynonyms.mjs, src/data/synonyms/]
+  status: done
+T132:
+  title: "Synonyms loader + parser + hook (per-level async, cached)"
+  story: ENR-UC03
+  rules: [ENR-R08, ENR-R11]
+  files: [src/data/synonyms/synonymsLoader.ts, src/data/synonyms/synonymsLoader.test.ts, src/hooks/useWordSynonyms.ts, src/domain/types.ts]
+  status: done
+T133:
+  title: "UI: masked 'Sinônimos' line in study card enrichment and dictionary detail"
+  story: ENR-UC03
+  rules: [ENR-R10, ENR-R11]
+  depends_on: [T131, T132]
+  files: [src/components/WordEnrichment.tsx, src/components/StudyWorkspace.tsx, src/components/DictionaryView.tsx, src/components/lexiconViews.test.tsx]
+  status: done
+T134:
+  title: "AI fallback batches: fill synonyms for words without Datamuse coverage"
+  story: ENR-UC03
+  rules: [ENR-R09]
+  depends_on: [T131]
+  files: [src/data/synonyms/]
+  status: done

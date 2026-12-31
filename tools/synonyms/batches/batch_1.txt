@@ -1,0 +1,228 @@
+actress|actress|atriz|n
+advice|advice|conselho|n
+afternoon|afternoon|tarde|n
+against|against|contra|prep
+already|already|já|adv
+anyone|anyone|alguém, qualquer um|pron
+artist|artist|artista|n
+banana|banana|banana|n
+baseball|baseball|beisebol|n
+basketball|basketball|basquete|n
+beside|beside|ao lado de|prep
+blouse|blouse|blusa|n
+bookstore|bookstore|livraria|n
+both|both|ambos|pron
+butter|butter|manteiga|n
+camera|camera|câmera|n
+carrot|carrot|cenoura|n
+chair|chair|cadeira|n
+cheese|cheese|queijo|n
+concert|concert|concerto, show|n
+conversation|conversation|conversa|n
+cotton|cotton|algodão|n
+cough|cough|tossir, tosse|v
+dentist|dentist|dentista|n
+dinner|dinner|jantar|n
+disease|disease|doença|n
+driver|driver|motorista|n
+eagle|eagle|águia|n
+equipment|equipment|equipamento|n
+everybody|everybody|todo mundo|pron
+everyone|everyone|todos, cada um|pron
+everything|everything|tudo|pron
+few|few|poucos|pron
+flour|flour|farinha|n
+football|football|futebol|n
+for|for|para, por|prep
+fridge|fridge|geladeira|n
+from|from|de, a partir de|prep
+furniture|furniture|móveis, mobília|n
+gate|gate|portão|n
+geography|geography|geografia|n
+golf|golf|golfe|n
+grammar|grammar|gramática|n
+grandchild|grandchild|neto, neta|n
+grandparent|grandparent|avô ou avó|n
+herb|herb|erva|n
+hers|hers|dela (possessivo)|pron
+hey|hey|ei, olá|int
+himself|himself|ele mesmo|pron
+his|his|dele|pron
+hockey|hockey|hóquei|n
+if|if|se|conj
+income|income|renda|n
+ink|ink|tinta (caneta)|n
+into|into|para dentro de|prep
+invitation|invitation|convite|n
+its|its|seu, sua (coisa)|pron
+jacket|jacket|jaqueta|n
+kitchen|kitchen|cozinha|n
+lake|lake|lago|n
+laptop|laptop|notebook|n
+lawn|lawn|gramado|n
+layer|layer|camada|n
+leather|leather|couro|n
+lemonade|lemonade|limonada|n
+lens|lens|lente|n
+lettuce|lettuce|alface|n
+library|library|biblioteca|n
+limb|limb|membro, ramo|n
+linen|linen|linho, roupa de cama|n
+lion|lion|leão|n
+lung|lung|pulmão|n
+marathon|marathon|maratona|n
+marble|marble|mármore, bolinha de gude|n
+max|max|máximo|n
+me|me|me, mim|pron
+melon|melon|melão|n
+mice|mice|ratos|n
+midnight|midnight|meia-noite|n
+mine|mine|meu, mina|pron
+mirror|mirror|espelho|n
+month|month|mês|n
+mountain|mountain|montanha|n
+mushroom|mushroom|cogumelo|n
+mustard|mustard|mostarda|n
+myself|myself|eu mesmo|pron
+navy|navy|marinha|n
+necklace|necklace|colar|n
+nephew|nephew|sobrinho|n
+niece|niece|sobrinha|n
+none|none|nenhum|pron
+nor|nor|nem|conj
+notebook|notebook|caderno|n
+oat|oat|aveia|n
+of|of|de|prep
+online|online|online, conectado|adj
+or|or|ou|conj
+our|our|nosso, nossa|pron
+ourselves|ourselves|nós mesmos|pron
+oven|oven|forno|n
+owl|owl|coruja|n
+ox|ox|boi|n
+parking|parking|estacionamento|n
+pasta|pasta|massa, macarrão|n
+pea|pea|ervilha|n
+pear|pear|pera|n
+pencil|pencil|lápis|n
+per|per|por, cada|prep
+personality|personality|personalidade|n
+pie|pie|torta|n
+pint|pint|caneca (medida)|n
+pizza|pizza|pizza|n
+plumber|plumber|encanador|n
+poem|poem|poema|n
+popcorn|popcorn|pipoca|n
+porch|porch|varanda|n
+prince|prince|príncipe|n
+production|production|produção|n
+professor|professor|professor universitário|n
+profile|profile|perfil|n
+protect|protect|proteger|v
+protein|protein|proteína|n
+pumpkin|pumpkin|abóbora|n
+pyramid|pyramid|pirâmide|n
+rainbow|rainbow|arco-íris|n
+roof|roof|telhado|n
+salmon|salmon|salmão|n
+sandwich|sandwich|sanduíche|n
+sauce|sauce|molho|n
+scarf|scarf|cachecol, lenço|n
+scientist|scientist|cientista|n
+seafood|seafood|frutos do mar|n
+semester|semester|semestre|n
+shampoo|shampoo|xampu|n
+sheep|sheep|ovelha|n
+shirt|shirt|camisa|n
+shopping|shopping|compras|n
+sigh|sigh|suspirar, suspiro|v
+silk|silk|seda|n
+sir|sir|senhor|n
+skate|skate|patinar, patins|v
+sleepy|sleepy|com sono|adj
+slipper|slipper|chinelo, pantufa|n
+sneaker|sneaker|tênis (calçado)|n
+soccer|soccer|futebol|n
+software|software|software, programa|n
+solar|solar|solar|adj
+soup|soup|sopa|n
+spade|spade|pá, espadas|n
+spider|spider|aranha|n
+squirrel|squirrel|esquilo|n
+steak|steak|bife|n
+strawberry|strawberry|morango|n
+street|street|rua|n
+studio|studio|estúdio|n
+summer|summer|verão|n
+supper|supper|ceia, jantar|n
+sweater|sweater|suéter, blusa de lã|n
+symptom|symptom|sintoma|n
+temperature|temperature|temperatura|n
+temple|temple|templo|n
+tent|tent|barraca|n
+thank|thank|agradecer|v
+that|that|aquele, que, isso|pron
+them|them|eles, elas (objeto)|pron
+these|these|estes, estas|pron
+they|they|eles, elas|pron
+thief|thief|ladrão|n
+this|this|este, esta, isto|pron
+those|those|aqueles, aquelas|pron
+tiger|tiger|tigre|n
+tile|tile|azulejo, telha|n
+timetable|timetable|horário, grade|n
+tomorrow|tomorrow|amanhã|adv
+ton|ton|tonelada|n
+tooth|tooth|dente|n
+toothache|toothache|dor de dente|n
+toothpaste|toothpaste|pasta de dente|n
+tortoise|tortoise|tartaruga terrestre|n
+towel|towel|toalha|n
+trainer|trainer|treinador|n
+tray|tray|bandeja|n
+tree|tree|árvore|n
+tulip|tulip|tulipa|n
+turtle|turtle|tartaruga|n
+uncle|uncle|tio|n
+underwear|underwear|roupa íntima|n
+university|university|universidade|n
+unpack|unpack|desfazer as malas|v
+until|until|até|prep
+upon|upon|sobre, em cima de|prep
+vaccine|vaccine|vacina|n
+vanilla|vanilla|baunilha|n
+vehicle|vehicle|veículo|n
+verb|verb|verbo|n
+versus|versus|versus, contra|prep
+via|via|via, por meio de|prep
+vine|vine|videira, trepadeira|n
+virus|virus|vírus|n
+visitor|visitor|visitante|n
+volleyball|volleyball|vôlei|n
+vowel|vowel|vogal|n
+waitress|waitress|garçonete|n
+wasp|wasp|vespa|n
+watermelon|watermelon|melancia|n
+we|we|nós|pron
+weekday|weekday|dia útil|n
+what|what|o que, qual|pron
+wheelchair|wheelchair|cadeira de rodas|n
+where|where|onde|adv
+wherever|wherever|onde quer que|adv
+which|which|qual, o qual|pron
+who|who|quem|pron
+whoever|whoever|quem quer que|pron
+whom|whom|quem (objeto)|pron
+widow|widow|viúva|n
+wife|wife|esposa|n
+winter|winter|inverno|n
+without|without|sem|prep
+yes|yes|sim|int
+yoga|yoga|ioga|n
+you|you|você, vocês|pron
+your|your|seu, sua|pron
+yourself|yourself|você mesmo|pron
+acorn|acorn|bolota (fruto do carvalho)|n
+almond|almond|amêndoa|n
+alphabet|alphabet|alfabeto|n
+anybody|anybody|alguém, qualquer pessoa|pron

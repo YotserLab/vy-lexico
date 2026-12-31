@@ -94,6 +94,28 @@ export function parseRawEnrichment(raw: string): Map<string, WordEnrichment> {
   return map;
 }
 
+// ENR-R08: id|sin1|sin2|sin3 (1 a 3 sinônimos); linhas sem sinônimo são ignoradas.
+// Ids fora do catálogo nunca são consultados — ignorados por construção.
+export function parseRawSynonyms(raw: string): Map<string, readonly string[]> {
+  const map = new Map<string, readonly string[]>();
+  for (const rawLine of raw.split('\n')) {
+    const line = rawLine.trim();
+    if (!line) continue;
+
+    const parts = line
+      .split('|')
+      .map((part) => part.trim())
+      .filter(Boolean);
+    if (parts.length < 2) continue;
+
+    const [wordId, ...synonyms] = parts;
+    const id = wordId.toLowerCase();
+    if (!id) continue;
+    map.set(id, synonyms.slice(0, 3));
+  }
+  return map;
+}
+
 export interface DictionaryCatalogStats {
   readonly total: number;
   readonly byLevel: Record<DifficultyLevel, number>;
