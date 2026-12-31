@@ -277,3 +277,9 @@
 - ENR-R08 estendido: raw passa a `id|s1|s2|s3|pt1|pt2|pt3` (campos 5-7 = PT alinhado por posição, opcional). `addTranslations.mjs` preenche PT: léxico primeiro, depois 14 lotes IA (6856 palavras em 2 rodadas de 7 subagentes). pt==en (cognatos/eco) é omitido.
 - ENR-R10 mudado: linha de sinônimos vem ANTES da definição; ao revelar, cada sinônimo mostra `en (•••)` com PT mascarada revelável por toque individual (`SynonymsLine` com 2 níveis de reveal).
 - D19 (mobile): controles secundários (nível, modo, direção, Sortear/Treinar) dentro de `<details>` controlado por matchMedia — fechado <sm (summary "Opções de estudo"), aberto sm+; descrição da sessão oculta no mobile. Um só DOM, sem duplicação de queries.
+
+## 2025-12-29 — fix(lexicon): debacle + atualização README (0.11.1)
+
+- `debacle` no léxico advanced tinha gloss PT "debacle, fracasso total" — "debacle" não existe em PT (falso cognato); corrigido para "fiasco, fracasso total". Exemplo enriquecido idem ("terminou em fiasco"). Scan de pt==en no léxico achou 302 ecos, quase todos cognatos válidos — debacle era a exceção.
+- README atualizado: features 025-028 (treino livre, exemplos mascarados em temas, sinônimos com PT, mobile foldable), sync merge (texto ainda dizia last-write-wins), 353 testes.
+- Deploy `99363776`; bump 0.11.1.

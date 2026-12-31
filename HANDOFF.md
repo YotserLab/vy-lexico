@@ -1,6 +1,15 @@
 # HANDOFF
 
-## Estado atual — 2026-12-24
+## Estado atual — 2025-12-29
+
+- **v0.11.1 em produção (`lexico.yotserlab.com`).** 20 features FINISHED (137 tasks, 139 regras), 353/353 testes, deploy `99363776`.
+- **Sinônimos (027+028):** 92% do léxico (7.647/8.312) com 1-3 sinônimos + PT mascarada por item; linha antes da definição; dados raw `id|s1..s3|pt1..pt3` em `src/data/synonyms/`, pipeline em `tools/synonyms/` (Datamuse + lotes IA).
+- **Treino livre (025):** "Treinar de novo" repete palavras do dia sem persistir nada.
+- **Sync (023+024):** merge por entidade (não mais last-write-wins), painel de status, pull ao voltar pro app; caminhos automáticos silent-only — popup de consentimento só em gesto explícito.
+- **Mobile (D19):** controles secundários do estudo dentro de `<details>` fechado <sm.
+- Pronúncia "como falar": sentinelas `~`/`§` no motor protegem `u_e` longo e `ch`/`tch` das regras c/g posteriores (fixes cute/cheat); exceções gregas `ch`=/k/ curadas no dicionário.
+
+## Estado anterior — 2026-12-24
 
 - **v0.6.0 em produção (`lexico.yotserlab.com` + `vy-lexico.pages.dev`).** Google OAuth ativo (client `vy-lexico` no GCP projeto HomeLab; `GOOGLE_CLIENT_ID`/`SESSION_SECRET` nos secrets do Pages; `VITE_GOOGLE_CLIENT_ID` assado no build) — login em Ajustes libera a voz neural no `/api/tts`; deslogado usa voz do navegador.
 - **PWA update fix (`public/_headers`):** `sw.js` vai com `max-age=0, must-revalidate` — antes o cache HTTP de 4h fazia o Chrome concluir "sem update" e servir precache de meses (v0.2.2 travado). Service workers presos resolvem com Unregister no DevTools; nunca "Clear site data" (apaga progresso do IndexedDB).
