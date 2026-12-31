@@ -327,25 +327,24 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
           : 3
     : -1;
 
-  return (
-    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-      <div className="mb-8 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-        <div>
-          <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl [text-wrap:balance]">
-            Sessão diária de vocabulário
-          </h1>
-          <p className="mt-1.5 text-sm text-slate-600">
-            {metrics.dailyNewGoal} palavras novas sorteadas por dia intercaladas com
-            termos para lembrar — palavras que você já sabia ou revisou não consomem
-            suas {metrics.dailyNewGoal} novas.
-          </p>
-        </div>
+  // D19: os mesmos controles renderizam abertos no desktop e dentro do painel
+  // dobrável no mobile (<sm), reduzindo a rolagem até a palavra
+  const [controlsOpen, setControlsOpen] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia?.('(min-width: 640px)');
+    if (!mq) return;
+    const update = () => setControlsOpen(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
 
-        <div
-          role="group"
-          aria-label="Nível de dificuldade das palavras novas"
-          className="inline-flex w-fit items-center gap-1 rounded-lg bg-slate-200/70 p-1"
-        >
+  const levelTabs = (
+    <div
+      role="group"
+      aria-label="Nível de dificuldade das palavras novas"
+      className="inline-flex w-fit items-center gap-1 rounded-lg bg-slate-200/70 p-1"
+    >
           {LEVEL_OPTIONS.map((opt) => {
             const active = preferences.activeLevelFilter === opt.id;
             return (
@@ -363,13 +362,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               </button>
             );
           })}
-        </div>
-      </div>
+    </div>
+  );
 
-      <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
-        <div className="min-w-0 lg:col-span-8">
-          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-            <div className="inline-flex items-center gap-1 rounded-lg bg-slate-200/70 p-1">
+  const modeTabs = (
+    <div className="inline-flex w-fit items-center gap-1 rounded-lg bg-slate-200/70 p-1">
               <button
                 type="button"
                 onClick={() => onUpdatePreferences({ exerciseMode: 'flashcard' })}
@@ -392,9 +389,11 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               >
                 Teste escrito
               </button>
-            </div>
+    </div>
+  );
 
-            <div className="flex flex-wrap items-center gap-5 text-xs text-slate-600">
+  const actionLinks = (
+    <div className="flex flex-wrap items-center gap-5 text-xs text-slate-600">
               <button
                 type="button"
                 onClick={() =>
@@ -437,9 +436,44 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
               <span className="font-mono tabular-nums text-slate-500">
                 {queueCounts.newCount} novas · {queueCounts.recallCount} p/ lembrar
               </span>
-            </div>
-          </div>
+    </div>
+  );
 
+  return (
+    <section className="mx-auto max-w-6xl px-4 py-5 sm:px-6 sm:py-10 lg:px-8">
+      <div className="mb-4 flex flex-col gap-5 sm:mb-8 md:flex-row md:items-end md:justify-between">
+        <div>
+          <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl [text-wrap:balance]">
+            Sessão diária de vocabulário
+          </h1>
+          <p className="mt-1.5 hidden text-sm text-slate-600 sm:block">
+            {metrics.dailyNewGoal} palavras novas sorteadas por dia intercaladas com
+            termos para lembrar — palavras que você já sabia ou revisou não consomem
+            suas {metrics.dailyNewGoal} novas.
+          </p>
+        </div>
+
+      </div>
+
+      {/* D19: mobile fecha os controles num summary; o details abre via matchMedia no
+          sm+ (um só DOM, sem duplicação) */}
+      <details
+        open={controlsOpen}
+        onToggle={(e) => setControlsOpen(e.currentTarget.open)}
+        className="mb-5 rounded-lg border border-slate-200 bg-slate-50/70 sm:mb-6 sm:border-0 sm:bg-transparent"
+      >
+        <summary className="cursor-pointer px-4 py-3 text-sm font-medium text-slate-700 marker:text-slate-400 sm:hidden">
+          Opções de estudo
+        </summary>
+        <div className="flex flex-col gap-4 border-t border-slate-200 px-4 py-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-4 sm:border-0 sm:p-0">
+          {levelTabs}
+          {modeTabs}
+          {actionLinks}
+        </div>
+      </details>
+
+      <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+        <div className="min-w-0 lg:col-span-8">
           {practice ? (
             <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-10">
               <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-3 text-xs text-slate-500">

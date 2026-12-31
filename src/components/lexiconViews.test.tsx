@@ -1206,7 +1206,10 @@ test('ENR-R10: sinônimos começam mascarados na seção de enriquecimento e rev
     examples: ['She is happy.', 'A happy child.', 'Happy ending.'] as [string, string, string],
   };
   const view = render(
-    createElement(WordEnrichment, { enrichment, synonyms: ['glad', 'pleased'] }),
+    createElement(WordEnrichment, {
+      enrichment,
+      synonyms: [{ en: 'glad', pt: 'feliz' }, { en: 'pleased', pt: 'satisfeito' }],
+    }),
   );
   const text = view.container.textContent ?? '';
   assert.ok(text.includes('Sinônimos'), 'rótulo Sinônimos presente');
@@ -1215,8 +1218,25 @@ test('ENR-R10: sinônimos começam mascarados na seção de enriquecimento e rev
   assert.ok(reveal.textContent?.includes('•••'), 'linha mascarada com bullets');
   fireEvent.click(reveal);
   const revealed = view.container.textContent ?? '';
-  assert.ok(revealed.includes('glad, pleased'), 'sinônimos visíveis separados por vírgula');
+  assert.ok(revealed.includes('glad'), 'sinônimo EN visível');
+  assert.ok(revealed.includes('pleased'), 'segundo sinônimo EN visível');
+  assert.ok(revealed.includes('•••'), 'PT de sinônimo segue mascarada');
+  assert.ok(!revealed.includes('feliz'), 'tradução PT ainda mascarada');
   assert.equal(view.queryByLabelText('Revelar sinônimos'), null, 'botão some após revelar');
+  // ENR-R10: sinônimos antes da definição
+  const synLabel = Array.from(view.container.querySelectorAll('span')).find(
+    (el) => el.textContent === 'Sinônimos',
+  );
+  const defLabel = view.getByLabelText('Revelar definição em inglês');
+  assert.ok(
+    synLabel && synLabel.compareDocumentPosition(defLabel) & Node.DOCUMENT_POSITION_FOLLOWING,
+    'linha de sinônimos vem antes da definição',
+  );
+  // ENR-R10: PT de cada sinônimo revela por toque individual
+  fireEvent.click(view.getByLabelText('Revelar tradução de glad'));
+  const afterPt = view.container.textContent ?? '';
+  assert.ok(afterPt.includes('(feliz)'), 'PT revelada entre parênteses');
+  assert.ok(!afterPt.includes('satisfeito'), 'PT do outro sinônimo segue mascarada');
 });
 
 test('ENR-R10/ENR-R11: sem sinônimos nenhum controle aparece; sozinhos renderizam seção própria', () => {
@@ -1230,11 +1250,17 @@ test('ENR-R10/ENR-R11: sem sinônimos nenhum controle aparece; sozinhos renderiz
   assert.ok(!(view.container.textContent ?? '').includes('Sinônimos'));
   view.unmount();
 
-  const solo = render(createElement(WordSynonyms, { synonyms: ['big', 'large'] }));
+  const solo = render(
+    createElement(WordSynonyms, { synonyms: [{ en: 'big', pt: 'grande' }, { en: 'large' }] }),
+  );
   const reveal = solo.getByLabelText('Revelar sinônimos');
   assert.ok(reveal, 'linha de sinônimos renderiza sozinha');
   fireEvent.click(reveal);
-  assert.ok((solo.container.textContent ?? '').includes('big, large'));
+  const soloText = solo.container.textContent ?? '';
+  assert.ok(soloText.includes('big'), 'primeiro sinônimo visível');
+  assert.ok(soloText.includes('large'), 'segundo sinônimo visível');
+  assert.ok(solo.getByLabelText('Revelar tradução de big'), 'PT mascarada por sinônimo');
+  assert.equal(solo.queryByLabelText('Revelar tradução de large'), null, 'sem PT, sem botão');
 });
 
 test('ENR-R10: card de estudo mostra sinônimos mascarados junto ao enriquecimento', () => {
@@ -1244,7 +1270,7 @@ test('ENR-R10: card de estudo mostra sinônimos mascarados junto ao enriquecimen
     pt: 'feliz',
     pos: ['adj'],
     level: 'basic',
-    synonyms: ['glad', 'joyful'],
+    synonyms: [{ en: 'glad', pt: 'feliz' }, { en: 'joyful', pt: 'alegre' }],
     enrichment: {
       wordId: 'happy',
       definition: 'feeling joy',

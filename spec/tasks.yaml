@@ -771,3 +771,23 @@ T134:
   depends_on: [T131]
   files: [src/data/synonyms/]
   status: done
+T135:
+  title: "Synonym PT translations: lexicon lookup + AI fallback, extend raw files to id|s1|s2|s3|pt1|pt2|pt3"
+  story: ENR-UC03
+  rules: [ENR-R08]
+  files: [tools/synonyms/addTranslations.mjs, src/data/synonyms/]
+  status: done
+T136:
+  title: "Parser/types for synonym PT pairs + UI: synonyms before definition with per-synonym masked PT"
+  story: ENR-UC03
+  rules: [ENR-R02, ENR-R08, ENR-R10]
+  depends_on: [T135]
+  files: [src/data/dictionaryCatalog.ts, src/domain/types.ts, src/hooks/useWordSynonyms.ts, src/components/WordEnrichment.tsx, src/components/lexiconViews.test.tsx]
+  status: done
+T137:
+  title: "Mobile study UX: collapse level/mode tabs + action links into foldable panel, compact header on <sm"
+  story: ENR-UC03
+  rules: []
+  decisions: [D19]
+  files: [src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx]
+  status: done

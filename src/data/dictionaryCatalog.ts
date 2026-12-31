@@ -1,4 +1,4 @@
-import { DictionaryEntry, DifficultyLevel, DomainTagId, PartOfSpeech, WordEnrichment } from '../domain/types';
+import { DictionaryEntry, DifficultyLevel, DomainTagId, PartOfSpeech, WordEnrichment, WordSynonym } from '../domain/types';
 import { DOMAIN_TAGS_RAW, parseDomainTags } from './tags/domainTags';
 import { BASIC_LEXICON_RAW } from './lexicon/basic';
 import { BASIC_LEXICON_EXPANSION_RAW } from './lexicon/basicExpansion';
@@ -94,24 +94,28 @@ export function parseRawEnrichment(raw: string): Map<string, WordEnrichment> {
   return map;
 }
 
-// ENR-R08: id|sin1|sin2|sin3 (1 a 3 sinônimos); linhas sem sinônimo são ignoradas.
-// Ids fora do catálogo nunca são consultados — ignorados por construção.
-export function parseRawSynonyms(raw: string): Map<string, readonly string[]> {
-  const map = new Map<string, readonly string[]>();
+// ENR-R08: id|sin1|sin2|sin3|pt1|pt2|pt3 (1 a 3 sinônimos, PTs alinhados por posição
+// e opcionais); linhas sem sinônimo são ignoradas. Ids fora do catálogo nunca são
+// consultados — ignorados por construção.
+export function parseRawSynonyms(raw: string): Map<string, readonly WordSynonym[]> {
+  const map = new Map<string, readonly WordSynonym[]>();
   for (const rawLine of raw.split('\n')) {
     const line = rawLine.trim();
     if (!line) continue;
 
-    const parts = line
-      .split('|')
-      .map((part) => part.trim())
-      .filter(Boolean);
-    if (parts.length < 2) continue;
-
-    const [wordId, ...synonyms] = parts;
-    const id = wordId.toLowerCase();
+    const parts = line.split('|').map((part) => part.trim());
+    const id = (parts[0] ?? '').toLowerCase();
     if (!id) continue;
-    map.set(id, synonyms.slice(0, 3));
+
+    const synonyms: WordSynonym[] = [];
+    for (let i = 0; i < 3; i++) {
+      const en = (parts[1 + i] ?? '').toLowerCase();
+      if (!en) continue;
+      const pt = parts[4 + i];
+      synonyms.push(pt ? { en, pt } : { en });
+    }
+    if (synonyms.length === 0) continue;
+    map.set(id, synonyms);
   }
   return map;
 }

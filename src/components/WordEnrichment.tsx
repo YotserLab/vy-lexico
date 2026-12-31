@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { Languages, Loader2, Volume2 } from 'lucide-react';
-import type { WordEnrichment as WordEnrichmentData } from '../domain/types';
+import type { WordEnrichment as WordEnrichmentData, WordSynonym } from '../domain/types';
 import { useSpeechPlayback } from '../hooks/useSpeechPlayback';
 import { speechService } from '../services/speechService';
 
 interface WordEnrichmentProps {
   readonly enrichment: WordEnrichmentData;
-  readonly synonyms?: readonly string[];
+  readonly synonyms?: readonly WordSynonym[];
 }
 
 function maskText(text: string): string {
@@ -41,19 +41,46 @@ function SpeakButton({ text, label }: { readonly text: string; readonly label: s
   );
 }
 
-// ENR-R10: linha de sinônimos mascarada até toque explícito; revela lista separada
-// por vírgula. O caller deve montar com key=wordId para zerar o reveal na troca.
-export function SynonymsLine({ synonyms }: { readonly synonyms: readonly string[] }) {
+// ENR-R10: linha de sinônimos antes da definição, mascarada até toque explícito;
+// ao revelar, cada sinônimo mostra o EN com a tradução PT mascarada ao lado,
+// revelável por toque individual. O caller deve montar com key=wordId para zerar
+// o reveal na troca de palavra.
+export function SynonymsLine({ synonyms }: { readonly synonyms: readonly WordSynonym[] }) {
   const [revealed, setRevealed] = useState(false);
-  const text = synonyms.join(', ');
+  const [revealedPt, setRevealedPt] = useState<ReadonlySet<number>>(new Set());
+  const maskedText = synonyms.map((syn) => syn.en).join(', ');
   return (
-    <div className="mt-3 border-t border-slate-200/80 pt-3">
+    <div>
       {revealed ? (
         <p className="text-sm leading-relaxed text-slate-800 [overflow-wrap:anywhere]">
           <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-[#0F4C81]">
             Sinônimos
           </span>
-          {text}
+          {synonyms.map((syn, index) => (
+            <span key={syn.en}>
+              {index > 0 && ', '}
+              {syn.en}
+              {syn.pt &&
+                (revealedPt.has(index) ? (
+                  <span className="text-slate-500"> ({syn.pt})</span>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setRevealedPt((prev) => new Set(prev).add(index))
+                    }
+                    aria-label={`Revelar tradução de ${syn.en}`}
+                    title="Toque para ver a tradução"
+                    className="cursor-pointer text-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+                  >
+                    {' '}
+                    <span aria-hidden="true" className="select-none tracking-[0.14em] text-slate-400">
+                      ({maskText(syn.pt)})
+                    </span>
+                  </button>
+                ))}
+            </span>
+          ))}
         </p>
       ) : (
         <button
@@ -67,7 +94,7 @@ export function SynonymsLine({ synonyms }: { readonly synonyms: readonly string[
             Sinônimos
           </span>
           <span aria-hidden="true" className="select-none tracking-[0.14em] text-slate-400">
-            {maskText(text)}
+            {maskText(maskedText)}
           </span>
         </button>
       )}
@@ -77,7 +104,7 @@ export function SynonymsLine({ synonyms }: { readonly synonyms: readonly string[
 
 // ENR-R11: quando a entrada só tem sinônimos (sem enriquecimento), a linha
 // aparece sozinha na mesma moldura da seção de enriquecimento
-export function WordSynonyms({ synonyms }: { readonly synonyms: readonly string[] }) {
+export function WordSynonyms({ synonyms }: { readonly synonyms: readonly WordSynonym[] }) {
   return (
     <section className="mt-6 rounded-lg border border-slate-200 bg-slate-50/70 p-4 text-left">
       <SynonymsLine synonyms={synonyms} />
@@ -110,7 +137,16 @@ export function WordEnrichment({ enrichment, synonyms }: WordEnrichmentProps) {
     });
   return (
     <section className="mt-6 rounded-lg border border-slate-200 bg-slate-50/70 p-4 text-left">
-      <div className="flex items-start justify-between gap-3">
+      {synonyms && synonyms.length > 0 && (
+        <SynonymsLine key={enrichment.wordId} synonyms={synonyms} />
+      )}
+      <div
+        className={`flex items-start justify-between gap-3 ${
+          synonyms && synonyms.length > 0
+            ? 'mt-3 border-t border-slate-200/80 pt-3'
+            : ''
+        }`}
+      >
         {definitionRevealed ? (
           <p className="text-sm leading-relaxed text-slate-800 [overflow-wrap:anywhere]">
             <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-[#0F4C81]">
@@ -187,9 +223,6 @@ export function WordEnrichment({ enrichment, synonyms }: WordEnrichmentProps) {
           );
         })}
       </ul>
-      {synonyms && synonyms.length > 0 && (
-        <SynonymsLine key={enrichment.wordId} synonyms={synonyms} />
-      )}
     </section>
   );
 }

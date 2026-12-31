@@ -37,9 +37,15 @@ export interface DictionaryEntry {
   readonly level: DifficultyLevel;
   readonly enrichment?: WordEnrichment;
   // ENR-R08: sinônimos em inglês (1-3, mais conhecidos primeiro); ausente = carregar por nível
-  readonly synonyms?: readonly string[];
+  readonly synonyms?: readonly WordSynonym[];
   // TAG-R03: domínios atribuídos por wordId no arquivo de dados gerado; ausente = sem domínio
   readonly tags?: readonly DomainTagId[];
+}
+
+// ENR-R08: par sinônimo + tradução PT opcional (raw: id|s1|s2|s3|pt1|pt2|pt3)
+export interface WordSynonym {
+  readonly en: string;
+  readonly pt?: string;
 }
 
 export interface WordEnrichment {

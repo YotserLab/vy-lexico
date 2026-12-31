@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 028-synonyms-pt-mobile
+status: done
+summary: Sinônimos ganham tradução PT mascarada por item e passam a vir antes da definição; controles do estudo viram painel dobrável no mobile.
+adds: []
+changes: [ENR-R02, ENR-R08, ENR-R10]
+removes: []
+use_cases: [ENR-UC03]
+tasks: [T135, T136, T137]

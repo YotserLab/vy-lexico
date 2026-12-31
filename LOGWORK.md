@@ -272,3 +272,8 @@
 - Cobertura final: 7647/8312 (92%); os 665 restantes não têm sinônimo real (function words, substantivos concretos) — linha omitida por design.
 - UI: `SynonymsLine` mascarada (reveal por toque) dentro de `WordEnrichment` ou standalone via `WordSynonyms` quando a entrada só tem sinônimo; em pt-en fica oculta até revelar a resposta, como o enriquecimento.
 - Loader `loadSynonymsForLevel` + hook `useWordSynonyms` espelham o padrão ENR-R07 (async por nível, fora do bundle inicial).
+
+## 2025-12-29 — feat 028: PT mascarada nos sinônimos + ordem + mobile foldable (ENR-R02/R08/R10, D19)
+- ENR-R08 estendido: raw passa a `id|s1|s2|s3|pt1|pt2|pt3` (campos 5-7 = PT alinhado por posição, opcional). `addTranslations.mjs` preenche PT: léxico primeiro, depois 14 lotes IA (6856 palavras em 2 rodadas de 7 subagentes). pt==en (cognatos/eco) é omitido.
+- ENR-R10 mudado: linha de sinônimos vem ANTES da definição; ao revelar, cada sinônimo mostra `en (•••)` com PT mascarada revelável por toque individual (`SynonymsLine` com 2 níveis de reveal).
+- D19 (mobile): controles secundários (nível, modo, direção, Sortear/Treinar) dentro de `<details>` controlado por matchMedia — fechado <sm (summary "Opções de estudo"), aberto sm+; descrição da sessão oculta no mobile. Um só DOM, sem duplicação de queries.

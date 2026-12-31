@@ -71,6 +71,7 @@ decisions:
   D16: "Proteção anti-abuso do /api/tts em código (fetch metadata + rate limit por IP em memória do isolate) em vez de bindings pagos ou só WAF de zona: custo zero, portável ao Express local; regra de rate limit no WAF da Cloudflare segue recomendada como camada adicional"
   D17: "Login Google via Google Identity Services + verificação do ID token no endpoint tokeninfo em vez de fluxo redirect/JWKS próprio: menos código e nenhuma biblioteca nova, e a verificação externa só acontece uma vez por login"
   D18: "Sessão como cookie HMAC-SHA256 de 30 dias verificada localmente em vez de sessão em KV/R2: zero storage e zero custo, aceitando a ausência de revogação antecipada"
+  D19: "No mobile (<sm) os controles secundários do estudo (filtro de nível, modo de exercício, Sortear/Treinar) ficam dentro de um painel dobrável fechado por padrão e a descrição da sessão é omitida, reduzindo a rolagem até a palavra; desktop mantém o layout aberto"
 data_model:
   WordMemoryRecord: ["wordId: string pk (palavra inglesa minúscula)", "stage: int 0-5", "intervalDays: int >=1", "repetitions: int >=0", "lapses: int >=0", "manualStatus: enum auto|learned|review_later", "firstStudiedDate: date iso", "lastReviewedDate: date iso", "nextReviewDate: date iso"]
   DailyActivityLog: ["date: date iso pk", "newWordsStudied: int >=0", "reviewsCompleted: int >=0", "correctCount: int >=0"]

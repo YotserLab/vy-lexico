@@ -1,4 +1,4 @@
-import { DifficultyLevel } from '../../domain/types';
+import { DifficultyLevel, WordSynonym } from '../../domain/types';
 import { parseRawSynonyms } from '../dictionaryCatalog';
 
 // ENR-R11: dados raw de sinônimos ficam fora do bundle inicial e são carregados
@@ -17,14 +17,11 @@ const RAW_LOADERS: Record<DifficultyLevel, () => Promise<string>> = {
     ),
 };
 
-const cache = new Map<
-  DifficultyLevel,
-  Promise<Map<string, readonly string[]>>
->();
+const cache = new Map<DifficultyLevel, Promise<Map<string, readonly WordSynonym[]>>>();
 
 export function loadSynonymsForLevel(
   level: DifficultyLevel,
-): Promise<Map<string, readonly string[]>> {
+): Promise<Map<string, readonly WordSynonym[]>> {
   let pending = cache.get(level);
   if (!pending) {
     pending = RAW_LOADERS[level]().then(parseRawSynonyms);

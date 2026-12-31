@@ -28,27 +28,31 @@ test('ENR-R08: cada entrada tem 1 a 3 sinônimos distintos, sem espaço e difere
       assert.ok(entry, `id de sinônimo fora do catálogo: ${id}`);
       assert.ok(syns.length >= 1 && syns.length <= 3, `${id}: ${syns.length} sinônimos`);
       for (const syn of syns) {
-        assert.match(syn, /^[a-z][a-z'-]*$/, `${id}: sinônimo inválido "${syn}"`);
-        assert.notEqual(syn, entry.en.toLowerCase(), `${id}: sinônimo igual à palavra`);
+        assert.match(syn.en, /^[a-z][a-z'-]*$/, `${id}: sinônimo inválido "${syn.en}"`);
+        assert.notEqual(syn.en, entry.en.toLowerCase(), `${id}: sinônimo igual à palavra`);
+        if (syn.pt !== undefined) assert.ok(syn.pt.length > 0, `${id}: PT vazio em "${syn.en}"`);
       }
-      assert.equal(new Set(syns).size, syns.length, `${id}: sinônimos duplicados`);
+      assert.equal(new Set(syns.map((s) => s.en)).size, syns.length, `${id}: sinônimos duplicados`);
     }
   }
 });
 
-test('ENR-R08: parser ignora linhas sem sinônimo e limita a 3', () => {
+test('ENR-R08: parser ignora linhas sem sinônimo e alinha PT por posição', () => {
   const map = parseRawSynonyms(`
 alone
-happy|glad|pleased|content|delighted
-begin||start
+happy|glad|pleased|content
+begin|start|||começar
+word|term|vocable||termo|
 |orphan
-word | sinônimo com espaço
 `);
   assert.equal(map.has('alone'), false, 'linha só com id deve ser ignorada');
-  assert.deepEqual(map.get('happy'), ['glad', 'pleased', 'content']);
-  assert.deepEqual(map.get('begin'), ['start']);
+  assert.deepEqual(map.get('happy'), [{ en: 'glad' }, { en: 'pleased' }, { en: 'content' }]);
+  assert.deepEqual(map.get('begin'), [{ en: 'start', pt: 'começar' }]);
+  assert.deepEqual(map.get('word'), [
+    { en: 'term', pt: 'termo' },
+    { en: 'vocable' },
+  ]);
   assert.equal(map.has(''), false);
-  assert.deepEqual(map.get('word'), ['sinônimo com espaço']);
 });
 
 test('ENR-R09: dados gerados descartam sinônimos com espaço, iguais à palavra ou variantes morfológicas', async () => {
@@ -71,10 +75,10 @@ test('ENR-R09: dados gerados descartam sinônimos com espaço, iguais à palavra
     for (const [id, syns] of synonyms) {
       const en = byId.get(id)!.en.toLowerCase();
       for (const syn of syns) {
-        assert.ok(!syn.includes(' '), `${id}: sinônimo com espaço "${syn}"`);
+        assert.ok(!syn.en.includes(' '), `${id}: sinônimo com espaço "${syn.en}"`);
         assert.ok(
-          sharedPrefix(en, syn) < 5 || reviewedPairs.has(`${en}|${syn}`),
-          `${id}: "${syn}" compartilha prefixo >=5 com "${en}" (variante morfológica)`,
+          sharedPrefix(en, syn.en) < 5 || reviewedPairs.has(`${en}|${syn.en}`),
+          `${id}: "${syn.en}" compartilha prefixo >=5 com "${en}" (variante morfológica)`,
         );
       }
     }

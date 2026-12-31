@@ -1,0 +1,486 @@
+teatime|hora do chá
+tec|detetive
+technological|tecnológico
+tedious|tedioso
+tedium|tédio
+teen|adolescente
+telecasting|transmissão de TV
+telegram|telegrama
+telegraph|telégrafo
+teller|caixa
+telly|televisão
+temblor|tremor
+temper|temperamento
+temperament|temperamento
+tempest|tempestade
+template|modelo
+temptingness|atratividade
+temptress|tentadora
+tenet|princípio
+tenner|nota de dez
+tension|tensão
+tenting|acampamento
+terms|termos
+terpsichore|dança
+terrace|terraço
+terrain|terreno
+terrapin|tartaruga
+territorial|territorial
+territory|território
+terror|terror
+tertiary|terciário
+testimonial|depoimento
+th|tório
+theft|roubo
+thence|daí
+therapist|terapeuta
+thermonuclear|termonuclear
+thick-skinned|insensível
+thicken|engrossar
+thievery|ladroagem
+thither|para lá
+thoughtful|atencioso
+thraldom|servidão
+thrall|escravo
+thrashing|surra
+threescore|sessenta
+threshold|limiar
+thriftiness|economia
+thrill|emoção
+throng|multidão
+throwback|retrocesso
+thumb|polegar
+thunderbolt|raio
+thunderclap|trovão
+tidings|notícias
+tiffin|lanche
+tighten|apertar
+tiller|leme
+tilt|inclinar
+timberland|floresta
+timesaving|que poupa tempo
+tinge|matiz
+tinned|enlatado
+tint|tonalidade
+tipple|bebericar
+tire|pneu
+tireless|incansável
+titillate|excitar
+title-holder|detentor do título
+titter|risadinha
+toddler|criança pequena
+tomahawk|machadinha
+tomb|túmulo
+tombstone|lápide
+tonic|tônico
+tonne|tonelada
+topper|cartola
+topsy-turvydom|desordem
+torment|tormento
+torn|rasgado
+torpidity|torpor
+torpidness|torpor
+torsion|torção
+torture|tortura
+toss|lançar
+tot|criancinha
+tote|sacola
+toter|carregador
+tout|apregoar
+townsfolk|cidadãos
+township|município
+townspeople|moradores
+trace|vestígio
+tracked|rastreado
+tract|trato
+traditions|tradições
+trafficker|traficante
+trailer|trailer
+tram|bonde
+tramcar|bonde
+tramp|vagabundo
+trance|transe
+tranquility|tranquilidade
+tranquillity|tranquilidade
+transfuse|transfundir
+transience|transitoriedade
+translator|tradutor
+transmission|transmissão
+transporter|transportador
+trash|lixo
+trauma|trauma
+travels|viagens
+treacle|melaço
+tread|pisar
+treasure|tesouro
+treasurer|tesoureiro
+trekker|caminhante
+trematode|trematódeo
+tremendous|tremendo
+trencherman|comilão
+trespasser|invasor
+trichloromethane|clorofórmio
+trickery|trapaça
+trigon|triângulo
+trilateral|trilateral
+trill|trinado
+trim|aparar
+trinkets|bugigangas
+triumph|triunfo
+trooper|soldado
+troops|tropas
+trot|trote
+troth|promessa
+troubled|preocupado
+troupe|trupe
+truckle|ceder
+truculence|truculência
+trunk|tronco
+trunks|calção
+trustee|fiduciário
+tryout|teste
+tryst|encontro amoroso
+tubful|banheira cheia
+tues|terça-feira
+tumulus|túmulo
+tuner|sintonizador
+turf|grama
+turmoil|turbulência
+turnout|comparecimento
+tusk|presa
+tweed|tweed
+tweedle|gorjear
+twelvemonth|ano
+twinkle|cintilação
+twister|tornado
+two-chambered|bicameral
+two-dimensional|bidimensional
+two-footed|bípede
+two-piece|de duas peças
+two-year|de dois anos
+twoscore|quarenta
+ubiquitous|onipresente
+ultranationalism|ultranacionalismo
+umber|ocre
+umpteen|inúmeros
+umteen|inúmeros
+unanimity|unanimidade
+unarmed|desarmado
+unassertive|pouco assertivo
+unavoidable|inevitável
+unaware|desavisado
+unbeatable|imbatível
+unbelievably|inacreditavelmente
+unbound|livre
+unbox|desembalar
+unbroken|intacto
+uncaused|sem causa
+uncertainty|incerteza
+unchained|livre
+uncharacteristic|atípico
+unchaste|impuro
+uncombed|despenteado
+uncommunicative|pouco comunicativo
+uncomplimentary|depreciativo
+unconcerned|despreocupado
+unconfident|inseguro
+unconquerable|invencível
+uncontrollable|incontrolável
+uncontrolled|descontrolado
+unconventional|não convencional
+uncover|descobrir
+uncovering|descoberta
+undeniable|inegável
+underbodice|corpete
+undervalue|subestimar
+underway|em andamento
+undeveloped|subdesenvolvido
+undies|roupa íntima
+undiminished|intacto
+undiplomatic|pouco diplomático
+undue|indevido
+unemotional|pouco emotivo
+unenlightened|ignorante
+unequal|desigual
+unerring|infalível
+unexploited|inexplorado
+unfaithful|infiel
+unfavorable|desfavorável
+unfavourable|desfavorável
+unfinished|inacabado
+unflagging|incansável
+unfounded|infundado
+unfriendly|antipático
+unfruitful|infrutífero
+ungracious|descortês
+ungroomed|desgrenhado
+unhappily|infelizmente
+unharmed|ileso
+unhostile|não hostil
+unhurt|ileso
+unify|unificar
+unimportant|irrelevante
+uninflected|não flexionado
+uninformed|desinformado
+uninjured|ileso
+uninterested|desinteressado
+unknot|desatar
+unknowingly|sem saber
+unluckily|infelizmente
+unmarried|solteiro
+unmindful|desatento
+unmoral|amoral
+unmoving|imóvel
+unnerve|desconcertar
+unnoticeable|imperceptível
+unpaid|não pago
+unperceivable|imperceptível
+unplug|desconectar
+unpolished|bruto
+unpolitical|apolítico
+unpunctual|impontual
+unquestionably|inquestionavelmente
+unreasonable|irracional
+unrefined|bruto
+unrelieved|ininterrupto
+unremarkably|normalmente
+unrepressed|não reprimido
+unresolvable|insolúvel
+unsaddled|sem sela
+unsatisfactory|insatisfatório
+unscheduled|não programado
+unsettle|perturbar
+unsettled|instável
+unshaved|não barbeado
+unsighted|cego
+unsoundable|insondável
+unstable|instável
+unsubduable|indomável
+unsuccessful|malsucedido
+unsurmountable|intransponível
+unsusceptibility|insuscetibilidade
+untamed|indomado
+untangle|desemaranhar
+unthreatening|inofensivo
+untidy|desarrumado
+untimely|intempestivo
+unvanquishable|invencível
+unwholesome|insalubre
+unwise|insensato
+unwittingly|involuntariamente
+unwritten|não escrito
+up-to-dateness|atualidade
+upbraid|repreender
+upland|planalto
+uprightness|retidão
+uproar|alvoroço
+uptake|absorção
+upward|para cima
+upwind|contra o vento
+uranology|uranologia
+urarthritis|artrite gotosa
+urchin|moleque
+urn|urna
+usa|EUA
+usefulness|utilidade
+usurer|agiota
+utile|útil
+utilize|utilizar
+utmost|máximo
+utterly|completamente
+vagueness|vaguidade
+vale|vale
+valet|criado
+valiance|valentia
+validating|validando
+valuation|avaliação
+vanish|desaparecer
+vanity|vaidade
+variable|variável
+varicolored|multicolorido
+varicoloured|multicolorido
+varlet|patife
+vas|vaso
+vase|vaso
+vault|cofre
+veggie|vegetal
+vendee|comprador
+vender|vendedor
+veneration|veneração
+venom|veneno
+venthole|respiradouro
+verdancy|verdor
+verdict|veredito
+verge|beira
+versifier|versificador
+vesica|bexiga
+vestment|vestimenta
+vesture|vestimenta
+veteran|veterano
+veterinarian|veterinário
+vexation|irritação
+vial|frasco
+vibrant|vibrante
+victor|vencedor
+vigor|vigor
+villein|servo
+vindication|justificação
+vino|vinho
+violoncello|violoncelo
+virility|virilidade
+virtue|virtude
+vis-a-vis|em relação a
+vise|morsa
+visitation|visitação
+vitality|vitalidade
+vituperative|injurioso
+vocabulary|vocabulário
+vocalist|vocalista
+vogue|moda
+volary|aviário
+voluptuary|voluptuário
+volute|voluta
+vortex|vórtice
+voyager|viajante
+w|watt
+wail|lamento
+waistline|cintura
+walker|caminhante
+walking|caminhada
+walkway|passarela
+wand|varinha
+wanderer|errante
+wandering|errante
+wanted|procurado
+warden|diretor
+ware|mercadoria
+warfare|guerra
+warrior|guerreiro
+washables|roupa lavável
+washcloth|toalhinha
+washup|lavagem
+waster|desperdiçador
+wasting|desperdício
+watcher|observador
+watchword|lema
+watercolor|aquarela
+watercraft|embarcação
+waterfront|orla
+waterman|barqueiro
+waterproof|impermeável
+waterway|hidrovia
+wattle|vime
+wayfaring|viajante
+weakling|fracote
+weave|tecer
+weblog|blog
+webpage|página da web
+wed|casar
+weenie|salsicha
+welcoming|acolhedor
+weld|soldar
+welfare|bem-estar
+well-founded|bem fundamentado
+wellbeing|bem-estar
+wellness|bem-estar
+westbound|em direção ao oeste
+whatsoever|qualquer
+wheedling|adulador
+wheelbarrow|carrinho de mão
+wherefore|por quê
+whicker|relinchar
+whilst|enquanto
+whim|capricho
+whiney|queixoso
+whip|chicote
+whirligig|pião
+whirlybird|helicóptero
+whiskers|bigodes
+whiskey|uísque
+white-collar|de colarinho branco
+whitish|esbranquiçado
+whodunit|romance policial
+wholesome|saudável
+wicket|portão
+width|largura
+wiggle|remexer
+wild-eyed|de olhar selvagem
+wilting|murcho
+wimble|trado
+windbag|falastrão
+windflower|anêmona
+wine-colored|cor de vinho
+winkle|búzio
+wireless|sem fio
+wit|sagacidade
+witchcraft|bruxaria
+withering|devastador
+witnessed|testemunhado
+wolffish|peixe-lobo
+wolfhound|lebreiro
+wooded|arborizado
+woodlet|bosquete
+woods|bosque
+woodworker|marceneiro
+woody|lenhoso
+woolen|de lã
+woollen|de lã
+workbench|bancada de trabalho
+workday|dia útil
+workforce|força de trabalho
+workshop|oficina
+workweek|semana de trabalho
+worn|gasto
+worshiper|adorador
+worshipper|adorador
+worthy|digno
+wraith|espectro
+wrapping|embrulho
+wring|torcer
+writings|escritos
+xc|noventa
+xi|onze
+xii|doze
+xiii|treze
+xiv|catorze
+xix|dezenove
+xl|quarenta
+xv|quinze
+xvi|dezesseis
+xvii|dezessete
+xviii|dezoito
+xx|vinte
+yack|tagarelar
+yak|iaque
+yankee|ianque
+yardstick|critério
+yarn|fio
+yaw|guinada
+yawp|berro
+yay|eba
+yea|sim
+yeah|sim
+yearbook|anuário
+yearling|animal de um ano
+yearly|anual
+yearn|ansiar
+years|anos
+yellowjacket|vespa
+yep|sim
+yesteryear|antigamente
+yield|render
+yielding|flexível
+yoghourt|iogurte
+yoghurt|iogurte
+youngster|jovem
+younker|rapaz
+yr|ano
+zap|zapear
+zealot|fanático
+zephyr|zéfiro
+zest|entusiasmo
+zestfulness|entusiasmo
+zion|Sião
+zip|zíper
+zip-fastener|zíper
+zombi|zumbi
