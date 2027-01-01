@@ -1,0 +1,432 @@
+smirk|OK
+smother|suffocate|stifle|asphyxiate|sufocar|abafar|asfixiar
+smuggle|bootleg|||contrabandear||
+snatch|grab|seize|catch|agarrar|apreender|pegar
+snub|ignore|disregard|slight|ignorar|desconsiderar|desprezar
+sobriquet|nickname|moniker||apelido|apelido|
+sodden|soaked|drenched|saturated|encharcado|encharcado|saturado
+solicit|request|seek|beg|solicitar|buscar|implorar
+somatic|OK
+soothe|comfort|console|solace|confortar|consolar|consolar
+soprano|high|high-pitched|treble|alto|agudo|agudo
+spacious|large|roomy|commodious|grande|espaçoso|espaçoso
+sparing|economical|frugal|thrifty|econômico|frugal|poupador
+spasm|cramp|||cãibra||
+spate|series|flood|rash|série|avalanche|onda
+specious|false|misleading|deceptive|falso|enganoso|enganoso
+spectacular|impressive|dramatic|conspicuous|impressionante|dramático|conspícuo
+spendthrift|OK
+spigot|tap|faucet||torneira|torneira|
+spindly|lanky|thin|lean|espigado|magro|magro
+spiral|coil|helix|corkscrew|bobina|hélice|espiral
+spite|malice|resentment|cattiness|maldade|rancor|malícia
+splendid|OK
+spoof|parody|lampoon|burlesque|paródia|sátira|burlesco
+sprightly|lively|spirited||animado|animado|
+sprout|grow|germinate|bud|crescer|germinar|brotar
+spume|OK
+squalid|dirty|filthy|sordid|sujo|imundo|sórdido
+squander|waste|blow|misspend|desperdiçar|estourar|esbanjar
+squelch|suppress|crush|quell|suprimir|esmagar|abafar
+squirm|wriggle|wiggle|twist|contorcer-se|remexer-se|torcer-se
+stagnate|idle|laze||estar parado|vadiar|
+stalk|pursue|shadow|track|perseguir|seguir furtivamente|rastrear
+staple|OK
+stationery|OK
+status|OK
+staunch|loyal|steadfast|faithful|leal|firme|fiel
+stentorian|booming|thundering|loud|trovejante|estrondoso|alto
+sterling|excellent|superb|first-rate|excelente|soberbo|de primeira
+steward|OK
+stigmatize|brand|denounce|mark|rotular|denunciar|marcar
+stilted|affected|artificial|contrived|afetado|artificial|forçado
+stingy|miserly|cheap|tight|avarento|mesquinho|pão-duro
+stocky|heavyset|sturdy|squat|corpulento|robusto|atarracado
+stow|store|pack|stash|armazenar|empacotar|guardar
+strait|narrow|tight||estreito|apertado|
+strategy|plan|scheme||plano|esquema|
+stray|wander|drift|digress|vagar|desviar-se|divagar
+stricture|censure|restriction||censura|restrição|
+strife|conflict|discord||conflito|discórdia|
+stroll|amble|saunter|wander|caminhar tranquilamente|passear|vagar
+stupendous|astounding|amazing|colossal|assombroso|incrível|colossal
+stutter|stammer|falter||gaguejar|titubear|
+suave|urbane|debonair|sophisticated|urbano|elegante|sofisticado
+subjugate|conquer|subdue|overpower|conquistar|submeter|dominar
+subliminal|imperceptible|||imperceptível||
+submissive|obedient|docile|compliant|obediente|dócil|complacente
+subsequent|following|consequent|ensuing|seguinte|consequente|decorrente
+subsidiary|auxiliary|secondary|adjunct|auxiliar|secundário|adjunto
+subsist|OK
+substantiate|confirm|verify|corroborate|confirmar|verificar|corroborar
+subterfuge|ruse|ploy|blind|ardil|estratagema|disfarce
+subtract|OK
+succumb|yield|give in||ceder|ceder|
+suffocate|choke|asphyxiate|stifle|sufocar|asfixiar|abafar
+sullen|gloomy|morose|dour|sombrio|ranzinza|severo
+summation|addition|summary|rundown|adição|resumo|síntese
+sumptuous|luxurious|deluxe|lavish|luxuoso|de luxo|suntuoso
+superannuated|outdated|obsolete|antiquated|desatualizado|obsoleto|antiquado
+superintend|OK
+supernatural|paranormal|otherworldly|uncanny|paranormal|sobrenatural|estranho
+supplant|OK
+suppliant|OK
+surcharge|overcharge|fleece||sobretaxar|espoliar|
+surly|ill-natured|gruff|rude|mal-humorado|rude|grosseiro
+surpass|OK
+surrender|yield|capitulate|submit|render-se|capitular|submeter-se
+swamp|flood|deluge|drench|inundar|alagar|encharcar
+swathe|swaddle|wrap|envelop|enfaixar|embrulhar|envolver
+swerve|veer|turn|deviate|guinhar|virar|desviar-se
+swindle|cheat|con|defraud|enganar|dar golpe em|defraudar
+sybarite|OK
+synchronize|sync|coordinate||sincronizar|coordenar|
+synopsis|abstract|outline|precis|resumo|esboço|resumo
+synthetic|artificial|man-made|imitation|artificial|artificial|de imitação
+tacit|implicit|implied|unspoken|implícito|implícito|não dito
+tactic|maneuver|ploy||manobra|artimanha|
+talisman|OK
+tang|flavor|zest||sabor|toque picante|
+tantrum|fit|outburst|scene|acesso de raiva|explosão|escândalo
+tardy|late|belated|unpunctual|atrasado|tardio|impontual
+tarry|linger|dally|delay|demorar|vadiar|atrasar
+tatter|rag|shred||trapo|farrapo|
+taut|tight|tense|drawn|apertado|tenso|contraído
+tawny|tan|brownish||castanho-amarelado|acastanhado|
+temperance|OK
+tempestuous|stormy|furious|turbulent|tempestuoso|furioso|turbulento
+tenable|OK
+tenant|OK
+tentative|provisional|conditional|doubtful|provisório|condicional|duvidoso
+tepid|OK
+terminology|language|nomenclature||linguagem|nomenclatura|
+terrestrial|earthly|land|mundane|terreno|terrestre|mundano
+testify|attest|witness|prove|atestar|testemunhar|provar
+tether|leash|lead|rope|guia|correia|corda
+thesis|OK
+thrash|beat|clobber|whip|espancar|surrar|chicotear
+thrift|frugality|economy|parsimony|frugalidade|economia|parcimônia
+thrive|flourish|prosper|boom|prosperar|prosperar|crescer
+timbre|tone|quality||tom|qualidade|
+tincture|OK
+tingle|prickle|sting|frisson|formigar|picar|arrepio
+tirade|diatribe|rant|harangue|diatribe|desabafo raivoso|invectiva
+tolerable|OK
+toll|charge|fee|cost|taxa|pedágio|custo
+torpor|lethargy|apathy|listlessness|letargia|apatia|apatia
+torrid|OK
+touchstone|criterion|standard|measure|critério|padrão|medida
+toxic|OK
+tractable|OK
+trammel|hamper|restrain|confine|dificultar|restringir|confinar
+tranquil|OK
+transcribe|copy|adapt||copiar|adaptar|
+transition|changeover|conversion|modulation|mudança|conversão|modulação
+transmit|broadcast|air|beam|transmitir|ir ao ar|irradiar
+travail|toil|labor|drudgery|labuta|trabalho|trabalho penoso
+treacherous|dangerous|traitorous|perfidious|perigoso|traidor|pérfido
+trench|ditch|furrow||vala|sulco|
+trespass|intrude|encroach|infringe|intrometer-se|invadir|infringir
+tribulation|trial|affliction|ordeal|provação|aflição|calvário
+tribute|homage|testimonial||homenagem|depoimento|
+trifle|toy|dally|flirt|brincar|vadiar|flertar
+trio|triad|threesome|triplet|tríade|trio|trio
+troglodyte|OK
+trough|OK
+truant|absent|awol|no-show|ausente|ausente sem permissão|faltoso
+trudge|plod|slog||caminhar penosamente|andar penosamente|
+truncheon|baton|nightstick|billy|bastão|cacetete|cacetete
+tug|pull|jerk|yank|puxar|puxão|puxão
+tumultuous|turbulent|riotous|disruptive|turbulento|desordeiro|disruptivo
+turbid|cloudy|muddy||turvo|enlameado|
+turncoat|traitor|renegade||traidor|renegado|
+twilight|dusk|nightfall|sunset|crepúsculo|anoitecer|pôr do sol
+tycoon|magnate|baron|king|magnata|barão|rei
+tyrant|OK
+unanimous|united|undivided||unido|unânime|
+unction|oiliness|fulsomeness||oleosidade|bajulação|
+undergo|experience|suffer|endure|vivenciar|sofrer|aguentar
+underpin|support|corroborate||sustentar|corroborar|
+undertake|attempt|take on|tackle|tentar|assumir|enfrentar
+undulate|ripple|wave|flap|ondular|ondear|agitar
+unfettered|OK
+ungainly|awkward|clumsy|gawky|desajeitado|desajeitado|desajeitado
+uninhibited|unrepressed|unreserved||desinibido|sem reservas|
+unkempt|OK
+unobtrusive|OK
+unremitting|OK
+untenable|indefensible|unreasonable||indefensável|irrazoável|
+unwitting|OK
+uphold|maintain|preserve|sustain|manter|preservar|sustentar
+upright|erect|vertical|perpendicular|ereto|vertical|perpendicular
+upshot|result|outcome|consequence|resultado|resultado|consequência
+urbane|OK
+utility|usefulness|use||utilidade|uso|
+utter|complete|arrant|consummate|completo|redomado|consumado
+vacuous|OK
+vagrant|wanderer|drifter|tramp|errante|andarilho|mendigo
+valiant|OK
+vanguard|forefront|cutting edge||linha de frente|vanguarda|
+variegated|varicolored|multicolored|motley|multicolorido|multicolorido|multicolorido
+vaunt|boast|brag||gabar-se|vangloriar-se|
+venerate|revere|honor|reverence|reverenciar|honrar|venerar
+veracious|OK
+verbatim|literal|exact|word-for-word|literal|exato|palavra por palavra
+verdant|green|lush||verdejante|viçoso|
+verdure|greenery|greenness||verdura|verdor|
+vernal|springlike|spring||primaveril|primaveril|
+vertex|apex|peak|acme|ápice|pico|auge
+vestige|trace|remnant|shadow|vestígio|resquício|sombra
+vex|annoy|irritate|bother|irritar|irritar|incomodar
+vicarious|indirect|secondhand||indireto|por procuração|
+vie|OK
+vignette|OK
+vilify|revile|denigrate|vituperate|injuriar|denegrir|vituperar
+virago|OK
+virulent|acerbic|venomous|acid|acerbo|venenoso|ácido
+vista|panorama|prospect|aspect|panorama|perspectiva|aspecto
+vitreous|OK
+vivacious|OK
+vociferous|clamorous|loud|strident|clamoroso|barulhento|estridente
+volatile|changeable|unstable|unpredictable|mutável|instável|imprevisível
+voluble|talkative|fluent|garrulous|loquaz|fluente|tagarela
+vouch|guarantee|attest||garantir|atestar|
+vulnerable|defenseless|susceptible|exposed|indefeso|suscetível|exposto
+waft|drift|float|glide|flutuar|flutuar|deslizar
+wakeful|sleepless|alert|vigilant|insone|alerta|vigilante
+ward|wing|cellblock||ala|bloco de celas|
+wastrel|waster|spendthrift||desperdiçador|esbanjador|
+wayfarer|traveler|journeyer||viajante|viajante|
+wedge|chock|shim||calço|calço fino|
+wheedle|cajole|coax||persuadir com lisonja|persuadir com jeitinho|
+whimsical|OK
+whirlpool|eddy|maelstrom|vortex|redemoinho|turbilhão|vórtice
+whittle|pare|carve||aparar|entalhar|
+wile|guile|chicanery|shenanigan|astúcia|trapaça|malandragem
+wilt|droop|wither|sag|murchar|murchar|pender
+windfall|godsend|bonanza||dádiva|bonança|
+withhold|retain|deduct||reter|deduzir|
+witticism|quip|joke|wit|gracejo|piada|sagacidade
+wizened|shriveled|withered|wrinkled|murcho|ressequido|enrugado
+wont|habit|custom||hábito|costume|
+wrangle|quarrel|brawl|haggle|discutir|brigar|pechinchar
+wreath|garland|chaplet|coronet|grinalda|guirlanda|coroa
+wriggle|squirm|wiggle|twist|contorcer-se|remexer-se|torcer-se
+yoke|couple|brace||par|par|
+zeal|ardor|passion|elan|ardor|paixão|ímpeto
+ability|power|skill|capacity|poder|habilidade|capacidade
+absorb|assimilate|soak up|engross|assimilar|absorver|absorver
+absurd|foolish|ridiculous|illogical|tolo|ridículo|ilógico
+abuse|misuse|mistreat|insult|uso indevido|maltratar|insulto
+accept|take|admit|receive|aceitar|admitir|receber
+accurate|exact|correct|precise|exato|correto|preciso
+accuse|charge|indict|impeach|acusar|indiciar|impugnar
+ache|hurt|pain|throb|doer|dor|latejar
+acknowledge|admit|recognize|concede|admitir|reconhecer|conceder
+acquire|obtain|gain|develop|obter|ganhar|desenvolver
+action|activity|act|measure|atividade|ato|medida
+activist|OK
+actual|real|current|genuine|real|atual|genuíno
+acute|critical|severe|sharp|crítico|grave|agudo
+adapt|adjust|accommodate|conform|ajustar|acomodar|conformar-se
+adequate|satisfactory|sufficient|competent|satisfatório|suficiente|competente
+admission|OK
+adopt|OK
+advantage|vantage|edge|benefit|vantagem|vantagem|benefício
+adverse|unfavorable|harmful|contrary|desfavorável|prejudicial|contrário
+advise|counsel|inform|apprise|aconselhar|informar|informar
+advocate|supporter|counselor|champion|defensor|advogado|defensor
+affect|influence|impact|touch|influenciar|impactar|tocar
+affiliate|associate|join||associar|afiliar-se|
+afflict|trouble|distress|ail|afligir|angustiar|atormentar
+afford|give|provide|yield|dar|fornecer|render
+aftermath|consequence|wake|backwash|consequência|rescaldo|rebojo
+agenda|schedule|docket|program|agenda|pauta|programa
+aggression|OK
+agony|OK
+agreement|OK
+airtight|sealed|tight|invulnerable|hermético|apertado|invulnerável
+alert|alarm|warning||alarme|aviso|
+alien|estrange|disaffect||afastar|indispôr|
+aliment|OK
+allocate|allot|apportion||distribuir|repartir|
+allude|refer|hint|mention|referir|alusir|mencionar
+allure|attract|entice|charm|atrair|seduzir|encantar
+alternate|switch|rotate|interchange|alternar|revezar|intercalar
+altitude|elevation|height||elevação|altura|
+altogether|completely|entirely|totally|completamente|inteiramente|totalmente
+amateur|nonprofessional|inexpert||amador|inexperiente|
+ambassador|envoy|diplomat||enviado|diplomata|
+ambiguous|equivocal|ambivalent|vague|equívoco|ambivalente|vago
+amble|saunter|mosey|stroll|caminhar tranquilamente|vagar|passear
+ambush|waylay|bushwhack||emboscar|emboscar|
+amend|improve|ameliorate|better|melhorar|melhorar|superar
+amnesty|OK
+amplify|expand|exaggerate|magnify|expandir|exagerar|magnificar
+amulet|OK
+analogy|comparison|parallel|likeness|comparação|paralelo|semelhança
+analyst|OK
+ancestor|antecedent|forebear|forefather|antecedente|antepassado|antepassado
+anesthesia|DROP
+anguish|pain|torment|agony|dor|tormento|agonia
+anklebone|astragalus|talus||astrágalo|astrágalo|
+annual|yearly|one-year|yearbook|anual|de um ano|anuário
+antagonist|OK
+antenna|aerial|feeler||antena|antena|
+antidote|remedy|counterpoison||remédio|antídoto|
+antonym|OK
+anxiety|worry|concern|unease|preocupação|preocupação|inquietação
+apathy|OK
+apologize|atone|make amends||expiar|fazer reparação|
+appall|dismay|alarm|horrify|consternar|alarmar|horrorizar
+apparent|OK
+applause|OK
+apply|use|employ|utilize|usar|empregar|utilizar
+appraisal|assessment|estimate|evaluation|avaliação|estimativa|avaliação
+approach|access|advance|method|acesso|avanço|método
+approval|sanction|blessing|commendation|sanção|bênção|louvor
+arbor|bower|mandrel||caramanchão|mandril|
+arcane|OK
+archetype|original|prototype|epitome|original|protótipo|epítome
+ardor|passion|fervor|elan|paixão|fervor|ímpeto
+argue|contend|debate|dispute|disputar|debater|contestar
+aristocrat|OK
+armor|mail|shielding||cota de malha|blindagem|
+armpit|OK
+arrange|organize|order|set up|organizar|ordenar|preparar
+arrival|coming|advent|appearance|chegada|advento|aparição
+arson|OK
+article|clause|item||cláusula|item|
+artificial|fake|synthetic|affected|falso|sintético|afetado
+artistic|aesthetic|tasteful||estético|de bom gosto|
+ascetic|austere|abstemious||austero|abstêmio|
+aspire|aim|seek||almejar|buscar|
+aspirin|acetylsalicylic acid|||ácido acetilsalicílico||
+assassin|hitman|killer|murderer|assassino de aluguel|matador|assassino
+assay|attempt|test|evaluate|tentativa|testar|avaliar
+assert|affirm|aver|asseverate|afirmar|afirmar solenemente|asseverar
+asset|plus|advantage|strength|ponto positivo|vantagem|força
+assimilate|OK
+assistant|helper|adjunct|help|ajudante|auxiliar|ajuda
+assume|presume|suppose|accept|pressumir|supor|aceitar
+assure|ensure|guarantee|convince|assegurar|garantir|convencer
+astound|OK
+astride|straddle|||a cavaleiro||
+astronaut|OK
+asymmetry|OK
+athletic|fit|sporty|gymnastic|em forma|esportivo|ginástico
+atom|OK
+atrocity|barbarity|enormity||barbárie|enormidade|
+attain|achieve|gain|accomplish|alcançar|obter|realizar
+attend|frequent|accompany|assist|frequentar|acompanhar|assistir
+attendant|accompanying|concomitant|incidental|acompanhante|concomitante|incidental
+attentive|absorbed|engrossed|intent|absorvido|absorto|atento
+attire|dress|garb|clothing|traje|traje|vestuário
+attract|draw|appeal|lure|atrair|atrair|seduzir
+attribute|ascribe|assign|credit|atribuir|atribuir|creditar
+auburn|chestnut|russet|tawny|castanho-avermelhado|ruivo|acastanhado
+audacious|daring|bold|barefaced|ousado|audaz|desavergonhado
+audience|OK
+augur|bode|portend|betoken|pressagiar|prenunciar|indicar
+author|writer|creator|source|escritor|criador|fonte
+autograph|sign|inscribe||assinar|inscrever|
+automatic|OK
+autonomous|OK
+avail|help|serve||ajudar|servir|
+available|accessible|obtainable|free|acessível|disponível|livre
+avatar|OK
+aver|OK
+averse|reluctant|indisposed|loath|relutante|indisposto|avesso
+aviation|aeronautics|flight||aeronáutica|voo|
+avow|OK
+awaken|OK
+awning|OK
+axis|bloc|alliance|coalition|bloco|aliança|coalizão
+backbone|spine|anchor|grit|espinha|âncora|fibra
+backer|sponsor|patron|angel|patrocinador|patrono|anjo
+backfire|OK
+backstage|offstage|wing|private|bastidores|bastidor|privado
+badger|harass|pester|hound|assediar|importunar|perseguir
+baggage|OK
+bail|bond|surety||fiança|caução|
+balance|equilibrium|counterbalance|counterpoise|equilíbrio|contrabalanço|contrapeso
+bale|bundle|pack||fardo|pacote|
+ballad|lay|song||balada|canção|
+ballerina|OK
+ban|prohibit|forbid|banish|proibir|proibir|banir
+bandit|robber|brigand||ladrão|salteador|
+bangle|bracelet|wristband||pulseira|pulseira|
+banister|balustrade|railing||balaustrada|corrimão|
+bankrupt|insolvent|ruin|break|insolvente|arruinar|quebrar
+banquet|feast|dinner||banquete|jantar|
+baptize|OK
+barbarian|savage|boor|churl|selvagem|grosseiro|grosseiro
+bard|poet|minstrel||poeta|menestrel|
+barge|flatboat|lighter||barcaça|gabarra|
+baron|magnate|mogul|tycoon|magnata|magnata|magnata
+barrage|bombardment|onslaught|battery|bombardeio|ofensiva|bateria
+barren|infertile|sterile|bare|infértil|estéril|nu
+barter|trade|swap|bargain|trocar|trocar|negociar
+bash|hit|bang|belt|bater|bater|golpear
+basic|fundamental|elementary|essential|fundamental|elementar|essencial
+bass|OK
+batch|lot|bunch|set|lote|monte|conjunto
+battalion|army|legion|multitude|exército|legião|multidão
+batter|beat|pound|buffet|espancar|socar|golpear
+bawl|bellow|shout|yell|berrar|gritar|gritar
+beaming|radiant|bright|cheerful|radiante|brilhante|alegre
+bearer|carrier|toter|porter|portador|carregador|carregador
+beatific|blissful|angelic|ecstatic|beatífico|angélico|extático
+beautify|adorn|decorate|embellish|adornar|decorar|embelezar
+beckon|wave|gesture|signal|acenar|gesticular|sinalizar
+bedding|bedclothes|linen|litter|roupa de cama|roupa de cama|forração
+bedridden|bedfast|confined||acamado|confinado ao leito|
+bedspread|bedcover|counterpane|coverlet|colcha|colcha|colcha
+beehive|OK
+beep|bleep|honk||bipe|buzinada|
+befall|happen|occur|betide|acontecer|ocorrer|sobrevir
+beginner|novice|initiate|newcomer|noviço|iniciante|recém-chegado
+begrudge|envy|resent|grudge|invejar|ressentir|dar de má vontade
+behavior|OK
+belch|burp|emit||arrotar|emitir|
+belfry|campanile|bell tower||campanário|torre sineira|
+believer|worshiper|devotee|adherent|adorador|devoto|adepto
+bellow|bawl|roar|shout|berrar|rugir|gritar
+bellows|OK
+beloved|dear|darling||querido|querido|
+bemoan|lament|bewail|deplore|lamentar|lamentar|deplorar
+bendable|OK
+beneficial|OK
+benign|OK
+bequest|OK
+beset|harass|plague|assail|importunar|atormentar|assediar
+besides|OK
+bestial|OK
+betray|deceive|double-cross||enganar|trair|
+betroth|engage|affiance|promise|noivar|desposar|prometer
+beverage|drink|refreshment||bebida|refresco|
+beware|mind|watch out||tomar cuidado|prestar atenção|
+bias|diagonal|oblique|predetermine|diagonal|oblíquo|predeterminar
+bicker|squabble|quarrel|fuss|discutir|brigar|implicar
+bid|command|order|beseech|ordenar|mandar|suplicar
+bide|wait|stay|abide|esperar|aguardar|permanecer
+bigotry|intolerance|prejudice|dogmatism|intolerância|preconceito|dogmatismo
+bikini|OK
+bilk|cheat|swindle|elude|enganar|trapacear|iludir
+billboard|hoarding|sign||outdoor|placa|
+billow|swell|surge|balloon|ondular|ondular|estufar
+binding|obligatory|mandatory|compulsory|obrigatório|vinculativo|obrigatório
+binge|bender|spree|orgy|bebedeira|farra|orgia
+biology|DROP
+biracial|DROP
+birthmark|nevus|mole||nevo|sinal|
+birthrate|fertility|natality||fertilidade|natalidade|
+biting|OK
+blab|babble|sing|blurt|tagarelar|dedurar|deixar escapar
+blackmail|extortion|pressure||extorsão|pressão|
+bladder|vesica|sac||bexiga|saco|
+blatant|flagrant|obvious|conspicuous|flagrante|óbvio|evidente
+bleat|baa|blat||balido|balir|
+blench|blanch|flinch|pale|empalidecer|estremecer|empalidecer
+blessing|approval|benediction|boon|aprovação|bênção litúrgica|dádiva
+blimp|airship|dirigible|zeppelin|dirigível|dirigível|zepelim

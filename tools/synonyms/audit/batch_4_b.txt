@@ -1,0 +1,144 @@
+coal|char|ember||carbonizar|brasa
+cob|cobnut|filbert|hazelnut|avelã|avelã|avelã
+cobweb|gossamer|||teia fina
+cockroach|roach|||barata
+cocoa|chocolate||
+code|cipher|codification|cypher|cifra|codificação|cifra
+coffee|chocolate|java|umber|||ocre
+coil|curl|curlicue|gyrate|cacho|arabesco|girar
+comfort|consolation|console||consolação|consolar
+compare|equate|||equiparar
+compass|ambit|apprehend|circumnavigate|âmbito|apreender|circunavegar
+cone|conoid|strobile|strobilus|conoide|estróbilo|estróbilo
+control|ascendance|ascendancy|ascendence|ascendência|ascendência|ascendência
+cool|air-conditioned|air-cooled|aplomb|climatizado|refrigerado a ar|desenvoltura
+copper|bull|cop|cu|touro|policial|cobre
+coral|chromatic|colored||cromático|colorido
+cork|bob|bobber|bobfloat|balançar|boia|boia de pesca
+corner|box|niche|nook|caixa|nicho|recanto
+cot|crib|fingerstall||berço|dedeira
+could|might|||poderia
+couple|brace|copulate||suporte|copular
+courage|bravery|||bravura
+court|homage|||homenagem
+cove|inlet|recess||enseada|recesso
+cow|moo-cow|overawe||vaquinha|intimidar
+crab|crabmeat|||carne de caranguejo
+cracker|banger|firecracker|redneck|salsicha|rojão|caipira
+cramp|halter|hamper|spasm|cabresto|atrapalhar|espasmo
+crawl|cower|creep||encolher-se|rastejar
+crazy|brainsick|demented|distracted|demente|demente|distraído
+creak|screak|screech||rangido|guincho
+creature|animal|beast|brute||fera|bruto
+creek|brook|||riacho
+crew|bunch|crowd|gang|cacho|multidão|gangue
+croak|choke|conk||engasgar|nariz
+crook|bend|criminal|curve|dobrar|criminoso|curva
+crow|brag|bragging|corvus|gabar-se|fanfarronice|corvo
+crown|capitulum|coronate|crest|capítulo|coroar|crista
+cruise|sail|||velejar
+crunch|bray|comminute|compaction|zurrar (burro)|triturar|compactação
+crush|beat|compaction|crunch|bater|compactação|triturar
+crystal|lechatelierite|quartz||lechatelierita|quartzo
+cub|greenhorn|lad|laddie|novato|rapaz|rapaz
+cuddle|nestle|nuzzle|snuggle|aconchegar|aconchegar|aconchegar
+cue|clew|clue|prompt|novelo|pista|pronto
+curb|amex|bridle|check||rédea|verificar
+curly|crisp|curled|curling|crocante|encaracolado
+current|actual|contemporary|flow|real|contemporâneo|fluxo
+curry|dress|groom||vestido|noivo
+custom|bespoke|bespoken||sob medida|encomendado
+cute|artful|attractive|cunning|astuto|atraente|astuto
+cyclist|bicyclist|||ciclista
+dagger|obelisk|||obelisco
+damp|break|dampen|dampish|quebrar|umedecer|úmido
+dangerous|breakneck|chanceful|chancy|vertiginoso|arriscado|arriscado
+dare|daring|defy||ousado|desafiar
+darn|damn|hoot|shucks|maldito|piar (coruja)|puxa
+dart|dash|flash|fleet|traço|clarão|frota
+daughter|girl|||menina
+daytime|day|daylight||dia|luz do dia
+daze|bedaze|bedazzle|dazzle|atordoar|deslumbrar|ofuscar
+deal|address|administer|allot|endereço|administrar|distribuir
+decade|decennary|decennium|ten|decênio|decênio|dez
+decide|determine|resolve|settle|determinar|resolver|estabelecer-se
+deck|adorn|beautify|bedeck|adornar|embelezar|adornar
+deed|effort|exploit|feat|esforço|explorar|proeza
+deer|cervid|||cervídeo
+delay|detain|detention|hold|deter|detenção|segurar
+delete|blue-pencil|cancel|erase|censurar|cancelar|apagar
+deliver|bear|birth|birthe|urso|nascimento|nascimento
+den|hideaway|hideout|lair|esconderijo|esconderijo|covil
+deny|refuse|traverse||recusar|atravessar
+desert|abandon|defect|desolate|abandonar|defeito|desolado
+deserve|merit|rate||mérito|taxa
+destroy|demolish|ruin||demolir|arruinar
+develop|acquire|arise|break|adquirir|surgir|quebrar
+dice|cube|die||cubo|morrer
+diet|dieting|light|lite|dieta|luz|leve
+difficult|herculean|ambitious|arduous|hercúleo|ambicioso|árduo
+dime|priced|||precificado
+ding|dingdong|dong||tilintar
+dip|cutpurse|dim|douse|batedor de carteiras|fraco|encharcar
+direct|absolute|address|aim|absoluto|endereço|objetivo
+disagree|differ|disaccord|discord|diferir|discordar|discórdia
+disappear|vanish|||desaparecer
+discuss|discourse|||discurso
+dish|bag|beauty|dishful|bolsa|beleza|prato cheio
+disk|disc|harrow|platter|disco|atormentar|travessa
+display|exhibit|expose|presentation|exibir|expor|apresentação
+dive|diving|honkytonk|plunge|mergulho|boteco|mergulhar
+dizzy|airheaded|empty-headed|featherbrained|cabeça-oca|cabeça-oca|cabeça-oca
+do|act|answer|arrange|agir|resposta|organizar
+dodge|circumvent|contrivance|dodging|contornar|engenhoca|esquivando
+dollar|buck|clam||dólar (gíria)|marisco
+donut|doughnut|sinker||rosquinha|chumbada
+doorbell|bell|buzzer||sino|campainha elétrica
+doormat|weakling|||fracote
+dot|constellate|disperse|dit|constelar|dispersar|ponto
+dough|bread|cabbage|dinero|pão|repolho|dinheiro
+down|blue|consume|cut|azul|consumir|cortar
+downhill|declivitous|downward-sloping||íngreme|descendente
+draft|blueprint|conscription|draught|planta baixa|conscrição|corrente de ar
+drag|cart|draw|dredge|carrinho|desenhar|dragar
+drain|debilitate|||debilitar
+drawer|draftsman|||desenhista
+dream|ambition|aspiration|daydream|ambição|aspiração|devaneio
+drift|blow|cast|err|soprar|lançar|errar
+drill|bore|exercise|practice|entediar|exercício|prática
+drizzle|mizzle|moisten||garoar|umedecer
+drool|baloney|bilgewater|boloney|besteira|água de porão|besteira
+drop|bead|cast|dangle|conta|lançar|balançar
+drown|overwhelm|submerge||sobrecarregar|submergir
+drum|barrel|beat|bone|barril|bater|osso
+drunk|bacchanal|bacchanalian|bacchic|bacanal|orgiástico|báquico
+dryer|drier|||secador
+dude|beau|clotheshorse|dandy|namorado|cabideiro|dândi
+duet|brace|couple|couplet|suporte|casal|dístico
+dumb|dense|dim|dull|denso|fraco|monótono
+dung|droppings|muck||fezes|sujeira
+dunk|dip|douse|plunge|mergulhar|encharcar|mergulhar
+dusty|dirty|dust-covered|soiled|sujo|empoeirado|sujo
+dwell|belong|brood|consist|pertencer|ninhada|consistir
+dye|dyestuff|||corante
+earache|otalgia||
+early|old|aboriginal|archaean|velho|aborígene|arqueano
+earth|globe|ground|land|globo|chão|terra
+earthquake|quake|seism|temblor|tremor|sismo|tremor
+ease|allay|alleviate|comfort|acalmar|aliviar|conforto
+eastern|asian|east|east-central|asiático|leste|centro-leste
+eclipse|occult|overshadow||oculto|ofuscar
+eggplant|aubergine|brinjal||berinjela|berinjela
+eggshell|shell|||concha
+eighth|one-eighth|ordinal||um oitavo
+elect|chosen|elite|selected|escolhido||selecionado
+elf|brownie|gremlin|hob|||fogareiro
+elm|elmwood|||madeira de olmo
+empty|abandon|bare|blank|abandonar|nu|em branco
+ending|close|closing|conclusion|fechar|fechamento|conclusão
+enemy|foe|foeman|opponent|inimigo|inimigo|oponente
+engine|locomotive|||locomotiva
+enough|adequate|decent|plenty|adequado|decente|bastante
+entire|full|intact|integral|cheio|intacto
+entry|debut|entering|entrance|estreia|entrada|entrada
+escape|dodging|elude||esquivando|escapar

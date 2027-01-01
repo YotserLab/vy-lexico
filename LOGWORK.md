@@ -289,3 +289,13 @@
 - TCG-R03/TCG-UC02: rodapé da subpágina de tema com "Tema anterior"/"Próximo tema" seguindo a ordem achatada do catálogo (grupos em sequência); nas pontas só um gancho; nav com aria-label, emoji + título do destino.
 - Bugfix STD-R05: "Revisar depois" cria registro fantasma (repetitions 0) — palavra nunca avaliada voltava como revisão e mostrava "Esqueci" em vez de "Não sabia". isNewWordCard agora cobre record===null || repetitions===0 em qualquer queueType; rótulos "Estudada desde"/"Revisões N×" também usam repetitions>0.
 - Dados: knit (cockle/crumple/draw -> weave/stitch/crochet) e wreak (bring/play/work -> inflict/cause/unleash) corrigidos — Datamuse rel_syn trouxe sentidos arcaicos/errados; auditoria IA de todos os sinônimos em andamento (tools/synonyms/audit/, 18 lotes).
+
+## 2027-01-01 — auditoria de sinônimos: batch_1
+
+- `tools/synonyms/audit/out_1.txt` concluído com 432/432 linhas e ids alinhados 1:1 ao `batch_1.txt`.
+- Resultado da auditoria: 4 linhas OK, 384 corrigidas/substituídas e 44 DROP (sem sinônimo comum real no sentido principal).
+
+## 2027-01-01 — auditoria de sinônimos: batch_13
+
+- `tools/synonyms/audit/out_13.txt` concluído com 432/432 linhas e ids alinhados 1:1 ao `batch_13.txt`.
+- Resultado da auditoria: 223 linhas OK, 203 corrigidas/substituídas e 6 DROP (anesthetic, artifact, aviary, avuncular, carat, chameleon — sem sinônimo comum real; só variantes ortográficas ou palavras raras disponíveis).

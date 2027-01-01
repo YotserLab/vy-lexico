@@ -1,0 +1,128 @@
+archenemy|nemesis|foe||nêmesis|inimigo
+argosy|fleet|||frota
+aria|song|melody|air|canção|melodia|ar
+armature|framework|skeleton|frame|estrutura|esqueleto|moldura
+armlet|bracelet|armband|bangle|pulseira|braçadeira|bracelete
+armoire|wardrobe|closet|cupboard|guarda-roupa|guarda-roupa|armário de cozinha
+asp|viper|adder|snake|víbora|víbora|cobra
+asphyxia|suffocation|||sufocação
+aspic|jelly|||gelatina
+aspirate|inhale|breathe||inalar|respirar
+assassinate|murder|kill|slay|assassinato|matar|matar
+assessor|evaluator|appraiser|judge|avaliador|avaliador|juiz
+atheist|nonbeliever|skeptic|infidel|descrente|cético|infiel
+atrium|courtyard|lobby|hall|pátio interno|saguão|corredor
+augmentation|increase|expansion|enlargement|aumentar|expansão|ampliação
+autobahn|highway|freeway||rodovia|rodovia expressa
+autobiography|memoir|||memórias (livro)
+avant|forward|innovative|progressive|para a frente|inovador|progressivo
+awardee|winner|recipient|honoree|vencedor|destinatário|homenageado
+awl|bodkin|punch||agulha grossa|soco
+aye|yes|yea||sim|sim
+babushka|headscarf|kerchief||lenço|lenço
+backbite|slander|malign|defame|calúnia oral|maligno|difamar
+backdate|antedate|||preceder em data
+backhoe|excavator|digger||escavadeira|escavador
+backpacker|hiker|||caminhante
+backpedal|backtrack|retreat|retract|retroceder|recuar|retrair
+backwater|boondocks|sticks|hinterland|interior|gravetos|interior
+badinage|banter|repartee|raillery|chacota|réplica|gracejo
+bailiwick|domain|province|turf|domínio|província|grama
+bairn|child|kid|youngster|criança|garoto|jovem
+baize|felt|||feltro
+balaclava|hood|||capuz
+balloonist|aeronaut|||aeronauta
+balsam|balm|salve|ointment|bálsamo|pomada|pomada
+bandbox|hatbox|||chapeleira
+bankruptcy|insolvency|ruin||insolvência|arruinar
+banshee|wraith|ghost||espectro|fantasma
+barbiturate|sedative|downer||sedativo|deprimente
+barker|tout|||apregoar
+barrette|clip|hairpin|hairclip|clipe|grampo de cabelo|presilha
+bashing|criticism|attack||crítica|atacar
+bassinet|crib|cradle||berço|berço
+bastard|jerk|scoundrel||idiota|canalha
+bastardize|corrupt|debase|pervert|corrupto|degradar|deturpar
+bathyscaphe|submersible|||submersível
+bathysphere|submersible|||submersível
+batiste|cambric|||cambraia
+beachcomber|scavenger|||catador
+beachfront|seaside|waterfront|coastal|litoral|orla|costeiro
+beatnik|bohemian|hipster||boêmio
+bedfellow|associate|partner||associar|parceiro
+beefcake|hunk|||pedaço
+beefsteak|steak|||bife
+beeper|pager||
+beheld|saw|observed|witnessed|serra|observado|testemunhado
+beholden|indebted|obliged|obligated|endividado|obrigado|obrigado
+beleaguered|besieged|beset|harassed|cercado|assediar|assediado
+belladonna|nightshade|||beladona
+bellicosity|hostility|aggressiveness|truculence|hostilidade|agressividade|truculência
+bellyful|enough|surfeit||suficiente|excesso
+beltline|waistline|||cintura
+beneficence|kindness|benevolence|charity|bondade|benevolência|caridade
+benison|blessing|benediction||bênção|bênção litúrgica
+bequeathal|legacy|inheritance||legado|herança
+bestseller|hit|||bater
+bethel|chapel|||capela
+bier|catafalque|||catafalco
+bight|bay|cove|inlet|baía|enseada|enseada
+bilge|nonsense|rubbish|baloney|bobagem|lixo|besteira
+biosphere|ecosphere|||ecosfera
+birdwatcher|birder|||observador de pássaros
+bitumen|asphalt|tar|pitch|asfalto|alcatrão|tom
+blacklist|ban|boycott|bar|proibir|boicotar
+blindside|ambush|surprise|bushwhack|emboscada|surpresa|emboscar
+blitzkrieg|onslaught|||ofensiva
+blockbuster|hit|smash||bater|esmagar
+blockhouse|bunker|fort||búnquer|forte
+blotter|log|register||registro|registrar
+bludgeoning|beating|thrashing|pounding|surra|surra|batida
+blueblood|aristocrat|noble|patrician|aristocrata|nobre|patrício
+bluebonnet|lupine|||lupino
+bluestocking|intellectual|||intelectual
+boa|stole|scarf||estola|cachecol
+bock|lager||
+bogle|ghost|goblin|specter|fantasma|duende|espectro
+boilerplate|template|||modelo
+boldface|bold|||ousado
+boll|pod|capsule||vagem|cápsula
+bologna|mortadella|||mortadela
+bonbon|candy|sweet|confection|doce|doce|confeito
+boneyard|cemetery|graveyard|junkyard|cemitério|cemitério|ferro-velho
+booboo|mistake|blunder|gaffe|erro|gafe|gafe
+bookbinder|binder|||fichário
+boondock|sticks|hinterland||gravetos|interior
+boondoggle|waste|scam||desperdício|golpe
+borzoi|wolfhound|||lebreiro
+bouillon|broth|stock||caldo|estoque
+bourn|brook|stream|burn|riacho|transmitir|queimar
+bourse|exchange|||trocar
+ashamed|embarrassed|guilty|abashed|envergonhado|culpado|envergonhado
+bacteria|germs|microbes|bugs|germes|micróbios|insetos
+chairman|president|moderator||presidente|moderador
+complicated|difficult|intricate|convoluted|difícil|intrincado|intrincado
+council|committee|assembly|board|comitê|assembleia|quadro
+crisis|emergency|disaster|catastrophe|emergência|desastre|catástrofe
+criticize|condemn|blame|attack|condenar|culpar|atacar
+defence|protection|shield|safeguard|proteção|escudo|salvaguarda
+edition|version|issue|printing|versão|questão|impressão
+enable|allow|permit|facilitate|permitir|permitir|facilitar
+exploration|investigation|study|examination|investigação|estudo|exame
+feedback|response|reaction|input|resposta|reação|entrada
+finance|funding|banking||financiamento|bancário
+genre|category|type|style|categoria|tipo|estilo
+gradually|slowly|progressively|steadily|lentamente|progressivamente|constantemente
+impressed|amazed|awed|dazzled|espantado|impressionado|deslumbrado
+inform|tell|notify|advise|contar|notificar|aconselhar
+initially|originally|firstly|first|originalmente|em primeiro lugar|primeiro
+landscape|scenery|terrain|countryside|cenário|terreno|zona rural
+obey|follow|comply|heed|seguir|cumprir|atenção
+occasionally|sometimes|periodically|intermittently|às vezes|periodicamente|intermitentemente
+phenomenon|occurrence|event|wonder|ocorrência|evento|maravilha
+popularity|fame|renown|vogue|fama|renome|moda
+psychologist|therapist|shrink||terapeuta|encolher
+specialist|expert|consultant|authority|especialista|consultor|autoridade
+transform|change|convert|alter|mudar|converter|alterar
+whereas|while|although|whilst|enquanto|embora|enquanto
+wildlife|fauna||

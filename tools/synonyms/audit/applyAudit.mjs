@@ -13,7 +13,7 @@ const levels = ['basic', 'intermediate', 'advanced'];
 const decisions = new Map(); // id -> 'OK' | 'DROP' | replacement fields[]
 const stray = [];
 for (const f of readdirSync(auditDir)) {
-  if (!/^out_\d+\.txt$/.test(f)) continue;
+  if (!/^out_\d+(_[abc])?\.txt$/.test(f)) continue;
   for (const raw of readFileSync(join(auditDir, f), 'utf8').split('\n')) {
     const line = raw.trim();
     if (!line) continue;
@@ -24,7 +24,10 @@ for (const f of readdirSync(auditDir)) {
     } else if (parts.length === 2 && parts[1].trim() === 'DROP') {
       decisions.set(id, 'DROP');
     } else if (parts.length >= 2) {
-      decisions.set(id, parts.slice(1).map((p) => p.trim()));
+      // agentes às vezes omitem campos vazios finais — completa até 6 campos (3 syn + 3 pt)
+      const fields = parts.slice(1).map((p) => p.trim());
+      while (fields.length < 6) fields.push('');
+      decisions.set(id, fields.slice(0, 6));
     }
   }
 }

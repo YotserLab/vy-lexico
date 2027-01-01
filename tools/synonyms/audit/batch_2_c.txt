@@ -1,0 +1,144 @@
+position|attitude|berth|emplacement|atitude|beliche|posicionamento
+possess|have|own||ter|próprio
+possibly|maybe|peradventure|perchance|talvez|talvez|talvez
+postcard|mailing-card|||cartão postal
+poster|bill|card|notice|conta|cartão|notar
+potato|murphy|spud|tater|batata|batata|batata
+pour|decant|pelt|stream|decantar|pele|transmitir
+power|ability|baron|exponent|habilidade|barão|expoente
+powerful|all-powerful|almighty|brawny|onipotente|todo-poderoso|musculoso
+practice|apply|do|drill|aplicar|fazer|furadeira
+pray|beg|implore||implorar|implorar
+precious|artful|cherished|cute|astuto|estimado|fofo
+predict|anticipate|augur|auspicate|antecipar|augurar|inaugurar
+pregnant|enceinte|expectant|fraught|grávida|expectante|repleto
+present|acquaint|attending|award|familiarizar|assistente|prêmio
+president|chair|chairman|chairperson|cadeira|presidente|presidente
+press|adjure|beseech|bid|suplicar|suplicar|lance
+pretend|act|affect|dissemble|agir|afetar|dissimular
+prevent|forbid|foreclose|forestall|proibir|executar a hipoteca|prevenir
+price|cost|damage|terms|custo|dano|termos
+pride|congratulate|plume|preen|parabenizar|pluma|enfeitar-se
+primary|abecedarian|basal|basic|iniciante||básico
+principal|chief|corpus|dealer|chefe||revendedor
+print|impress|publish||impressionar|publicar
+printer|pressman|||jornalista
+prisoner|captive|||cativo
+prize|appreciate|award|booty|apreciar|prêmio|espólio
+probably|believably|belike|credibly|verossimilmente|provavelmente|credivelmente
+problem|job|trouble||emprego|problema
+produce|acquire|create|develop|adquirir|criar|desenvolver
+program|broadcast|curriculum|plan|transmitir|currículo|plano
+project|cast|contrive|design|lançar|inventar
+promote|advance|advertize|boost|avançar|anunciar|impulsionar
+pronounce|articulate|enounce|enunciate|articular|enunciar|enunciar
+proper|appropriate|becoming|comely|apropriado|adequado|atraente
+protest|dissent|objection||discordância|objeção
+prove|demonstrate|essay|establish|demonstrar|redação|estabelecer
+province|colony|dominion|mandate|colônia|domínio|mandato
+publish|issue|print|release|questão|imprimir|liberar
+pudding|pud|||pudim
+pull|attract|commit|deplumate|atrair|comprometer|depenar
+punish|penalize|||penalizar
+puppet|creature|marionette|tool|criatura|marionete|ferramenta
+puppy|pup|||filhote
+pure|absolute|arrant|axenic|absoluto|completo|axênico
+purpose|aim|design|determination|objetivo||determinação
+push|advertize|agitate|button|anunciar|agitar|botão
+put|arrange|assign|cast|organizar|atribuir|lançar
+queen|tabby|||gato malhado
+quick|active|agile|excitable|ativo|ágil|excitável
+quickly|apace|chop-chop|cursorily|rapidamente|depressa|apressadamente
+quietly|restfully|softly||tranquilamente|suavemente
+quite|rather|||em vez disso
+rabbit|coney|cony|hare|coelho|coelho|lebre
+race|airstream|backwash|hasten|corrente de ar|rebojo|apressar
+rail|fulminate|inveigh|railing|fulminar|investir verbalmente|corrimão
+railway|railroad|||ferrovia
+raincoat|waterproof|||impermeável
+raise|acclivity|advance|arouse|aclíve|avançar|despertar
+rank|absolute|abundant|conspicuous|absoluto|abundante|notório
+rare|extraordinary|infrequent|rarefied|extraordinário|infrequente|rarefeito
+rarely|seldom|||raramente
+rate|deserve|grade|merit|merecer|nota escolar|mérito
+raw|altogether|bare-ass|bare-assed|completamente|pelado|pelado
+reach|accomplish|achieve|ambit|realizar|alcançar|âmbito
+react|oppose|respond||opor-se|responder
+reader|lector|lecturer|subscriber|leitor|palestrante|assinante
+ready|cook|fix|intelligent|cozinhar|consertar|inteligente
+realize|actualize|agnise|agnize|realizar|reconhecer|reconhecer
+reason|argue|cause|conclude|argumentar|causa|concluir
+receive|encounter|experience|find|encontro|experiência|encontrar
+recently|fresh|freshly|late|fresco|recentemente|atrasado
+recipe|formula|||fórmula
+recommend|advocate|commend|urge|defender|elogiar|insistir
+record|book|commemorate|disc|livro|comemorar|disco
+recycle|reprocess|reuse||reprocessar|reutilizar
+reduce|abbreviate|abridge|concentrate|abreviar|abreviar|concentrar
+reflect|contemplate|meditate|mull|contemplar|meditar|refletir
+refresh|freshen|review||refrescar|revisão
+refuse|decline|defy|deny|declínio|desafiar|negar
+register|cross-file|file|read|dupla candidatura|arquivo|ler
+regular|daily|day-after-day|day-to-day|diariamente|dia após dia|cotidiano
+relate|associate|concern|connect|associar|preocupação|conectar
+relative|comparative|congenator|congener|comparativo|congênere|congênere
+release|acquittance|departure|discharge|quitação|partida|descarregar
+religion|faith|||fé
+rely|bank|swear|trust|banco|jurar|confiar
+remark|comment|mention|note|comentário|menção|anotação
+remind|cue|prompt|recall|deixa|pronto|lembrar
+remove|absent|dispatch|hit|ausente|despachar|bater
+rent|blasted|charter|damaged|maldito|carta|danificado
+repeat|double|duplicate|echo|duplo|duplicar|eco
+reply|answer|respond|response|resposta|responder|resposta
+reporter|newsman|newsperson||jornalista|jornalista
+request|asking|bespeak|petition|pedido|indicar|petição
+require|ask|command|compel|perguntar|comando|compelir
+research|enquiry|explore|inquiry|inquérito|explorar|inquérito
+resident|nonmigratory|occupant|occupier|sedentário|ocupante|ocupante
+resolve|answer|conclude|decide|resposta|concluir|decidir
+resort|hangout|haunt|playground|ponto|assombrar|parquinho
+respect|deference|esteem|honor|deferência|estima|honra
+response|answer|reaction|reception|resposta|reação|recepção
+responsible|causative|creditworthy|judicious|causativo|bom pagador|judicioso
+rest|breathe|ease|lie|respirar|facilidade|mentir
+result|answer|consequence|effect|resposta|consequência|efeito
+return|comeback|deliver|devolve|retorno|entregar|transferir
+review|brushup|critique|follow-up|revisão|crítica|acompanhamento
+reward|honor|honour|payoff|honra|honra|pagamento
+ribbon|decoration|medal|medallion|decoração|medalha|medalhão
+rich|abundant|affluent|ample|abundante|abastado|amplo
+ride|bait|cod|drive|isca|bacalhau|dirigir
+right|accurate|appropriate|aright|preciso|apropriado|corretamente
+ripe|advanced|aged|good|avançado|idoso|bom
+risk|adventure|chance|danger|aventura||perigo
+road|itinerant|moving|route|itinerante|comovente|rota
+roar|bellow|bellowing|boom|berrar|bramando|estrondo
+rob|fleece|gazump|hook|lã|trapacear|gancho
+rock|careen|cradle|shake|inclinar-se|berço|sacudir
+rod|gat|perch|pole|revólver|poleiro|poste
+role|character|function|office|personagem|função|escritório
+root|base|basic|beginning||básico|começando
+rose|chromatic|colored|rosaceous|cromático|colorido|rosáceo
+round|around|assail|assault|ao redor|atacar|ataque
+route|path|road||caminho|estrada
+row|course|dustup|quarrel|curso|briga|briga
+rub|chafe|fray|fret|esfolar|desfiar|preocupar-se
+rubbish|applesauce|folderol|trash|compota de maçã|bobagem|lixo
+rude|bounderish|crude|early|cafajeste|bruto|cedo
+ruin|bankrupt|break|desolation|falido|quebrar|desolação
+ruler|rule|||regra
+runner|contrabandist|mooncurser|offset|contrabandista|contrabandista|compensar
+rural|agrarian|agrestic|agricultural|agrário|rústico|agrícola
+rust|chromatic|colored|corrode|cromático|colorido|corroer
+safe|condom|dependable|fail-safe|preservativo|confiável|à prova de falhas
+sail|canvas|canvass|cruise|lona|angariar votos|cruzeiro
+sailor|bluejacket|boater|crewman|marinheiro|velejador|tripulante
+salary|earnings|pay|remuneration|ganhos|pagar|remuneração
+salty|piquant|saline|salt|picante|salino|sal
+same|assonant|comparable|corresponding|assonante|comparável|correspondente
+sand|backbone|grit|gumption|coluna vertebral|areia|iniciativa
+saucer|disc|discus|dish|disco|disco|prato
+save|conserve|deliver|keep|conservar|entregar|manter
+say|allege|articulate|aver|alegar|articular|afirmar solenemente
+scan|rake|read|skim|ancinho|ler|desnatar

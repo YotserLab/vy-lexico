@@ -1,0 +1,144 @@
+essay|assay|attempt|examine|ensaio químico|tentativa|examinar
+event|case|||caso
+everyday|casual|daily|day-after-day||diariamente|dia após dia
+example|case|exemplar|exercise|caso|modelo|exercício
+exchange|central|change|commute||mudar|deslocar-se para o trabalho
+exciting|breathless|breathtaking|elating|sem fôlego|deslumbrante|emocionante
+exercise|do|drill|employment|fazer|furadeira|emprego
+expect|anticipate|ask|await|antecipar|perguntar|aguardar
+expert|adept|good|practiced|adepto|bom|experiente
+express|carry|convey|evince|carregar|transmitir|evidenciar
+eye|center|centre|eyeball|centro|centro|globo ocular
+eyelid|lid|||tampa
+fable|allegory|apologue|fabrication|alegoria|apólogo|fabricação
+fade|disappearance|evanesce|fleet|desaparecimento|desvanecer|frota
+faint|conk|cowardly|dim|nariz|covarde|fraco
+fake|artificial|bogus|bull||falso|touro
+family|category|class|fellowship|categoria|aula|companheirismo
+fan|afficionado|buff|devotee|aficionado|polir|devoto
+far|cold|distant|far-off|frio|distante|distante
+farmer|granger|husbandman|sodbuster|fazendeiro|agricultor|fazendeiro
+fast|accelerated|accelerating|alacritous|acelerado|acelerando|ágil
+fatal|black|calamitous|deadly|preto|calamitoso|mortal
+father|beget|begetter|beginner|gerar|gerador|iniciante
+fawn|bootlick|cower|crawl|bajular|encolher-se|engatinhar
+feast|banquet|feed|festival|banquete|alimentar
+fee|contract|sign||contrato|placa
+feed|eat|feast|fertilize|comer|banquete|fertilizar
+fell|barbarous|brutal|cruel|bárbaro
+felt|detected|mat|perceived|detectado|tapete pequeno|percebido
+fence|argue|contend|debate|argumentar|disputar
+ferret|grub|||larva
+fetch|attract|bring|convey|atrair|trazer|transmitir
+fever|febricity|pyrexia||febre|febre
+fiber|character|fibre||personagem|fibra
+fiction|fable|fabrication||fábula|fabricação
+fierce|boisterous|bowelless|cutthroat|barulhento|impiedoso|assassino
+fifth|one-fifth|ordinal||um quinto
+fighter|battler|belligerent|champion|lutador|beligerante|campeão
+figure|anatomy|bod|build|anatomia|corpo|construir
+filter|dribble|filtrate|percolate|drible|filtrar|filtrar
+fin|cinque|fins|five|cinco|barbatanas|cinco
+fine|all-right|alright|amercement|certo|certo|multa
+fizz|effervesce|foam|froth|efervescer|espuma|espuma
+flag|droop|ensign|flagstone|murchar|insígnia|laje
+flannel|gabardine|tweed|washcloth|||toalhinha
+flare|erupt|flame|flash|entrar em erupção|chama|clarão
+flat|apartment|bland|categoric|apartamento|insosso|categórico
+fleece|gazump|hook|overcharge|trapacear|gancho|cobrar a mais
+flesh|anatomy|bod|build|anatomia|corpo|construir
+flick|click|film||clicar|filme
+flight|escape|fledge|flying|escapar|emplumar|voando
+flimsy|cardboard|fragile|inferior|papelão|frágil
+flip|alternate|disrespectful|flick|alternar|desrespeitoso|peteleco
+flipper|fin|fins||barbatana|barbatanas
+flood|deluge|high||dilúvio|alto
+flu|grippe|influenza||gripe|gripe
+fluff|bagatelle|blow|blunder|bagatela|soprar|gafe
+fluke|flue|trematode||chaminé|trematódeo
+flunk|bomb|fail||bomba|falhar
+flutter|bat|dart|flap|morcego|dardo|aba
+fob|fox|trick||raposa|truque
+fog|becloud|befog|cloud|obscurecer|obscurecer|nuvem
+foggy|bleary|blurred|blurry|turvo|borrado|embaçado
+follow|accompany|adopt|be|acompanhar|adotar|ser
+font|baptistery|baptistry|face|batistério|batistério|rosto
+foolish|absurd|anserine|asinine|absurdo|anserino|estúpido
+foot|base|foundation|ft||fundação|pés
+footstep|footfall|pace|step|passo|ritmo|passo
+forbid|disallow|foreclose|forestall|proibir|executar a hipoteca|prevenir
+ford|crossing|fording||travessia|vadeando
+forecast|augur|auspicate|betoken|augurar|inaugurar|indicar
+foreign|abroad|adulterant|adulterating|no exterior|adulterante|adulterante
+formal|black-tie|buckram|ceremonial|de gala|tela engomada|cerimonial
+forth|away|forward|off|longe|para a frente|fora
+fortress|fort|||forte
+forty|cardinal|twoscore|xl|cardeal|quarenta|quarenta
+foster|adoptive|further|nurture|adotivo|mais adiante|nutrir
+found|base|constitute|establish||constituir|estabelecer
+fountain|jet|outflow||jato|vazão
+fowl|bird|poultry||pássaro|aves
+fox|bedevil|befuddle|confound|atormentar|atordoar|confundir
+frank|blunt|candid|direct|franco|franco|direto
+fray|affray|chafe|disturbance|rixa|esfolar|perturbação
+free|absolve|atrip|autonomous|absolver|içado|autônomo
+freeway|expressway|motorway|pike|via expressa|autoestrada|lúcio
+freezer|deepfreeze|||freezer
+freshman|entrant|first|first-year|participante|primeiro|calouro
+friar|mendicant|||mendigo
+fright|affright|fear|fearfulness|assustar|medo|temor
+fringe|edge|marginal||borda
+fritter|dissipate|fool|shoot|dissipar|tolo|atirar
+frost|freeze|hoar|hoarfrost|congelar|grisalho|geada branca
+frosting|ice|icing||gelo|glacê
+frozen|cold|fixed|flash-frozen|frio|fixo|ultracongelado
+fry|child|electrocute|kid|criança|eletrocutar|garoto
+full|ample|booming|brimful|amplo|próspero|transbordante
+fumble|blow|blunder|bobble|soprar|gafe|deixar escapar
+fund|stock|store||estoque|loja
+fur|pelt|||pele
+furious|angered|angry|enraged|irritado|bravo|enfurecido
+furrow|chamfer|chase|crease|chanfro|perseguir|vinco
+further|additional|advance|boost|adicional|avançar|impulsionar
+fury|craze|delirium|ferocity|mania|delírio|ferocidade
+fuzz|blur|bull|cop|borrar|touro|policial
+gadget|appliance|contraption|contrivance|eletrodoméstico|engenhoca|engenhoca
+gamble|adventure|chance|hazard|aventura||perigo
+gang|bunch|crew|crowd|cacho|tripulação|multidão
+garment|apparel|clothe|dress|vestuário|vestir|vestido
+gas|accelerator|blow|bluster|acelerador|soprar|bravata
+gasp|heave|pant|puff|levantar com esforço|ofegar|baforada
+gather|accumulate|amass|assemble|acumular|acumular|montar
+gear|appurtenances|cogwheel|paraphernalia|acessórios|roda dentada|parafernália
+gel|mousse|||musse
+gem|gemstone|jewel|muffin|gema|joia
+gentleman|man|valet||cara|criado
+germ|bug|microbe|seed|inseto|micróbio|semente
+gesture|gesticulate|gesticulation|motion|gesticular|gesticulação|movimento
+giant|behemoth|big|colossus|colosso|grande|colosso
+giggle|titter|||risadinha
+ginger|colored|colorful|coloured|colorido|colorido|colorido
+girl|child|daughter|fille|criança|filha|garota
+glade|clearing|||clareira
+glare|blaze|brilliance|glower|labareda|brilho|carranca
+glass|glaze|spyglass||esmalte|luneta
+gleam|glimmer|glint||vislumbre|lampejo
+glide|gliding|sailing|sailplaning|deslizando|velejar|voo à vela
+glimmer|gleam|gleaming||brilhar|reluzente
+glimpse|glance|||olhada rápida
+glitter|corruscation|gleam|glint|cintilação|brilhar|lampejo
+globe|ball|earth|orb|bola|terra|orbe
+gloss|burnish|color|comment|polir|cor|comentário
+glue|gum|mucilage|paste|chiclete|cola|colar
+gnarled|crooked|knobbed||torto|nodoso
+gnaw|erode|||erodir
+gnome|dwarf|||anão
+goalkeeper|goalie|goaltender|netkeeper|goleiro|goleiro|goleiro
+goblet|chalice|||cálice
+gong|bell|chime|tam-tam|sino|carrilhão|gongo
+goodness|good|||bom
+goof|blunder|boob|cuckoo|gafe|bobo|cuco
+goofy|cockamamie|cockamamy|fool|absurdo|absurdo|tolo
+gorge|binge|defile|englut|exagero|profanar|devorar
+gossip|causerie|chaffer|chat|conversa|regatear|conversar
+gourd|calabash|||cabaça

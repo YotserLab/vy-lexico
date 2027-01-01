@@ -1,0 +1,144 @@
+punctuate|accent|accentuate|emphasize|sotaque|acentuar|enfatizar
+pungent|acrid|alliaceous|barbed|acre|aliáceo|farpado
+purblind|blind|dim-sighted|near-blind|cego|míope|quase cego
+purify|distill|sanctify|sublimate|destilar|santificar|sublimar
+purport|aim|drift|intent|objetivo|derivar|intenção
+putative|purported|reputed|supposed|suposto|reputado|suposto
+quaff|gulp|swig||gole|gole
+quaint|nonmodern|old-time|strange|não moderno|antigo|estranho
+qualm|misgiving|queasiness|scruple|receio|enjoo|escrúpulo
+quantitative|decimal|denary|duodecimal||decimal
+quash|annul|avoid|invalidate|anular|evitar|invalidar
+quench|allay|assuage|slake|acalmar|apaziguar|saciar
+quest|bay|bespeak|hunt|baía|indicar|caçar
+quiescent|dormant|inactive|quiet|dormente|inativo|quieto
+quisling|collaborationist|collaborator||colaboracionista|colaborador
+radiate|beam|glow|ray|viga|brilho|raio
+raillery|backchat|banter|give-and-take|resposta atrevida|chacota|troca
+rally|bait|cod|mobilize|isca|bacalhau|mobilizar
+rampant|rearing|uncontrolled||criação|descontrolado
+rancid|malodorous|sour|stale|malcheiroso|azedo|velho (pão)
+rant|blah|bombast|claptrap|blá-blá-blá|linguagem pomposa|baboseira
+rapt|absorbed|attentive|engrossed|absorvido|atencioso|absorto
+rash|bold|efflorescence|eruption|ousado|eflorescência|erupção
+rationalize|apologise|apologize|cut|desculpar-se|pedir desculpas|cortar
+rave|gush|jabber|rant|jorrar|tagarelar|esbravejar
+reactionary|far-right|right||extrema-direita|certo
+rebuff|repel|repulse|slight|repelir|repelir|leve
+recalcitrant|refractory|defiant|intractable|refratário|desafiador|intratável
+recede|lose|retire|retreat|perder|aposentar-se|recuar
+recession|corner|niche|receding|canto|nicho|recuado
+reciprocal|avenging|complementary|correlative|vingador|complementar|correlativo
+reclaim|recover|repossess||recuperar|retomar
+reconcile|accommodate|conciliate|harmonize|acomodar|conciliar|harmonizar
+recount|narrate|recite|spin|narrar|recitar|girar
+recreant|apostate|cowardly|craven|apóstata|covarde|covarde
+rectitude|uprightness|||retidão
+recur|repeat|resort||repetir
+refrain|abstain|chorus|desist|abster-se|refrão|desistir
+refulgent|beaming|beamy|bright|radiante|radiante|brilhante
+regale|treat|||tratar
+regent|trustee|||fiduciário
+rehearse|practice|practise||prática|praticar
+rein|harness|rule||arnês|regra
+reiterate|ingeminate|iterate|repeat|repetir|iterar|repetir
+relegate|banish|bar|break|banir||quebrar
+relevant|applicable|crucial|material|aplicável||materiais
+relish|bask|enjoy|flavor|tomar sol|aproveitar|sabor
+remission|absolution|remittal|remittance|absolvição|remissão|remessa
+remonstrate|berate|check|chide|repreender severamente|verificar|repreender suavemente
+renaissance|rebirth|renascence||renascimento|renascimento
+rendezvous|tryst|||encontro amoroso
+renege|revoke|||revogar
+renown|celebrity|fame||celebridade|fama
+repel|disgust|drive|rebuff|nojo|dirigir|rejeitar secamente
+replica|reproduction|||reprodução
+repository|deposit|depository|monument|depósito|depositário|monumento
+reprieve|abatement|hiatus|respite|redução|hiato|respiro
+reproach|upbraid|||repreender
+reputable|esteemed|estimable|good|estimado|estimável|bom
+requiem|coronach|dirge|lament|lamento fúnebre|canto fúnebre|lamentar
+rescind|annul|countermand|lift|anular|revogar|levantar
+resign|reconcile|renounce|submit|reconciliar|renunciar|enviar
+resolution|answer|declaration|firmness|resposta|declaração|firmeza
+restitution|amends|damages|indemnification|reparação|indenização|indenização
+restrain|bound|confine|constrain|ligado|confinar|restringir
+resurgence|revitalisation|revitalization|revival|revitalização|revitalização|renascimento
+retain|continue|engage|hold|continuar|envolver-se|segurar
+retentive|acquisitive|holding|long|cobiçoso|posse|longo
+revel|delight|enjoy|racket|delícia|aproveitar|raquete
+revenge|avenge|retaliate|retaliation|vingar|retaliar|retaliação
+revere|fear|hero-worship|idolize|medo|idolatrar|idolatrar
+reverse|annul|backward|blow|anular|para trás|soprar
+revoke|annul|countermand|lift|anular|revogar|levantar
+ribald|bawdy|dirty|off-color|obsceno|sujo|indecente
+rift|breach|break|rupture|violação|quebrar|ruptura
+risible|amusing|comic|comical|divertido|cômico|cômico
+roster|roll|||rolar
+rotund|corpulent|fat|full|corpulento|gordo|cheio
+rubric|gloss|||brilho
+rue|regret|repent||arrependimento|arrepender-se
+ruminate|contemplate|meditate|mull|contemplar|meditar|refletir
+rustic|agrestic|arcadian|bucolic|rústico|arcádico|bucólico
+sacrosanct|inviolable|inviolate|sacred|inviolável|intacto|sagrado
+sage|chromatic|colored|guru|cromático|colorido
+saline|salt|salty||sal|salgado
+salubrious|healthy|wholesome||saudável|saudável
+salvo|burst|fusillade|volley|estourar|fuzilaria|saraivada
+sanctity|holiness|||santidade
+sanitary|healthful|hygienic|hygienical|saudável|higiênico|higiênico
+sapient|perspicacious|sagacious|wise|perspicaz|sagaz|sábio
+sardonic|sarcastic|wry||sarcástico|irônico
+satellite|planet|||planeta
+saunter|amble|perambulation|promenade|caminhar devagar|perambulação|passeio
+savor|bask|enjoy|flavor|tomar sol|aproveitar|sabor
+scant|light|short|skimp|luz|curto|economizar
+scarce|barely|deficient|hardly|mal|deficiente|mal
+schematic|conventional|formal|nonrepresentational|convencional||abstrato
+scholar|learner|student||aprendiz|estudante
+scintillate|twinkle|winkle||cintilação|búzio
+scold|berate|check|chide|repreender severamente|verificar|repreender suavemente
+scorch|blacken|char|parch|enegrecer|carbonizar|ressecar
+scourge|bane|curse|flagellate|maldição|maldição|flagelar
+scrimp|skimp|stint||economizar|período
+scrounge|cadge|forage||pedinchar|forragem
+scruple|misgiving|qualm||receio|escrúpulo
+scrutiny|examination|inspection||exame|inspeção
+scuttle|hatchway|opening|scamper|escotilha|abertura|correr
+seamless|broadloom|circular-knit|coherent|carpete|malha circular|coerente
+seasoned|cured|experienced|flavored|curado|experiente|aromatizado
+seclusion|privacy|privateness||privacidade|privacidade
+sectarian|denominational|narrow-minded|partisan|denominacional|intolerante|partidário
+sedative|ataractic|ataraxic|depressant|tranquilizante|ataráxico|depressor
+seedy|debilitated|disreputable|enfeebled|debilitado|malfamado|enfraquecido
+seethe|boil|buzz|foam|ferver|zumbido|espuma
+seismic|unstable|||instável
+seldom|rarely|||raramente
+semblance|color|colour|illusion|cor|cor|ilusão
+senile|doddering|doddery|gaga|trêmulo|trêmulo|maluco
+sentient|animate|conscious|sensate|animar|consciente|sensível
+sentinel|lookout|picket|scout|vigia|estaca|escoteiro
+sequence|episode|succession|successiveness|episódio|sucessão|sucessividade
+serenade|divertimento||
+serenity|ataraxis|heartsease|peace|ataraxia|amor-perfeito|paz
+serpentine|curved|curving|snaky|curvo|curvado|sinuoso
+sever|lop|||podar
+shambles|abattoir|butchery|slaughterhouse|matadouro|carnificina|matadouro
+shear|fleece|||lã
+sheer|absolute|bluff|bold|absoluto|blefar|ousado
+shimmer|play|||jogar
+shoal|reefy|school|shallow|recifal|escola|raso
+shroud|cerement|cover|enshroud|mortalha|cobrir|encobrir
+shudder|chill|dither|frisson|frio|hesitar|arrepio
+simultaneous|coincident|coincidental|coinciding|coincidente|coincidente|coincidente
+singular|curious|extraordinary|funny|curioso|extraordinário|engraçado
+siren|delilah|enchantress|temptress|Dalila|feiticeira|tentadora
+skirmish|brush|clash|encounter|escova|choque|encontro
+slack|abate|drop-off|falloff|diminuir|queda|declínio
+slaughter|butcher|butchery|carnage|açougueiro|carnificina|carnificina
+sleight|dexterity|||destreza
+slick|artful|crafty|cunning|astuto|astuto|astuto
+slobber|dribble|drivel|drool|drible|besteira|babar
+slouch|slump|||queda brusca
+slumber|kip|sleep||cochilo|dormir
+sly|artful|crafty|cunning|astuto|astuto|astuto

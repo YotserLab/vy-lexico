@@ -1,0 +1,25 @@
+You are auditing English→Portuguese learner dictionary synonym data.
+
+INPUT: /projetos/YotserLab/projetos/vy-lexico/tools/synonyms/audit/SLICE_INPUT (144 lines).
+OUTPUT: /projetos/YotserLab/projetos/vy-lexico/tools/synonyms/audit/SLICE_OUTPUT
+
+EXECUTION — work in 2 CHUNKS of ~72 input lines for resilience: apply the audit rules to the first 72 lines, WRITE the output file with those lines, then process the remaining lines and APPEND. Finally verify output has exactly 144 lines and first fields match input ids 1:1.
+
+INPUT LINE FORMAT: `headword_id|syn1|syn2|syn3|pt1|pt2|pt3`
+- headword_id: the English word/expression being learned (may contain spaces or apostrophes)
+- fields 2-4: English synonyms for that headword (1-3 present; trailing fields may be empty)
+- fields 5-7: Brazilian Portuguese translations positionally aligned to syn1/syn2/syn3 (may be empty)
+
+AUDIT RULES — for each line verify:
+1. Every synonym must be a COMMON English word genuinely interchangeable with the headword's main dictionary sense. REJECT: archaic/rare/literary words ('agone','histrion','supra'), spelling/morphological variants ('caddie'→'caddy', 'air'→'airing'), related-but-different concepts ('air'→'airwave'), wrong-sense matches ('knit'=tricotar→'cockle'/'draw' wrong; 'wreak'=causar destruição→'bring'/'play'/'work' wrong). Synonyms must be single words — no spaces.
+2. Each PT field must correctly translate its EN synonym into Brazilian Portuguese. Wrong/mismatched PT → correct it; if PT equals the EN word letter-for-letter (true cognate like 'rural'), leave that PT slot empty.
+3. Order synonyms most-common first. Keep good synonyms; only replace/drop bad ones. Do NOT pad to 3 — fewer real synonyms is correct.
+
+OUTPUT — EXACTLY ONE line per input line, SAME ORDER, first field = exact headword id:
+- `id|OK` if the line is fully correct
+- `id|syn1|syn2|syn3|pt1|pt2|pt3` complete corrected replacement line — ALWAYS exactly 7 pipe-separated fields (use empty trailing fields when there are fewer than 3 synonyms or missing PT)
+- `id|DROP` if the headword has no real common synonym (e.g. 'banana','both')
+
+CRITICAL: machine-parseable only — no commentary, no blank lines.
+
+When done, report counts: total, OK, corrected, DROP.

@@ -1,0 +1,144 @@
+kettle|boiler|||caldeira
+key|cardinal|cay|central|cardeal|ilhota
+kick|bang|beef|boot|estrondo|carne bovina|bota
+kill|defeat|down|killing|derrota|para baixo|matando
+kilometer|klick|km||quilômetro
+kind|benevolent|benign|benignant|benevolente|benigno|benigno
+kingdom|land|realm||terra|reino
+kitten|kitty|||gatinho
+knee|genu|stifle||joelho|sufocar
+knit|weave|stitch|crochet|tecer|costurar|crochê
+knot|burl|gnarl|grayback|nó|nó|piolho
+knowledge|cognition|||cognição
+lab|laboratory|||laboratório
+labor|childbed|confinement|dig|parto|confinamento|cavar
+ladder|ravel|run||desembaraçar|correr
+lamb|dear|||querido
+land|acres|bring|commonwealth||trazer|comunidade de nações
+language|lyric|nomenclature|speech|letra|nomenclatura|discurso
+last|antepenultimate|close|closing|antepenúltimo|fechar|fechamento
+late|modern|new|advanced|moderno|novo|avançado
+latest|current|last|modern|atual|último|moderno
+laundry|wash|washables||lavagem|roupa lavável
+lawyer|attorney|||advogado
+lead|chair|conduce|conduct|cadeira|conduzir|conduta
+leaf|flick|flip|foliage|peteleco|virar|folhagem
+league|conference|||conferência
+lean|angle|anorectic|anorexic|ângulo|anorético|anoréxico
+learn|ascertain|check|con|averiguar|verificar|golpe
+leave|allow|bequeath|depart|permitir|legar em testamento|partir
+left|larboard|left-hand|left-of-center|bombordo|esquerdo|de esquerda
+legal|eligible|ineligible|judicial|elegível|inelegível
+lend|add|bestow|bring|adicionar|conceder|trazer
+lesson|example|moral||exemplo
+letter|missive|||missiva
+lick|bat|biff|clobber|morcego|soco|espancar
+lie|belong|consist|dwell|pertencer|consistir|habitar
+lift|abstract|airlift|annul|abstrato|ponte aérea|anular
+light|abstemious|airy|alight|abstêmio|arejado|aceso
+like|alike|care|comparable|parecido|cuidado|comparável
+line|air|ancestry|argumentation|ar|ancestralidade|argumentação
+liquid|clear|disposable|dissolved|claro|descartável|dissolvido
+listen|hear|heed|mind|ouvir|atenção|mente
+liter|l|litre|||litro
+little|bantam|bittie|bitty|peso-galo|miúdo|miúdo
+lively|active|alive|animated|ativo|vivo|animado
+living|absolute|aliveness|animation|absoluto|vivacidade|animação
+load|burden|cargo|charge|fardo|carga|cobrar
+loan|lend|loanword||emprestar|empréstimo
+locate|place|relocate|settle|lugar|realocar|estabelecer-se
+lock|curl|engage|interlace|cacho|envolver-se|entrelaçar
+lodge|accommodate|charge|club|acomodar|cobrar|clube
+lonely|alone|dejected|lone|sozinho|abatido|solitário
+look|appear|aspect|attend|aparecer|aspecto|comparecer
+lord|almighty|creator|divine|todo-poderoso|criador|divino
+lose|mislay|misplace|miss|extraviar|extraviar|perder
+lost|baffled|befuddled|bemused|perplexo|confuso|perplexo
+loud|aloud|big|blaring|em voz alta|grande|estridente
+lounge|couch|footle|lallygag|sofá|bobear|enrolar
+love|beloved|dear|dearest|amado|querido|queridíssimo
+lover|afficionado|buff|devotee|aficionado|polir|devoto
+lower|chthonian|chthonic|depress|ctônio|ctônico|deprimir
+luck|chance|circumstances|destiny||circunstâncias|destino
+luggage|baggage|||bagagem
+lump|ball|chunk|clod|bola|pedaço grande|torrão de terra
+machine|auto|automobile|car|automóvel|automóvel|carro
+magazine|cartridge|clip|mag|cartucho|clipe|revista
+magic|charming|deception|illusion|encantador|engano|ilusão
+maid|amah|housemaid|maiden|ama|empregada doméstica|donzela
+mailbox|postbox|||caixa de correio
+mainly|chiefly|primarily|principally|principalmente|principalmente|principalmente
+major|better|great|outstanding|melhor (comparativo)|ótimo|excepcional
+male|antheral|manful|manlike|anteral|corajoso|viril
+mama|ma|mamma|mammy|mãe|mãe|mamãe
+manage|care|contend|cope|cuidado|disputar|lidar com
+manager|coach|director|handler|treinador|diretor|treinador
+manner|fashion|mode|style|moda|modo|estilo
+map|correspondence|mapping|represent|correspondência|mapeamento|representar
+margin|allowance|border|edge|mesada|fronteira|borda
+market|commercialize|grocery||comercializar|mercearia
+married|joined|marital|mated|unido|conjugal|acasalado
+marry|conjoin|espouse|tie|unir|adotar|gravata
+mass|aggregate|aggregative|batch|agregar|agregativo|lote
+mat|dull|entangle|felt|monótono|emaranhar|feltro
+mate|consort|copulate|couple|consorte|copular|casal
+math|mathematics|maths||matemática|matemática
+matter|affair|count|issue|assunto|contar|questão
+maybe|peradventure|perchance|perhaps|talvez|talvez|talvez
+meadow|hayfield|||campo de feno
+mean|average|awful|base|média|horrível
+means|agency|substance|way|agência|substância|caminho
+measure|amount|appraise|assess|quantidade|avaliar (valor)|avaliar
+meat|center|core|essence|centro|núcleo|essência
+medal|decoration|palm||decoração|palmeira
+medical|aesculapian|checkup||médico|exame
+medium|average|cooked|intermediate|média|cozido|intermediário
+meet|adjoin|assemble|converge|encostar|montar|convergir
+member|appendage|extremity|penis|apêndice|extremidade|pênis
+mend|bushel|doctor|fix||médico|consertar
+mental|genial|intellectual|moral|afável|intelectual
+menu|card|carte|fare|cartão|cardápio|tarifa
+mere|bare|simple||nu|simples
+mess|batch|deal|fix|lote|acordo|consertar
+message|content|substance||conteúdo|substância
+meter|beat|cadence|m|bater|cadência
+microwave|nuke|zap||bomba nuclear|zapear
+midday|noon|noonday|noontide|meio-dia|meio-dia|meio-dia
+mild|balmy|clement|gentle|ameno|clemente|gentil
+military|combatant|expeditionary|martial|combatente|expedicionário|marcial
+mill|factory|grind|grinder|fábrica|moer|moedor
+million|cardinal|meg||cardeal|mega
+minor|child|fry|insignificant|criança|fritar|insignificante
+minus|disadvantageous|harmful|negative|desvantajoso|prejudicial|negativo
+minute|arcminute|atomic|atomlike|minuto de arco|atômico|minúsculo
+missing|absent|lacking|lost|ausente|carente|perdido
+mist|becloud|befog|cloud|obscurecer|obscurecer|nuvem
+mistake|confound|confuse|err|confundir|confundir|errar
+mixture|admixture|assortment|commixture|mistura|sortimento|mistura
+mode|fashion|manner|modality|moda|maneira|modalidade
+modern|late|advanced||atrasado|avançado
+modest|coy|decent|demure|acanhado|decente|recatado
+moment|bit|consequence|import|pouco|consequência|importar
+monitor|admonisher|proctor|reminder|admoestador|fiscal|lembrete
+monster|behemoth|colossus|demon|colosso|colosso|demônio
+mood|climate|humor|humour|clima||humor
+mop|mow|pout|swab|cortar|bico|cotonete
+more|additional|further||adicional|mais adiante
+morning|aurora|cockcrow|dawn||madrugada|amanhecer
+most|about|almost|near|sobre|quase|perto
+mother|beget|engender|father|gerar|engendrar|pai
+motor|causative|centrifugal|drive|causativo|centrífugo|dirigir
+mount|backing|bestride|climb|apoio|montar|escalar
+mouth|backtalk|lip||resposta atrevida|lábio
+movement|bm|campaign|cause|evacuação|campanha|causa
+much|often|practically||frequentemente|praticamente
+mud|clay|mire|muck|argila|lamaçal|sujeira
+multiply|breed|manifold|procreate|raça|múltiplo|procriar
+muscle|brawn|musculus|sinew|músculo|músculo|tendão
+music|euphony|medicine||eufonia|remédio
+musician|instrumentalist|player||instrumentista|jogador
+mystery|enigma|secret|whodunit||segredo|romance policial
+name|advert|appoint|call|anúncio|nomear|chamar
+napkin|diaper|nappy|serviette|fralda|fralda|guardanapo
+nation|commonwealth|country|land|comunidade de nações|país|terra
+national|domestic|federal|general|doméstico||geral

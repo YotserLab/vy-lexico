@@ -1,0 +1,144 @@
+asleep|benumbed|deceased|departed|entorpecido|falecido|falecido
+attic|bean|garret|loft|feijão|sótão|sótão amplo
+auto|automobile|car|machine|automóvel|carro|máquina
+avocado|chromatic|colored||cromático|colorido
+aware|careful|cognisant|cognizant|cuidadoso|ciente|ciente
+away|aside|by|departed|de lado|por|falecido
+backpack|haversack|knapsack|pack|mochila|mochila|embalar
+bake|baking|broil||cozimento|grelhar
+balloon|billow|inflate||ondular|inflar
+bandage|bind|||amarrar
+bare|air|bald|barren|ar|careca|estéril
+bargain|barter|buy|cheap|escambo|comprar|barato
+base|alkali|bag|basal|álcali|bolsa
+basement|cellar|||porão
+basin|bowl|trough||tigela|cocho
+bat|at-bat|chiropteran|clobber|vez no bastão|quiróptero|espancar
+bathe|bath|||banho
+bathtub|bath|tub||banho|banheira
+bay|alcove|colored|colorful|alcova|colorido|colorido
+bead|astragal|beading|beadwork|astrágalo|contas|bordado de contas
+beak|bill|honker|hooter|conta|buzina|buzina
+bear|abide|accept|acquit|suportar|aceitar|absolver judicialmente
+beast|animal|brute|creature||bruto|criatura
+beaver|castor|stovepipe|topper|óleo de rícino|tubo de fogão|cartola
+beet|beetroot|||beterraba
+beetle|overhang|protrusive||saliência|protuberante
+beg|implore|pray|solicit|implorar|rezar|solicitar
+beggar|mendicant|pauperize||mendigo|empobrecer
+believe|conceive|consider|think|conceber|considerar|pensar
+belly|abdomen|paunch|stomach|abdômen|pança|estômago
+bench|judiciary|terrace|workbench|judiciário|terraço|bancada de trabalho
+bend|bending|bow|crease|curvatura|arco|vinco
+best|sunday|better|champion|domingo|melhor (comparativo)|campeão
+bib|tipple|||bebericar
+bible|scripture|word||escritura|palavra
+bind|adhere|bandage|bond|aderir|curativo|vínculo
+bird|birdie|birdwatch|boo|passarinho|observar pássaros|vaia
+biscuit|cookie|cooky||biscoito|biscoito
+bitter|acerb|acerbic|acid|azedo|acerbo|ácido
+blackboard|chalkboard|||lousa
+blame|blasted|blessed||maldito|abençoado
+blank|clean|dummy|empty|limpo|manequim|vazio
+blend|coalesce|combine||fundir-se|combinar
+blind|besotted|||apaixonado
+blond|ash-blonde|fair||loiro acinzentado|justo
+blood|ancestry|||ancestralidade
+blue|amytal|aristocratic|aristocratical|amital|aristocrático|aristocrático
+boat|sauceboat|||molheira
+bolt|abscond|absquatulate|bang|fugir|fugir|estrondo
+bomb|bombard|dud|fail|bombardear|fracasso|falhar
+boot|kick|kicking|reboot|chutar|chute|reiniciar
+booth|cubicle|kiosk|stall|cubículo|quiosque|banca
+boring|deadening|drilling|dull|entorpecente|perfuração|monótono
+boss|arch|brag|chief|arco|gabar-se|chefe
+bounce|bound|||ligado
+bound|apprenticed|articled|bandaged|aprendiz|contratado|enfaixado
+bowl|arena|basin|bowlful||bacia|tigela cheia
+boyfriend|beau|fellow|swain|namorado|companheiro|pretendente
+braid|lace|plait||renda|trança
+branch|arm|fork|leg|braço|garfo|perna
+brass|administration|boldness|cheek|administração|ousadia|bochecha
+bread|cabbage|dinero||repolho|dinheiro
+breeze|air|zephyr||ar|zéfiro
+brick|paved|||pavimentado
+bridge|nosepiece|span||ponte|vão
+bring|add|bestow|contribute|adicionar|conceder|contribuir
+broken|breached|busted||violado|quebrado
+brook|abide|bear|creek|suportar|urso|riacho
+brow|eyebrow|forehead|hilltop|sobrancelha|testa|topo da colina
+brown|chromatic|||cromático
+bubble|babble|belch|burble|balbuciar|arrotar|murmurar
+buckle|clasp|crumple|heave|fecho|amassar|levantar com esforço
+buddy|brother|chum|crony|irmão|amigo íntimo|comparsa
+bug|badger|beleaguer|germ|texugo|cercar|germe
+builder|constructor|developer||construtor|desenvolvedor
+bulb|lightbulb|medulla||lâmpada|medula
+bun|roll|||rolar
+bunch|bundle|caboodle|clump|pacote|tralha|aglomerado
+burden|burthen|charge|core|fardo|cobrar|núcleo
+burn|bite|burning|cauterize|morder|ardente|cauterizar
+burrow|tunnel|||túnel
+burst|abound|break|bristle|abundar|quebrar|cerda
+but|just|merely|only|apenas|apenas|apenas
+butcher|blunderer|botcher|bumbler|trapalhão|trapalhão|trapalhão
+button|clit|clitoris|push|clitóris|clitóris|empurrar
+buyer|emptor|purchaser|vendee|comprador|comprador|comprador
+cab|cabriolet|hack|taxi|conversível|cortar toscamente|táxi
+cabbage|abstract|bread|chou|abstrato|pão|repolho
+cage|coop|||galinheiro
+calf|calfskin|sura||couro de bezerro
+calm|becalm|calmness|composed|parar por falta de vento|calma|composto
+can|arse|ass|backside|bunda|burro|traseiro
+canary|chromatic|colored||cromático|colorido
+cancel|delete|invalidate|natural|apagar|invalidar
+cane|flog|lambast|lambaste|açoitar|criticar|criticar duramente
+capital|cap|chapiter|great|boné|capitel|ótimo
+card|bill|board|carte|conta|quadro|cardápio
+careful|aware|cautious|certain|ciente|cauteloso|certo
+careless|artless|casual|cursory|ingênuo||superficial
+carpet|rug|||tapete
+carry|acquit|bear|behave|absolver judicialmente|urso|comportar-se
+cask|barrel|caskful||barril|barril cheio
+cast|barf|casting|cat|vômito|fundição|gato
+caterpillar|cat|tracked||gato|rastreado
+catfish|mudcat|wolffish||peixe-gato|peixe-lobo
+cause|campaign|case|causa|campanha|caso
+cell|cadre|cubicle||quadro de pessoal|cubículo
+center|centre|centrist||centro|centrista
+chain|concatenation|iron||concatenação|ferro
+champ|chomp|title-holder||mastigar|detentor do título
+change|alter|alteration|commute|alterar|alteração|deslocar-se para o trabalho
+charcoal|achromatic|||acromático
+chat|chaffer|chatter|chitchat|regatear|tagarelice|bate-papo
+cheap|affordable|bargain|bargain-priced|acessível (preço)|pechincha|barato
+cheer|barrack|embolden||vaiar|encorajar
+cheerful|beaming|beamish|blithe|radiante|radiante|despreocupado
+chess|cheat|||trapacear
+chick|biddy|bird|dame|galinha|pássaro|dama
+chicken|cowardly|crybaby||covarde|chorão
+childhood|puerility|||puerilidade
+chill|cool|frisson||fresco|arrepio
+chime|bell|gong||sino|gongo
+chip|bit|check|chipping|pouco|verificar|lasca
+chirp|cheep|chirrup|tweedle|pio|chilrear|gorjear
+chive|cive|schnittlaugh||cebolinho|cebolinha
+choke|clog|congest|conk|entupir|congestionar|nariz
+chop|chopper|hack||cutelo|cortar toscamente
+chorus|choir|refrain||coral|abster-se
+chunk|ball|clod|clump|bola|torrão de terra|aglomerado
+cinema|celluloid|film||celuloide|filme
+city|metropolis|||metrópole
+classroom|schoolroom|||sala de aula
+claw|chela|hook|nipper|pinça|gancho|pinça
+clear|absolved|acquit|assoil|absolvido|absolver judicialmente|absolver
+clerk|salesclerk|||vendedor
+cliff|drop-off|||queda
+cling|adhere|cohere||aderir|aderir
+clip|clipping|crop|curtail|recorte|colheita|restringir
+clog|choke|clot|congest|engasgar|coágulo|congestionar
+cloth|fabric|material|textile|tecido|materiais|têxtil
+cloud|becloud|befog|corrupt|obscurecer|obscurecer|corrupto
+clown|antic|buffoon||palhaçada|bufão
+clump|ball|bunch|bundle|bola|cacho|pacote
+coach|autobus|bus|carriage|ônibus|ônibus|carruagem

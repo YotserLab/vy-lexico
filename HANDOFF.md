@@ -3,6 +3,7 @@
 ## Estado atual — 2025-12-29
 
 - **v0.11.2 em produção (`lexico.yotserlab.com`).** 21 features FINISHED (138 tasks, 140 regras), 355/355 testes, deploy `ea9722d2`. Auditoria IA dos sinônimos em andamento em `tools/synonyms/audit/` (18 lotes, subagentes; merge via `applyAudit.mjs`).
+- **Auditoria de sinônimos:** 8/18 lotes concluídos (out_1, out_3, out_5, out_6, out_7, out_10, out_11, out_13 — 432 linhas cada, ids alinhados 1:1). `batch_13`: 223 OK, 203 corrigidas, 6 DROP.
 - **Sinônimos (027+028):** 92% do léxico (7.647/8.312) com 1-3 sinônimos + PT mascarada por item; linha antes da definição; dados raw `id|s1..s3|pt1..pt3` em `src/data/synonyms/`, pipeline em `tools/synonyms/` (Datamuse + lotes IA).
 - **Treino livre (025):** "Treinar de novo" repete palavras do dia sem persistir nada.
 - **Sync (023+024):** merge por entidade (não mais last-write-wins), painel de status, pull ao voltar pro app; caminhos automáticos silent-only — popup de consentimento só em gesto explícito.
