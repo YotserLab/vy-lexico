@@ -443,7 +443,7 @@ kind|benevolent|benign|benignant|benevolente|benigno|benigno
 kingdom|land|realm||terra|reino
 kitten|kitty|||gatinho
 knee|genu|stifle||joelho|sufocar
-knit|cockle|crumple|draw|berbigão|amassar|desenhar
+knit|weave|stitch|crochet|tecer|costurar|crochê
 knot|burl|gnarl|grayback|nó|nó|piolho
 knowledge|cognition|||cognição
 lab|laboratory|||laboratório

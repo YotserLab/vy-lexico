@@ -283,3 +283,9 @@
 - `debacle` no léxico advanced tinha gloss PT "debacle, fracasso total" — "debacle" não existe em PT (falso cognato); corrigido para "fiasco, fracasso total". Exemplo enriquecido idem ("terminou em fiasco"). Scan de pt==en no léxico achou 302 ecos, quase todos cognatos válidos — debacle era a exceção.
 - README atualizado: features 025-028 (treino livre, exemplos mascarados em temas, sinônimos com PT, mobile foldable), sync merge (texto ainda dizia last-write-wins), 353 testes.
 - Deploy `99363776`; bump 0.11.1.
+
+## 2027-01-01 — feat 029: ganchos de navegação entre temas (TCG-R03) + fix botão "Não sabia"
+
+- TCG-R03/TCG-UC02: rodapé da subpágina de tema com "Tema anterior"/"Próximo tema" seguindo a ordem achatada do catálogo (grupos em sequência); nas pontas só um gancho; nav com aria-label, emoji + título do destino.
+- Bugfix STD-R05: "Revisar depois" cria registro fantasma (repetitions 0) — palavra nunca avaliada voltava como revisão e mostrava "Esqueci" em vez de "Não sabia". isNewWordCard agora cobre record===null || repetitions===0 em qualquer queueType; rótulos "Estudada desde"/"Revisões N×" também usam repetitions>0.
+- Dados: knit (cockle/crumple/draw -> weave/stitch/crochet) e wreak (bring/play/work -> inflict/cause/unleash) corrigidos — Datamuse rel_syn trouxe sentidos arcaicos/errados; auditoria IA de todos os sinônimos em andamento (tools/synonyms/audit/, 18 lotes).

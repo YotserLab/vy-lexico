@@ -173,10 +173,14 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
   const currentImportance = currentItem
     ? importanceByWordId[currentItem.entry.id] ?? DEFAULT_WORD_IMPORTANCE
     : DEFAULT_WORD_IMPORTANCE;
+  // STD-R05: "Revisar depois" cria registro com repetitions 0 — a palavra nunca
+  // foi avaliada, então continua sendo card novo ("Não sabia") onde quer que
+  // ela reapareça (fila manual ou revisão vencida)
   const isNewWordCard =
     currentItem !== null &&
     (currentItem.queueType === 'new_today' ||
-      (currentItem.queueType === 'queued' && currentItem.record === null));
+      currentItem.record === null ||
+      currentItem.record.repetitions === 0);
 
   const queueCounts = useMemo(() => {
     let newCount = 0;
@@ -913,13 +917,13 @@ export const StudyWorkspace: React.FC<StudyWorkspaceProps> = ({
 
                     <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
                       <span>
-                        {currentItem.record
+                        {currentItem.record && currentItem.record.repetitions > 0
                           ? `Estudada desde ${formatShortDatePt(currentItem.record.firstStudiedDate)}`
                           : 'Primeira exposição ao termo'}
                       </span>
                       <span aria-hidden="true">·</span>
                       <span>
-                        {currentItem.record
+                        {currentItem.record && currentItem.record.repetitions > 0
                           ? `Revisões: ${currentItem.record.repetitions}×`
                           : 'Se já estava gravada na memória, escolha "Já sabia" para não consumir suas 5 novas'}
                       </span>

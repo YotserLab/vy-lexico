@@ -1,0 +1,10 @@
+# Change to an existing spec. The domains stay the source of truth (current state);
+# this file records the delta. Removed rule IDs are never reused.
+feature: 029-theme-navigation
+status: done                # draft | approved | done
+summary: "Ganchos Tema anterior/Próximo tema no fim de cada subpágina de tema para navegação direta entre temas."
+adds: [TCG-R03]             # new rule IDs (already written in domains/)
+changes: []                 # rule IDs whose text changed
+removes: []                 # rule IDs deleted from domains/
+use_cases: [TCG-UC02]       # stories added or changed (e.g. ORD-UC03)
+tasks: [T138]               # tasks in tasks.yaml that implement this feature

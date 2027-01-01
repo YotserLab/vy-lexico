@@ -1306,3 +1306,65 @@ test('ENR-R10: card de estudo mostra sinônimos mascarados junto ao enriquecimen
   assert.ok(view.getByLabelText('Revelar sinônimos'), 'linha de sinônimos mascarada no card');
   assert.ok(!(view.container.textContent ?? '').includes('glad'), 'sinônimos ocultos antes do toque');
 });
+
+test('STD-R05: palavra só marcada "Revisar depois" (repetitions 0) segue card novo com "Não sabia"', () => {
+  const ghostRecord: WordMemoryRecord = {
+    wordId: 'about',
+    stage: 1,
+    intervalDays: 1,
+    repetitions: 0,
+    lapses: 0,
+    manualStatus: 'review_later',
+    firstStudiedDate: TODAY,
+    lastReviewedDate: TODAY,
+    nextReviewDate: TODAY,
+  };
+  const baseProps = {
+    metrics: metrics(),
+    preferences: { ...DEFAULT_PREFERENCES, autoSpeak: false },
+    strategy,
+    todayIso: TODAY,
+    onSubmitReview: noop,
+    onMarkAsKnown: noop,
+    onToggleReviewLater: noop,
+    onStudyReviewLater: noop,
+    onReshuffleSession: noop,
+    onUpdatePreferences: noop,
+    onRequestExtraWords: noop,
+    onOpenDictionary: noop,
+    onOpenSettings: noop,
+    importanceByWordId: {},
+    onSetWordImportance: noop,
+    practicableCount: 0,
+    practice: null,
+    onStartPractice: noop,
+    onAdvancePractice: noop,
+    onEndPractice: noop,
+  };
+
+  for (const queueType of ['queued', 'weekly_review'] as const) {
+    const item: StudySessionItem = {
+      entry: entry('about'),
+      record: ghostRecord,
+      queueType,
+    };
+    const view = render(
+      createElement(StudyWorkspace, { ...baseProps, sessionQueue: [item] }),
+    );
+    fireEvent.click(view.getByRole('button', { name: /Revelar tradução/ }));
+    assert.ok(
+      view.queryByText('1. Não sabia'),
+      `"${queueType}" com repetitions 0 mostra "Não sabia"`,
+    );
+    assert.equal(
+      view.queryByText(/Esqueci/),
+      null,
+      `"${queueType}" com repetitions 0 não mostra "Esqueci"`,
+    );
+    assert.ok(
+      view.queryByText('Primeira exposição ao termo'),
+      `"${queueType}" com repetitions 0 conta como primeira exposição`,
+    );
+    cleanup();
+  }
+});

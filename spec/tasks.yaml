@@ -791,3 +791,9 @@ T137:
   decisions: [D19]
   files: [src/components/StudyWorkspace.tsx, src/components/lexiconViews.test.tsx]
   status: done
+T138:
+  title: "Theme navigation hooks: 'Tema anterior'/'Próximo tema' footer on each theme detail page following flattened catalog order"
+  story: TCG-UC02
+  rules: [TCG-R03]
+  files: [src/components/ThemesView.tsx, src/components/themesView.test.tsx]
+  status: done

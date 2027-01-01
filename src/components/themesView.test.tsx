@@ -386,3 +386,36 @@ test('THM-R06: tradução PT da frase de exemplo oculta até toque explícito', 
     'tradução de outro exemplo continua oculta',
   );
 });
+
+test('TCG-R03: fim da subpágina mostra ganchos Tema anterior/Próximo tema e navega', () => {
+  const ordered = groupThemesByGroup(STUDY_THEMES).flatMap((g) => g.themes);
+  const mid = ordered[Math.floor(ordered.length / 2)];
+  const idx = ordered.findIndex((t) => t.id === mid.id);
+  const { view, onOpenTheme } = renderThemes(mid.id);
+
+  const prevBtn = view.getByRole('button', { name: /Tema anterior/ });
+  const nextBtn = view.getByRole('button', { name: /Próximo tema/ });
+  assert.ok(
+    prevBtn.textContent?.includes(ordered[idx - 1].title),
+    'gancho anterior exibe título do tema anterior',
+  );
+  assert.ok(
+    nextBtn.textContent?.includes(ordered[idx + 1].title),
+    'gancho próximo exibe título do tema seguinte',
+  );
+
+  fireEvent.click(nextBtn);
+  assert.equal(onOpenTheme.mock.calls.at(-1)?.[0], ordered[idx + 1].id);
+  fireEvent.click(prevBtn);
+  assert.equal(onOpenTheme.mock.calls.at(-1)?.[0], ordered[idx - 1].id);
+  cleanup();
+
+  const first = renderThemes(ordered[0].id);
+  assert.equal(first.view.queryByRole('button', { name: /Tema anterior/ }), null);
+  assert.ok(first.view.getByRole('button', { name: /Próximo tema/ }));
+  cleanup();
+
+  const last = renderThemes(ordered[ordered.length - 1].id);
+  assert.equal(last.view.queryByRole('button', { name: /Próximo tema/ }), null);
+  assert.ok(last.view.getByRole('button', { name: /Tema anterior/ }));
+});

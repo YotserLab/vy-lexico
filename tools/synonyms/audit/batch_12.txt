@@ -1,0 +1,432 @@
+currency|up-to-dateness|vogue||atualidade|moda
+damage|harm|hurt|impairment|dano|machucar|comprometimento
+decorate|adorn|beautify|deck|adornar|embelezar|convés
+define|delimit|delimitate|delineate|delimitar|delimitar|delinear
+definite|decided|decisive||decidido|decisivo
+departure|deviation|difference|divergence|desvio|diferença|divergência
+determine|ascertain|check|decide|averiguar|verificar|decidir
+determined|ambitious|ascertained|compulsive|ambicioso|averiguado|compulsivo
+development|evolution|exploitation||evolução|exploração
+diagram|plot|||enredo
+diamond|adamant|infield||inflexível|campo interno
+difficulty|trouble|||problema
+directly|flat|forthwith||plano|imediatamente
+dirt|crap|filth|gravel|merda|sujeira|cascalho
+disadvantage|disfavor|disfavour|hamper|desfavor|desfavor|atrapalhar
+disappointed|defeated|discomfited|foiled|derrotado|desconcertado|frustrado
+disappointing|dissatisfactory|unsatisfactory||insatisfatório|insatisfatório
+discount|deduction|dismiss|disregard|dedução|demitir|desconsiderar
+dislike|disapproval|disfavor|disfavour|desaprovação|desfavor|desfavor
+documentary|docudrama|infotainment|||infotenimento
+dressed|appareled|attired|clad|vestido|vestido|vestido
+duty|obligation|responsibility|tariff|obrigação|responsabilidade|tarifa alfandegária
+educate|civilize|cultivate|develop|civilizar|cultivar|desenvolver
+educated|enlightened|informed|instructed|esclarecido|informado|instruído
+educational|informative|instructive||informativo|instrutivo
+effectively|efficaciously|||eficazmente
+effort|attempt|campaign|cause|tentativa|campanha|causa
+element|component|constituent|factor|componente|eleitor|fator
+embarrassed|abashed|chagrined|discomfited|envergonhado|mortificado|desconcertado
+embarrassing|awkward|difficult|hard|desajeitado|difícil|duro
+emergency|exigency|pinch|unscheduled|exigência urgente|pitada|não programado
+employment|engagement|exercise||compromisso|exercício
+engaged|affianced|attached|bespoken|noivo|anexado|encomendado
+engineering|technology|||tecnologia
+entertain|harbor|harbour|hold|porto|porto|segurar
+entrance|becharm|beguile|bewitch|encantar|enganar|enfeitiçar
+episode|installment|instalment|sequence|parcela|parcela|sequência
+essential|all-important|basal|basic|importantíssimo||básico
+eventually|finally|yet||finalmente|ainda
+examine|analyse|analyze|essay|analisar|analisar|redação
+exhibition|expo|exposition||exposição|exposição
+expand|amplify|boom|dilate|amplificar|estrondo|dilatar
+expected|anticipated|foreseen||previsto|previsto
+expedition|dispatch|excursion||despachar|excursão
+experienced|full-fledged|initiate|initiated|completo|iniciar|iniciado
+explosion|burst|detonation|plosion|estourar|detonação|plosão
+fairly|clean|evenhandedly|fair|limpo|imparcialmente|justo
+fascinating|absorbing|attractive|bewitching|envolvente|atraente|encantador
+fashionable|chic|chichi|classy|chique|afetado|elegante
+fighting|active|belligerent|brawling|ativo|beligerante|brigando
+fitness|fittingness|seaworthiness||adequação|navegabilidade
+fixed|concentrated|determinate|fast|concentrado|determinado|rápido
+flow|catamenia|course|current|menstruação|curso|atual
+force|coerce|draw|drive|coagir|desenhar|dirigir
+forever|always|eternally|eternity|sempre|eternamente|eternidade
+freeze|block|frost||bloco|geada
+frequently|oft|often|oftentimes|frequentemente|frequentemente|muitas vezes
+frightened|panic-stricken|panic-struck|panicked|apavorado|apavorado|apavorado
+frightening|alarming|awful|dire|alarmante|horrível|terrível
+function|go|office|officiate|ir|escritório|oficiar
+generally|broadly|loosely|mostly|amplamente|frouxamente|principalmente
+global|ball-shaped|circular|globose|esférico||globoso
+goods|commodity|||mercadoria
+graduate|alum|alumna|alumnus|alúmen|ex-aluna|ex-aluno
+growth|development|emergence|growing|desenvolvimento|emergência|crescente
+heating|calefactive|calefactory|heat|aquecedor|calefatório|calor
+heavily|hard|heavy|intemperately|duro|pesado|imoderadamente
+highlight|foreground|spotlight||primeiro plano|holofote
+horrible|alarming|atrocious|frightful|alarmante|atroz|terrível
+identity|indistinguishability|individuality||indistinguibilidade|individualidade
+ignore|cold-shoulder|cut|discount|ignorar|cortar|desconto
+illegal|amerciable|banned|black|multável|proibido|preto
+imaginary|fanciful|notional||fantasioso|teórico
+immediate|close|contiguous|direct|fechar|contíguo|direto
+impact|affect|encroachment|impingement|afetar|invasão|impacto
+import|consequence|implication|meaning|consequência|implicação|significado
+importance|grandness|||grandeza
+impressive|amazing|arresting|astonishing|incrível|impressionante|espantoso
+incredibly|implausibly|improbably|unbelievably|implausivelmente|improvavelmente|inacreditavelmente
+indoors|inside|||dentro
+ingredient|component|constituent|element|componente|eleitor|elemento
+injure|hurt|offend|spite|machucar|ofender|despeito
+injured|abraded|aggrieved|battle-scarred|desgastado|magoado|veterano
+innocent|absolved|acquitted|blameless|absolvido|absolvido|inocente
+intelligence|news|tidings|word|notícias|notícias|palavra
+intention|aim|design||objetivo
+involved|active|attached|byzantine|ativo|anexado|bizantino
+judge|adjudicate|approximate|estimate|adjudicar|aproximado|estimar
+keen|acute|bang-up|bully|agudo|excelente|valentão
+killing|cleanup|debilitating|draining|limpeza|debilitante|desgastante
+kiss|brush|buss|osculate|escova|beijo|beijar
+label|brand|judge|mark|marca|juiz|marca
+laboratory|lab|||laboratório
+lack|deficiency|miss|want|deficiência|perder|querer
+lay|ballad|laic|nonprofessional|balada (poema/música)|leigo|amador
+leading|ahead|directing|directional|à frente|dirigindo|direcional
+length|distance|duration||distância|duração
+limit|bound|boundary|bounds|ligado|fronteira|limites
+lip|backtalk|brim|mouth|resposta atrevida|aba|boca
+located|placed|set|settled|colocado|conjunto|estabelecido
+location|emplacement|fix|localisation|posicionamento|consertar|localização
+loss|departure|deprivation|exit|partida|privação|saída
+luxury|deluxe|extravagance|lavishness|luxuoso|extravagância|esbanjamento
+mad|angry|brainsick|crazy|bravo|demente|louco
+mall|center|plaza|promenade|centro|praça|passeio
+management|direction|||direção
+marriage|matrimony|union|wedding|matrimônio|união|casamento (cerimônia)
+meanwhile|meantime|||enquanto isso
+mix|admixture|amalgamate|blend|mistura|amalgamar|misturar
+murder|dispatch|hit|homicide|despachar|bater|homicídio
+nail|apprehend|arrest|blast|apreender|prender|explosão
+native|aboriginal|autochthonal|autochthonic|aborígene|autóctone|autóctone
+naturally|course|||curso
+necessarily|inevitably|needfully|needs|inevitavelmente|necessariamente|necessariamente
+northern|federal|union|yankee||união|ianque
+nuclear|atomic|central|thermonuclear|atômico||termonuclear
+obviously|apparently|evidently|manifestly|aparentemente|evidentemente|manifestamente
+occasion|affair|juncture||assunto|junção
+occur|anticipate|be|come|antecipar|ser|vir
+odd|curious|funny|inexact|curioso|engraçado|inexato
+operation|act|functioning|performance|agir|funcionamento|desempenho
+organized|arranged|configured|corporate|arranjado|configurado|corporativo
+organizer|arranger|||arranjador
+originally|earlier|primitively||anterior|primitivamente
+ought|must|need|should|dever|necessidade|deveria
+outdoors|air|alfresco|open|ar|ao ar livre|abrir
+painful|abominable|aching|achy|abominável|dolorido|dolorido
+participate|enter|||entrar
+particularly|especially|peculiarly|specially|especialmente|peculiarmente|especialmente
+passion|cacoethes|heat|love|mania|calor|amar
+percentage|part|pct||parte|porcentagem
+perfectly|absolutely|dead|utterly|absolutamente|morto|completamente
+performance|doing|execution|functioning|fazendo|execução|funcionamento
+persuade|carry|sway||carregar|balançar
+pipe|pipage|pipework|piping|tubulação|tubulação|tubulação
+planning|preparation|provision||preparação|provisão
+pleasant|beautiful|dulcet|enjoyable|bonito|doce|agradável
+plot|diagram|patch|plat|diagrama|remendo|lote
+plus|addition|advantageous|asset|adição|vantajoso|ativo
+poet|versifier|||versificador
+poisonous|inedible|malevolent|malicious|incomestível|malévolo|malicioso
+political|governmental|policy-making||governamental|formulação de políticas
+politician|pol|||político
+politics|government|||governo
+pot|batch|can|cannabis|lote|lata
+poverty|impoverishment|poorness||empobrecimento|pobreza
+powder|gunpowder|pulverize||pólvora|pulverizar
+practical|applicable|applicative|applicatory|aplicável|aplicativo|aplicativo
+prayer|appeal|communion|entreaty|apelar|comunhão|súplica
+prediction|anticipation|forecasting|foresight|antecipação|previsão|previsão
+prepared|braced|disposed|embattled|preparado|disposto|sitiado
+presentation|demonstration|display|intro|demonstração|exibir|introdução
+pressure|blackjack|blackmail|coerce|vinte-e-um (jogo)|chantagem|coagir
+previous|former|late|old|anterior|atrasado|velho
+previously|antecedently|||anteriormente
+printing|impression|||impressão
+private|backstage|clannish|cliquish|bastidores|fechado em grupo|excludente
+producer|manufacturer|||fabricante
+profession|community|||comunidade
+profit|benefit|earnings|gain|benefício|ganhos|ganhar
+properly|decent|decently|right|decente|decentemente|certo
+property|attribute|belongings|dimension|atributo|pertences|dimensão
+proud|arrogant|beaming|big|arrogante|radiante|grande
+punishment|penalization|penalty||penalização|penalidade
+qualification|reservation|||reserva
+qualified|certified|competent|conditional|certificado|competente|condicional
+quit|cease|depart|discontinue|cessar|partir|descontinuar
+quotation|citation|credit|mention|citação|crédito|menção
+quote|cite|quotation||citar|cotação
+range|ambit|array|browse|âmbito|conjunto|navegar
+reaction|response|||resposta
+reality|realness|world||realidade|mundo
+receipt|acknowledge|reception||reconhecer|recepção
+recommendation|testimonial|||depoimento
+reference|character|citation|cite|personagem|citação|citar
+reject|cull|decline|disapprove|selecionar|declínio|desaprovar
+related|accompanying|affiliated|affinal|acompanhante|afiliado|afim
+relation|coition|coitus|congress|coito|coito|congresso
+relaxed|degage|easygoing|laid-back|descontraído|descontraído|descontraído
+relaxing|quiet|reposeful|restful|quieto|repousante|tranquilo
+reliable|authentic|certain|dependable|autêntico|certo|confiável
+religious|churchgoing|churchlike|churchly|praticante|semelhante a uma igreja|eclesiástico
+remain|continue|persist|rest|continuar|persistir|descansar
+remote|backwoods|distant|far|sertão|distante|longe
+repeated|continual|perennial|recurrent|constante|perene|recorrente
+represent|act|be|comprise|agir|ser|compreender
+reservation|booking|qualification||reserva|qualificação
+resource|imagination|||imaginação
+responsibility|duty|obligation|province|dever|obrigação|província
+retire|adjourn|||adiar
+retired|emeritus|inactive|old|emérito|inativo|velho
+revise|rescript|retool||rescrito|reequipar
+robot|automaton|golem||autômato
+roll|bankroll|bun|cast|financiar|pãozinho|lançar
+romantic|amatory|amorous|impractical|amoroso|amoroso|impraticável
+rope|leash|||coleira (guia)
+rough|abrasive|aggressive|alligatored|abrasivo|agressivo|rachado
+royal|crowned|imperial|majestic|coroado||majestoso
+rugby|rugger|||rugby
+safety|bingle|condom|guard|batida|preservativo|guarda
+sample|taste|try||sabor|tentar
+scientific|technological|||tecnológico
+sculpture|carving|grave||escultura|túmulo
+secondary|alternate|alternative|auxiliary|alternar|alternativa|auxiliar
+security|certificate|protection|surety|certificado|proteção|fiança
+seriously|badly|earnestly|gravely|mal|seriamente|gravemente
+setting|background|mount|scene|fundo|montar|cena
+sex|arouse|excite|gender|despertar|excitar|gênero
+sexual|intersexual|intimate|sexed||íntimo|sexado
+sharp|abrupt|acerb|acerbic|abrupto|azedo|acerbo
+shell|blast|carapace|case|explosão|carapaça|caso
+shift|agitate|budge|careen|agitar|mover|inclinar-se
+shoot|bourgeon|buck|charge|brotar|dólar (gíria)|cobrar
+shy|diffident|timid|unconfident|tímido|tímido|inseguro
+sight|batch|deal|flock|lote|acordo|rebanho
+signal|bespeak|betoken|impressive|indicar|indicar|impressionante
+silent|dumb|implicit|implied|bobo|implícito|implícito
+silly|airheaded|cockamamie|cockamamy|cabeça-oca|absurdo|absurdo
+similarly|likewise|||da mesma forma
+slightly|slenderly|slimly|somewhat|esbeltamente|levemente|um pouco
+soil|begrime|bemire|colly|sujar|enlamear|enegrecer
+spending|disbursal|disbursement|outlay|desembolso|desembolso|desembolso
+spicy|blue|gamey|gamy|azul|malcheiroso|malcheiroso
+spoken|expressed|oral|unwritten|expresso||não escrito
+spot|berth|bit|blemish|beliche|pouco|mancha
+staff|faculty|stave||corpo docente|aduela
+strength|durability|effectiveness|enduringness|durabilidade|eficácia|durabilidade
+string|chain|drawstring|strand|corrente|cordão|fio
+strongly|powerfully|||poderosamente
+substance|center|content|core|centro|conteúdo|núcleo
+suitable|appropriate|desirable|eligible|apropriado|desejável|elegível
+summarize|resume|||retomar
+summary|compact|compendious|concise|compacto|conciso|conciso
+supply|add|append|cater|adicionar|anexar|fornecer bufê
+supporter|admirer|assistant|booster|admirador|assistente|reforço
+switch|alternate|change|exchange|alternar|mudar|trocar
+talented|gifted|precocious||talentoso|precoce
+technical|abstract|commercial|specialized|abstrato|comercial|especializado
+tend|incline|lean|run|inclinar|inclinar-se|correr
+theory|hypothesis|possibility||hipótese|possibilidade
+therefore|consequently|hence|thence|consequentemente|portanto|daí
+though|although|||embora
+throat|pharynx|||faringe
+throughout|passim|||em várias passagens
+tight|airtight|besotted|binding|hermético|apaixonado|vinculativo
+tin|can|canister|cannister|lata|recipiente cilíndrico|lata
+totally|all|altogether|completely|tudo|completamente|completamente
+translation|displacement|rendering||deslocamento|renderização
+trick|antic|caper|deception|palhaçada|alcaparra|engano
+tube|metro|pipe|subway|metrô|tubo|metrô
+tyre|tire|||pneu
+ugly|alarming|atrocious|baleful|alarmante|atroz|funesto
+unable|impotent|ineffective|ineffectual|impotente|ineficaz|ineficaz
+uncomfortable|awkward|bad|comfortless|desajeitado|ruim|desconfortável
+union|northern|brotherhood|conjugation|norte|irmandade|conjugação
+unlikely|farfetched|implausible|improbable|inverossímil|implausível|improvável
+unnecessary|excess|extra|gratuitous|excesso||gratuito
+unpleasant|acerb|acerbic|acid|azedo|acerbo|ácido
+valuable|important|invaluable|precious|importante|inestimável|precioso
+version|adaptation|interpretation|reading|adaptação|interpretação|lendo
+volunteer|offer|unpaid||oferecer|não pago
+waste|barren|blow|cast-off|estéril|soprar|descartado
+whatever|any|whatsoever||qualquer|qualquer
+within|inside|||dentro
+wonder|admiration|curiosity|inquire|admiração|curiosidade|perguntar
+worldwide|comprehensive|cosmopolitan|ecumenical|abrangente|cosmopolita|ecumênico
+written|backhand|codified|cursive|golpe de revés|codificado|cursivo
+old-fashioned|antique|demode|nonmodern|antiguidade|fora de moda|não moderno
+adore|love|worship|idolize|amar|adorar|idolatrar
+album|record|lp||registro
+alley|lane|passageway||faixa|passagem
+apology|excuse|||desculpa
+applicant|candidate|aspirant||candidato|aspirante
+artery|vessel|||embarcação
+attendance|presence|turnout||presença|comparecimento
+barber|hairdresser|||cabeleireiro
+behalf|sake|interest||bem|interesse
+beyond|past|above||passado|acima de
+bracket|brace|parenthesis||suporte|parêntese
+briefcase|satchel|portfolio||mochila|portfólio
+budget|funds|finances||fundos|finanças
+cabin|hut|cottage|shack|cabana|chalé|barraco
+cafeteria|canteen|cafe||cantil|cafeteria
+campus|grounds|||motivos
+cancer|carcinoma|malignancy|||malignidade
+canteen|cafeteria|flask||refeitório|frasco
+cardinal|fundamental|primary|principal||primário|diretor de escola
+cathedral|minster|||catedral
+chemical|compound|substance||composto|substância
+cigar|stogie|||charuto
+citizenship|nationality|||nacionalidade
+clinic|infirmary|||enfermaria
+cognitive|mental|intellectual|||intelectual
+consolidate|merge|unify|combine|fundir|unificar|combinar
+consumer|customer|buyer|purchaser|cliente|comprador|comprador
+container|vessel|receptacle|holder|embarcação|receptáculo|suporte
+contractor|builder|||construtor
+convention|conference|custom|meeting|conferência|costume|reunião
+corridor|hallway|passage|aisle|corredor|passagem|corredor (de avião ou loja)
+countryside|backcountry|sticks||interior|gravetos
+courtyard|patio|yard||pátio|quintal
+crane|hoist|derrick||içar|torre de perfuração
+creativity|imagination|inventiveness|originality|imaginação|inventividade|originalidade
+criticism|censure|disapproval||censura|desaprovação
+cylinder|tube|barrel||tubo|barril
+debt|liability|obligation||responsabilidade|obrigação
+descendant|offspring|heir|progeny|prole|herdeiro|progênie
+diagnosis|verdict|opinion|analysis|veredito|opinião|análise
+diplomat|envoy|ambassador|emissary|enviado|embaixador|emissário
+disappoint|dismay|sadden|dissatisfy|consternação|entristecer|descontentar
+donate|give|contribute|grant|dar|contribuir|conceder
+dwindle|diminish|decline|shrink|diminuir|declínio|encolher
+election|vote|poll|ballot|votar|pesquisa|votação
+electricity|power|current||poder|atual
+emigrate|migrate|relocate||migrar|realocar
+emperor|monarch|sovereign|ruler|monarca|soberano|régua
+employer|boss|||chefe
+enrage|anger|infuriate|madden|raiva|enfurecer|enlouquecer
+ensemble|group|band|troupe|grupo|banda|trupe
+euphoria|elation|bliss|ecstasy|euforia|êxtase|êxtase
+excellence|superiority|greatness|merit|superioridade|grandeza|mérito
+experiment|test|trial||teste|julgamento
+eyewitness|witness|observer|spectator|testemunha|observador|espectador
+fertilizer|manure|compost||esterco|adubo orgânico
+feud|quarrel|vendetta|rivalry|briga|vingança prolongada|rivalidade
+folklore|lore|mythology|tradition|conhecimento|mitologia|tradição
+fulfillment|satisfaction|achievement|accomplishment|satisfação|conquista|realização
+gale|storm|tempest|blast|tempestade|tempestade|explosão
+girder|beam|||viga
+glassware|stemware|crystal||taças|cristal
+graffiti|tagging|||marcação
+gratitude|thanks|appreciation|gratefulness|obrigado|apreciação|gratidão
+gravitate|drift|lean|tend|derivar|inclinar-se|tender
+grenade|bomb|||bomba
+grocer|merchant|shopkeeper||comerciante|lojista
+guideline|rule|principle|standard|regra|princípio|padrão
+habitat|environment|home|territory|meio ambiente|casa|território
+herbal|botanical|||botânico
+heroine|hero|protagonist||herói|protagonista
+hierarchy|ranking|ladder||classificação|escada (portátil)
+hilt|handle|grip||lidar com|aperto
+hinge|pivot|joint||pivô|articulação
+holistic|comprehensive|integrated||abrangente|integrado
+hull|shell|body|frame|concha|corpo|moldura
+humidity|moisture|dampness|mugginess|umidade|umidade|abafamento
+hurricane|storm|cyclone|typhoon|tempestade|ciclone|tufão
+hypnosis|trance|mesmerism||transe|mesmerismo
+immigrant|migrant|newcomer|settler|migrante|recém-chegado|colonizador
+indict|charge|accuse|prosecute|cobrar|acusar|processar criminalmente
+inherit|receive|||receber
+interaction|exchange|contact|communication|trocar|contato|comunicação
+interlude|break|pause||quebrar|pausa
+intervene|mediate|arbitrate||mediar|arbitrar
+investment|funding|stake|venture|financiamento|estaca|empreendimento
+knuckle|joint|||articulação
+landmark|milestone|monument||marco|monumento
+lantern|lamp|||lâmpada
+leisure|relaxation|recreation|rest|relaxamento|recreação|descansar
+linkage|connection|bond|tie|conexão|vínculo|gravata
+litigation|lawsuit|||processo judicial
+logistics|coordination|organization||coordenação|organização
+machinery|equipment|apparatus|gear|equipamento|aparelho|engrenagem
+manhood|masculinity|adulthood|virility|masculinidade|vida adulta|virilidade
+mast|pole|spar||poste|lutar
+matrix|array|grid||conjunto|grade
+mechanism|device|machinery|apparatus|dispositivo|maquinário|aparelho
+medication|drug|remedy||remédio|remédio
+membrane|film|layer|sheath|filme|camada|bainha
+memoir|autobiography|journal||autobiografia|diário
+metaphor|analogy|simile|symbol|analogia|símile|símbolo
+mismatch|discrepancy|incompatibility|disparity|discrepância|incompatibilidade|disparidade
+molasses|treacle|syrup||melaço|xarope
+monopoly|domination|control||dominação|controle
+mourn|grieve|lament|sorrow|lamentar|lamentar|tristeza
+mucus|phlegm|||catarro
+mural|fresco|||afresco
+nadir|bottom|depths||fundo|profundezas
+obfuscate|obscure|confuse|cloud|obscuro|confundir|nuvem
+ogle|leer|stare|gawk|olhar malicioso|encarar|embasbacar
+opt|choose|select|pick|escolher|selecionar|escolher
+oratory|eloquence|rhetoric||eloquência|retórica
+ossify|harden|solidify||endurecer|solidificar
+oxymoron|paradox|contradiction||paradoxo|contradição
+palatable|tasty|edible|acceptable|saboroso|comestível|aceitável
+parity|equality|par|equivalence|igualdade||equivalência
+perjury|falsehood|||falsidade
+phalanx|formation|||formação
+piscine|fishlike|||pisciforme
+pittance|trifle|modicum||bagatela|mínimo
+plagiarism|copying|piracy|theft|cópia|pirataria|roubo
+plebiscite|referendum|vote||referendo|votar
+polymer|plastic|resin||plástico|resina
+porcelain|china|ceramic||porcelana|cerâmica
+portico|porch|colonnade|veranda|varanda|colunata|varanda
+preamble|introduction|preface|foreword|introdução|prefácio|prefácio
+precinct|district|zone|ward|distrito|zona|ala hospitalar
+precision|accuracy|exactness||precisão|exatidão
+premeditate|plan|plot|contrive|plano|enredo|inventar
+presuppose|assume|posit||assumir|postular
+probation|trial|parole||julgamento|liberdade condicional
+proliferate|multiply|mushroom||multiplicar|cogumelo
+proposal|offer|suggestion|bid|oferecer|sugestão|lance
+prose|text|writing||texto|escrevendo
+protocol|procedure|code|convention|procedimento|código|convenção
+pulchritude|beauty|loveliness|comeliness|beleza|beleza|beleza
+quarantine|isolation|seclusion||isolamento|reclusão
+quintessential|classic|typical|archetypal|clássico|típico|arquetípico
+ration|portion|allotment|allowance|porção|cota|mesada
+repertoire|range|stock|collection|alcance|estoque|coleção
+reservoir|tank|store|supply|tanque|loja|fornecimento
+retrench|economize|curtail|cut|economizar|restringir|cortar
+retroactive|backdated|||retroativo
+rhapsody|ecstasy|||êxtase
+riven|split|torn|divided|dividir|rasgado|dividido
+saga|epic|tale|story|épico|conto|história
+scabbard|sheath|||bainha
+screed|tirade|rant|diatribe|tirada|esbravejar
+shunt|divert|sidetrack|bypass|desviar|desviar|desvio
+sibyl|prophetess|oracle|seer|profetisa|oráculo|vidente
+siesta|nap|||cochilo
+simile|comparison|||comparação
+slant|bias|tilt|angle|viés|inclinar|ângulo
+solder|weld|fuse||soldar|fusível
+sophistry|casuistry|fallacy||casuística|falácia
+stance|position|stand|posture|posição|ficar de pé|postura
+stasis|stagnation|inactivity||estagnação|inatividade
+stoke|fuel|incite|fan|combustível|incitar|ventilador
+stucco|plaster|||gesso
+stultify|stifle|cripple||sufocar|aleijado
+supervene|ensue|follow||resultar|seguir
+surveillance|monitoring|observation|watch|monitoramento|observação|relógio de pulso
+suspense|tension|anticipation|uncertainty|tensão|antecipação|incerteza

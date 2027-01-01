@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import {
   ArrowLeft,
+  ArrowRight,
   BookOpenCheck,
   Check,
   ClipboardCopy,
@@ -304,11 +305,23 @@ function ThemeHub({ onOpenTheme }: { readonly onOpenTheme: (themeId: string) => 
 function ThemeDetail({
   theme,
   onBack,
+  onNavigate,
 }: {
   readonly theme: StudyTheme;
   readonly onBack: () => void;
+  readonly onNavigate: (themeId: string) => void;
 }) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  // TCG-R03: ganchos seguem a ordem achatada do catálogo (grupos em sequência)
+  const orderedThemes = groupThemesByGroup(STUDY_THEMES).flatMap(
+    ({ themes }) => themes,
+  );
+  const themeIndex = orderedThemes.findIndex((t) => t.id === theme.id);
+  const prevTheme = themeIndex > 0 ? orderedThemes[themeIndex - 1] : null;
+  const nextTheme =
+    themeIndex >= 0 && themeIndex < orderedThemes.length - 1
+      ? orderedThemes[themeIndex + 1]
+      : null;
 
   const handleCopy = (id: string, text: string) => {
     void copyText(text)
@@ -452,6 +465,45 @@ function ThemeDetail({
           />
         </div>
       </section>
+      <nav
+        aria-label="Navegação entre temas"
+        className="mt-10 grid gap-3 sm:grid-cols-2"
+      >
+        {prevTheme && (
+          <button
+            type="button"
+            onClick={() => onNavigate(prevTheme.id)}
+            className="flex cursor-pointer items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-left shadow-sm transition-colors hover:border-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]"
+          >
+            <ArrowLeft className="h-5 w-5 shrink-0 text-[#0F4C81]" aria-hidden="true" />
+            <span className="min-w-0">
+              <span className="block text-xs font-medium uppercase tracking-wide text-slate-500">
+                Tema anterior
+              </span>
+              <span className="mt-0.5 block truncate text-sm font-semibold text-slate-900">
+                {prevTheme.emoji} {prevTheme.title}
+              </span>
+            </span>
+          </button>
+        )}
+        {nextTheme && (
+          <button
+            type="button"
+            onClick={() => onNavigate(nextTheme.id)}
+            className={`flex cursor-pointer items-center justify-end gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-right shadow-sm transition-colors hover:border-[#0F4C81] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F4C81]${prevTheme ? '' : ' sm:col-start-2'}`}
+          >
+            <span className="min-w-0">
+              <span className="block text-xs font-medium uppercase tracking-wide text-slate-500">
+                Próximo tema
+              </span>
+              <span className="mt-0.5 block truncate text-sm font-semibold text-slate-900">
+                {nextTheme.emoji} {nextTheme.title}
+              </span>
+            </span>
+            <ArrowRight className="h-5 w-5 shrink-0 text-[#0F4C81]" aria-hidden="true" />
+          </button>
+        )}
+      </nav>
     </div>
   );
 }
@@ -483,5 +535,11 @@ export const ThemesView: React.FC<ThemesViewProps> = ({ activeThemeId, onOpenThe
     );
   }
 
-  return <ThemeDetail theme={theme} onBack={() => onOpenTheme(null)} />;
+  return (
+    <ThemeDetail
+      theme={theme}
+      onBack={() => onOpenTheme(null)}
+      onNavigate={onOpenTheme}
+    />
+  );
 };

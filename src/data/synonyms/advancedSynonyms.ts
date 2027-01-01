@@ -1273,7 +1273,7 @@ witless|nitwitted|senseless|soft-witted|idiota|sem sentido|tolo
 wizardry|genius|||gênio
 woeful|deplorable|execrable|inferior|deplorável|execrável
 worldly|blase|economic|material|blasé|econômico|materiais
-wreak|bring|play|work|trazer|jogar|trabalhar
+wreak|inflict|cause|unleash|infligir|causar|desencadear
 wretched|deplorable|execrable|hapless|deplorável|execrável|azarado
 wrinkle|crease|crinkle|crisp|vinco|enrugar|crocante
 wry|crooked|dry|humorous|torto|seco|bem-humorado

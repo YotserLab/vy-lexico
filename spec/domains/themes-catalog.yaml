@@ -10,6 +10,7 @@ permissions:
 rules:
   TCG-R01: "O catálogo inclui 8 temas novos: roupas-calcados no grupo visual (emoji-first, 12º tema visual), aeroporto-aviao em mobilidade, cidade-servicos em consumo, trabalho-moderno em rotinas, e falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema em relacoes; cada um com seções, pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo."
   TCG-R02: "No tema falsos-cognatos, cada item registra em note o par enganoso: o falso amigo em inglês, o significado real em PT-BR e o termo PT que ele simula; o card ensina a diferença em vez de só traduzir."
+  TCG-R03: "No fim da subpágina de cada tema, uma seção de navegação oferece até dois ganchos: 'Tema anterior' e 'Próximo tema' seguindo a ordem achatada do catálogo (grupos em sequência); no primeiro tema só aparece 'Próximo tema' e no último só 'Tema anterior', cada gancho exibindo emoji e título do destino e navegando para /temas/<id>."
 use_cases:
   TCG-UC01:
     priority: P1
@@ -19,5 +20,13 @@ use_cases:
       - "Given o app em /temas, when a central renderiza, then Vocabulário visual inclui roupas-calcados e os grupos editoriais incluem aeroporto-aviao, cidade-servicos, trabalho-moderno, falsos-cognatos, numeros-datas-horas, sentimentos-emocoes e small-talk-telefonema"
       - "Given a URL direta /temas/falsos-cognatos, when o app carrega, then cada item exibe note com o par enganoso (o que parece e o que significa)"
       - "Given qualquer um dos 8 temas novos, when a subpágina renderiza, then há seções com pelo menos 12 itens, 3 exemplos, prompt de prática e mini-diálogo"
+  TCG-UC02:
+    priority: P2
+    story: "Estudante navega direto para outro tema ao terminar a subpágina, sem voltar ao hub"
+    rules: [TCG-R03]
+    acceptance:
+      - "Given o fim de /temas/<id> em um tema do meio do catálogo, when a seção de navegação renderiza, then aparecem 'Tema anterior' e 'Próximo tema' com emoji e título do destino"
+      - "Given o primeiro ou o último tema do catálogo, when a seção renderiza, then aparece apenas o gancho válido (próximo ou anterior)"
+      - "Given um toque em um gancho, when o usuário clica, then o app navega para /temas/<id-destino>"
 edge_cases:
   - "Tema emoji-first sem recorte usa emoji como visual principal -> THM-R09, THM-R10"
